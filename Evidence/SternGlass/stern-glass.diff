@@ -1,0 +1,34 @@
+--- a/Playtest/src/assets.js
++++ b/Playtest/src/assets.js
+@@ -71,6 +71,12 @@
+       const test=`${mat.name} ${o.name}`.toLowerCase();
+       let family=finishes.includes(mat.userData.finish)?mat.userData.finish:finishes.find(a=>test.includes(a));
+       if(!family)family=/sail|flag|canvas|curtain|coat|cape/.test(test)?'cloth':/brass|filigree|trim/.test(test)?'gold':/window|light|plasma|glow/.test(test)?'glass':/oak|plank|deck/.test(test)?'wood':'metal';
++      // Only the lit gallery panes, never a running lamp, ion nozzle or distant atlas.
++      if(ship&&o.name==='Stern_window'&&mat.name==='window'&&family==='glass'&&mat.emissiveIntensity>0&&mat.emissive.getHex()){
++       if(m===this.models['02'])mat.emissive.setRGB(.20,.35,.51,T.SRGBColorSpace);
++       else if(m===this.models['05'])mat.emissive.setRGB(.24,.51,.555,T.SRGBColorSpace);
++       else if(m===this.models['10'])mat.emissive.setRGB(.43,.235,.115,T.SRGBColorSpace);
++      }
+       if(o.geometry.attributes.uv){
+        // Shipyard's explicit bitangent follows increasing file row; shared +Y normals point up.
+        const addNormal=ship&&!mat.normalMap;
+--- a/Unity/Assets/Scripts/Art/FleetMesh.cs
++++ b/Unity/Assets/Scripts/Art/FleetMesh.cs
+@@ -170,6 +170,16 @@
+             Color tint = ReadColor(reader);
+             float metallic = reader.ReadSingle(), smoothness = reader.ReadSingle();
+             Color emission = ReadColor(reader);
++            // SCF2 slots carry no material names. Match each locked near gallery's
++            // authored sRGB emission before interning; dark or revised finishes pass through.
++            if (key == "glass" && slot == 5)
++                emission = (path, emission.r, emission.g, emission.b) switch
++                {
++                    ("Fleet/02", .15f, .25f, .38f) => new Color(.20f, .35f, .51f),
++                    ("Fleet/05", .09f, .44f, .5f) => new Color(.24f, .51f, .555f),
++                    ("Fleet/10", .23f, .11f, .055f) => new Color(.43f, .235f, .115f),
++                    _ => emission
++                };
+             var finish = Solar.Finish.Get(key, tint, metallic, smoothness, emission);
+             int size = reader.ReadInt32();
+             if (size == 0) { surface.Material = finish; return; }

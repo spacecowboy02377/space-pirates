@@ -1,0 +1,262 @@
+--- a/Playtest/src/breach-fx.js
++++ b/Playtest/src/breach-fx.js
+@@ -5,6 +5,7 @@
+ const {min,max,abs,sin,cos,sqrt,exp,floor,PI}=Math;
+ const sat=x=>min(1,max(0,x)),cycle=x=>x-floor(x);
+ const SITES=12,QUADS=96*SITES,TILE=64,SIDE=4,GAIN=2.65;
++const DETAIL=160,HANDOFF=220,OUTER=440; // Ship centres, not camera/mesh LOD.
+ const JET=0,MIST=1,ICE=2,FOIL=3,BRASS=4,DANGER=5;
+ const CELL=6,SEAL=7,GLOW=8,WELD=9,LOCK=10,EMBER=11,SLATE=12,FAULT=13,GLINT=14;
+ 
+@@ -63,6 +64,7 @@
+     palette??=pigment(); // Warm the linear atlas at load, not on the first hit.
+     this.scene=scene;this.time=0;this.count=0;
+     this.seals=new Int32Array(SITES*2);this.cursor=0;
++    this.leaders=new Int32Array(SITES);
+     this.positions={start:0,count:0};this.coords={start:0,count:0};
+     this.origin=new T.Vector3();this.u=new T.Vector3();this.v=new T.Vector3();this.n=new T.Vector3();
+     this.up=new T.Vector3();this.fwd=new T.Vector3();this.side=new T.Vector3();this.axis=new T.Matrix4();
+@@ -137,25 +139,39 @@
+     }
+     return true;
+   }
+-  vent(b,pressure,inside,deck){
++  vent(b,pressure,inside,deck,metres,secondary=false){
+     const seed=b.id%997*.723,t=this.time;
+-    if(pressure<.25){
+-      const w=.17+.05*sin(8*t+seed);
++    const blend=sat((metres-DETAIL)/(HANDOFF-DETAIL)),detail=1-blend,far=secondary?0:blend;
++    const fall=secondary?detail:sat((OUTER-metres)/70);
++    if(pressure<.25&&detail){
++      const w=(.17+.05*sin(8*t+seed))*detail;
+       for(let k=-1;k<=1;k+=2)this.flat(DANGER,.96*k,0,.17,w,.055,1.1*k);
+     }
+-    if(pressure<=0)return;
++    if(pressure<=0||fall<=0)return;
+     const strength=sqrt(pressure),size=.75+.34*sat(b.loss/20),pulse=1+.048*sin(t*17+seed)+.03*sin(t*9-seed);
+-    const reach=(inside?3.55:deck?4.2:8.6)*strength*size*pulse,throat=(.23+.19*strength)*size;
++    const reach=(inside?3.55:deck?4.2:8.6+4.8*far)*strength*size*pulse*fall;
++    const throat=(.23+.19*strength)*size*(detail+1.3*far*strength)*fall;
++    const flare=(.21*detail+1.62*far*strength)*fall;
+     for(let i=0;i<4;i++){
+       const a=i*PI/4+seed,w=throat*(.86+.15*sin(11*t+i));
+-      this.strip(JET,0,0,.13,w*cos(a),w*sin(a),0,.21*sin(t*4+i),.21*cos(t*3+i),reach*(.86+.12*sin(i+seed)),4.1);
+-    }
++      this.strip(JET,0,0,.13,w*cos(a),w*sin(a),0,flare*sin(t*4+i),flare*cos(t*3+i),reach*(.86+.12*sin(i+seed)),4.1);
++    }
++    // Fold the fine swarf into four rolling, tilted condensation fronts. Each
++    // trails a sliver of ice; the same throat stays planted through the handoff.
++    if(far)for(let i=0;i<4;i++){
++      const f=cycle(t*1.18+.25*i+seed),a=seed+i*2.39996+.31*sin(t*3+i),c=cos(a),s=sin(a);
++      const r=far*strength*fall*size*sat(f*8)*sat((1-f)*3.2),w=(.68+1.5*f)*r;
++      const d=(.28+2.7*f)*r,z=.13+reach*f;
++      this.strip(MIST,c*(d-w),s*(d-w),z-.96*w,-s*w,c*w,0,2*c*w,2*s*w,1.92*w);
++      this.strip(ICE,c*d,s*d,z,-s*.12*r,c*.12*r,0,.31*c*r,.31*s*r,.78*r,.08);
++    }
++    if(!detail)return;
+     // Analytic ages avoid per-particle emitters, history buffers and teleport trails.
+     // Cabin air and swarf are pulled into the rupture, not blown at the player.
+     for(let i=0;i<44;i++){
+       const a=seed+i*2.39996,c=cos(a),s=sin(a);
+       let f=cycle(t*(1.04+.31*sin(a*7))+i*.618034+seed);if(inside)f=1-f;
+-      const fade=sat(f*9)*sat((1-f)*3.7),spread=(.08+f*(inside?1.23:1.63))*(.76+.28*sin(i*13.7));
++      const fade=detail*sat(f*9)*sat((1-f)*3.7),spread=(.08+f*(inside?1.23:1.63))*(.76+.28*sin(i*13.7));
+       const x=c*spread,y=s*spread,z=.16+reach*f;
+       if(i<8){
+         const w=(.33+.86*f)*fade*size;
+@@ -248,7 +264,7 @@
+   compose(w,s,h){
+     if(!w.holes.length||h.room===5||s.docked||s.mode===3||s.mode===4)return;
+     const inside=h.room===0,deck=h.room===2||h.room===6;
+-    let used=0;
++    let used=0,leaders=0;
+     // Reserve the draw budget for local hazards and active tools, then seals,
+     // then nearby vessels. No per-frame maps, array filters or particle objects.
+     for(let pass=0;pass<(inside?2:3);pass++)for(const b of w.holes){
+@@ -257,25 +273,47 @@
+       if(!b.skin&&(!working||inside))continue;
+       if(ours&&(h.room===3||h.room===4))continue;
+       if(ours&&((h.room===7&&b.zone!==3)||(deck&&b.zone===3)))continue;
+-      let ship=s;
++      let ship=s,metres=0;
+       if(!ours){
+         if(!b.open&&!working)continue;
+         ship=null;for(const other of w.ships)if(other.id===b.ship){ship=other;break;}
+         if(!ship||ship.docked||ship.mode===3||ship.mode===4)continue;
+         const x=ship.p.x-s.p.x,y=ship.p.y-s.p.y,z=ship.p.z-s.p.z;
+-        if(x*x+y*y+z*z>220*220)continue;
++        metres=sqrt(x*x+y*y+z*z);if(metres>HANDOFF)continue;
+       }
+       if(!this.frame(ship,b,ours?h.room:1))continue;
+       if(!this.mesh)this.create();
+       const pressure=sat(ship.pressure*.01);
+       if(b.skin){
+-        if(b.open)this.vent(b,pressure,inside,ours&&deck);
+-        else if(inside)this.membrane(pressure);
++        if(b.open){
++          // The first visible leak keeps its plume; others dwindle before the
++          // old 220 m cutoff. Only this frame's prefix of the scratch IDs is read.
++          let secondary=false;
++          if(metres>DETAIL){
++            let i=0;while(i<leaders&&this.leaders[i]!==b.ship)i++;
++            if(i===leaders)this.leaders[leaders++]=b.ship;else secondary=true;
++          }
++          this.vent(b,pressure,inside,ours&&deck,metres,secondary);
++        }else if(inside)this.membrane(pressure);
+         else this.scar();
+         this.closure(w,b);
+       }
+       if(working&&(!inside||b.open))this.weave(b,w.frame);
+       if(++used===SITES)return;
++    }
++    // Only spare sites, one actual open hull wound per distant vessel. Do not
++    // extend the repair weave, low pressure warning or cabin-side effects.
++    if(!inside)for(const ship of w.ships){
++      if(ship.id===s.id||ship.docked||ship.mode===3||ship.mode===4||!(ship.pressure>0))continue;
++      const x=ship.p.x-s.p.x,y=ship.p.y-s.p.y,z=ship.p.z-s.p.z,metres=sqrt(x*x+y*y+z*z);
++      if(metres<=HANDOFF||metres>=OUTER)continue;
++      for(const b of w.holes){
++        if(b.ship!==ship.id||!b.skin||!b.open||!(b.zone>=0&&b.zone<=3)||!this.frame(ship,b,1))continue;
++        if(!this.mesh)this.create();
++        this.vent(b,sat(ship.pressure*.01),false,false,metres);
++        if(++used===SITES)return;
++        break;
++      }
+     }
+   }
+   draw(w,s,h,dt){
+--- a/Unity/Assets/Scripts/Client/BreachFX.cs
++++ b/Unity/Assets/Scripts/Client/BreachFX.cs
+@@ -13,6 +13,7 @@
+     internal sealed class BreachFX {
+         const int Sites=12,Quads=96*Sites,Tile=64,Side=4;
+         const float Gain=2.65f;
++        const float Detail=160,Handoff=220,Outer=440; // Ship centres, not camera/mesh LOD.
+         const int Jet=0,Mist=1,Ice=2,Foil=3,Brass=4,Danger=5;
+         const int Cell=6,Seal=7,Glow=8,Weld=9,Lock=10,Ember=11,Slate=12,Fault=13,Glint=14;
+         static float Sat(float x)=>Min(1,Max(0,x));
+@@ -70,7 +71,7 @@
+             internal int count;
+             internal float time;
+             Vector3 origin,u,v,n;
+-            readonly int[] seals=new int[Sites*2];
++            readonly int[] seals=new int[Sites*2],leaders=new int[Sites];
+             int cursor;
+             internal Dictionary<int,GameObject> wounds;
+             internal void Clear(){time=0;cursor=count=0;Array.Clear(seals,0,seals.Length);}
+@@ -115,25 +116,39 @@
+                 }
+                 return true;
+             }
+-            void Vent(Breach b,float pressure,bool inside,bool deck){
++            void Vent(Breach b,float pressure,bool inside,bool deck,float metres,bool secondary=false){
+                 float seed=b.id%997*.723f,t=time;
+-                if(pressure<.25f){
+-                    float w=.17f+.05f*Sin(8*t+seed);
++                float blend=Sat((metres-Detail)/(Handoff-Detail)),detail=1-blend,far=secondary?0:blend;
++                float fall=secondary?detail:Sat((Outer-metres)/70);
++                if(pressure<.25f&&detail>0){
++                    float w=(.17f+.05f*Sin(8*t+seed))*detail;
+                     for(int k=-1;k<=1;k+=2)Flat(Danger,.96f*k,0,.17f,w,.055f,1.1f*k);
+                 }
+-                if(pressure<=0)return;
++                if(pressure<=0||fall<=0)return;
+                 float strength=Sqrt(pressure),size=.75f+.34f*Sat(b.loss/20),pulse=1+.048f*Sin(t*17+seed)+.03f*Sin(t*9-seed);
+-                float reach=(inside?3.55f:deck?4.2f:8.6f)*strength*size*pulse,throat=(.23f+.19f*strength)*size;
++                float reach=(inside?3.55f:deck?4.2f:8.6f+4.8f*far)*strength*size*pulse*fall;
++                float throat=(.23f+.19f*strength)*size*(detail+1.3f*far*strength)*fall;
++                float flare=(.21f*detail+1.62f*far*strength)*fall;
+                 for(int i=0;i<4;i++){
+                     float a=i*PI/4+seed,w=throat*(.86f+.15f*Sin(11*t+i));
+-                    Strip(Jet,new Vector3(0,0,.13f),new Vector3(w*Cos(a),w*Sin(a),0),new Vector3(.21f*Sin(t*4+i),.21f*Cos(t*3+i),reach*(.86f+.12f*Sin(i+seed))),4.1f);
+-                }
++                    Strip(Jet,new Vector3(0,0,.13f),new Vector3(w*Cos(a),w*Sin(a),0),new Vector3(flare*Sin(t*4+i),flare*Cos(t*3+i),reach*(.86f+.12f*Sin(i+seed))),4.1f);
++                }
++                // Fold the fine swarf into four rolling, tilted condensation fronts. Each
++                // trails a sliver of ice; the same throat stays planted through the handoff.
++                if(far>0)for(int i=0;i<4;i++){
++                    float f=Cycle(t*1.18f+.25f*i+seed),a=seed+i*2.39996f+.31f*Sin(t*3+i),c=Cos(a),s=Sin(a);
++                    float r=far*strength*fall*size*Sat(f*8)*Sat((1-f)*3.2f),w=(.68f+1.5f*f)*r;
++                    float d=(.28f+2.7f*f)*r,z=.13f+reach*f;
++                    Strip(Mist,new Vector3(c*(d-w),s*(d-w),z-.96f*w),new Vector3(-s*w,c*w,0),new Vector3(2*c*w,2*s*w,1.92f*w));
++                    Strip(Ice,new Vector3(c*d,s*d,z),new Vector3(-s*.12f*r,c*.12f*r,0),new Vector3(.31f*c*r,.31f*s*r,.78f*r),.08f);
++                }
++                if(detail==0)return;
+                 // Analytic particle ages: swarf flows into the breach on the
+                 // cabin side, and out into vacuum when seen from the exterior.
+                 for(int i=0;i<44;i++){
+                     float a=seed+i*2.39996f,c=Cos(a),s=Sin(a);
+                     float f=Cycle(t*(1.04f+.31f*Sin(a*7))+i*.618034f+seed);if(inside)f=1-f;
+-                    float fade=Sat(f*9)*Sat((1-f)*3.7f),spread=(.08f+f*(inside?1.23f:1.63f))*(.76f+.28f*Sin(i*13.7f));
++                    float fade=detail*Sat(f*9)*Sat((1-f)*3.7f),spread=(.08f+f*(inside?1.23f:1.63f))*(.76f+.28f*Sin(i*13.7f));
+                     float x=c*spread,y=s*spread,z=.16f+reach*f;
+                     if(i<8){
+                         float w=(.33f+.86f*f)*fade*size;
+@@ -226,7 +241,7 @@
+                 count=0;time+=Min(.1f,Max(0,dt));
+                 if(w.holes.Count==0||self.room==Room.Market||s.docked||s.Lost())return;
+                 bool inside=self.room==Room.Cabin,deck=self.room==Room.Deck||self.room==Room.Boarding;
+-                int used=0;
++                int used=0,leadCount=0;
+                 // Priority: local hazards and active tools, then seals, then
+                 // nearby vessels. Avoid captured predicates on the render path.
+                 for(int pass=0;pass<(inside?2:3);pass++)foreach(var b in w.holes){
+@@ -235,22 +250,44 @@
+                     if(!b.skin&&(!working||inside))continue;
+                     if(ours&&(self.room==Room.Gun||self.room==Room.Lookout))continue;
+                     if(ours&&((self.room==Room.Underbelly&&b.zone!=Area.Keel)||(deck&&b.zone==Area.Keel)))continue;
+-                    var ship=s;
++                    var ship=s;float metres=0;
+                     if(!ours){
+                         if(!b.open&&!working)continue;
+                         ship=null;foreach(var other in w.ships)if(other.id==b.ship){ship=other;break;}
+-                        if(ship==null||ship.docked||ship.Lost()||V.Distance(ship.p,s.p)>220)continue;
++                        if(ship==null||ship.docked||ship.Lost())continue;
++                        metres=V.Distance(ship.p,s.p);if(metres>Handoff)continue;
+                     }
+                     if(!Frame(ship,b,ours?self.room:Room.Helm))continue;
+                     float pressure=Sat(ship.pressure*.01f);
+                     if(b.skin){
+-                        if(b.open)Vent(b,pressure,inside,ours&&deck);
+-                        else if(inside)Membrane(pressure);
++                        if(b.open){
++                            // The first visible leak keeps its plume; others dwindle before the
++                            // old 220 m cutoff. Only this frame's prefix of the scratch IDs is read.
++                            bool secondary=false;
++                            if(metres>Detail){
++                                int i=0;while(i<leadCount&&leaders[i]!=b.ship)i++;
++                                if(i==leadCount)leaders[leadCount++]=b.ship;else secondary=true;
++                            }
++                            Vent(b,pressure,inside,ours&&deck,metres,secondary);
++                        }else if(inside)Membrane(pressure);
+                         else Scar();
+                         Closure(w,b);
+                     }
+                     if(working&&(!inside||b.open))Weave(b,w.frame);
+                     if(++used==Sites)return;
++                }
++                // Only spare sites, one actual open hull wound per distant vessel. Do not
++                // extend the repair weave, low pressure warning or cabin-side effects.
++                if(!inside)foreach(var ship in w.ships){
++                    if(ship.id==s.id||ship.docked||ship.Lost()||!(ship.pressure>0))continue;
++                    float metres=V.Distance(ship.p,s.p);
++                    if(metres<=Handoff||metres>=Outer)continue;
++                    foreach(var b in w.holes){
++                        if(b.ship!=ship.id||!b.skin||!b.open||b.zone<Area.Bow||b.zone>Area.Keel||!Frame(ship,b,Room.Helm))continue;
++                        Vent(b,Sat(ship.pressure*.01f),false,false,metres);
++                        if(++used==Sites)return;
++                        break;
++                    }
+                 }
+             }
+         }
+@@ -282,7 +319,8 @@
+             batch.Compose(w,s,self,dt);
+             if(batch.count==0){if(renderer!=null)renderer.enabled=false;return;}
+             mesh.SetVertexBufferData(batch.vertices,0,0,batch.count,0,Flags);
+-            var bounds=new Bounds(P(s.p),Vector3.one*560);
++            // Include Pose's interpolation gap, hull offset and outflow at maximum range.
++            var bounds=new Bounds(P(s.p),Vector3.one*(2*(Outer+90)));
+             mesh.SetSubMesh(0,new SubMeshDescriptor(0,batch.count/4*6){vertexCount=batch.count,bounds=bounds},Flags);
+             mesh.bounds=bounds;renderer.enabled=true;
+         }

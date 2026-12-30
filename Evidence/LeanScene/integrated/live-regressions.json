@@ -1,0 +1,37 @@
+{
+  "node Tests/LeanScene/compare-current.mjs --record=live": {
+    "output": "range 171010 -> 100600 (41.17% fewer); pre-render meshes 65330 -> 0\npacked 236794 -> 141224 (40.36% fewer); pre-render meshes 88070 -> 0\nsplit2 24849 -> 18118 (27.09% fewer); pre-render meshes 6567 -> 0\nsplit5 23236 -> 17054 (26.61% fewer); pre-render meshes 6018 -> 0\nsplit10 22968 -> 16877 (26.52% fewer); pre-render meshes 5927 -> 0\nsplit24 23734 -> 17301 (27.10% fewer); pre-render meshes 6269 -> 0\ncoast 16635 -> 12516 (24.76% fewer); pre-render meshes 3852 -> 0\nExact input-state and mesh witnesses agree. {\n  frames: 1035,\n  hulls: 3915,\n  tools: 282,\n  jets: 23490,\n  panels: 6488,\n  split: 682,\n  retained: 58,\n  vertices: 4774,\n  swaps: 406\n}",
+    "exit_code": 0,
+    "error": null
+  },
+  "node Tests/LeanScene/mesh-current.mjs --record=live-geometry": {
+    "output": "SailTarget: {\n  shots: 57,\n  placements: 114,\n  curtains: 20,\n  maxDrift: 3.8266474299528865e-15,\n  maxError: 1.7763568394002505e-15,\n  maxScanner: 0,\n  inputs: 'd8df2022fc5e33d8fb3698cff65a9ab997c258eef68d57931ddf168be6cb2157',\n  exactMatch: '07000b79bca40a2e218a0807d6666e59f5676f24bae27fe11afa5fadb9a00caa'\n}\nFarTears: 2978 hits, [ 290, 291, 226, 225 ] m; exact archived cuts and mesh receipts.",
+    "exit_code": 0,
+    "error": null
+  },
+  "node --no-warnings --test Tests/LeanScene/current.test.mjs Tests/Aftermath/flight.mjs": {
+    "output": "TAP version 13\n# Subtest: all seven inherit Wreckage momentum: impact\nok 1 - all seven inherit Wreckage momentum: impact\n  ---\n  duration_ms: 120.6043\n  ...\n# Subtest: all seven inherit Wreckage momentum: missed impact\nok 2 - all seven inherit Wreckage momentum: missed impact\n  ---\n  duration_ms: 37.7413\n  ...\n# Subtest: all seven inherit Wreckage momentum: evicted signal\nok 3 - all seven inherit Wreckage momentum: evicted signal\n  ---\n  duration_ms: 27.8168\n  ...\n# Subtest: all seven inherit Wreckage momentum: rotated trajectory\nok 4 - all seven inherit Wreckage momentum: rotated trajectory\n  ---\n  duration_ms: 35.6439\n  ...\n# Subtest: all seven inherit Wreckage momentum: true stop\nok 5 - all seven inherit Wreckage momentum: true stop\n  ---\n  duration_ms: 17.1557\n  ...\n# Subtest: hit: keep only witnessed cosmetic tears through near/far; relaunch clean\nok 6 - hit: keep only witnessed cosmetic tears through near/far; relaunch clean\n  ---\n  duration_ms: 18.8671\n  ...\n# Subtest: air: keep only witnessed cosmetic tears through near/far; relaunch clean\nok 7 - air: keep only witnessed cosmetic tears through near/far; relaunch clean\n  ---\n  duration_ms: 13.3307\n  ...\n# Subtest: first submitted tool uses the post-swap anchor even on repeated draws, not the deck socket\nok 8 - first submitted tool uses the post-swap anchor even on repeated draws, not the deck socket\n  ---\n  duration_ms: 10.1899\n  ...\n# Subtest: hidden split releases wind, keeps static damage, then clears all state on timeout\nok 9 - hidden split releases wind, keeps static damage, then clears all state on timeout\n  ---\n  duration_ms: 11.5173\n  ...\n# Subtest: a completed repair is not replayed; contacts are private to a ship and a sail\nok 10 - a completed repair is not replayed; contacts are private to a ship and a sail\n  ---\n  duration_ms: 10.6754\n  ...\n# Subtest: a held packet cannot extrapolate away indefinitely or restart a blast\nok 11 - a held packet cannot extrapolate away indefinitely or restart a blast\n  ---\n  duration_ms: 4.4567\n  ...\n# Subtest: coast: destroy the entire culled rig, re-enter after plate expiry, reset cold\nok 12 - coast: destroy the entire culled rig, re-enter after plate expiry, reset cold\n  ---\n  duration_ms: 23.8106\n  ...\n# Subtest: air: destroy the entire culled rig, re-enter after plate expiry, reset cold\nok 13 - air: destroy the entire culled rig, re-enter after plate expiry, reset cold\n  ---\n  duration_ms: 21.0186\n  ...\n# { checks: 144, tools: 30, swaps: 56 }\n# { attachments: 192, swaps: 28 }\n# Subtest: a fresh hit, a held draw and a clear require no pre-render mesh compositions\nok 14 - a fresh hit, a held draw and a clear require no pre-render mesh compositions\n  ---\n  duration_ms: 80.8374\n  ...\n# Subtest: held wounds track moving ancestors, both posed banks and first-frame tier swaps\nok 15 - held wounds track moving ancestors, both posed banks and first-frame tier swaps\n  ---\n  duration_ms: 136.7289\n  ...\n# Subtest: each live drive and trim jet follows the new mesh, not a detached or unposed section\nok 16 - each live drive and trim jet follows the new mesh, not a detached or unposed section\n  ---\n  duration_ms: 40.1552\n  ...\n1..16\n# tests 16\n# suites 0\n# pass 16\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 685.4997",
+    "exit_code": 0,
+    "error": null
+  },
+  "node --no-warnings Tests/SceneShift/flight.mjs": {
+    "output": "10: 2 curtains, 74 private releases; splits, wake rebind, crew and fallback pass\n24: 6 curtains, 135 private releases; splits, wake rebind, crew and fallback pass\n02: 8 curtains, 155 private releases; splits, wake rebind, crew and fallback pass\n05: 4 curtains, 94 private releases; splits, wake rebind, crew and fallback pass\nPASS 232 framed poses, 80 actual swaps, 1368 wake attachment checks",
+    "exit_code": 0,
+    "error": null
+  },
+  "node --no-warnings Tests/CanvasWind/flight.mjs": {
+    "output": "10 2 curtains: motion, pins, privacy and cleanup\n24 6 curtains: motion, pins, privacy and cleanup\n02 8 curtains: motion, pins, privacy and cleanup\n05 4 curtains: motion, pins, privacy and cleanup",
+    "exit_code": 0,
+    "error": null
+  },
+  "node --no-warnings Tests/Wakes/flight.mjs": {
+    "output": "node:internal/process/esm_loader:34\r\n      internalBinding('errors').triggerUncaughtException(\r\n                                ^\r\n\r\nAssertionError [ERR_ASSERTION]: 24 must light the two real Drive mouths\r\n    at file:///D:/space%20pirates/Tests/Wakes/flight.mjs:30:9 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: 3,\r\n  expected: 2,\r\n  operator: 'strictEqual'\r\n}\r\n\r\nNode.js v20.11.0",
+    "exit_code": 1,
+    "error": null
+  },
+  "node --check Playtest/src/ships.js && sha256sum Playtest/src/ships.js && git apply --reverse --check Tests/LeanScene/pivots.patch && git diff --no-index --ignore-cr-at-eol --exit-code -- Evidence/LeanScene/integrated/trial/Playtest/src/ships.js Playtest/src/ships.js": {
+    "output": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b *Playtest/src/ships.js\nwarning: in the working copy of 'Playtest/src/ships.js', LF will be replaced by CRLF the next time Git touches it",
+    "exit_code": 0,
+    "error": null
+  }
+}

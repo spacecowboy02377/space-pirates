@@ -1,0 +1,472 @@
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -4,6 +4,7 @@
+ import {IonWake} from './wakes.js';
+ import {attachCrest} from './heraldry.js';
+ import {CanvasWind} from './canvas-wind.js';
++import {WreckWitness} from './wreckage.js';
+ const names=['Bow','Hull','Stern','Keel','Drive','ForeSail','AftSail'];
+ const white=new T.Color(0xfff6d5),ember=new T.Color(0xff732f),cyan=new T.Color(0x65fff3);
+ function perforate(mat,centers){
+@@ -46,8 +47,9 @@
+  dispose(){this.clones.forEach(m=>m.dispose());}
+ }
+ export class Vessel {
+- constructor(scene,yard,s,distant=false){
++ constructor(scene,yard,s,distant=false,witness=new WreckWitness(s)){
+   this.id=s.id;this.design=s.design;this.root=group(scene);this.yard=yard;
++  this.witness=witness;
+   this.hasFar=yard.hasLOD?.(s.design)??false;
+   this.next=point(s.p);this.rotation=new T.Quaternion();this.axis=new T.Matrix4();this.snap(s);this.root.position.copy(this.next);this.root.quaternion.copy(this.rotation);
+   this.rig(distant&&this.hasFar);
+@@ -72,31 +74,43 @@
+   this.rotation.setFromRotationMatrix(this.axis.makeBasis(right,up,f));this.prev=performance.now();
+  }
+  frame(w,dt,hidden,overhead,local,range=local?0:Infinity,eye=null){
+-  const a=this.s,root=this.root;
++  const a=this.s,root=this.root,lost=a.mode===3||a.mode===4;
++  const center=this.witness.sample(w,a,dt),cloth=lost?this.witness.cuts:w;
+   const distance=this.next.distanceTo(root.position),alpha=distance>62?1:1-Math.exp(-dt*(local?26:17));
+   const extra=Math.max(0,Math.min(.09,(performance.now()-this.prev)/1000));
+   root.position.lerp(this.next.clone().addScaledVector(point(a.v),extra),alpha);root.quaternion.slerp(this.rotation,alpha);
+-  root.visible=!hidden&&(!(a.mode===3||a.mode===4)||a.wreck>0);if(!root.visible)return;
++  root.visible=!hidden&&(!lost||a.wreck>0);
++  if(!root.visible){
++   if(lost&&(this.canvasWind?.panels.length||a.wreck<=0&&this.damage.rev))this.dress(cloth,Infinity,dt);
++   return;
++  }
+   if(this.hasFar){
+    const distance=eye?eye.distanceTo(root.position):range;
+    const distant=!local&&distance>(this.distant?225:290);
+    if(distant!==this.distant)this.rig(distant);
+   }
++  // Reflect world X once. Only the art moves: keep the navigation root,
++  // camera and sockets intact, and cancel any remaining pose interpolation.
++  if(center)root.worldToLocal(this.model.position.set(-center.x,center.y,center.z));
++  else this.model.position.setScalar(0);
+   const split=a.mode===3?Math.min(11,30-a.wreck):0;
+   for(let k=0;k<this.sections.length;k++){
+    const part=this.sections[k];if(!part)continue;part.visible=!overhead||k<5;
+    const [pos,rot]=this.start[k];part.position.copy(pos);part.quaternion.copy(rot);
+    if(split>0){part.position.x+=Math.sin(7*k)*split*1.7;part.position.y+=(k>4?2.3:-1)*split;part.position.z+=([3,0,-2,0,-3,3,-2][k])*split;part.rotateX(.012*split*(k+1));part.rotateZ(.19*split*Math.cos(k));}
+   }
+-  if(this.canvasWind)this.canvasWind.update(w,a,overhead?Infinity:range,dt);
+-  else this.damage.update(w,a.id);
++  this.dress(cloth,overhead?Infinity:range,dt);
+   this.wake.draw(a,dt);
++ }
++ dress(cloth,range,dt){
++  if(this.canvasWind)this.canvasWind.update(cloth,this.s,range,dt);
++  else this.damage.update(cloth,this.id);
+  }
+  dispose(){this.wake.dispose();this.unrig();this.root.removeFromParent();}
+ }
+ export class Debris {
+  constructor(scene,robot){
+-  this.scene=scene;this.robot=robot;this.scars=new Map();this.particles=[];this.last=0;this.temp=new T.Object3D();
++  this.scene=scene;this.robot=robot;this.scars=new Map();this.tools=[];this.particles=[];this.last=0;this.temp=new T.Object3D();
+   this.sparks=new T.InstancedMesh(box,new T.MeshBasicMaterial({color:0xffffff,toneMapped:false}),220);this.sparks.instanceMatrix.setUsage(T.DynamicDrawUsage);this.sparks.frustumCulled=false;this.sparks.count=0;this.sparks.setColorAt(0,white);scene.add(this.sparks);
+  }
+  scar(){
+@@ -107,8 +121,12 @@
+   const beacon=part(drone,tube,lit(0x64ffef,2.1),v(0,0,1.19),v(.043,1,.043));beacon.rotation.x=Math.PI/2;
+   item.userData={burn,ring,drone,scan,beacon};return item;
+  }
++ align(pos,boat,zone,id){
++  const anchor=boat.damage.anchor.get(id),bank=boat.sections[zone];
++  if(anchor&&bank)pos.copy(anchor).applyMatrix4(bank.matrixWorld).applyMatrix4(boat.damage.inverse);
++ }
+  sync(w,s,h,fleet,cabin){
+-  const inside=h.room===0,access=new Set();
++  const inside=h.room===0,access=new Set();this.tools.length=0;
+   for(const b of w.holes){
+    const boat=fleet.get(b.ship);if(!boat||inside&&(b.ship!==s.id||!b.open)||h.room===5)continue;
+    let item=this.scars.get(b.id);if(!item){item=this.scar();this.scars.set(b.id,item);}
+@@ -118,8 +136,8 @@
+    const atDeck=b.ship===s.id&&(h.room===2||h.room===6)&&b.zone!==3,working=!!(b.done||b.worker),sail=b.zone>=5;
+    if(atDeck){pos=point(b.outlet);n.set(0,1,0);}
+    else if(sail){
+-    const anchor=boat.damage.anchor.get(b.id),bank=boat.sections[b.zone];
+-    if(anchor&&bank)pos.copy(anchor).applyMatrix4(bank.matrixWorld).applyMatrix4(boat.damage.inverse);
++    this.align(pos,boat,b.zone,b.id);
++    if(working&&!inside)this.tools.push({item,boat,zone:b.zone,id:b.id});
+    }
+    item.visible=!(sail&&!atDeck&&!working)&&!(b.ship===s.id&&h.room===7&&b.zone!==3);
+    item.position.copy(pos);item.quaternion.setFromUnitVectors(v(0,0,1),n);
+@@ -148,9 +166,12 @@
+   }
+  }
+  draw(dt){
++  // Snapshot precedes Vessel.frame. Follow the new tier's posed cut on the
++  // very first draw (even a held packet); never replay the event stream.
++  for(const {item,boat,zone,id} of this.tools)this.align(item.position,boat,zone,id);
+   const dummy=this.temp;this.particles=this.particles.filter(p=>(p.life-=dt)>0).slice(-220);let n=0;
+   for(const a of this.particles){a.p.addScaledVector(a.velocity,dt);dummy.position.copy(a.p);dummy.quaternion.setFromUnitVectors(v(0,0,1),a.velocity.clone().normalize());dummy.scale.set(.21,.21,1.2).multiplyScalar(a.k*Math.min(1,a.life));dummy.updateMatrix();this.sparks.setMatrixAt(n,dummy.matrix);this.sparks.setColorAt(n++,a.tint);}
+   this.sparks.count=n;this.sparks.instanceMatrix.needsUpdate=true;this.sparks.instanceColor.needsUpdate=true;
+  }
+- reset(){this.last=0;this.particles=[];this.sparks.count=0;for(const item of this.scars.values())item.removeFromParent();this.scars.clear();}
++ reset(){this.last=0;this.tools.length=0;this.particles=[];this.sparks.count=0;for(const item of this.scars.values())item.removeFromParent();this.scars.clear();}
+ }
+--- a/Playtest/src/wreckage.js
++++ b/Playtest/src/wreckage.js
+@@ -1,6 +1,6 @@
+ import * as T from 'three';
+ 
+-// The stock Debris flash and Vessel's seven moving sections stay independent.
++// Debris owns the flash. Sections and joint plates use the same release sample.
+ // Use simulation axes (X starboard) all the way to the vertex upload.
+ const BANKS=3,PIECES=20,QUADS=BANKS*PIECES*19,WIDTH=256,HEIGHT=32,GAIN=4,RANGE=510;
+ const {min,max,sin,cos,abs}=Math;
+@@ -8,6 +8,63 @@
+ const vec=()=>new T.Vector3();
+ const sun=new T.Vector3(-.407844,.835583,-.368054);
+ const distance2=(a,b)=>(a.x-b.x)**2+(a.y-b.y)**2+(a.z-b.z)**2;
++
++// Navigate clears velocity on the tick AFTER a split. Prefer the hit sample
++// (even a true stop), otherwise use only this hull's recent live velocity.
++function release(w,s,prior,after=0){
++  const events=w.events??[];
++  let start=-1;
++  for(let i=events.length-1;i>=0;i--){
++    const e=events[i];
++    if(e.ship===s.id&&e.kind==='explosion'){if(e.id>after)start=e.frame;break;}
++  }
++  // A full signal ring may have evicted the event. Step already subtracted
++  // one wreck tick on the hit frame. Never replay a cold viewer's old blast.
++  if(start<0&&prior&&events.length===24)start=w.frame-max(0,Math.round((30-s.wreck)*30)-1);
++  if(start<0||start>w.frame||w.frame-start>12)return null;
++  const v=s.v;
++  return {start,velocity:prior&&start<w.frame&&!v.x&&!v.y&&!v.z?prior:v};
++}
++const advance=(age,dt,elapsed)=>max(age+max(0,dt),elapsed);
++
++// This clock outlives all three short-lived plate slots and every rig swap.
++// It owns no scene handles. The navigation/camera root must not follow it.
++export class WreckWitness {
++  constructor(s){
++    this.id=s.id;this.design=s.design;this.frame=this.live=this.start=-1;
++    this.velocity=vec();this.center=vec();this.cuts={holes:[]};
++  }
++  // OnLoss clears jobs. Keep only witnessed sail contacts, never workers,
++  // geometry or tier-specific anchors. A repair removes its contact.
++  remember(w){
++    const holes=this.cuts.holes;let i=0;
++    for(const b of w.holes)if(b.ship===this.id&&b.zone>=5){
++      if(holes[i]?.id!==b.id)holes[i]={id:b.id,ship:this.id,zone:b.zone,loss:b.loss,at:{...b.at}};
++      i++;
++    }
++    holes.length=i;
++  }
++  sample(w,s,dt){
++    this.frame=w.frame;
++    if(s.mode!==3||s.wreck<=0){
++      this.start=-1;this.live=s.mode===3||s.mode===4?-1:w.frame;
++      if(this.live>=0){this.velocity.copy(s.v);this.remember(w);}
++      else if(s.wreck<=0)this.cuts.holes.length=0;
++      return null;
++    }
++    if(this.start<0){
++      const recent=this.live>=0&&w.frame>=this.live&&w.frame-this.live<=12;
++      const hit=release(w,s,recent?this.velocity:null);
++      this.start=hit?.start??w.frame;this.age=(w.frame-this.start)/30;
++      if(hit)this.velocity.copy(hit.velocity);else this.velocity.setScalar(0);
++    }else{
++      const elapsed=(w.frame-this.start)/30;
++      // Bridge one 10 Hz packet, not an unbounded disconnect.
++      this.age=min(elapsed+.1,advance(this.age,dt,elapsed));
++    }
++    return this.center.copy(s.p).addScaledVector(this.velocity,this.age);
++  }
++}
+ 
+ // Steel, brass, cooling cut and the four shell paints along U. V is opacity.
+ function palette(){
+@@ -62,6 +119,7 @@
+ 
+ export class Wreckage {
+   constructor(scene){
++    this.witnesses=new Map();
+     this.pool=Array.from({length:BANKS},()=>new HullBreak());
+     this.previous=Array.from({length:12},()=>({id:0,velocity:vec()})); // World.HasFreeHull
+     this.center=vec();this.x=vec();this.y=vec();this.z=vec();this.plume=vec();this.cross=vec();
+@@ -78,6 +136,7 @@
+     this.mesh.frustumCulled=false;scene.add(this.mesh);this.reset();
+   }
+   reset(){
++    this.witnesses.clear();
+     this.frame=-1;this.count=this.lastEvent=this.samples=0;
+     for(const b of this.pool)b.ship=0;
+     this.mesh.visible=false;this.mesh.geometry.setDrawRange(0,0);
+@@ -86,32 +145,34 @@
+     this.reset();this.mesh.removeFromParent();this.mesh.geometry.dispose();
+     this.mesh.material.map.dispose();this.mesh.material.dispose();
+   }
++  // A full range cull destroys Vessel and all GPU resources. A return is
++  // not a new launch: keep just the per-voyage contact and release numbers.
++  witness(s){
++    let h=this.witnesses.get(s.id);
++    if(h?.design!==s.design)this.witnesses.set(s.id,h=new WreckWitness(s));
++    return h;
++  }
+   observe(w,viewer,exterior){
+     const tail=w.events.length?w.events[w.events.length-1].id:0;
+     if(w.frame<this.frame||w.frame===this.frame&&tail<=this.lastEvent)return;
++    for(const h of this.witnesses.values()){
++      let hull;for(const s of w.ships)if(s.id===h.id){hull=s;break;}
++      if(!hull||hull.design!==h.design||(hull.mode===3||hull.mode===4)&&hull.wreck<=0)this.witnesses.delete(h.id);
++      else if(h.frame!==w.frame)h.sample(w,hull,0);
++    }
+     for(const s of w.ships){
+       if(!exterior||s.mode!==3||s.wreck<29.5||distance2(s.p,viewer.p)>RANGE*RANGE)continue;
+-      let start=-1;
+-      for(let i=w.events.length-1;i>=0;i--){
+-        const e=w.events[i];
+-        if(e.ship===s.id&&e.kind==='explosion'){if(e.id>this.lastEvent)start=e.frame;break;}
++      let prior=null;
++      if(w.frame-this.frame<=12)for(let i=0;i<this.samples;i++)if(this.previous[i].id===s.id){
++        prior=this.previous[i].velocity;break;
+       }
+-      // Navigate zeroes v one tick after loss. If a packet skipped the hit,
+-      // retain the last live velocity of this exact ship, never its replacement.
+-      let velocity=s.v;
+-      if(w.frame-this.frame<=12)for(let i=0;i<this.samples;i++)if(this.previous[i].id===s.id){
+-        // Even a 24-event rollover cannot hide a witnessed transition.
+-        if(start<0&&w.events.length===24)start=w.frame-max(0,Math.round((30-s.wreck)*30)-1);
+-        if(start<w.frame&&!velocity.x&&!velocity.y&&!velocity.z)velocity=this.previous[i].velocity;
+-        break;
+-      }
+-      if(start<0||start>w.frame||w.frame-start>12)continue;
++      const hit=release(w,s,prior,this.lastEvent);if(!hit)continue;
+       let slot=null;
+       for(const b of this.pool){
+         if(!b.ship){slot=b;break;}
+         if(b.ship!==viewer.id&&(!slot||b.age>slot.age))slot=b;
+       }
+-      slot?.release(s,velocity,start,w.frame);
++      slot?.release(s,hit.velocity,hit.start,w.frame);
+     }
+     this.frame=w.frame;this.lastEvent=max(this.lastEvent,tail);this.samples=0;
+     for(const s of w.ships)if(s.mode!==3&&s.mode!==4&&this.samples<this.previous.length){
+@@ -171,7 +232,7 @@
+   draw(w,s,h,dt){
+     this.count=0;const exterior=h.room!==0&&h.room!==5;
+     for(const b of this.pool)if(b.ship){
+-      b.age=max(b.age+max(0,dt),(w.frame-b.frame)/30);
++      b.age=advance(b.age,dt,(w.frame-b.frame)/30);
+       if(b.age>=4.4)b.ship=0;
+     }
+     this.observe(w,s,exterior);
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -13,6 +13,7 @@
+             bool distant;
+             SailDamage tears;
+             CanvasWind canvasWind;
++            readonly Wreckage.Witness witness;
+             public Vector3 Wound(Breach b){
+                 var p=tears.Point(b);
+                 var bank=pieces[(int)b.zone];
+@@ -22,14 +23,17 @@
+             readonly Vector3[] place=new Vector3[7];
+             readonly Quaternion[] turn=new Quaternion[7];
+             readonly IonWake wake;
+-            public Craft(StageKit kit,Ship s,bool far){
++            public Craft(StageKit kit,Ship s,bool far,Wreckage.Witness history=null){
++                witness=history??new Wreckage.Witness(s);
+                 root=kit.Group(s.name+" / "+s.id).transform;design=s.design;
+-                Rig(far);wake=new IonWake(kit,model,s);
++                try { Rig(far);wake=new IonWake(kit,model,s); }
++                catch { Obj.Destroy(root.gameObject);throw; }
+             }
+             // Preserve the pose, repair sockets and actors when only the hull mesh changes.
+             void Rig(bool far){
+                 var vessel=FleetMesh.Create(design,far);
+-                if(!far)Heraldry.Attach(vessel,design);
++                try { if(!far)Heraldry.Attach(vessel,design); }
++                catch { Obj.Destroy(vessel);throw; }
+                 vessel.transform.SetParent(root,false);
+                 if(model!=null){
+                     wake.Rebind(vessel.transform);canvasWind?.Dispose();tears.Dispose();
+@@ -44,12 +48,18 @@
+                 canvasWind=far?null:new CanvasWind(model,tears);
+             }
+             public void Draw(World w,Ship s,float dt,bool hidden,bool onDeck,float metres,float eye){
++                var center=witness.Sample(w,s,dt);
++                var cloth=s.Lost()?witness.cuts??w:w;
+                 Pose(root,s,dt);root.gameObject.SetActive(!hidden&&(!s.Lost()||s.wreck>0));
++                if(!root.gameObject.activeSelf&&!s.Lost())return;
++                bool far=eye>(distant?225:290);
++                if(root.gameObject.activeSelf&&far!=distant)Rig(far);
++                // Translate only the model. Root remains the camera/navigation
++                // pose; cancel its interpolation instead of adding it twice.
++                model.localPosition=s.mode==Mode.Split&&s.wreck>0?root.InverseTransformPoint(center):Vector3.zero;
++                if(canvasWind!=null)canvasWind.Update(cloth,s,onDeck?float.PositiveInfinity:metres,dt);
++                else tears.Apply(cloth,s.id);
+                 if(!root.gameObject.activeSelf)return;
+-                bool far=eye>(distant?225:290);
+-                if(far!=distant)Rig(far);
+-                if(canvasWind!=null)canvasWind.Update(w,s,onDeck?float.PositiveInfinity:metres,dt);
+-                else tears.Apply(w,s.id);
+                 float split=s.mode==Mode.Split?Min(8,30-s.wreck):0;
+                 for(int i=0;i<7;i++){
+                     var p=pieces[i];if(p==null)continue;
+@@ -60,7 +70,7 @@
+                 }
+                 wake.Draw(s,dt);
+             }
+-            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}
++            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();if(root!=null){root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}}
+         }
+         GameObject droneTemplate;
+         void Impacts(World world,Ship s,bool inside,bool port){
+--- a/Unity/Assets/Scripts/Client/Wreckage.cs
++++ b/Unity/Assets/Scripts/Client/Wreckage.cs
+@@ -1,4 +1,5 @@
+ using System;
++using System.Collections.Generic;
+ using System.Runtime.InteropServices;
+ using UnityEngine;
+ using UnityEngine.Rendering;
+@@ -13,6 +14,66 @@
+         const int Banks=3, Pieces=20, Quads=Banks*Pieces*19, Width=256, Height=32;
+         const float Gain=4, Range=510;
+         static float Sat(float x)=>Min(1,Max(0,x));
++
++        // Both the frame joints and the seven large sections use this exact
++        // release. Navigate zeroes v one tick later; a genuine stop on the
++        // hit frame must still win over the previous moving sample.
++        static int Release(World w,Ship s,V? prior,int after,out V velocity){
++            int start=-1;velocity=s.v;
++            for(int i=w.events.Count-1;i>=0;i--){
++                var e=w.events[i];
++                if(e.ship==s.id&&e.kind=="explosion"){if(e.id>after)start=e.frame;break;}
++            }
++            // A full ring may have evicted the explosion. On the real
++            // ballistics path Step already subtracted one tick on impact.
++            if(start<0&&prior.HasValue&&w.events.Count==24)start=w.frame-Math.Max(0,(int)Round((30-s.wreck)*30)-1);
++            if(start<0||start>w.frame||w.frame-start>12)return -1;
++            if(prior.HasValue&&start<w.frame&&V.Dot(velocity,velocity)==0)velocity=prior.Value;
++            return start;
++        }
++        static float Advance(float age,float dt,float elapsed)=>Max(age+Max(0,dt),elapsed);
++
++        // Per-hull, not per mesh or per short-lived plate slot.
++        internal sealed class Witness {
++            internal readonly int id,design;
++            internal int frame=-1;
++            internal World cuts;
++            int live=-1,start=-1;
++            V velocity;
++            float age;
++            internal Witness(Ship s){id=s.id;design=s.design;}
++            // A cosmetic-only SailDamage input. Keep contacts, never workers
++            // or tier-specific anchors. A repair removes its remembered cut.
++            void Remember(World w){
++                int i=0;
++                foreach(var b in w.holes)if(b.ship==id&&b.zone>=Area.ForeSail){
++                    var hits=(cuts??=new World()).holes;
++                    if(i==hits.Count)hits.Add(new Breach());
++                    var copy=hits[i++];copy.id=b.id;copy.ship=id;copy.zone=b.zone;copy.at=b.at;copy.loss=b.loss;
++                }
++                if(cuts!=null&&i<cuts.holes.Count)cuts.holes.RemoveRange(i,cuts.holes.Count-i);
++            }
++            internal Vector3 Sample(World w,Ship s,float dt){
++                frame=w.frame;
++                if(s.mode!=Mode.Split||s.wreck<=0){
++                    start=-1;live=s.Lost()?-1:w.frame;
++                    if(live>=0){velocity=s.v;Remember(w);}
++                    else if(s.wreck<=0)cuts=null;
++                    return default;
++                }
++                if(start<0){
++                    bool recent=live>=0&&w.frame>=live&&w.frame-live<=12;
++                    start=Release(w,s,recent?velocity:(V?)null,0,out velocity);
++                    if(start<0){start=w.frame;velocity=default;}
++                    age=(w.frame-start)*World.Dt;
++                }else{
++                    float elapsed=(w.frame-start)*World.Dt;
++                    // Bridge one 10 Hz packet, not an unbounded disconnect.
++                    age=Min(elapsed+.1f,Advance(age,dt,elapsed));
++                }
++                return P(s.p)+P(velocity)*age;
++            }
++        }
+ 
+         // Linear lookup: steel, brass, cooling cut, then each hull’s shell paint.
+         // V is opacity, so every fragment can fade on the same HDRP material.
+@@ -91,22 +152,12 @@
+                 if(w.frame<frame||w.frame==frame&&tail<=lastEvent)return;
+                 foreach(var s in w.ships){
+                     if(!exterior||s.mode!=Mode.Split||s.wreck<29.5f||V.Distance(s.p,viewer.p)>Range)continue;
+-                    int start=-1;
+-                    for(int i=w.events.Count-1;i>=0;i--){
+-                        var e=w.events[i];
+-                        if(e.ship==s.id&&e.kind=="explosion"){if(e.id>lastEvent)start=e.frame;break;}
++                    V? prior=null;
++                    if(w.frame-frame<=12)for(int i=0;i<samples;i++)if(previous[i].id==s.id){
++                        prior=previous[i].velocity;break;
+                     }
+-                    // Navigate zeroes v one tick after loss. A remote 10 Hz
+-                    // sample can skip that tick: keep only the last live v by ID.
+-                    V velocity=s.v;
+-                    if(w.frame-frame<=12)for(int i=0;i<samples;i++)if(previous[i].id==s.id){
+-                        // A busy fight can evict the signal from the 24-event
+-                        // ring. Require a witnessed live -> split transition.
+-                        if(start<0&&w.events.Count==24)start=w.frame-Math.Max(0,(int)Round((30-s.wreck)*30)-1);
+-                        if(start<w.frame&&V.Dot(velocity,velocity)==0)velocity=previous[i].velocity;
+-                        break;
+-                    }
+-                    if(start<0||start>w.frame||w.frame-start>12)continue;
++                    int start=Release(w,s,prior,lastEvent,out var velocity);
++                    if(start<0)continue;
+                     Break slot=null;
+                     foreach(var b in pool){
+                         if(b.ship==0){slot=b;break;}
+@@ -170,7 +221,7 @@
+             internal void Compose(World w,Ship s,Hand h,float dt){
+                 count=0;bool exterior=h.room!=Room.Market&&h.room!=Room.Cabin;
+                 foreach(var b in pool)if(b.ship!=0){
+-                    b.age=Max(b.age+Max(0,dt),(w.frame-b.frame)*World.Dt);
++                    b.age=Advance(b.age,dt,(w.frame-b.frame)*World.Dt);
+                     if(b.age>=4.4f)b.ship=0;
+                 }
+                 Observe(w,s,exterior);
+@@ -182,6 +233,21 @@
+             }
+         }
+ 
++        // Full range/visibility culls destroy Craft, not the witnessed loss.
++        // No scene assets or World references from the session survive here.
++        readonly List<Witness> witnesses=new List<Witness>(12);
++        internal Witness WitnessFor(Ship s){
++            foreach(var h in witnesses)if(h.id==s.id&&h.design==s.design)return h;
++            var next=new Witness(s);witnesses.Add(next);return next;
++        }
++        void Refresh(World w){
++            for(int i=witnesses.Count-1;i>=0;i--){
++                var h=witnesses[i];Ship hull=null;
++                foreach(var s in w.ships)if(s.id==h.id){hull=s;break;}
++                if(hull==null||hull.design!=h.design||hull.Lost()&&hull.wreck<=0)witnesses.RemoveAt(i);
++                else if(h.frame!=w.frame)h.Sample(w,hull,0);
++            }
++        }
+         readonly Batch batch=new Batch();
+         readonly Mesh mesh;
+         readonly MeshRenderer renderer;
+@@ -208,6 +274,7 @@
+             renderer.motionVectorGenerationMode=MotionVectorGenerationMode.ForceNoMotion;
+         }
+         public void Draw(World w,Ship s,Hand h,float dt){
++            Refresh(w);
+             batch.Compose(w,s,h,dt);
+             if(batch.count==0){if(renderer.enabled)renderer.enabled=false;return;}
+             mesh.SetVertexBufferData(batch.vertices,0,0,batch.count,0,Flags);
+@@ -215,6 +282,6 @@
+             mesh.SetSubMesh(0,new SubMeshDescriptor(0,batch.count/4*6){bounds=bounds,vertexCount=batch.count},Flags);
+             mesh.bounds=bounds;renderer.enabled=true;
+         }
+-        public void Reset(){batch.Clear();renderer.enabled=false;}
++        public void Reset(){witnesses.Clear();batch.Clear();renderer.enabled=false;}
+     }
+ }
+\ No newline at end of file

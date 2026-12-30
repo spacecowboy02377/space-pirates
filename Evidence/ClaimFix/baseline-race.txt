@@ -1,0 +1,41 @@
+8.0.408
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.17
+ThreeWay
+  f180 Iron · 2 40.9m 0.00m/s | Iron · 2 36.8m 0.01m/s | Iron · 2 38.9m 0.00m/s
+  M/Space denial: 'Already claimed by another crew • N for fresh ore' / 'Already claimed by another crew • N for fresh ore'; helm=Claim info, Trade mine=False, Chart='Iron · 2 / Claimed 37 m'
+  Chart -> #3, Enter, M, M worked; original cargo A/B/C=84/0/0
+  PASS
+Release
+  Released via Space on another lock; takeover started at 0.1s. Spent M='Deposit recharging • N for fresh ore', Enter='Deposit recharging • N for fresh ore'
+  f3282: original lock reactivated after natural recharge, M started and stopped again
+  PASS
+StaleLock
+  Host f481 spent, guest f480 at helm: Enter='Take the helm and check the destination'
+  FAIL stale Enter should explain recharge and offer a new target, not blame the helm
+EmptyLock
+  N/M acquired from non-ore lock; M stopped after switching back to port
+  PASS
+Shipmate
+  Own crew could join; first stop retained claim, last released it, rival N/M reacquired
+  PASS
+Approach
+  A to #2, B via #7 -> #2, A presses M at f783
+  Incoming ship 44.4m/s; nav at payout=2, next snapshot=0, stopped; N/Enter -> #6
+  PASS
+PayoutEnter
+  f1083 Enter spent #2, client/host nav=2/2, '(none)'; payout+3s throttle=1.00 speed=45.1m/s
+  f1084 Enter spent #2, client/host nav=2/0, '(none)'; payout+3s throttle=0.00 speed=0.0m/s
+  f1085 Enter spent #2, client/host nav=2/0, '(none)'; payout+3s throttle=0.00 speed=0.0m/s
+  f1086 Enter spent #2, client/host nav=0/0, 'Deposit recharging • N for fresh ore'; payout+3s throttle=0.00 speed=0.0m/s
+  FAIL Enter on a spent lock defeated the automatic depletion stop
+  FAIL spent lock has no visible course action but Enter silently consumed a stale pilot order
+Controls
+  Enter cancelled nav; after 2s throttle=0.73 speed=39.7m/s
+  Replot to Anchorage, change lock, C and manual helm override worked
+  PASS
+8 cases, 191 checks, 3 failures

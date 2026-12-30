@@ -1,0 +1,338 @@
+TAP version 13
+# Subtest: Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+ok 1 - Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+  ---
+  duration_ms: 1756.9486
+  ...
+# Subtest: trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+ok 2 - trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+  ---
+  duration_ms: 618.7442
+  ...
+# Subtest: room changes discard held lift and do not replay context E as climb
+not ok 3 - room changes discard held lift and do not replay context E as climb
+  ---
+  duration_ms: 285.709
+  location: 'file:///D:/space%20pirates/Evidence/InputBurst/work-lnltm_4x/Tests/FlightFocus/check.mjs:136:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected ... Lines skipped
+    
+      [
+        {
+    +     n: 1,
+    +     op: 'lift',
+    +     x: 0,
+    +     y: 1,
+    +     z: 0
+    +   },
+    +   {
+    +     op: 'move',
+    +     x: 0,
+    +     y: 0,
+    +     z: 0
+    +   },
+    +   {
+    +     n: 1,
+    +     op: 'lift',
+    +     x: 0,
+    +     y: 1,
+    +     z: 0
+    +   },
+    +   {
+    +     n: -1,
+    +     op: 'lift',
+    +     x: 0,
+    +     y: 0,
+    +     z: 0
+    +   },
+    +   {
+    +     n: 0,
+    +     op: 'lift',
+    +     x: 0,
+    +     y: 0,
+    +     z: 0
+    +   },
+    ...
+    -     op: 'move',
+    -     x: 0,
+    -     y: 1,
+    -     z: 0
+    -   },
+    -   {
+    -     op: 'move',
+    -     x: 0,
+    -     y: 0,
+    -     z: 0
+    -   },
+    -   {
+    -     key: 'use',
+    -     op: 'press',
+    -     x: 0,
+    -     y: 0
+    ...
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0:
+      op: 'move'
+      x: 0
+      y: 1
+      z: 0
+    1:
+      op: 'move'
+      x: 0
+      y: 0
+      z: 0
+    2:
+      op: 'press'
+      key: 'use'
+      x: 0
+      y: 0
+  actual:
+    0:
+      op: 'lift'
+      x: 0
+      y: 1
+      z: 0
+      n: 1
+    1:
+      op: 'move'
+      x: 0
+      y: 0
+      z: 0
+    2:
+      op: 'lift'
+      x: 0
+      y: 1
+      z: 0
+      n: 1
+    3:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: -1
+    4:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    5:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    6:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    7:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    8:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    9:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    10:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    11:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    12:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    13:
+      op: 'lift'
+      x: 0
+      y: 0
+      z: 0
+      n: 0
+    14:
+      op: 'lift'
+      x: 0
+      y: -1
+      z: 0
+      n: 0
+    15:
+      op: 'move'
+      x: 0
+      y: 0
+      z: 0
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Evidence/InputBurst/work-lnltm_4x/Tests/FlightFocus/check.mjs:141:10)
+    async Test.run (node:internal/test_runner/test:632:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:374:7)
+  ...
+# Subtest: trim integrates short holds up to key-up or fire even between draws
+not ok 4 - trim integrates short holds up to key-up or fire even between draws
+  ---
+  duration_ms: 330.7889
+  location: 'file:///D:/space%20pirates/Evidence/InputBurst/work-lnltm_4x/Tests/FlightFocus/check.mjs:144:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected ... Lines skipped
+    
+      [
+        [
+    ...
+          'primary',
+          98,
+    +     -995
+    -     -1000
+        ],
+    ...
+          0
+        ]
+      ]
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0:
+      0: 'primary'
+      1: 98
+      2: -510
+    1:
+      0: 'primary'
+      1: 98
+      2: -1000
+    2:
+      0: 'primary'
+      1: 0
+      2: 0
+  actual:
+    0:
+      0: 'primary'
+      1: 98
+      2: -510
+    1:
+      0: 'primary'
+      1: 98
+      2: -995
+    2:
+      0: 'primary'
+      1: 0
+      2: 0
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Evidence/InputBurst/work-lnltm_4x/Tests/FlightFocus/check.mjs:150:10)
+    async Test.run (node:internal/test_runner/test:632:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:374:7)
+  ...
+# Subtest: blur followed by hide and late key-up sends only one emergency neutral
+ok 5 - blur followed by hide and late key-up sends only one emergency neutral
+  ---
+  duration_ms: 317.5402
+  ...
+# Subtest: hidden clears controls without waiting for paint; repeat cannot rearm
+ok 6 - hidden clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 321.9876
+  ...
+# Subtest: blur clears controls without waiting for paint; repeat cannot rearm
+ok 7 - blur clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 334.9018
+  ...
+# Subtest: focus check clears controls without waiting for paint; repeat cannot rearm
+ok 8 - focus check clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 347.1895
+  ...
+# Subtest: pause releases even a pending capture; normal pointerup does not cancel independent steering
+ok 9 - pause releases even a pending capture; normal pointerup does not cancel independent steering
+  ---
+  duration_ms: 367.5107
+  ...
+# Subtest: orbit cancel cancels the drag and all held input
+ok 10 - orbit cancel cancels the drag and all held input
+  ---
+  duration_ms: 309.5235
+  ...
+# Subtest: orbit capture lost cancels the drag and all held input
+ok 11 - orbit capture lost cancels the drag and all held input
+  ---
+  duration_ms: 322.8112
+  ...
+# Subtest: orbit blur cancels the drag and all held input
+ok 12 - orbit blur cancels the drag and all held input
+  ---
+  duration_ms: 301.4833
+  ...
+# Subtest: Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+ok 13 - Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+  ---
+  duration_ms: 389.6695
+  ...
+# Subtest: online hull loss during Options respects the active dialog and overrides F2 until relaunch
+ok 14 - online hull loss during Options respects the active dialog and overrides F2 until relaunch
+  ---
+  duration_ms: 561.4006
+  ...
+# Subtest: ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+ok 15 - ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+  ---
+  duration_ms: 478.0314
+  ...
+# Subtest: captain: stop immediately, ignore late snapshots and require manual start
+ok 16 - captain: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 306.9375
+  ...
+# Subtest: ended session: stop immediately, ignore late snapshots and require manual start
+ok 17 - ended session: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 477.9554
+  ...
+# Subtest: removed seat: stop immediately, ignore late snapshots and require manual start
+ok 18 - removed seat: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 349.2234
+  ...
+# Subtest: missing controls: stop immediately, ignore late snapshots and require manual start
+ok 19 - missing controls: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 360.5052
+  ...
+# Subtest: a closing socket cannot accept new controls or voice, nor auto-recover after late events
+ok 20 - a closing socket cannot accept new controls or voice, nor auto-recover after late events
+  ---
+  duration_ms: 317.9308
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 18
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9048.2033

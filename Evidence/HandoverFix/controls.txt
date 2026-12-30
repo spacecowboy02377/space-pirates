@@ -1,0 +1,505 @@
+Flotilla 
+{
+  "status": "PASS",
+  "runtime": ".NET 8.0.21",
+  "environment": "Microsoft Windows 10.0.22631",
+  "transport": "IPv4 loopback TCP, ephemeral listener, one owner thread",
+  "scenarioWallMs": 21542.01,
+  "finalFrame": 648,
+  "idleTickSpacingMs": {
+    "n": 89,
+    "min": 0.001,
+    "mean": 33.261,
+    "p50": 32.386,
+    "p95": 54.82,
+    "p99": 62.804,
+    "max": 62.804
+  },
+  "roster": {
+    "flagHumans": 12,
+    "rivalHumans": 4,
+    "remoteHumans": 15,
+    "botHands": 0,
+    "wireJoins": 25,
+    "plannedLeaves": 10
+  },
+  "turnover": {
+    "fullRosters": 8,
+    "crewDenials": 4,
+    "handovers": 3,
+    "resumes": 6,
+    "oldHelmDenials": 3,
+    "connectToFirstSnapshotMs": {
+      "n": 6,
+      "min": 26.164,
+      "mean": 29.384,
+      "p50": 29.6,
+      "p95": 32.731,
+      "p99": 32.731,
+      "max": 32.731
+    }
+  },
+  "timed": {
+    "windows": [
+      {
+        "label": "launch",
+        "humans": 16,
+        "start": 3,
+        "end": 63,
+        "wallMs": 2003.26,
+        "commands": 300,
+        "deliveredFrames": 300,
+        "snapshotBytes": 639015
+      },
+      {
+        "label": "broadside",
+        "humans": 16,
+        "start": 63,
+        "end": 243,
+        "wallMs": 6016.16,
+        "commands": 907,
+        "deliveredFrames": 900,
+        "snapshotBytes": 2004120
+      },
+      {
+        "label": "reserved hand 1",
+        "humans": 15,
+        "start": 246,
+        "end": 276,
+        "wallMs": 1003.11,
+        "commands": 140,
+        "deliveredFrames": 140,
+        "snapshotBytes": 354732
+      },
+      {
+        "label": "officer in command 1",
+        "humans": 15,
+        "start": 285,
+        "end": 315,
+        "wallMs": 1007.61,
+        "commands": 140,
+        "deliveredFrames": 140,
+        "snapshotBytes": 369320
+      },
+      {
+        "label": "restored 1",
+        "humans": 16,
+        "start": 318,
+        "end": 378,
+        "wallMs": 2021.62,
+        "commands": 300,
+        "deliveredFrames": 300,
+        "snapshotBytes": 791490
+      },
+      {
+        "label": "reserved hand 2",
+        "humans": 15,
+        "start": 381,
+        "end": 411,
+        "wallMs": 1020.03,
+        "commands": 140,
+        "deliveredFrames": 140,
+        "snapshotBytes": 370272
+      },
+      {
+        "label": "officer in command 2",
+        "humans": 15,
+        "start": 420,
+        "end": 450,
+        "wallMs": 1004.06,
+        "commands": 140,
+        "deliveredFrames": 140,
+        "snapshotBytes": 379022
+      },
+      {
+        "label": "restored 2",
+        "humans": 16,
+        "start": 453,
+        "end": 513,
+        "wallMs": 2011.38,
+        "commands": 300,
+        "deliveredFrames": 300,
+        "snapshotBytes": 807615
+      },
+      {
+        "label": "reserved hand 3",
+        "humans": 15,
+        "start": 516,
+        "end": 546,
+        "wallMs": 1006.86,
+        "commands": 140,
+        "deliveredFrames": 140,
+        "snapshotBytes": 378826
+      },
+      {
+        "label": "officer in command 3",
+        "humans": 15,
+        "start": 555,
+        "end": 585,
+        "wallMs": 1013.15,
+        "commands": 140,
+        "deliveredFrames": 140,
+        "snapshotBytes": 385826
+      },
+      {
+        "label": "restored 3",
+        "humans": 16,
+        "start": 588,
+        "end": 648,
+        "wallMs": 2002.25,
+        "commands": 300,
+        "deliveredFrames": 300,
+        "snapshotBytes": 818355
+      }
+    ],
+    "ticks": 600,
+    "wallMs": 20109.48,
+    "hz": 29.837,
+    "hostTickMs": {
+      "n": 600,
+      "min": 0.006,
+      "mean": 0.165,
+      "p50": 0.011,
+      "p95": 0.539,
+      "p99": 1.385,
+      "max": 5.152
+    },
+    "tickSpacingMs": {
+      "n": 589,
+      "min": 1.055,
+      "mean": 33.386,
+      "p50": 32.056,
+      "p95": 48.056,
+      "p99": 56.811,
+      "max": 68.707
+    },
+    "startLatenessMs": {
+      "n": 600,
+      "min": 0.088,
+      "mean": 10.125,
+      "p50": 9.316,
+      "p95": 23.345,
+      "p99": 31.142,
+      "max": 41.584
+    },
+    "allPeersPollMs": {
+      "n": 1200,
+      "min": 0.078,
+      "mean": 1.245,
+      "p50": 0.365,
+      "p95": 4.7,
+      "p99": 13.323,
+      "max": 21.86
+    },
+    "startsOverOneTickLate": 4,
+    "ticksOverBudget": 0,
+    "snapshotIntervalMs": {
+      "n": 2781,
+      "min": 51.304,
+      "mean": 99.166,
+      "p50": 99.976,
+      "p95": 115.931,
+      "p99": 124.441,
+      "max": 128.916
+    },
+    "enqueueToAppliedMs": {
+      "n": 2940,
+      "min": 0.326,
+      "mean": 17.287,
+      "p50": 16.799,
+      "p95": 36.731,
+      "p99": 42.969,
+      "max": 67.521
+    },
+    "commandToHostMs": {
+      "n": 2947,
+      "min": 0.246,
+      "mean": 16.006,
+      "p50": 15.61,
+      "p95": 35.775,
+      "p99": 43.096,
+      "max": 46.846
+    },
+    "voiceToListenerMs": {
+      "n": 14665,
+      "min": 0.222,
+      "mean": 25.056,
+      "p50": 25.997,
+      "p95": 45.919,
+      "p99": 53.718,
+      "max": 69.83
+    },
+    "frameAgeAtApply": {
+      "n": 2940,
+      "min": 0,
+      "mean": 0,
+      "p50": 0,
+      "p95": 0,
+      "p99": 0,
+      "max": 0
+    },
+    "maxPendingFrames": 1,
+    "receivedPayloadBytes": {
+      "snapshots": {
+        "n": 2940,
+        "min": 2110,
+        "mean": 2482.515,
+        "p50": 2633,
+        "p95": 2749,
+        "p99": 2763,
+        "max": 2770
+      },
+      "orders": {
+        "n": 2947,
+        "min": 50,
+        "mean": 55.84,
+        "p50": 55,
+        "p95": 57,
+        "p99": 57,
+        "max": 58
+      },
+      "voice": {
+        "n": 2000,
+        "min": 165,
+        "mean": 165,
+        "p50": 165,
+        "p95": 165,
+        "p99": 165,
+        "max": 165
+      },
+      "heard": {
+        "n": 13611,
+        "min": 172,
+        "mean": 172,
+        "p50": 172,
+        "p95": 172,
+        "p99": 172,
+        "max": 172
+      },
+      "snapshotTotal": 7298593
+    },
+    "snapshots": {
+      "expected": 2940,
+      "applied": 2940,
+      "fullWorldComparisons": 159,
+      "withProjectile": 75,
+      "observersOfShot": 15
+    },
+    "commands": {
+      "submitted": 2947,
+      "received": 2947
+    },
+    "voice": {
+      "speakers": 14,
+      "uplink": 2000,
+      "eligible": 14665,
+      "heard": 14665,
+      "atHost": 1054,
+      "crossShip": 965,
+      "beyondRangeExcluded": 14735
+    }
+  },
+  "badOutcomes": {
+    "unexpectedLeaves": 0,
+    "unexpectedDenials": 0,
+    "missingSnapshots": 0,
+    "missingCommands": 0,
+    "missingVoiceUplinks": 0,
+    "undeliveredEligibleVoice": 0
+  },
+  "memory": {
+    "peakProcessWorkingSetBytes": 60534784,
+    "managedAllocatedBytes": 310592496,
+    "endManagedHeapBytes": 12290688
+  }
+}
+exit=0
+
+HandoverFix 
+PASS fresh-input-through-watch
+PASS successor-input-through-rejoin
+PASS loyal-succession-while-rebel-away
+PASS coalition-won-while-away
+PASS fallen-while-away
+PASS wreck-while-away
+PASS relaunch-while-away
+PASS recruited-while-away
+PASS rescued-while-away
+PASS expired-rebel-berth
+PASS service-once-then-return
+PASS release-cancels-service
+PASS retask-cancels-service
+PASS human-helm-and-live-orders
+PASS wait-for-away-crew
+exit=0
+
+Succession 
+PASS loyal-control: resumed=False officerRebel=True captain=#5 loyal=#5 officer=#3 officerKills=0 frame=9
+PASS hostile-resume: resumed=True officerRebel=True captain=#5 loyal=#5 officer=#3 officerKills=0 frame=9
+PASS selected-deck: HUD=Skipper  /  240 HP  /  Helm selected=#1 captainHP=240 loyalHP=160 cooldown=0.00 frame=6
+PASS armed-demotion: demotedGunTier=1 legal=False deckhandCredits=250 promotedDamage=56.544 frame=500
+PASS lookout-hud: rank=Deckhand room=Windscreen watch enemy=mutineer secondary=terms offersSidearm=False legal=False HP=160
+PASS officer-aboard: captainBoards=False boarded=True frame=1440 order=0 nav=0 progress=1079.8m tank=30.0 power=1.00 navAfterReturn=0
+PASS ordered-aboard: captainBoards=True boarded=True frame=1440 order=6 nav=0 progress=2.0m tank=30.0 power=1.00 navAfterReturn=6
+PASS loss-rescue: rescue=True hull=#36->#67 humans=4 power=0.80->1.00 claims=1 frame=1074
+PASS loss-relaunch: rescue=False hull=#36->#78 humans=4 power=0.80->1.00 claims=1 frame=372
+PASS two-captives: 2 captured skippers -> flag=#7 HP=41.6 escort=#4 HP=48.0 oldHP=120 claims=2 frame=1122
+PASS coup-ordered: breakFirst=False hits=8 captain=#7 oldHP=120 claims=0 power=0.80 frame=681
+PASS coup-deserter: breakFirst=True hits=10 captain=#7 oldHP=120 claims=0 power=0.80 frame=723
+PASS victory-boarding: hull=16.8 boarderHP=158.4 shots=7 sidearm=39.68->49.60 power=1.00 claims=1 frame=363
+PASS victory-fresh: previousPrize=False victim=#40 mode=Split humans=3 killer=#36 claims=1 cargo=26 power=1.00 frame=270
+PASS victory-recrewed: previousPrize=True victim=#40 mode=Split humans=3 killer=#36 claims=0 cargo=0 power=1.00 frame=816
+PASS hold-3: hull=02 humans=3 captainHP=176 officerHP=160 frame=363
+PASS coup-3: hull=02 humans=3 victor=#2 promotedHP=69.6 survivedHP=26.6 loyalOfficer=#3 frame=498
+PASS hold-4: hull=05 humans=4 captainHP=176 officerHP=160 frame=363
+PASS coup-4: hull=05 humans=4 victor=#4 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-5: hull=10 humans=5 captainHP=176 officerHP=160 frame=363
+PASS coup-5: hull=10 humans=5 victor=#5 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-6: hull=24 humans=6 captainHP=176 officerHP=160 frame=363
+PASS coup-6: hull=24 humans=6 victor=#6 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-7: hull=02 humans=7 captainHP=176 officerHP=160 frame=363
+PASS coup-7: hull=02 humans=7 victor=#7 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-8: hull=05 humans=8 captainHP=176 officerHP=160 frame=363
+PASS coup-8: hull=05 humans=8 victor=#8 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-9: hull=10 humans=9 captainHP=176 officerHP=160 frame=363
+PASS coup-9: hull=10 humans=9 victor=#9 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-10: hull=24 humans=10 captainHP=176 officerHP=160 frame=363
+PASS coup-10: hull=24 humans=10 victor=#10 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-11: hull=02 humans=11 captainHP=176 officerHP=160 frame=363
+PASS coup-11: hull=02 humans=11 victor=#11 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-12: hull=05 humans=12 captainHP=176 officerHP=160 frame=363
+PASS coup-12: hull=05 humans=12 victor=#12 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+35 scenarios: 35 passed, 0 failed, 0 errors.
+exit=0
+
+TradeAudit unallied-bot-rearms-only-after-combat two-ships-one-node escort-defends-while-mining no-dock-with-boarding-party dock-permissions-and-neutrality fire-refreshes-both-locks
+PASS unallied-bot-rearms-only-after-combat
+  32 autonomous rendezvous, human/AI escort, largest settled range 24.57 m
+PASS two-ships-one-node
+PASS escort-defends-while-mining
+PASS no-dock-with-boarding-party
+PASS dock-permissions-and-neutrality
+PASS fire-refreshes-both-locks
+6 cases: 6 passed, 0 failed, 0 errors
+exit=0
+
+Session 
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.23
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS Handshake assigns independent identities and distinguishes crew vs rival
+PASS New hand inherits officer berth and sanitized name
+PASS Host rejects noncaptain helm input and explains why
+PASS Snapshots contain authoritative motion
+PASS Proximity: hear nearby crew, reject invalid and exclude distant peer
+PASS Reconnect restores identity and replaces bridge bot
+PASS Malformed command packets cannot corrupt the host
+PASS Breach state is shared
+deflated packet: 2310 bytes
+PASS Bounded roundtrip
+PASS Host-only intent, AI clocks and rescue state never reach a client
+PASS Lost connection leaves the game without erasing the reconnect ticket
+PASS Loadout does not restore live combat state
+exit=0
+
+PrizeAudit 
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.14
+PASS board-no-helm
+PASS yield-withdrawal
+PASS captain-down-abandoned
+PASS return-while-home-docked
+PASS allied-boarders
+PASS captain-down-capture-once
+PASS prize-live-order
+PASS prize-boarding-order
+PASS prize-undock-order
+PASS prize-repair-order
+PASS deserter-relaunch
+PASS nested-prize-allegiance
+PASS bot-prize-takeover
+PASS mutiny-by-combat
+PASS rebel-succession
+PASS dead-succession
+PASS newcomer-dead-berth
+PASS newcomer-wallet
+PASS vacated-wallet
+PASS stale-hit-salvage
+PASS empty-prize-salvage
+PASS empty-prize-slot
+PASS recapture-loop
+PASS rescue-last-slot
+PASS rescue-then-accept
+PASS rescue-then-bounty
+PASS rescue-full-world
+  800 matchups: 512 accepted, 288 over-cap refusals followed by bounties; each followed by appointment and bot takeover
+PASS capture-matrix
+  80 mutinies, captain deaths, handovers and respawns
+PASS mutiny-matrix
+PASS release-is-not-a-remote-brake
+PASS a-surrendered-flagship-cannot-issue-orders
+PASS recruit-panel-honours-reconnect-berths
+PASS ai-prize-captain-also-needs-a-berth
+PASS disconnect-during-final-rescue
+PASS rescued-live-officer-takes-command
+PASS deferred-succession
+PASS defender-facing-party-and-recovery
+PASS surrender-decision-deadline
+PASS nested-prize-appointment
+PASS rescued-groups-and-last-slot
+PASS dock-share-conserves-credits
+PASS resume-ticket-cannot-commandeer-other-person
+PASS recapture-only-redistributes-new-cargo
+43 cases: 43 passed, 0 failed, 0 errors
+exit=0
+
+Simulation 
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.97
+PASS  Four distinct fleets: 3-12 crew, 2 officers, 2:1 captain health & 3:2 officer ratio
+PASS  Breach leaks for 18s; three-second placement then robot independent of position
+PASS  Keel needs crawl access inside, exposed vents need suit, interruptions release patch
+PASS  Suit lasts 30s, cabin refills, one leak is eventually fatal, structural split is immediate
+PASS  Helm belongs to captain, crews walk, yaw & climb are bounded, helm returns stop stale axis
+PASS  A powered orbit takes 2-5 min across all designs; sail tear slows ship and turn
+PASS  Boarding windows require a disabled engine, a healthy engine can recover
+PASS  Captain can fire one special but cannot operate remote cannons; aimed shots wound real sectors
+PASS  All projectile types curve, lookout can mark and intercept but is supply limited
+PASS  Combat docking denial, walk to proper vendor & spend only owned credits
+PASS  Surveyable gold deposits take real extraction time, pay at dock not in flight, then refresh
+PASS  Navigator crosses horizon, stops inside mining reach and returns to port
+PASS  Board, accept, demote rival then appoint officer and break fealty with morale loss
+PASS  Mutiny requires explicit hostile choice; promotion by captain kill, no third officer
+PASS  Scuttle yields less, lookout can repel a boarder, sword not available from another ship
+PASS  Raid spawns four hulls � crew hold, man separate ports and fire on order
+PASS  AI watch helps with real nanites and obeys captain standby
+PASS  AI opens fire after grace period; defeated human crew return together, retaining gear
+PASS  Repeated defeats recycle fleet slots without duplicating crew
+PASS  Prize captains obey a live flagship course until they desert
+PASS  A bounty removes defenders but they relaunch as one party, without an extra prize
+PASS  Disconnect releases tools, passes captaincy to a human and preserves combat lockout
+PASS  Open leak drops cabin pressure, interior sealing repressurises without creating new air
+PASS  Cannon operators face the breech, never stand inside it
+PASS  Market remains in docking range but clears the launch plane and inbound pilot
+PASS  The Moon goes around Earth's centre at constant radius rather than tracing a polar small circle
+PASS  Bulkheads block strikes; boarders can take a hatch, not an enemy station or remote repair
+PASS  Ship's watch leaves hidden gun stations to fight a boarding party and returns once safe
+PASS  Boarding does not allow a hand to halt their own captain's helm or interfere with another raider's yields
+PASS  Top-deck bounds keep a pirate inside the cutwater and out of the stern galleries on all 4 hulls
+PASS  Small manoeuvring ducts spool with commanded yaw and coast to idle without applying thrust
+31 scenarios complete
+exit=0

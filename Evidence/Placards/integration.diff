@@ -1,0 +1,153 @@
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -121,7 +121,8 @@
+             int count=0;for(int j=world.events.Count-1;j>=0&&count<4;j--){var e=world.events[j];if(e.ship!=s.id&&e.ship!=p.aboard||world.frame-e.frame>200)continue;
+                 Box(22,240+count*29,303,28,shade);Text(e.text,32,240+count*29,293,28,14,e.kind=="breach"?danger:white);count++;}
+             if(Event.current.type==EventType.Repaint){
+-                if(u.tab==0)DeckMarkers(world,p,s,u);
++                if(u.tab==0||u.defending||p.room==Room.Cabin||p.room==Room.Deck||p.room==Room.Boarding||p.room==Room.Underbelly)
++                    DeckMarkers(world,p,s,u,count,guideY+(f.Toast!=""?35:0));
+                 if(p.room!=Room.Market&&!s.Lost())Radar(world,s,u);
+                 Activity(u);
+             }
+--- a/Unity/Assets/Scripts/Client/TacticalDisplay.cs
++++ b/Unity/Assets/Scripts/Client/TacticalDisplay.cs
+@@ -66,7 +66,25 @@
+             Text(label,x-width*.5f,y-26,width,21,13,tint,2,TextAnchor.MiddleCenter);
+             Box(x-2,y-2,4,4,tint);if(selected)Box(x-width*.5f,y-5,width,2,tint);
+         }
+-        void DeckMarkers(World world,Hand self,Ship ship,Readout u){
++        readonly Placards deck=new Placards();
++        readonly GUIContent metric=new GUIContent();
++        void PaintPin(Placards.Pin p){
++            var a=p.frame;var b=p.box;var r=p.stem;
++            void Tick(float x,float y,float width,float height){
++                Box(x-1,y-1,width+2,height+2,ink);Box(x,y,width,height,p.tint);
++            }
++            if(p.rank==0)for(int pad=1;pad>=0;pad--)for(int i=0;i<4;i++){
++                float x=a.x+((i&1)!=0?a.width-8:0)-pad,y=a.y+((i&2)!=0?a.height-8:0)-pad;
++                var col=pad==1?ink:p.tint;
++                Box(x,y+((i&2)!=0?6:0),8+2*pad,2+2*pad,col);Box(x+((i&1)!=0?6:0),y,2+2*pad,8+2*pad,col);
++            }
++            if(b.width<=0)return;
++            Tick(r.x,r.y,r.width,r.height);
++            if(p.repair){Tick(a.x,a.y,a.width,a.height);Box(a.x+2,a.y+2,a.width-4,a.height-4,ink);}
++            Box(b.x,b.y,b.width,b.height,ink);Box(b.x,b.y,p.rank==0?3:2,b.height,p.tint);
++            Text(p.text,b.x+2,b.y,b.width-2,b.height,p.rank==0?14:13,p.tint,2,TextAnchor.MiddleCenter);
++        }
++        void DeckMarkers(World world,Hand self,Ship ship,Readout u,int notices,float guideBottom){
+             var stage=f.Stage;if(stage==null||self.hp<=0||ship.Lost())return;
+             if(self.room==Room.Market){
+                 for(int i=0;i<stalls.Length;i++)Marker(stage.Stall(i),stalls[i],gold,World.Vendor(self)==i);
+@@ -75,19 +93,39 @@
+             if(!u.defending&&(self.room==Room.Helm||self.room==Room.Gun||self.room==Room.Lookout)){Tag(u);return;}
+             var place=world.Find(World.On(self));if(place==null)return;
+             var up=StageKit.P(place.Up())*(self.room==Room.Underbelly?-1:1);
++            float k=Screen.width/w,cx=w*.5f;
++            deck.Begin(Screen.width,Screen.height);
++            void Mask(float x,float y,float width,float height)=>deck.Avoid(k*x,k*y,k*width,k*height);
++            Mask(22,22,310,203);Mask(22,240,303,29*notices);Mask(w-323,22,300,145);
++            Mask(cx-288,22,576,guideBottom-22);Mask(22,h-404,190,192);Mask(22,h-198,295,171);
++            Mask(cx-292,h-190,584,163);Mask(w-160,h-288,137,288);
++            if(!string.IsNullOrEmpty(u.activity))Mask(cx-162,h-242,324,44);
++            if(u.tab!=0)Mask(w-361,180,337,Max(238,h-507));
++            bool Project(Vector3 pos,out Vector2 result){
++                var a=f.Lens.WorldToViewportPoint(pos);result=new Vector2(a.x*Screen.width,(1-a.y)*Screen.height);
++                return a.z>f.Lens.nearClipPlane&&a.z<f.Lens.farClipPlane;
++            }
++            void Add(int id,int rank,Vector2 head,Vector2? feet,string text,Color tint){
++                metric.text=text;
++                float pixels=text==null?0:Type(rank==0?14:13,2,TextAnchor.MiddleCenter).CalcSize(metric).x;
++                deck.Add(id,rank,head,feet,text,pixels,tint);
++            }
+             foreach(var hand in world.people){
+-                if(hand==self||hand.hp<=0||World.On(hand)!=place.id||World.Layer(self)!=World.Layer(hand))continue;
+-                if(!stage.TryLabel(hand.id,false,up*2.12f,out var pos))continue;
+-                bool focus=u.foe==hand.id;
+-                Marker(pos,hand.name+"  "+CeilToInt(hand.hp),focus?gold:world.Opposed(self,hand)?danger:aqua,focus);
++                if(hand.hp<=0||World.On(hand)!=place.id||World.Layer(self)!=World.Layer(hand))continue;
++                if(!stage.TryLabel(hand.id,false,default,out var pos)||!Project(pos,out var feet)||!Project(pos+up*2.12f,out var head))continue;
++                bool focus=u.foe==hand.id,other=world.Opposed(self,hand);
++                string label=hand==self?null:(focus?"› ":"")+hand.name+"  "+CeilToInt(hand.hp)+" HP";
++                Add(hand.id,focus?0:other?2:5,head,feet,label,focus?gold:other?danger:aqua);
+             }
+-            if(self.aboard!=0)return;
+-            foreach(var b in world.holes){
+-                if(b.ship!=ship.id||!stage.TryLabel(b.id,true,up*1.1f,out var pos))continue;
++            if(self.aboard==0)foreach(var b in world.holes){
++                if(b.ship!=ship.id||!stage.TryLabel(b.id,true,up*(self.room==Room.Underbelly?.6f:1.18f),out var pos)||!Project(pos,out var pin))continue;
+                 string text=b.done>0?"FILLING  "+CeilToInt((b.done-world.frame)*World.Dt)+" s":b.worker!=0?"DEPLOYING":
+                     b.open?"AIR LEAK":(int)b.zone>4?"TORN SAIL":b.zone==Area.Drive?"DRIVE":"OUTER SKIN";
+-                Marker(pos,text,b.worker!=0||b.done>0?aqua:danger,b.worker==self.id);
++                bool working=b.worker!=0||b.done>0;
++                Add(b.id,b.worker==self.id||b.id==self.walk?1:working?4:b.open?3:6,pin,null,text,working?aqua:danger);
+             }
++            var prior=GUI.matrix;GUI.matrix=Matrix4x4.Scale(new Vector3(1,1,1));
++            try{foreach(var pin in deck.Layout())PaintPin(pin);}finally{GUI.matrix=prior;}
+         }
+         void Activity(Readout u){
+             if(string.IsNullOrEmpty(u.activity))return;
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -1,3 +1,4 @@
++import {Placards} from './placards.js';
+ import * as T from 'three';
+ import {clampEye,clearEye} from './globe-pose.js';
+ import {Shipyard,group,point,v} from './assets.js';
+@@ -206,16 +207,50 @@
+    ctx.textAlign='center';ctx.font='12px Plex,monospace';ctx.fillStyle='#041221de';let z=ctx.measureText(label).width;ctx.fillRect(-z/2-6,-r-24,z+12,19);ctx.fillStyle=tint;ctx.fillText(label,0,-r-10);ctx.restore();};
+   if(this.market.visible)return;
+   if(u.defending||h.room===0||h.room===6||h.room===2||h.room===7){
+-   for(const [id,guy] of this.people){if(id===h.id)continue;let p=w.people.find(p=>p.id===id);if(p){
++   if(h.hp<=0||s.mode===3||s.mode===4)return;
++   const deck=this.placards??=new Placards();deck.begin(width,height);
++   // Batch HUD reads. Never measure the drawing buffer: scope already has its DPR transform.
++   for(const el of document.querySelectorAll('#hud > :not([hidden])')){
++    const r=el.getBoundingClientRect();deck.avoid(r.left,r.top,r.width,r.height);
++   }
++   const project=p=>{p.project(c);return p.z>-1&&p.z<1?{x:(1+p.x)*width/2,y:(1-p.y)*height/2}:null;};
++   const up=v(0,h.room===7?-1:1,0).applyQuaternion(root.quaternion);
++   ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';
++   const font=rank=>rank===0?'14px Plex,monospace':'13px Plex,monospace';
++   const add=(id,rank,head,feet,text,tint)=>{
++    ctx.font=font(rank);deck.add(id,rank,head,feet,text,text?ctx.measureText(text).width:0,tint);
++   };
++   for(const p of w.people){
++    const guy=this.people.get(p.id);if(!guy||p.hp<=0)continue;
++    const pos=guy.getWorldPosition(v()),feet=project(pos.clone()),head=project(pos.addScaledVector(up,2.12));
++    if(!feet||!head)continue;
+     const party=w.ships.find(ship=>ship.id===p.ship),other=p.ship===h.ship?p.rebel!==h.rebel:(party?.leader||p.ship)!==(this.home.leader||h.ship);
+-    const chosen=id===u.foe,up=v(0,h.room===7?-1:1,0).applyQuaternion(root.quaternion);
+-    tag(guy.getWorldPosition(v()).addScaledVector(up,2.12),(chosen?'› ':'')+p.name+'  '+Math.ceil(p.hp),other?chosen?'#ffce81':'#ff8469':'#8af3ea',chosen?7:3);
+-   }}
++    const chosen=p.id===u.foe;
++    const text=p.id===h.id?null:(chosen?'› ':'')+p.name+'  '+Math.ceil(p.hp)+' HP';
++    add(p.id,chosen?0:other?2:5,head,feet,text,chosen?'#ffce81':other?'#ff8469':'#8af3ea');
++   }
+    if(!h.aboard)for(const b of w.holes){
+     const mark=this.fx.scars.get(b.id);if(!mark||!mark.visible||b.ship!==s.id)continue;
++    const pin=project(mark.getWorldPosition(v()).addScaledVector(up,h.room===7?.6:1.18));if(!pin)continue;
+     const label=b.done?'FILLING  '+Math.ceil((b.done-w.frame)/30)+' s':b.worker?'ENGAGING':b.open?'LEAK':b.zone>4?'TORN SAIL':b.zone===4?'DRIVE':'OUTER SKIN';
+-    tag(mark.getWorldPosition(v()).addScaledVector(v(0,1,0).applyQuaternion(root.quaternion),h.room===7?-.6:1.18),label,b.worker||b.done?'#81ffed':'#ffad78',5);
+-   }return;
++    const working=b.worker||b.done;
++    add(b.id,b.worker===h.id||b.id===h.walk?1:working?4:b.open?3:6,pin,null,label,working?'#81ffed':'#ffad78');
++   }
++   const ink='#041221f5';
++   const fill=(x,y,w,h,tint)=>{ctx.fillStyle=tint;ctx.fillRect(x,y,w,h);};
++   for(const {frame:f,box:b,stem:r,tint,text,rank,repair} of deck.layout()){
++    const tick=(x,y,w,h)=>{fill(x-1,y-1,w+2,h+2,ink);fill(x,y,w,h,tint);};
++    if(rank===0)for(let pad=1;pad>=0;pad--)for(let i=0;i<4;i++){
++     const x=f.x+((i&1)?f.width-8:0)-pad,y=f.y+((i&2)?f.height-8:0)-pad,col=pad?ink:tint;
++     fill(x,y+((i&2)?6:0),8+2*pad,2+2*pad,col);fill(x+((i&1)?6:0),y,2+2*pad,8+2*pad,col);
++    }
++    if(!b)continue;
++    tick(r.x,r.y,r.width,r.height);
++    if(repair){tick(f.x,f.y,f.width,f.height);fill(f.x+2,f.y+2,f.width-4,f.height-4,ink);}
++    fill(b.x,b.y,b.width,b.height,ink);fill(b.x,b.y,rank===0?3:2,b.height,tint);
++    ctx.font=font(rank);ctx.fillStyle=tint;ctx.fillText(text,b.x+b.width/2+1,b.y+b.height/2);
++   }
++   ctx.restore();return;
+   }
+   if(u.sightNote){
+    ctx.save();ctx.font='13px Plex,monospace';ctx.textAlign='center';

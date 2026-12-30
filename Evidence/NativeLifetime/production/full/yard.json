@@ -1,0 +1,262 @@
+{
+  "scenario": "yard",
+  "cycles": 3,
+  "activity": {
+    "draws": 0,
+    "fights": 0,
+    "betweenRounds": [],
+    "raidTicks": 0,
+    "raidHits": 0,
+    "salvos": 0,
+    "split": 0,
+    "tierChanges": 0,
+    "culls": 0,
+    "returns": 0,
+    "replacements": 0,
+    "repairs": 0,
+    "parked": 0,
+    "skinFits": 0,
+    "warmReentries": 0,
+    "cuts": 0,
+    "animatedTorn": 0,
+    "updates": 0,
+    "bufferWrites": 0,
+    "validations": 36
+  },
+  "shipyard": [
+    {
+      "design": 2,
+      "far": false,
+      "batches": 46,
+      "curtains": 8,
+      "vertices": 116636,
+      "triangles": 145854,
+      "painted": 3,
+      "maps": 3,
+      "additionalFinishes": 12
+    },
+    {
+      "design": 2,
+      "far": true,
+      "batches": 19,
+      "curtains": 8,
+      "vertices": 10018,
+      "triangles": 10596,
+      "painted": 4,
+      "maps": 4,
+      "additionalFinishes": 1
+    },
+    {
+      "design": 5,
+      "far": false,
+      "batches": 43,
+      "curtains": 4,
+      "vertices": 115145,
+      "triangles": 130980,
+      "painted": 2,
+      "maps": 2,
+      "additionalFinishes": 7
+    },
+    {
+      "design": 5,
+      "far": true,
+      "batches": 15,
+      "curtains": 4,
+      "vertices": 10062,
+      "triangles": 10416,
+      "painted": 3,
+      "maps": 3,
+      "additionalFinishes": 0
+    },
+    {
+      "design": 10,
+      "far": false,
+      "batches": 41,
+      "curtains": 2,
+      "vertices": 125471,
+      "triangles": 157740,
+      "painted": 2,
+      "maps": 2,
+      "additionalFinishes": 9
+    },
+    {
+      "design": 10,
+      "far": true,
+      "batches": 15,
+      "curtains": 2,
+      "vertices": 10853,
+      "triangles": 10628,
+      "painted": 3,
+      "maps": 3,
+      "additionalFinishes": 0
+    },
+    {
+      "design": 24,
+      "far": false,
+      "batches": 45,
+      "curtains": 6,
+      "vertices": 137921,
+      "triangles": 167202,
+      "painted": 2,
+      "maps": 2,
+      "additionalFinishes": 7
+    },
+    {
+      "design": 24,
+      "far": true,
+      "batches": 16,
+      "curtains": 6,
+      "vertices": 12191,
+      "triangles": 11880,
+      "painted": 3,
+      "maps": 3,
+      "additionalFinishes": 0
+    }
+  ],
+  "checkpoints": [
+    {
+      "label": "exit 1",
+      "cache": {
+        "Material Finish.cs:54": 36,
+        "Material FleetMesh.cs:183": 22,
+        "Mesh FleetMesh.cs:217": 240,
+        "Texture2D FleetMesh.cs:177": 22
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    },
+    {
+      "label": "exit 2",
+      "cache": {
+        "Material Finish.cs:54": 36,
+        "Material FleetMesh.cs:183": 22,
+        "Mesh FleetMesh.cs:217": 240,
+        "Texture2D FleetMesh.cs:177": 22
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    },
+    {
+      "label": "exit 3",
+      "cache": {
+        "Material Finish.cs:54": 36,
+        "Material FleetMesh.cs:183": 22,
+        "Mesh FleetMesh.cs:217": 240,
+        "Texture2D FleetMesh.cs:177": 22
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    }
+  ],
+  "residues": [
+    0,
+    0,
+    0
+  ],
+  "failures": [],
+  "stagedDebris": 0,
+  "gc": {
+    "beforeGC": 0,
+    "afterGC": 0,
+    "stages": 0,
+    "stagesAlive": 0,
+    "propertyBlocks": 0,
+    "propertyBlocksAlive": 0
+  },
+  "orphanTypes": {},
+  "cacheCount": 320,
+  "clean": true,
+  "calls": {
+    "frames": 49,
+    "highIncludingBorrowed": 764,
+    "direct": 50,
+    "cascaded": 6485,
+    "duplicateRoots": 0,
+    "duplicateAssets": 0,
+    "created": 6855,
+    "retired": 6535,
+    "borrowed": 37,
+    "sites": [
+      {
+        "site": "AudioListener",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Camera",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Flight",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "GameObject",
+        "created": 1826,
+        "retired": 1826,
+        "live": 0,
+        "peak": 110
+      },
+      {
+        "site": "Material Finish.cs:54",
+        "created": 36,
+        "retired": 0,
+        "live": 36,
+        "peak": 36
+      },
+      {
+        "site": "Material FleetMesh.cs:183",
+        "created": 22,
+        "retired": 0,
+        "live": 22,
+        "peak": 22
+      },
+      {
+        "site": "Mesh FleetMesh.cs:217",
+        "created": 240,
+        "retired": 0,
+        "live": 240,
+        "peak": 240
+      },
+      {
+        "site": "MeshFilter",
+        "created": 1440,
+        "retired": 1440,
+        "live": 0,
+        "peak": 92
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 1440,
+        "retired": 1440,
+        "live": 0,
+        "peak": 92
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:177",
+        "created": 22,
+        "retired": 0,
+        "live": 22,
+        "peak": 22
+      },
+      {
+        "site": "Transform",
+        "created": 1826,
+        "retired": 1826,
+        "live": 0,
+        "peak": 110
+      }
+    ]
+  }
+}

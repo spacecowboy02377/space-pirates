@@ -1,0 +1,213 @@
+dry-before @864 Underbelly tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 1.2 s | Reserve 120s · 2 refill now · Keel −17 | 
+dry-start @864 Underbelly tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 1.2 s • 2 below to refill now | Reserve 120s · Leaving cancels Keel job | Deploying tool
+dry-last @899 Underbelly tank=0.033s hp=240.00 reserve=99.03 pressure=98.19 | EVA · <0.1 s • 2 below to refill now | Reserve 119s · Leaving cancels Keel job | Deploying tool
+dry-zero @900 Underbelly tank=0.000s hp=240.00 reserve=99.00 pressure=98.14 | EVA · 0 s • 2 below to refill now | Reserve 119s · Leaving cancels Keel job | Deploying tool
+dry-hurt @906 Underbelly tank=0.000s hp=234.80 reserve=98.84 pressure=97.83 | EVA · 0 s • 2 below to refill now | Reserve 119s · Leaving cancels Keel job | Deploying tool
+dry-panel @906 Underbelly tank=0.000s hp=234.80 reserve=98.84 pressure=97.83 | EVA · 0 s • 2 below to refill now | Reserve 119s · Leaving cancels Keel job | Deploying tool
+dry-return @915 Cabin tank=3.000s hp=234.80 reserve=98.59 pressure=97.37 | 1 air leak • R to repair | Reserve 118s · 2 refill before Keel −17 | 
+keel-offer @735 Underbelly tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s | Reserve 120s · E Seal Keel −17 · EVA OK · 2.5s left after 3s | 
+keel-panel @735 Underbelly tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s | Reserve 120s · E Seal Keel −17 · EVA OK · 2.5s left after 3s | 
+keel-hold @735 Underbelly tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | Deploying · 3.0 s • hold still | Reserve 120s · Keel · 2.5s EVA at handoff · robot 15s | Deploying tool
+keel-half @780 Underbelly tank=4.000s hp=240.00 reserve=98.76 pressure=97.68 | Deploying · 1.5 s • hold still | Reserve 119s · Keel · 2.5s EVA at handoff · robot 15s | Deploying tool
+keel-last @824 Underbelly tank=2.533s hp=240.00 reserve=97.54 pressure=95.40 | Deploying · 0.1 s • hold still | Reserve 117s · Keel · 2.5s EVA at handoff · robot 15s | Deploying tool
+keel-free @825 Underbelly tank=2.500s hp=240.00 reserve=97.51 pressure=95.35 | EVA · 2.5 s | Reserve holds · Keel robot 15s · 2 refill now | Nanites · hands free
+keel-below @828 Cabin tank=3.500s hp=240.00 reserve=97.43 pressure=95.20 | 1 air leak • sealing | Reserve holds · Keel robot 15s · hands free | Nanites · hands free
+keel-sealing @1274 Cabin tank=30.000s hp=240.00 reserve=85.09 pressure=72.15 | 1 air leak • sealing | Reserve holds · Keel robot 1s · hands free | Nanites · hands free
+keel-done @1275 Cabin tank=30.000s hp=240.00 reserve=85.06 pressure=72.10 |  | 1 to take the helm for Anchorage. | 
+edge-89 @811 Underbelly tank=2.967s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 2.9 s | Reserve 120s · 2 refill now · Keel −9 | 
+edge-90 @810 Underbelly tank=3.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 3.0 s | Reserve 120s · 2 refill now · Keel −9 | 
+edge-91 @809 Underbelly tank=3.033s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 3.0 s | Reserve 120s · 2 refill now · Keel −9 | 
+edge-149 @751 Underbelly tank=4.967s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 4.9 s | Reserve 120s · 2 refill now · Keel −9 | 
+edge-150 @750 Underbelly tank=5.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.0 s | Reserve 120s · E Seal Keel −9 · EVA OK · 2.0s left after 3s | 
+edge-151 @749 Underbelly tank=5.033s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.0 s | Reserve 120s · E Seal Keel −9 · EVA OK · 2.03s left after 3s | 
+edge-152 @748 Underbelly tank=5.067s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.0 s | Reserve 120s · E Seal Keel −9 · EVA OK · 2.06s left after 3s | 
+edge-165 @735 Underbelly tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s | Reserve 120s · E Seal Keel −9 · EVA OK · 2.5s left after 3s | 
+edge-200 @700 Underbelly tank=6.667s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 6.6 s | Reserve 120s · E Seal Keel −9 · EVA OK · 3.66s left after 3s | 
+edge-210 @690 Underbelly tank=7.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 7.0 s | Reserve 120s · E Seal Keel −9 · EVA OK · 4.0s left after 3s | 
+edge-211 @689 Underbelly tank=7.033s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 8 s • 2 to refill | Reserve 120s · E Seal Keel −9 · EVA OK | 
+board-ready @684 Deck tank=7.200s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 8 s • 2 to refill |  | 
+board-normal @684 Boarding tank=7.200s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 8 s |  | 
+board-low @690 Boarding tank=7.000s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 7.0 s | 2 below to refill · B return home | 
+board-before-critical @809 Boarding tank=3.033s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 3.0 s | 2 below to refill · B return home | 
+board-critical @810 Boarding tank=3.000s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 3.0 s | 2 below to refill now · B return home | 
+board-last-pair @898 Boarding tank=0.067s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • <0.1 s | 2 below to refill now · B return home | 
+board-last @899 Boarding tank=0.033s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • <0.1 s | 2 below to refill now · B return home | 
+board-zero @900 Boarding tank=0.000s hp=240.00 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 0 s | 2 below to refill now · B return home | 
+board-dry @906 Boarding tank=0.000s hp=234.80 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 0 s | 2 below to refill now · B return home | 
+board-below @909 Cabin tank=1.000s hp=234.80 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • lower deck |  | 
+board-leak @909 Boarding tank=1.000s hp=234.80 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Boarding • 1.0 s | Reserve 120s · 2 below to refill now · B return home | 
+board-terms @909 Boarding tank=1.000s hp=234.80 reserve=100.00 pressure=100.00 occupied=100.00%/100.00kPa | Enemy surrendered • 30 s | Reserve 120s · EVA 1.0 s · 2 below to refill | 
+terms-below @912 Cabin tank=2.000s hp=234.80 reserve=99.92 pressure=99.85 occupied=100.00%/100.00kPa | Enemy surrendered • 30 s |  | 
+board-home @915 Helm tank=3.000s hp=234.80 reserve=99.83 pressure=99.69 | 1 air leak • R to repair | Reserve 120s · 2 refill before Keel −9 | 
+foreign-low @2064 Boarding tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 occupied=42.90%/0.00kPa | Boarding • 1.2 s | 2 below to refill now · B return home | 
+foreign-below @2067 Cabin tank=2.200s hp=240.00 reserve=100.00 pressure=100.00 occupied=42.82%/0.00kPa | Boarding • lower deck • low pressure |  | 
+foreign-gas @3408 Cabin tank=30.000s hp=240.00 reserve=100.00 pressure=100.00 occupied=14.57%/59.73kPa | Boarding • lower deck • low reserve |  | 
+home-low-abroad @2067 Cabin tank=30.000s hp=240.00 reserve=42.82 pressure=0.00 occupied=100.00%/100.00kPa | Boarding • lower deck | Reserve 51s · B return for repairs | 
+fresh @0 Underbelly tank=30.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 30 s • 2 to refill |  | 
+early @689 Underbelly tank=7.033s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 8 s • 2 to refill |  | 
+caution @690 Underbelly tank=7.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 7.0 s • 2 to refill |  | 
+urgent @814 Underbelly tank=2.867s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 2.8 s • 2 to refill now |  | 
+last @899 Underbelly tank=0.033s hp=240.00 reserve=100.00 pressure=100.00 | EVA · <0.1 s • 2 to refill now |  | 
+empty @900 Underbelly tank=0.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 0 s • 2 to refill |  | 
+medbay @1200 Helm tank=0.000s hp=0.00 reserve=100.00 pressure=100.00 | Medbay · 11 s |  | 
+pressure-tie @3075 Underbelly tank=5.500s hp=240.00 reserve=14.93 pressure=0.00 | EVA · 5.5 s | Reserve 18s · 2 below · Keel seal 18s · too late · try docking | 
+pressure-tie-hold @3075 Underbelly tank=5.500s hp=240.00 reserve=14.93 pressure=0.00 | EVA · 5.5 s • 2 below to refill now | Reserve 18s · Leaving cancels Keel job · seal too late | Deploying tool
+pressure-tie-free @3165 Underbelly tank=2.500s hp=240.00 reserve=12.44 pressure=0.00 | EVA · 2.5 s | Reserve 15s · Keel robot 15s · too late · 2 refill now | Nanites · hands free
+pressure-tie-below @3168 Cabin tank=3.500s hp=240.00 reserve=12.35 pressure=0.00 | 1 air leak • sealing | Reserve 14s · Keel robot 15s · too late | Nanites · hands free
+pressure-lost @3615 Helm tank=30.000s hp=240.00 reserve=0.00 pressure=0.00 | Air depleted • ship lost |  | 
+pressure-win @3074 Underbelly tank=5.500s hp=240.00 reserve=14.95 pressure=0.00 | EVA · 5.5 s | Reserve 18s · E Seal Keel −17 · EVA OK · 2.5s left after 3s | 
+pressure-win-hold @3074 Underbelly tank=5.500s hp=240.00 reserve=14.95 pressure=0.00 | Deploying · 3.0 s • hold still | Reserve 18s · Keel · 2.5s EVA at handoff · robot 15s | Deploying tool
+pressure-win-free @3164 Underbelly tank=2.500s hp=240.00 reserve=12.46 pressure=0.00 | EVA · 2.5 s | Reserve holds · Keel robot 15s · 2 refill now | Nanites · hands free
+pressure-win-below @3167 Cabin tank=3.500s hp=240.00 reserve=12.38 pressure=0.00 | 1 air leak • sealing | Reserve holds · Keel robot 15s · hands free | Nanites · hands free
+pressure-cap @4424 Underbelly tank=3.000s hp=240.00 reserve=0.01 pressure=0.07 | EVA · 3.0 s • 2 to refill now | Reserve <1% · pressure capped · Dock to replenish | 
+pressure-short @3075 Underbelly tank=1.200s hp=240.00 reserve=14.93 pressure=0.00 | EVA · 1.2 s | Reserve 18s · 2 refill now · Keel seal too late | 
+pressure-short-hold @3075 Underbelly tank=1.200s hp=240.00 reserve=14.93 pressure=0.00 | EVA · 1.2 s • 2 below to refill now | Reserve 18s · Leaving cancels Keel job · seal too late | Deploying tool
+split @3075 Helm tank=1.200s hp=240.00 reserve=14.93 pressure=0.00 | Split • ship lost |  | 
+crawl @897 Cabin tank=0.100s hp=240.00 reserve=100.00 pressure=100.00 | 1 air leak • R to repair | Reserve 120s · E Seal Keel −7 · crawlway | 
+intruder @864 Underbelly tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 | Hostile aboard • EVA · 1.2 s • 2 refill | Reserve 120s · Leaving cancels Keel job | Deploying tool
+intruder-deck @864 Deck tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 | Hostile aboard • EVA · 1.2 s | Reserve 120s · 2 refill now · Keel −17 | 
+defending @864 Deck tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 | Colours struck • 30 s | Reserve 120s · EVA 1.2 s · 2 below to refill | 
+terms-hold @864 Underbelly tank=1.200s hp=240.00 reserve=100.00 pressure=100.00 | Enemy surrendered • 30 s | Reserve 120s · EVA 1.2 s · 2 refill cancels job | Deploying tool
+gun @880 Gun tank=0.667s hp=240.00 reserve=100.00 pressure=100.00 |  | 43m ~0.3s · Wind D<1m · Lead 0m | 
+watch @880 Lookout tank=0.667s hp=240.00 reserve=100.00 pressure=100.00 |  |  | 
+high-offer @0 Underbelly tank=30.000s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 30 s • 2 to refill | Reserve 120s · E Seal Keel −17 · EVA OK | 
+high-hold @0 Underbelly tank=30.000s hp=240.00 reserve=100.00 pressure=100.00 | Deploying · 3.0 s • hold still | Reserve 120s · Keel · hold 3s + robot 15s | Deploying tool
+walk-short @735 Deck tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s • 2 below to refill now | Leaving cancels Fore curtain job | 
+walk-far @735 Deck tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s | 2 refill now · Fore curtain −16 | 
+walk-near @735 Deck tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s | E Patch Fore curtain −16 (2/2) · EVA OK | 
+walk @735 Deck tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | Routing to breach • move to cancel | Approach Fore curtain · 3s + robot 15s | 
+walk-hold @737 Deck tank=5.433s hp=240.00 reserve=100.00 pressure=100.00 | Deploying · 3.0 s • hold still | Fore curtain · 2.43s EVA at handoff · robot 15s | Deploying tool
+extended @1065 Underbelly tank=5.500s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.5 s | Reserve 120s · E Seal Keel −17 · EVA OK · 2.5s left after 3s | 
+pair @748 Deck tank=5.067s hp=240.00 reserve=100.00 pressure=100.00 | EVA · 5.0 s | E Patch Fore curtain −16 (2/2) · EVA OK · 2.06s left after 3s | 
+guest-hold @741 Underbelly tank=5.300s hp=160.00 reserve=99.83 pressure=99.69 | Deploying · 2.9 s • hold still | Reserve 120s · Keel · 2.4s EVA at handoff · robot 15s | Deploying tool
+guest-free @828 Underbelly tank=2.400s hp=160.00 reserve=97.43 pressure=95.20 | EVA · 2.4 s | Reserve holds · Keel robot 15s · 2 refill now | Nanites · hands free
+guest-below @831 Cabin tank=3.400s hp=160.00 reserve=97.34 pressure=95.04 | 1 air leak • sealing | Reserve holds · Keel robot 15s · hands free | Nanites · hands free
+Managed HUD: 336 paints; 324 cabin button centres; 872 protected boxes; 13 dials (3 alarm / 5 foreign)
+Soundings: 84 session levels and 22 boundary cases
+use: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 35, walking 0; Fore=35, Stern=37
+repair: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 0, walking 37; Fore=35, Stern=37
+primary: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 0, walking 37; Fore=35, Stern=37
+row: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 35, walking 0; Fore=35, Stern=37
+PASS H distinguishes triage vs R, route ownership, cancellation, stale and explicit IDs
+PASS keel crawl=False: exact 90 placement + 450 robot ticks, seal vs skin, no duplicate orders, reserve
+After seal: open=False hull=83 | Keel skin −17 / Outer skin · 6 | E Climb to deck · R route Keel skin −17 · H choose | Reserve 82% · pressure rising · Patch Keel skin −17 · 6 EVA OK | Reserve 82% · pressure rising · Patch Keel skin −17 · 6 EVA OK
+PASS keel crawl=True: exact 90 placement + 450 robot ticks, seal vs skin, no duplicate orders, reserve
+PASS equal-loss rows, E approach before timing, overlapping assignments and independent robots
+PASS crew reservation suppresses R, not the legal walk-up
+PASS changing leaks, ship isolation, pressure vs reserve, exact suffocation tick
+PASS staggered robots, new leak mid-repair, loss before seal on same tick
+PASS watch reservations, targeted panel repair, interruption, E retry, 3+15 stages
+PASS crawlway, skin EVA, suit refill margin, hands-free exit, reserve-limited cabin recovery
+PASS real deck route, suit budget for approach + placement, abort vs immediate EVA exit
+PASS boarder return, no false EVA clearance on a fatal deadline, inactive hands
+PASS same-zone, same-displayed-loss target identification
+PASS 96 simultaneous/staggered trajectories (80 losses), read-only snapshot parity, longest line 62 chars
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS saturated sky: captain, battery, delayed watch, limit clears and same shot fires
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS RepairRoute, Triage and Session/DeckChecks
+PASS Keelwing: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS Silk Knife: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS Shearwater: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS Secondhand Ghost: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS restored ledger, leak, deployment, drive loss, EVA, relaunch and resume
+PASS wrong ore, claim, cooldown, braking, unrelated loot, port lock and stall overshoot
+PASS Keelwing raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS Silk Knife raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS Shearwater raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS Secondhand Ghost raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS solo-only, observer purity, clock independence and warning precedence
+PASS raid readiness, approach, both repairs, strict boarding range, deck and suit
+PASS wrong cut, repair with iron aboard, second contract and reset
+PASS target switch in flight, lance recharge, allied targets and no rivals
+PASS FirstWatchChecks
+PASS Can book a future prize at the factor
+PASS Stranded prize can switch to either ore job
+PASS Swap shows the eventual reward, not an immediate cash award
+PASS A fulfilled prize must settle, not swap
+PASS No swaps away from the factor
+PASS Swap signs gold once, with no pay or inherited progress
+PASS Can book a future prize at the factor
+PASS An available target keeps the signed prize
+PASS No swapping an active prize by stale action
+PASS Lookout guidance honours launch protection
+PASS Available sight gives actual marking shortcut
+PASS Intruder takes precedence over paint while on watch
+PASS A boarder is visible even without a ship lock
+PASS Sidearm lands on the identified intruder
+PASS Sight parks again after release
+PASS Two independent lookouts occupy separate posts
+PASS Refused field confirmed in both displays
+PASS Remote field success clears stale rejection
+PASS Captain sees success; unrelated notice survives
+PASS Refused docking generates a real remote error
+PASS Confirmed service retires the previous remote denial
+PASS A service transition does not hide recovery notices
+PASS Captain sees why Anchorage is closed
+PASS A successful retry clears the host's obsolete warning
+PASS Shipwright can sell a fresh crawlway
+PASS Single refit remains listed, not clickable again
+PASS Unaffordable fittings show their price without a dead action
+PASS A stale purchase request explains the cost
+PASS Only affordable equipment is actionable
+PASS Available iron contract at the factor
+PASS No competing contracts while one is signed
+PASS Officer is not told to cast off
+PASS N skips another crew's working deposit
+PASS A contested deposit can still be deliberately charted
+PASS Claim is visible without a futile mining prompt
+PASS Racing cutters get an actionable claim denial
+PASS Moving ship sees the actual speed limit
+PASS Released deposit can be claimed without retargeting
+PASS Owner can still cancel
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Unattended pressure leak offers an actionable repair
+PASS Repair watch presents the authoritative triage estimate
+PASS A crewmate en route reserves the breach
+PASS Real robot started, but the leak is still open
+PASS No duplicate deployment or misleading alarm while robot works
+PASS Triage continues through a robot's autonomous countdown
+PASS Closing pressure leak reopens the exterior skin action
+PASS Chart shows a route to the contracted deposit
+PASS A running cutter advertises its actual cancel action
+PASS Iron mined in the simulation
+PASS Depleted rock remains inspectable without dead actions
+PASS Trade shows return leg, not another cut
+PASS Log accessible in all modes; mentor disabled outside solo
+PASS Log records the one observed delivery and contract
+PASS Rereading a log does not award progress
+PASS Gunnery shows the measured firing solution for helm
+PASS Gunnery offers moving to a lookout instead of invalid actions at helm
+PASS Gunnery shows the measured firing solution for gun
+PASS Gunnery offers moving to a lookout instead of invalid actions at gun
+PASS A lookout has exactly one live mark and a live intercept
+PASS No second intercept while the field is active
+PASS A lookout cannot paint the Anchorage as a hostile
+PASS Countermeasures available once recharged
+PASS BridgeDeck
+PASS measured ranges and flight times: 144 live launches
+PASS 265 live traverse/range probes
+0: 235m ~1.6s · Wind L12m U4m · Lead L12m | measured miss 1.1, 4.2m
+1: 235m ~2.0s · Wind L7m U2m · Lead L17m | measured miss 10.5, 2.7m
+2: 235m ~0.8s · Wind L6m U2m · Lead L6m | measured miss 0.6, 2.0m
+3: 235m ~0.5s · Wind L5m U1m · Lead L4m | measured miss -0.2, 1.4m
+4: 235m ~1.1s · Wind L4m U1m · Lead L8m · Guns: starboard | measured miss 5.0, 1.6m
+PASS 60 crosswind flights (56 contacts), worst transverse error 1.21m
+PASS 144 helm turns followed by live fire (crossing targets, full/damaged rigs)
+PASS eligibility, visibility, snapshot parity and read-only orders
+PASS 40 live sightlines including fields and nonblocking allies
+PASS changing solar wind, range rate, close drift and shield
+PASS vertical sights, shot life and locked helm
+PASS GunneryTests
+AirWindow: 152 assertions, 0 failures

@@ -1,0 +1,356 @@
+[
+  {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      2560,
+      1440
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      2560,
+      1440
+    ],
+    "frames": [
+      {
+        "name": "screen",
+        "dim": [
+          1280,
+          720
+        ],
+        "color": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "depth": 24,
+        "samples": 4,
+        "bytes": 25804800
+      }
+    ],
+    "offscreenBytes": 0
+  },
+  {
+    "level": 1,
+    "setting": "Graphics · High",
+    "persisted": "1",
+    "post": 1,
+    "shadows": true,
+    "shadowMap": [
+      1536,
+      1536
+    ],
+    "viewport": [
+      2560,
+      1440
+    ],
+    "buffer": [
+      1920,
+      1080
+    ],
+    "scope": [
+      2560,
+      1440
+    ],
+    "frames": [
+      {
+        "name": "screen",
+        "dim": [
+          1920,
+          1080
+        ],
+        "color": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "depth": 24,
+        "samples": 4,
+        "bytes": 58060800
+      },
+      {
+        "name": "color",
+        "dim": [
+          1920,
+          1080
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 24,
+        "samples": 1,
+        "bytes": 22809600
+      },
+      {
+        "name": "a",
+        "dim": [
+          1920,
+          1080
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 16588800
+      },
+      {
+        "name": "b",
+        "dim": [
+          1920,
+          1080
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 16588800
+      },
+      {
+        "name": "velocity",
+        "dim": [
+          1920,
+          1080
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 16588800
+      },
+      {
+        "name": "halo",
+        "dim": [
+          480,
+          270
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 1036800
+      },
+      {
+        "name": "shadow",
+        "dim": [
+          1536,
+          1536
+        ],
+        "color": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "depth": 24,
+        "samples": 1,
+        "bytes": 16515072
+      }
+    ],
+    "offscreenBytes": 90127872
+  },
+  {
+    "level": 2,
+    "setting": "Graphics · Cinema",
+    "persisted": "2",
+    "post": 2,
+    "shadows": true,
+    "shadowMap": [
+      3072,
+      3072
+    ],
+    "viewport": [
+      2560,
+      1440
+    ],
+    "buffer": [
+      2560,
+      1440
+    ],
+    "scope": [
+      2560,
+      1440
+    ],
+    "frames": [
+      {
+        "name": "screen",
+        "dim": [
+          2560,
+          1440
+        ],
+        "color": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "depth": 24,
+        "samples": 4,
+        "bytes": 103219200
+      },
+      {
+        "name": "color",
+        "dim": [
+          2560,
+          1440
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 24,
+        "samples": 1,
+        "bytes": 40550400
+      },
+      {
+        "name": "a",
+        "dim": [
+          2560,
+          1440
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 29491200
+      },
+      {
+        "name": "b",
+        "dim": [
+          2560,
+          1440
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 29491200
+      },
+      {
+        "name": "velocity",
+        "dim": [
+          2560,
+          1440
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 29491200
+      },
+      {
+        "name": "halo",
+        "dim": [
+          640,
+          360
+        ],
+        "color": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "depth": 0,
+        "samples": 1,
+        "bytes": 1843200
+      },
+      {
+        "name": "shadow",
+        "dim": [
+          3072,
+          3072
+        ],
+        "color": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "depth": 24,
+        "samples": 1,
+        "bytes": 66060288
+      }
+    ],
+    "offscreenBytes": 196927488
+  },
+  {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      2560,
+      1440
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      2560,
+      1440
+    ],
+    "frames": [
+      {
+        "name": "screen",
+        "dim": [
+          1280,
+          720
+        ],
+        "color": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "depth": 24,
+        "samples": 4,
+        "bytes": 25804800
+      }
+    ],
+    "offscreenBytes": 0
+  }
+]

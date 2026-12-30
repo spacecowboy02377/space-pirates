@@ -1,0 +1,742 @@
+{
+  "completed": true,
+  "failures": [
+    "immediate eighth-slot reuse without retry",
+    "immediate eighth-slot reuse without retry"
+  ],
+  "events": [
+    {
+      "event": "boot",
+      "pid": 55664,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:56586"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 20.0
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.0
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.5
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.9
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.4
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.6
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "FAIL immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 1,
+          "ms": 202.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 142.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.9
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 16.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.4
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.4
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 91.6
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.5
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.5
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.9
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.4
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 16.4
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 16.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.4
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "FAIL immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.5
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.6
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 124.5
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.0
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.4
+        },
+        {
+          "drop": "RST",
+          "refused": 2,
+          "ms": 392.0
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.2
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.4
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.4
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 139.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.0
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.0
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 14.8
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 312.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.9
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 157.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.6
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.1
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 15.3
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "child exited",
+      "pid": 55664,
+      "code": 1,
+      "output": ""
+    }
+  ],
+  "dll": "0e172b988e8e4cdb2936364b3a93b4a7098480d79c388d58309076b1f590225e",
+  "bridge": "ea47e03fb37446bca851bdc191292d88646ab3a402e90a94998de3f77f324842"
+}

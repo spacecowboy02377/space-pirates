@@ -1,0 +1,25 @@
+From Tests/Succession:
+export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1 MSBUILDDISABLENODEREUSE=1; dotnet build ../TradeAudit/TradeAudit.csproj -c Release --disable-build-servers --artifacts-path 'D:/space pirates/Evidence/PrizeFix/artifacts/TradeAudit' -p:RestoreConfigFile='D:/space pirates/Tests/Succession/NuGet.Config' -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false && dotnet 'D:/space pirates/Evidence/PrizeFix/artifacts/TradeAudit/bin/TradeAudit/release/TradeAudit.dll' bounty-renews-port-lock boarding-ends-port-immunity salvage-is-not-a-prize prize-accept-banks-once prize-execute-banks-once steal-actual-ore-not-bank-balance split-transfers-quarter-of-each-hold no-dock-with-boarding-party fire-refreshes-both-locks dock-permissions-and-neutrality
+
+Determining projects to restore...
+  Restored D:\space pirates\Tests\TradeAudit\TradeAudit.csproj (in 36 ms).
+  TradeAudit -> D:\space pirates\Evidence\PrizeFix\artifacts\TradeAudit\bin\TradeAudit\release\TradeAudit.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.76
+FAIL bounty-renews-port-lock: execution after waiting below deck: 150 cargo, lock=0.00s, docked same tick=True, wallet=400
+FAIL boarding-ends-port-immunity: hostile boarder on #2, attacker hull still immune 6.00s, immediate return fire=False
+FAIL salvage-is-not-a-prize: 5 shots, no boarders, Split: salvage=26, prize progress=1, dock paid 201, contract=0
+PASS prize-accept-banks-once
+PASS prize-execute-banks-once
+  84 iron stolen, rescued hold before dock=0, pirate wallet=484, rescued miner wallet=425, quest=0
+PASS steal-actual-ore-not-bank-balance
+PASS split-transfers-quarter-of-each-hold
+PASS no-dock-with-boarding-party
+PASS fire-refreshes-both-locks
+PASS dock-permissions-and-neutrality
+10 cases: 7 passed, 3 failed, 0 errors
+Exit: 1

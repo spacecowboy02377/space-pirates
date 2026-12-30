@@ -1,0 +1,25 @@
+{
+  "bothArms": [
+    "StationArt: exit=3762504530 after 59 placement records. Unhandled exception. System.Exception: managed churn: 96000",
+    "At retained z=-10 Watch #1: 1000 station draws=96000, Nearby=96000, PostOwner=96000 bytes",
+    "At actual deck entry z=0 Down: draws=0 bytes",
+    "PASS independent station reset, recovery and double dispose",
+    "PASS 16 manual approaches, E claims, robot handoffs and completed repairs"
+  ],
+  "changes": {
+    "Builds/Playtest/Flight/hull/deck.json": [
+      "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "5a97439a0c1e9e94670a8d8f03952a9379368e5e2d30773d27348c318e304242"
+    ],
+    "Unity/Assets/Scripts/Art/Compartment.cs": [
+      "b56593954ad1daf01e91aa528949bbfd2b94880627f21b74c71be7416d25c6b5",
+      "84785df49c871ea791c45372cc5c495e8441f540aaa7a8632980d0cfdaaf22c0"
+    ],
+    "export/deck.json": [
+      "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "5a97439a0c1e9e94670a8d8f03952a9379368e5e2d30773d27348c318e304242"
+    ]
+  },
+  "filesRehashed": 60,
+  "patch": "c86a45d82c1a1fd1b36f4a0580d6041b3a5b9c98fc52ea909f83819df7ae91b9"
+}

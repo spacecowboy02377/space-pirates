@@ -1,0 +1,246 @@
+{
+  "branch": "base",
+  "env": {
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "hdr": true,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  "requests": [
+    "/",
+    "/probe.js",
+    "/hull/02.glb",
+    "/hull/05.glb",
+    "/hull/10.glb",
+    "/hull/24.glb",
+    "/hull/Officer.glb",
+    "/hull/Captain.glb",
+    "/hull/Crew.glb",
+    "/hull/Port.glb",
+    "/hull/Market.glb",
+    "/hull/cabin.json",
+    "/hull/deck.json",
+    "/hull/robot.json",
+    "/surface/Sky.hdr",
+    "/surface/Earth.png",
+    "/surface/Clouds.png",
+    "/surface/Night.png",
+    "/surface/Moon.png",
+    "/surface/cloth.png",
+    "/surface/cloth_N.png",
+    "/surface/cloth_M.png",
+    "/surface/metal.png",
+    "/surface/metal_N.png",
+    "/surface/metal_M.png",
+    "/surface/gold.png",
+    "/surface/gold_N.png",
+    "/surface/gold_M.png",
+    "/surface/wood.png",
+    "/surface/wood_N.png",
+    "/surface/wood_M.png",
+    "/surface/glass.png",
+    "/surface/glass_N.png",
+    "/surface/glass_M.png",
+    "/surface/rock.png",
+    "/surface/rock_N.png",
+    "/surface/rock_M.png"
+  ],
+  "errors": [],
+  "rows": {
+    "02-break": {
+      "drawn": {
+        "triangles": 303394,
+        "calls": 106
+      },
+      "velocity": 0,
+      "looseQuads": 288,
+      "geometry": 151352,
+      "submits": 51,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "02-drift": {
+      "drawn": {
+        "triangles": 438070,
+        "calls": 138
+      },
+      "velocity": 47,
+      "looseQuads": 0,
+      "geometry": 151352,
+      "submits": 51,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "05-break": {
+      "drawn": {
+        "triangles": 274702,
+        "calls": 101
+      },
+      "velocity": 0,
+      "looseQuads": 288,
+      "geometry": 136286,
+      "submits": 48,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "05-drift": {
+      "drawn": {
+        "triangles": 392488,
+        "calls": 131
+      },
+      "velocity": 44,
+      "looseQuads": 0,
+      "geometry": 136286,
+      "submits": 48,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "10-break": {
+      "drawn": {
+        "triangles": 327582,
+        "calls": 106
+      },
+      "velocity": 0,
+      "looseQuads": 288,
+      "geometry": 163032,
+      "submits": 51,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "10-drift": {
+      "drawn": {
+        "triangles": 472090,
+        "calls": 129
+      },
+      "velocity": 43,
+      "looseQuads": 0,
+      "geometry": 163032,
+      "submits": 51,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "24-break": {
+      "drawn": {
+        "triangles": 339314,
+        "calls": 104
+      },
+      "velocity": 0,
+      "looseQuads": 288,
+      "geometry": 172054,
+      "submits": 50,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "24-drift": {
+      "drawn": {
+        "triangles": 483736,
+        "calls": 129
+      },
+      "velocity": 46,
+      "looseQuads": 0,
+      "geometry": 172054,
+      "submits": 50,
+      "insert": 0,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    }
+  }
+}

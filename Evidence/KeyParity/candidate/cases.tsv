@@ -1,0 +1,147 @@
+case	seat	fixture	hull	controls (first use)	turns	passed	failed	world parity	first differing turn	unmet expectations
+helm.labels	solo	combat	2		0	2	0	yes		
+helm.W	solo	combat	2	W	2	2	0	yes		
+helm.S	solo	combat	2	S	2	2	0	yes		
+helm.A	solo	combat	2	A	2	2	0	yes		
+helm.D	solo	combat	2	D	2	2	0	yes		
+helm.Q	solo	combat	2	Q	2	2	0	yes		
+helm.E	solo	combat	2	E	2	2	0	yes		
+helm.brake	solo	combat	2	W Enter C	6	1	0	yes		
+helm.climb-release	solo	combat	2	E 2 1	4	1	0	yes		
+helm.nav	solo	combat	2	Enter A P F Space	14	6	0	yes		
+aim.ArrowRight	solo	combat	2	ArrowRight Space Backspace	6	3	0	yes		
+aim.ArrowLeft	solo	combat	2	ArrowLeft Space Backspace	6	3	0	yes		
+aim.ArrowUp	solo	combat	2	ArrowUp Space Backspace	6	3	0	yes		
+aim.ArrowDown	solo	combat	2	ArrowDown Space Backspace	6	3	0	yes		
+aim.diagonal	solo	combat	2	ArrowRight ArrowUp Space	11	2	0	yes		
+aim.reset	solo	two	2	ArrowUp T N	8	2	0	yes		
+stations.all	solo	combat	2	2 3 4 5 6 1	12	6	0	yes		
+stations.cycle	solo	combat	2	4 5 I click:gun:0 E click:gun:1 click:gun:2 click:gun:3 click:gun:4 click:gun:5 click:gun:6 click:gun:7 click:look:0 click:look:1 click:look:2 click:look:3	94	70	0	yes		
+walk.keel-solo	solo	combat	2	6 D A	6	4	0	yes		
+walk.keel-deckhand	deckhand	combat	2	6 D A	6	4	0	yes		
+stations.walk-off	solo	combat	2	I click:gun:3 E D	7	4	0	yes		
+panels.toggle	solo	combat	2	Tab I K H J U F1 click:tab:8 F2	44	25	0	yes		
+camera.free	solo	combat	2	Right-drag Wheel Y	8	7	0	yes		
+camera.chart	solo	combat	2	Tab Wheel	3	1	0	yes		
+combat.hull-2	solo	combat	2	Space 4 X Z	12	3	0	yes		
+combat.hull-5	solo	combat	5	Space 4 X Z	12	3	0	yes		
+combat.hull-10	solo	combat	10	Space 4 X Z	12	3	0	yes		
+combat.hull-24	solo	combat	24	Space 4 X Z	12	3	0	yes		
+combat.raid	solo	raid	2	K click:area:4 Space Enter B	42	4	0	yes		
+combat.orders	solo	broadside	2	Z F	20	5	0	yes		
+combat.order-label	solo	combat	2	F K click:hold:34	9	5	0	yes		
+combat.retarget	solo	two	2	F T click:secondary	7	4	0	yes		
+combat.opposite	solo	two	2	T 4 I click:gun:1 Space click:gun:0	14	3	0	yes		
+combat.rounds	solo	combat	2	4 F X Z	24	11	0	yes		
+lookout.combat	solo	combat	2	5 F L Space	10	4	0	yes		
+lookout.tip-free	solo	free	2	5 F	4	2	0	yes		
+lookout.tip-far	solo	far	2	5 F	4	2	0	yes		
+lookout.tip-invader	solo	invader	2	F	2	2	0	yes		
+walk.hatch	solo	combat	2	2 E Q Space	10	4	0	yes		
+walk.Gun	solo	combat	2	4 E	6	2	0	yes		
+walk.Lookout	solo	combat	2	5 E	6	2	0	yes		
+walk.W	solo	combat	2	2 W	3	1	0	yes		
+walk.A	solo	combat	2	2 A	3	1	0	yes		
+walk.S	solo	combat	2	2 S	3	1	0	yes		
+walk.D	solo	combat	2	2 D	3	1	0	yes		
+walk.refill	solo	suit	2	F	3	2	0	yes		
+repair.use	solo	patch	2	E	146	3	0	yes		
+repair.leak	solo	leak	2	R A	3	2	0	yes		
+repair.breach	solo	breach	2	R A	3	2	0	yes		
+repair.sail	solo	sail	2	R A	3	2	0	yes		
+repair.drifting	solo	drifting	2	R A 1 W	164	4	0	yes		
+repair.choose	solo	breach	2	H click:assist click:repair:35	4	3	0	yes		
+repair.primary	solo	leak	2	2 Space	4	1	0	yes		
+trade.vendor	solo	free	2	O G U E W D click:quest:1	28	6	0	yes		
+trade.context	solo	docked	2	Space F	4	2	0	yes		
+trade.stall-0	solo	market	2	W A E click:buy:0	18	2	0	yes		
+trade.stall-1	solo	market	2	W E click:buy:4	8	2	0	yes		
+trade.stall-2	solo	market	2	W D E click:quest:1	18	2	0	yes		
+chart.selections	solo	two	2	Tab click:target:-1 Enter click:target:2 click:target:34	17	9	0	yes		
+trade.stock-haul	solo	free	2	N Enter M P O	155	7	0	yes		
+trade.ore	solo	ore	2	N F Enter M Space	16	7	0	yes		
+trade.claim	solo	claimed	2	Tab click:target:2 Space N	7	2	0	yes		
+trade.depletion	solo	ore	2	N M Enter F Space	90	4	0	yes		
+board.cross	solo	disabled	2	F 2 3 B	10	5	0	yes		
+board.duel-Space	solo	duel	2	Space	2	1	0	yes		
+board.duel-F	solo	duel	2	F	2	1	0	yes		
+board.terms	solo	terms	2	Space click:accept click:appoint:-1:34 click:release:34 click:command:34 N	11	7	0	yes		
+board.bounty	solo	terms	2	J click:execute	3	1	0	yes		
+board.pick	solo	duel	2	J click:pick:301 2 F 3	11	2	0	yes		
+board.yield	solo	yield	2	J click:yield	3	1	0	yes		
+board.mutiny	officer	combat	2	J click:mutiny	3	1	0	yes		
+pause.solo	solo	combat	2	W ArrowUp Escape 1 2 3 4 5 6 Tab I K H J U F1 S A D Q E ArrowRight ArrowLeft ArrowDown T Z X C F Space B R L N M P O G Enter Y V F2 Backspace Wheel Right-drag	95	50	0	yes		
+pause.host	host	combat	2	W ArrowUp Escape 1 2 3 4 5 6 Tab I K H J U F1 S A D Q E ArrowRight ArrowLeft ArrowDown T Z X C F Space B R L N M P O G Enter Y V F2 Backspace Wheel Right-drag	95	50	0	yes		
+pause.officer	officer	combat	2	W ArrowUp Escape 1 2 3 4 5 6 Tab I K H J U F1 S A D Q E ArrowRight ArrowLeft ArrowDown T Z X C F Space B R L N M P O G Enter Y V F2 Backspace Wheel Right-drag	95	50	0	yes		
+radio.binding-solo	solo	combat	2	V	2	2	0	yes		
+radio.binding-host	host	combat	2	V	2	2	0	yes		
+radio.binding-officer	officer	combat	2	V	2	2	0	yes		
+crew.advertising-officer	officer	combat	2	Tab U Enter P	8	1	0	yes		
+crew.helm-officer	officer	combat	2	1 W C Enter P O G L	16	11	0	yes		
+crew.mine-officer	officer	ore	2	N M	8	2	0	yes		
+crew.watch-officer	officer	combat	2	5 F L Space	10	3	0	yes		
+crew.gun-officer	officer	combat	2	4 F Space	8	2	0	yes		
+crew.ashore-officer	officer	docked	2	G F O	8	3	0	yes		
+crew.advertising-deckhand	deckhand	combat	2	Tab U Enter P	8	1	0	yes		
+crew.helm-deckhand	deckhand	combat	2	1 W C Enter P O G L	16	11	0	yes		
+crew.mine-deckhand	deckhand	ore	2	N M	8	2	0	yes		
+crew.watch-deckhand	deckhand	combat	2	5 F L Space	10	3	0	yes		
+crew.gun-deckhand	deckhand	combat	2	4 F Space	8	2	0	yes		
+crew.ashore-deckhand	deckhand	docked	2	G F O	8	3	0	yes		
+crew.blade	deckhand	duel	2	F Space	4	2	0	yes		
+crew.defend	deckhand	invader	2	Space	2	1	0	yes		
+crew.under-orders	solo	escort	2	W C Enter P J click:break	12	7	0	yes		
+occupied.gun-busy	host	gun-busy	2	4 I click:gun:5	7	3	0	yes		
+occupied.gun-cycle-busy	host	gun-cycle-busy	2	4 I click:gun:5	7	3	0	yes		
+occupied.watch-busy	host	watch-busy	2	5 I click:look:2	7	3	0	yes		
+occupied.watch-cycle-busy	host	watch-cycle-busy	2	5 I click:look:2	7	3	0	yes		
+denied.combat-L	solo	combat	2	L	2	1	0	yes		
+denied.combat-B	solo	combat	2	B	2	1	0	yes		
+denied.combat-G	solo	combat	2	G	2	1	0	yes		
+denied.combat-lock-O	solo	combat-lock	2	O	2	1	0	yes		
+denied.drifting-Enter	solo	drifting	2	Enter	2	1	0	yes		
+denied.drifting-Space	solo	drifting	2	Space	2	1	0	yes		
+denied.empty-Space	solo	empty	2	Space	2	1	0	yes		
+denied.dry-L	solo	dry	2	L	2	1	0	yes		
+denied.far-Space	solo	far	2	Space	2	1	0	yes		
+denied.boarded-4	solo	boarded	2	4	2	1	0	yes		
+denied.boarded-1	solo	boarded	2	1	2	1	0	yes		
+denied.boarded-6	solo	boarded	2	6	2	1	0	yes		
+denied.boarded-M	solo	boarded	2	M	2	1	0	yes		
+restricted.exiled	solo	exiled	2	Space F L B M P O C Enter E G 4 K	26	14	0	yes		
+restricted.medbay	solo	medbay	2	Space F L B M P O C Enter E G 4 K	26	14	0	yes		
+restricted.surrender	solo	surrender	2	Space F L B M P O C Enter E G	23	12	0	yes		
+loss.loss	solo	loss	2	Tab I J F2 Y Z X N Space	18	3	0	yes		
+loss.air	solo	air	2	Tab I J F2 Y Z X N Space	18	3	0	yes		
+loss.relaunch	solo	ready	2	click:relaunch	1	1	0	yes		
+guest.captain-dock	captain	free	2	P O G	52	4	0	yes		
+guest.captain-gun-after-ack	captain	combat	2	4 F	6	2	0	yes		
+guest.captain-gun-before-ack	captain	combat	2	4 F	4	2	0	yes		
+guest.officer-gun-after-ack	officer	combat	2	4 F	6	2	0	yes		
+guest.officer-gun-before-ack	officer	combat	2	4 F	4	2	0	yes		
+guest.deckhand-mark-after-ack	deckhand	combat	2	5 F	6	2	0	yes		
+guest.deckhand-mark-before-ack	deckhand	combat	2	5 F	4	2	0	yes		
+guest.captain-primary-after-ack	captain	combat	2	4 Space	6	2	0	yes		
+guest.captain-primary-before-ack	captain	combat	2	4 Space	4	2	0	yes		
+guest.captain-cycle-after-ack	captain	combat	2	4	6	2	0	yes		
+guest.captain-cycle-before-ack	captain	combat	2	4	4	2	0	yes		
+guest.captain-hatch-after-ack	captain	combat	2	2 E	6	2	0	yes		
+guest.captain-hatch-before-ack	captain	combat	2	2 E	4	2	0	yes		
+fresh.4-Space	solo	combat	2	4 Space	4	1	0	yes		
+burst.4-Space	solo	combat	2	4 Space	4	1	0	yes		
+fresh.4-4	solo	combat	2	4	4	1	0	yes		
+burst.4-4	solo	combat	2	4	4	1	0	yes		
+fresh.N-Enter	solo	combat	2	N Enter	4	1	0	yes		
+burst.N-Enter	solo	combat	2	N Enter	4	1	0	yes		
+fresh.4-F	solo	broadside	2	4 F	6	2	0	yes		
+burst.4-F	solo	broadside	2	4 F	6	2	0	yes		
+fresh.5-F	solo	combat	2	5 F	4	1	0	yes		
+burst.5-F	solo	combat	2	5 F	4	1	0	yes		
+fresh.N-F	solo	combat	2	N F	4	1	0	yes		
+burst.N-F	solo	combat	2	N F	4	1	0	yes		
+fresh.2-E	solo	combat	2	2 E	4	1	0	yes		
+burst.2-E	solo	combat	2	2 E	4	1	0	yes		
+fresh.2-F	solo	combat	2	2 F	4	1	0	yes		
+burst.2-F	solo	combat	2	2 F	4	1	0	yes		
+fresh.O-F	solo	combat	2	O F	4	1	0	yes		
+burst.O-F	solo	combat	2	O F	4	1	0	yes		

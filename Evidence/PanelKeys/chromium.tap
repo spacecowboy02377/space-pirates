@@ -1,0 +1,170 @@
+TAP version 13
+# Subtest: Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+ok 1 - Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+  ---
+  duration_ms: 1596.6599
+  ...
+# Subtest: trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+ok 2 - trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+  ---
+  duration_ms: 744.0039
+  ...
+# Subtest: lift edges stay distinct from renewals across delayed room updates
+ok 3 - lift edges stay distinct from renewals across delayed room updates
+  ---
+  duration_ms: 283.8788
+  ...
+# Subtest: trim integrates short holds up to key-up or fire even between draws
+ok 4 - trim integrates short holds up to key-up or fire even between draws
+  ---
+  duration_ms: 264.6236
+  ...
+# Subtest: blur followed by hide and late key-up sends only one emergency neutral
+ok 5 - blur followed by hide and late key-up sends only one emergency neutral
+  ---
+  duration_ms: 339.3602
+  ...
+# Subtest: hidden clears controls without waiting for paint; repeat cannot rearm
+ok 6 - hidden clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 315.9116
+  ...
+# Subtest: blur clears controls without waiting for paint; repeat cannot rearm
+ok 7 - blur clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 365.3884
+  ...
+# Subtest: focus check clears controls without waiting for paint; repeat cannot rearm
+ok 8 - focus check clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 336.9089
+  ...
+# Subtest: pause releases even a pending capture; normal pointerup does not cancel independent steering
+ok 9 - pause releases even a pending capture; normal pointerup does not cancel independent steering
+  ---
+  duration_ms: 372.0644
+  ...
+# Subtest: orbit cancel cancels the drag and all held input
+ok 10 - orbit cancel cancels the drag and all held input
+  ---
+  duration_ms: 267.0501
+  ...
+# Subtest: orbit capture lost cancels the drag and all held input
+ok 11 - orbit capture lost cancels the drag and all held input
+  ---
+  duration_ms: 277.0233
+  ...
+# Subtest: orbit blur cancels the drag and all held input
+ok 12 - orbit blur cancels the drag and all held input
+  ---
+  duration_ms: 255.8159
+  ...
+# Subtest: Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+ok 13 - Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+  ---
+  duration_ms: 326.0184
+  ...
+# Subtest: medbay stops live controls, shows recovery over F2 and returns without held input
+ok 14 - medbay stops live controls, shows recovery over F2 and returns without held input
+  ---
+  duration_ms: 261.2839
+  ...
+# Subtest: skiff stops live controls, shows recovery over F2 and returns without held input
+ok 15 - skiff stops live controls, shows recovery over F2 and returns without held input
+  ---
+  duration_ms: 265.5906
+  ...
+# Subtest: online hull loss during Options respects the active dialog and overrides F2 until relaunch
+ok 16 - online hull loss during Options respects the active dialog and overrides F2 until relaunch
+  ---
+  duration_ms: 258.0057
+  ...
+# Subtest: ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+ok 17 - ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+  ---
+  duration_ms: 305.436
+  ...
+# Subtest: captain: stop immediately, ignore late snapshots and require manual start
+ok 18 - captain: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 261.2846
+  ...
+# Subtest: ended session: stop immediately, ignore late snapshots and require manual start
+ok 19 - ended session: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 253.5489
+  ...
+# Subtest: removed seat: stop immediately, ignore late snapshots and require manual start
+ok 20 - removed seat: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 246.4649
+  ...
+# Subtest: missing controls: stop immediately, ignore late snapshots and require manual start
+ok 21 - missing controls: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 279.4676
+  ...
+# Subtest: a closing socket cannot accept new controls or voice, nor auto-recover after late events
+ok 22 - a closing socket cannot accept new controls or voice, nor auto-recover after late events
+  ---
+  duration_ms: 260.3554
+  ...
+# Subtest: Shift+Tab enters visible actions; Tab and arrows wrap through Close without steering
+ok 23 - Shift+Tab enters visible actions; Tab and arrows wrap through Close without steering
+  ---
+  duration_ms: 1218.2896
+  ...
+# Subtest: native Enter and Space activate once per press, not a course or gun; pointer stays a single action
+ok 24 - native Enter and Space activate once per press, not a course or gun; pointer stays a single action
+  ---
+  duration_ms: 513.0136
+  ...
+# Subtest: key identity survives repaint, reorder and renaming; a missing action parks focus without authorising its successor
+ok 25 - key identity survives repaint, reorder and renaming; a missing action parks focus without authorising its successor
+  ---
+  duration_ms: 265.3696
+  ...
+# Subtest: scroll without losing control; visible focus and named help at compact, standard and wide sizes
+ok 26 - scroll without losing control; visible focus and named help at compact, standard and wide sizes
+  ---
+  duration_ms: 416.4363
+  ...
+# Subtest: hidden HUD, modals, and recovery cannot accidentally activate a row
+ok 27 - hidden HUD, modals, and recovery cannot accidentally activate a row
+  ---
+  duration_ms: 333.9912
+  ...
+# Subtest: compact: sequential Tab keeps full focus in view during a live activity and long labels
+ok 28 - compact: sequential Tab keeps full focus in view during a live activity and long labels
+  ---
+  duration_ms: 292.7692
+  ...
+# Subtest: inert or disabled controls are skipped; a changed panel cannot retain a matching but unrelated key
+ok 29 - inert or disabled controls are skipped; a changed panel cannot retain a matching but unrelated key
+  ---
+  duration_ms: 297.6314
+  ...
+# Subtest: holding Space cannot transfer consent across Tab, pause, hotkey or HUD hide; repeated Enter cannot rearm
+ok 30 - holding Space cannot transfer consent across Tab, pause, hotkey or HUD hide; repeated Enter cannot rearm
+  ---
+  duration_ms: 255.5319
+  ...
+# Subtest: all row arrows are safe for aim; E/Q edges reach lift and resume stays bound to the original order
+ok 31 - all row arrows are safe for aim; E/Q edges reach lift and resume stays bound to the original order
+  ---
+  duration_ms: 512.8724
+  ...
+# Subtest: visible setup focus, then the canvas announces how to enter a panel
+ok 32 - visible setup focus, then the canvas announces how to enter a panel
+  ---
+  duration_ms: 314.67
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8362.2905

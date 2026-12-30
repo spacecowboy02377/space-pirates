@@ -1,0 +1,3065 @@
+{
+  "inputs": {
+    "Evidence/TraceMix/inputs.json": "7eaee89adb4dc6ead350b32e70e7ff15dcf77ec8a3e278ec741c4dd364ec4969",
+    "Evidence/TraceMix/live.jsonl.gz": "64ea2e845aac9c26803e721c2273d4566b5021b17dbae1be7a0c4e0d060477ff",
+    "Playtest/Host/Bridge.cs": "dd9d1caa4cadab0f47ebe5bd3702cf24051297c878c4ccad15f501f57c7488e4",
+    "Playtest/src/audio.js": "442ab168d2c0ebcd5d6c34747a95d00cb865d3c6c2d0efca66e4c2c55c27d9bc",
+    "Playtest/src/sampler.js": "fda489738c4835a967c5d1089aed0c3375c6e5d4ed16aebdf3b7576f61698afe",
+    "Tests/Battlewake/battlewake.patch": "e2aa767fcd7bb3138472b27e1c558352e3b0f1c47dead0b85f64266fd7f76e19",
+    "Tests/Battlewake/Fight.cs": "32679e2c5d93f0b76ca655e0659caf23db073084f4ab0f8cfa1d3475b15d4bef",
+    "Tests/Battlewake/offline.mjs": "1c8c7f8252824c80fcf309500326bb4b2e0f457bdf6631f162065cfc6c1171bc",
+    "Tests/Battlewake/run.py": "a561b5c5677f32555c96e49a477e2e21d167b752696b92ab72b45d323715950a",
+    "Tests/ImpactRead/Native.cs": "4580d6d6586c525afdd816abc207de3cae6c89c5cb42092af3062b513176a819",
+    "Tests/ImpactRead/run.py": "fdd9753b478602959091ff0b1a2d249120728e10124c769402ea962d4d5bc977",
+    "Tests/MixFix/check.py": "c31944ea3391fbada9c1fff85face0a5954f6d0c7ef0b0d61cb2d8d9780c809f",
+    "Tests/RadioWatch/Backpressure.cs": "61a269dd8ad5078adf70760dfe6bedabe422c328f83bc7ceb3393f9781c9aa93",
+    "Tests/RadioWatch/BridgeLoss.cs": "32696c99af8b15cc1cb1aee9297b44c9c0da5a3890dc44a35e40c0ed6b4cc8fc",
+    "Tests/RadioWatch/Browser.cs": "f02eedeb8cbad9ae20cf0d0917507ec2b10e27d4f29b32a4c82a3ef23b76b692",
+    "Tests/RadioWatch/Lab.cs": "61df8ddfdca2b4d9ed4b105eecf3685d1056309da30059272016a69c61c714ab",
+    "Tests/RadioWatch/Muster.cs": "f61e5408e8638f15fc247989437a4cadd371d72bb540e24dbe2b2e30e75ec9a5",
+    "Tests/RadioWatch/Program.cs": "323273e4c211538be920899ce74ffd5d48364a67e3644a9f147523b090f44f8c",
+    "Tests/RadioWatch/Transitions.cs": "df0b56a006937991038c5baad9f534689a616c5d4665d2ea6ef432cf57323c65",
+    "Tests/SoundDeck/offline.mjs": "d099f6974d607dcce91fabc9651db771462912799afd5709688db5e094059499",
+    "Tests/Soundings/check.py": "39627e5b257bbd1cc60ccd07c04c4ef3baf28562d0a1304babf299348d0b665b",
+    "Tests/Soundings/Probe.cs": "4347a09d62f42eb5d14514ffb0a89d2adde910a080c62ec8e499bdb92586cb6a",
+    "Tests/Soundings/web.mjs": "07ee28f1430b4c66ad81fdf192afd302deeca3cc773b606b531e7ab29a88f701",
+    "Tests/TraceMix/run.py": "4728a935d13e1ac434bebbc716c4ab3514f30ba57d857daf71842199caa7b1ae",
+    "Tests/Wreckage/bin/Release/net8.0/UnityEngine.AudioModule.dll": "84da2d1244c7508915b31f24650246849bc61f547f7d153d109284d9a12f2a71",
+    "Tests/Wreckage/bin/Release/net8.0/UnityEngine.CoreModule.dll": "6ca6e90e8eaa402c3cfecd6aea1f215c5a67634e4188e95e4fd7417a854b95a0",
+    "Unity/Assets/Resources/Foley/alarm.wav": "ae590ecf3f805997d78022dfa2cd9986c5f8a1f133d8858e255532e1246e4541",
+    "Unity/Assets/Resources/Foley/breach.wav": "c5c9fbdd50a71224fb17a350ddb239d3471552050c3346e1b5d0e695ae507398",
+    "Unity/Assets/Resources/Foley/bullet.wav": "c5deb174758b099851fe248f0d0782b2353b1f5816c16b4e7d5d50750ad9453d",
+    "Unity/Assets/Resources/Foley/buy.wav": "05c615d1ceddcd7e58b0a2e410933598e659c34d13156483f89ca16654c57782",
+    "Unity/Assets/Resources/Foley/cannon.wav": "bc77caf676afd57f86310837f2a4eb592e4c6befde7debc381e6b07fd08c1374",
+    "Unity/Assets/Resources/Foley/click.wav": "f3858faa4a7214f131e34f85a04653748a2568f5f70b0db6d7060335d3eec88f",
+    "Unity/Assets/Resources/Foley/cutlass.wav": "ba9869442e2c2cb8e20bd0a7a5e04d2eb92c6b7475d68b7f0949197dea0c19e1",
+    "Unity/Assets/Resources/Foley/dock.wav": "4290922d29155073af2ddc279c09f16379ea36086f7570bc6e30e804c87cb1fd",
+    "Unity/Assets/Resources/Foley/engine.wav": "d209f4cd8eb2e459e8c51245f17f7d5c4dbb8c120230415b295e03403dbc3241",
+    "Unity/Assets/Resources/Foley/explosion.wav": "5d299b2215bfd571a0c38e6fe2face791b671b0ea7ff3689f0c20087766399fd",
+    "Unity/Assets/Resources/Foley/flare.wav": "5d38f6a031ed717e604f07e8c1e2b24d339a3ec782850ce8084d10ca5a4191e5",
+    "Unity/Assets/Resources/Foley/hurt.wav": "e6e0f8227eb3340dc0e7ddca081b9c994d3ae90d1dc57170015109d1627662b5",
+    "Unity/Assets/Resources/Foley/impact.wav": "f11f5bad9c3bd632bde410d8e2ffea7c0d817483267fa7ddc3a483e1e9453f3f",
+    "Unity/Assets/Resources/Foley/laser.wav": "b341b77c44778bcc591e9e54361ee21117ae00b0a652f495646eaeafdae58589",
+    "Unity/Assets/Resources/Foley/missile.wav": "7e30406bad5e3a6a02a9da0ea20ff685e311a3ec05d571baaa288488cd8de02f",
+    "Unity/Assets/Resources/Foley/ore.wav": "530b775b3606ad69808b1c28ed28112fb2db26183d8acacfe57c28014d479799",
+    "Unity/Assets/Resources/Foley/patch.wav": "b56e7ef1c60efe7582f7286ccef73a4099926bf2bf9418a1f71ed6c09e17b0cc",
+    "Unity/Assets/Resources/Foley/seal.wav": "8039308ea7f76bf26335e4e83559ddadec15743f51b5aced47d89f649756704e",
+    "Unity/Assets/Resources/Foley/tear.wav": "eaf252037190c560bc1c60c843d57e400f7ad89f936255a5671c17a974a26a6a",
+    "Unity/Assets/Resources/Foley/wind.wav": "ecbbf244b38b3991982c74997668a73bb318bba8e2a04388c698dd9018a2e077",
+    "Unity/Assets/Scripts/Client/Flight.cs": "a1251f14d0fcba7ef06d18b72d1f91a39f3eacc4a0ed0b6221650bfb43ec8eb7",
+    "Unity/Assets/Scripts/Client/Soundings.cs": "47327dd42a6b340ba11f39b311a325c46a080a59af89f426ad937f77206caabd",
+    "Unity/Assets/Scripts/Network/ProximityVoice.cs": "94c143fc528c9b35fb8686352fc5ce9ae3f5a45457fb668a262e5a06105b92b6",
+    "Unity/Assets/Scripts/Network/VoiceCapture.cs": "aa50beb143641f106f431ff8c0879ebf49471774cdc0d1b57fc79db0435e1981",
+    "Unity/Assets/Scripts/Network/VoicePacket.cs": "514e05a64a75cb05c828785d5fea8242fc63943186194fb3d9e16d0c13d6c5f9",
+    "Unity/Assets/Scripts/Session/Callsigns.cs": "1b755433a8d13f420fce492770b943cdd9f4bdf8f60dc2330551eeddb616812a",
+    "Unity/Assets/Scripts/Session/Codec.cs": "3c06874ce8ab4a026c6d2ae2abdf622e67a8524636280100dc2f1d9f77375365",
+    "Unity/Assets/Scripts/Session/Direct.cs": "e6e573785444fe28a067f18817abd3de4bd3641465276b54bb6bc8a82eba7406",
+    "Unity/Assets/Scripts/Session/Explain.cs": "4dc46b33df57c843a42e068b2ecc1aca8247cb06a6a007ea675147e43a06ab00",
+    "Unity/Assets/Scripts/Session/FirstWatch.cs": "595c22e0185458073156aa1a62f96b9ee622e92648c16cf25f69f47ff0057284",
+    "Unity/Assets/Scripts/Session/GameSession.cs": "da580990951bcc8361e3776d335a9855545ef834f4cd73fe6035fd12608260c2",
+    "Unity/Assets/Scripts/Session/GunDirector.cs": "ee5f33b7e2de019c3ee08cf0f2e1e66378b60b729c7d4c6d2360d15301fb80e4",
+    "Unity/Assets/Scripts/Session/Instruments.cs": "045377433d2d8ad747604685ecbade4c9021d7e63c9b35e8c21fd0dc47343680",
+    "Unity/Assets/Scripts/Session/Panels.cs": "05aac7616ad1d74ce186ae1cd7fb64bf916a98d14937e0e43499c6958c9a18e8",
+    "Unity/Assets/Scripts/Session/ShipLog.cs": "fb9131e53b554c0c448904f18e8b8af936074858934df7905491d1e4a5291f20",
+    "Unity/Assets/Scripts/Session/SoloSlot.cs": "71345bc96cb20c9abee8fba4a38197400a7ca26e33bc9faf2d8803f1096badd2",
+    "Unity/Assets/Scripts/Session/Telemetry.cs": "400218b0295cee70fe1646e2b9e20ad3696dc2ea091b0e718231ba126eab8fa3",
+    "Unity/Assets/Scripts/Session/Triage.cs": "864d9fda890372e5f305056069eb51da7f2f5864aea548b30313e8f6fd04ef96",
+    "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+    "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+    "Unity/Assets/Scripts/Simulation/Damage.cs": "0c5c50765c1e5afb218b588d47a32909eb6631566be7194cdda0548289496cbe",
+    "Unity/Assets/Scripts/Simulation/Exchange.cs": "3af7abcc93e6bc2ecc8ed353beeed93d5d23d8ca814cc76b0e0c1295fbce7d4e",
+    "Unity/Assets/Scripts/Simulation/Fleet.cs": "bca540cfff3f2084e5ec51388ce57b6671f9daf318d5a73d5ad36780f5d83b2a",
+    "Unity/Assets/Scripts/Simulation/Guns.cs": "e70356ee5db282bab4cd6f41a72842866238f5246e5db5fdc32617c2c976642a",
+    "Unity/Assets/Scripts/Simulation/Navigation.cs": "1be177baf7e75f4798750289427d63cbedb878457fcf6790bad56d74c8be8c1e",
+    "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+    "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+    "Unity/Assets/Scripts/Simulation/Prize.cs": "b797bdc7feb2fb28945f5dc3295e27ce3cc217348e8bddad527f5be6f7ec3296",
+    "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+    "Unity/Assets/Scripts/Simulation/WalkUp.cs": "8c52a26b248d0f81770673584065c6154b79d22ef7467351ebd1b87b45da1bd2",
+    "Unity/Assets/Scripts/Simulation/Watch.cs": "dc041572ccd1824caf03c74710c2c19e853c7e54d0f12537519aaf2dae719cf1"
+  },
+  "before": {
+    "sha256": {
+      "Damage.cs": "0c5c50765c1e5afb218b588d47a32909eb6631566be7194cdda0548289496cbe",
+      "Soundings.cs": "47327dd42a6b340ba11f39b311a325c46a080a59af89f426ad937f77206caabd",
+      "audio.js": "442ab168d2c0ebcd5d6c34747a95d00cb865d3c6c2d0efca66e4c2c55c27d9bc"
+    },
+    "signals": [
+      {
+        "id": 42,
+        "ship": 34,
+        "who": 2,
+        "frame": 444,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 2 \u2022 Cannon",
+        "at": {
+          "x": -47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 44,
+        "ship": 1,
+        "who": 0,
+        "frame": 453,
+        "victim": 0,
+        "kind": "breach",
+        "text": "Hull breached \u2022 losing air",
+        "at": {
+          "x": -5,
+          "y": 1249.8694,
+          "z": 1.4805415
+        }
+      },
+      {
+        "id": 45,
+        "ship": 34,
+        "who": 2,
+        "frame": 453,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 Hull hit",
+        "at": {
+          "x": -5,
+          "y": 1249.8694,
+          "z": 1.4805415
+        }
+      },
+      {
+        "id": 46,
+        "ship": 1,
+        "who": 1,
+        "frame": 600,
+        "victim": 0,
+        "kind": "patch",
+        "text": "Deploying nanite tool \u2022 Hull",
+        "at": {
+          "x": 0,
+          "y": 1250,
+          "z": 0
+        }
+      },
+      {
+        "id": 48,
+        "ship": 36,
+        "who": 3,
+        "frame": 679,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 1 \u2022 Cannon",
+        "at": {
+          "x": 47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 50,
+        "ship": 34,
+        "who": 2,
+        "frame": 681,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 2 \u2022 Cannon",
+        "at": {
+          "x": -47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 52,
+        "ship": 1,
+        "who": 0,
+        "frame": 690,
+        "victim": 0,
+        "kind": "breach",
+        "text": "Hull breached \u2022 losing air",
+        "at": {
+          "x": -4.9923353,
+          "y": 1249.7175,
+          "z": 1.4375074
+        }
+      },
+      {
+        "id": 53,
+        "ship": 34,
+        "who": 2,
+        "frame": 690,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 Hull hit",
+        "at": {
+          "x": -4.9923353,
+          "y": 1249.7175,
+          "z": 1.4375074
+        }
+      },
+      {
+        "id": 55,
+        "ship": 1,
+        "who": 0,
+        "frame": 690,
+        "victim": 0,
+        "kind": "tear",
+        "text": "ForeSail damaged",
+        "at": {
+          "x": -4.6694894,
+          "y": 1259.7411,
+          "z": 13.547694
+        }
+      },
+      {
+        "id": 56,
+        "ship": 36,
+        "who": 3,
+        "frame": 690,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 ForeSail hit",
+        "at": {
+          "x": -4.6694894,
+          "y": 1259.7411,
+          "z": 13.547694
+        }
+      },
+      {
+        "id": 57,
+        "ship": 1,
+        "who": 0,
+        "frame": 690,
+        "victim": 0,
+        "kind": "click",
+        "text": "Robot working \u2022 hands free",
+        "at": {
+          "x": 0,
+          "y": 1250,
+          "z": 0
+        }
+      },
+      {
+        "id": 59,
+        "ship": 34,
+        "who": 2,
+        "frame": 801,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 2 \u2022 Cannon",
+        "at": {
+          "x": -47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 61,
+        "ship": 36,
+        "who": 3,
+        "frame": 801,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 1 \u2022 Cannon",
+        "at": {
+          "x": 47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 63,
+        "ship": 1,
+        "who": 0,
+        "frame": 810,
+        "victim": 0,
+        "kind": "breach",
+        "text": "Hull breached \u2022 losing air",
+        "at": {
+          "x": 4.9636354,
+          "y": 1249.6278,
+          "z": 1.3142426
+        }
+      },
+      {
+        "id": 64,
+        "ship": 36,
+        "who": 3,
+        "frame": 810,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 Hull hit",
+        "at": {
+          "x": 4.9636354,
+          "y": 1249.6278,
+          "z": 1.3142426
+        }
+      },
+      {
+        "id": 66,
+        "ship": 1,
+        "who": 0,
+        "frame": 810,
+        "victim": 0,
+        "kind": "tear",
+        "text": "ForeSail damaged",
+        "at": {
+          "x": -4.730358,
+          "y": 1259.9773,
+          "z": 13.277475
+        }
+      },
+      {
+        "id": 67,
+        "ship": 34,
+        "who": 2,
+        "frame": 810,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 ForeSail hit",
+        "at": {
+          "x": -4.730358,
+          "y": 1259.9773,
+          "z": 13.277475
+        }
+      },
+      {
+        "id": 68,
+        "ship": 1,
+        "who": 0,
+        "frame": 1140,
+        "victim": 0,
+        "kind": "seal",
+        "text": "Hull restored",
+        "at": {
+          "x": 0,
+          "y": 1250,
+          "z": 0
+        }
+      }
+    ],
+    "managedMaster": [
+      0.83,
+      0,
+      0.83
+    ],
+    "syntheticBlocks": 24,
+    "soundingsCount": 84,
+    "mixFixCount": 9,
+    "clients": {
+      "Flight": {
+        "soundings": {
+          "live_counts": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial": {
+            "cannon": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            },
+            "impact": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            }
+          },
+          "rooms": {
+            "room0": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0151,
+              "wind": 0.006
+            },
+            "room3": {
+              "impact_gain": 0.602,
+              "impact_hz": 8565,
+              "engine": 0.0162,
+              "wind": 0.01
+            },
+            "vacuum": {
+              "impact_gain": 0.219,
+              "impact_hz": 685,
+              "engine": 0.0035,
+              "wind": 0.0014
+            },
+            "full": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0799,
+              "wind": 0.0405
+            }
+          },
+          "alarms_in_12s": {
+            "leak": 2,
+            "low": 3,
+            "dry": 5,
+            "suit": 3,
+            "keel": 5
+          },
+          "peak_budget": {
+            "max_transients": 9,
+            "worst_unfiltered_sum_db": -2.65,
+            "worst_case": "coincident"
+          },
+          "pcm": {
+            "impact_over_beds_50ms_db": {
+              "room0": 31.46,
+              "room3": 33.34,
+              "vacuum": 37.82,
+              "full": 16.75
+            },
+            "dry_bank_vs_full_idle_loops": {
+              "room0": {
+                "cue": "alarm",
+                "margin_db": 15.81
+              },
+              "room3": {
+                "cue": "alarm",
+                "margin_db": 14.26
+              }
+            },
+            "stereo_reference_dbtp": {
+              "broadside": -8.6,
+              "salvo": -9.4,
+              "overlap": -9.53,
+              "pileup": -11.95,
+              "coincident": -3.99
+            }
+          }
+        },
+        "exteriorBells": [
+          690,
+          810,
+          882
+        ],
+        "pairs": [
+          {
+            "frame": 690,
+            "voices": [
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.76,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.029008702299812093,
+                "pitch": 0.99,
+                "pan": 0.8,
+                "hz": 1974.0428518330175,
+                "q": 0.7079457843841379,
+                "start": 0.7
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07469851649401585,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5466804376074,
+                "q": 0.7079457843841379,
+                "start": 0.8
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.12000000000000001,
+                "pitch": 1,
+                "pan": 0,
+                "hz": 18000,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.21390139523839988,
+                "pitch": 1.03,
+                "pan": -0.7605323850525672,
+                "hz": 3564.849012641753,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.25351276472699247,
+                "pitch": 1.04,
+                "pan": -0.7605323850525672,
+                "hz": 3564.849012641753,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.19219416040114456,
+                "pitch": 0.97,
+                "pan": -0.16855570738273087,
+                "hz": 2997.476176976308,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "click",
+                "loop": false,
+                "gain": 0.23668446083963524,
+                "pitch": 1,
+                "pan": 0,
+                "hz": 18000,
+                "q": 0.7079457843841379,
+                "start": 1
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -14.71,
+              "cues": {
+                "radio": {
+                  "rmsDb": -30.42,
+                  "vsRestDb": 5.28
+                },
+                "wind": {
+                  "rmsDb": -72.35,
+                  "vsRestDb": -43.02
+                },
+                "engine": {
+                  "rmsDb": -64.44,
+                  "vsRestDb": -35.09
+                },
+                "cannon": {
+                  "rmsDb": -57.29,
+                  "vsRestDb": -27.95
+                },
+                "alarm": {
+                  "rmsDb": -44.36,
+                  "vsRestDb": -14.9,
+                  "peakHz": 426
+                },
+                "breach": {
+                  "rmsDb": -39.91,
+                  "vsRestDb": -10.16
+                },
+                "impactL": {
+                  "rmsDb": -43.36,
+                  "vsRestDb": -13.98
+                },
+                "tear": {
+                  "rmsDb": -40.52,
+                  "vsRestDb": -10.81
+                },
+                "robot": {
+                  "rmsDb": -55.94,
+                  "vsRestDb": -26.61
+                }
+              }
+            }
+          },
+          {
+            "frame": 810,
+            "voices": [
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.76,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07341266553818056,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5466804376074,
+                "q": 0.7079457843841379,
+                "start": 4.8
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07127337528193613,
+                "pitch": 1.03,
+                "pan": 0.8,
+                "hz": 1974.0428518330175,
+                "q": 0.7079457843841379,
+                "start": 4.8
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.15500000000000003,
+                "pitch": 1.1,
+                "pan": 0,
+                "hz": 18000,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.20237169486627785,
+                "pitch": 0.96,
+                "pan": 0.8,
+                "hz": 3349.0865128157934,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.23984793465632925,
+                "pitch": 0.97,
+                "pan": 0.8,
+                "hz": 3349.0865128157934,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.18904316780926197,
+                "pitch": 0.99,
+                "pan": -0.17371788880904962,
+                "hz": 3001.4405136298014,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.22405116184801419,
+                "pitch": 1,
+                "pan": -0.17371788880904962,
+                "hz": 3001.4405136298014,
+                "q": 0.7079457843841379,
+                "start": 5
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -11.71,
+              "cues": {
+                "radio": {
+                  "rmsDb": -30.42,
+                  "vsRestDb": 4.19
+                },
+                "wind": {
+                  "rmsDb": -72.82,
+                  "vsRestDb": -43.62
+                },
+                "engine": {
+                  "rmsDb": -65.36,
+                  "vsRestDb": -36.15
+                },
+                "cannon": {
+                  "rmsDb": -54.99,
+                  "vsRestDb": -25.76
+                },
+                "alarm": {
+                  "rmsDb": -42.56,
+                  "vsRestDb": -13.24,
+                  "peakHz": 470
+                },
+                "breach": {
+                  "rmsDb": -40.14,
+                  "vsRestDb": -10.68
+                },
+                "impactR": {
+                  "rmsDb": -43.53,
+                  "vsRestDb": -14.07
+                },
+                "tear": {
+                  "rmsDb": -40.76,
+                  "vsRestDb": -11.22
+                },
+                "impactL": {
+                  "rmsDb": -44.27,
+                  "vsRestDb": -14.86
+                }
+              }
+            }
+          }
+        ]
+      },
+      "Unity": {
+        "soundings": {
+          "live_counts": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial": {
+            "cannon": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            },
+            "impact": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            }
+          },
+          "rooms": {
+            "room0": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0151,
+              "wind": 0.006
+            },
+            "room3": {
+              "impact_gain": 0.602,
+              "impact_hz": 8565,
+              "engine": 0.0162,
+              "wind": 0.01
+            },
+            "vacuum": {
+              "impact_gain": 0.219,
+              "impact_hz": 685,
+              "engine": 0.0035,
+              "wind": 0.0014
+            },
+            "full": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0799,
+              "wind": 0.0405
+            }
+          },
+          "alarms_in_12s": {
+            "leak": 2,
+            "low": 3,
+            "dry": 5,
+            "suit": 3,
+            "keel": 5
+          },
+          "peak_budget": {
+            "max_transients": 9,
+            "worst_unfiltered_sum_db": -2.65,
+            "worst_case": "coincident"
+          },
+          "pcm": {
+            "impact_over_beds_50ms_db": {
+              "room0": 31.62,
+              "room3": 33.34,
+              "vacuum": 38.13,
+              "full": 16.86
+            },
+            "dry_bank_vs_full_idle_loops": {
+              "room0": {
+                "cue": "alarm",
+                "margin_db": 15.81
+              },
+              "room3": {
+                "cue": "alarm",
+                "margin_db": 14.26
+              }
+            },
+            "stereo_reference_dbtp": {
+              "broadside": -8.59,
+              "salvo": -9.21,
+              "overlap": -9.29,
+              "pileup": -11.94,
+              "coincident": -3.98
+            }
+          }
+        },
+        "exteriorBells": [
+          690,
+          810,
+          882
+        ],
+        "pairs": [
+          {
+            "frame": 690,
+            "voices": [
+              {
+                "name": "click",
+                "loop": false,
+                "gain": 0.23668444,
+                "pitch": 1,
+                "pan": 0,
+                "hz": 18000,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.19219412,
+                "pitch": 0.96999997,
+                "pan": -0.16855563,
+                "hz": 2997.4758,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.25351286,
+                "pitch": 1.04,
+                "pan": -0.7605395,
+                "hz": 3564.8513,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.21390145,
+                "pitch": 1.03,
+                "pan": -0.7605395,
+                "hz": 3564.8513,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07469851,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5469,
+                "q": 1,
+                "start": 0.8
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.029008698,
+                "pitch": 0.98999995,
+                "pan": 0.8,
+                "hz": 1974.0427,
+                "q": 1,
+                "start": 0.7
+              },
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9000045,
+                "pan": 0,
+                "hz": 3800.0112,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.7600109,
+                "pan": 0,
+                "hz": 3800.0112,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.120000005,
+                "pitch": 1,
+                "pan": 0,
+                "hz": 18000,
+                "q": 1,
+                "start": 1
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -11.36,
+              "cues": {
+                "radio": {
+                  "rmsDb": -28.56,
+                  "vsRestDb": 4.98
+                },
+                "robot": {
+                  "rmsDb": -54.07,
+                  "vsRestDb": -26.77
+                },
+                "tear": {
+                  "rmsDb": -38.2,
+                  "vsRestDb": -10.57
+                },
+                "impactL": {
+                  "rmsDb": -41.38,
+                  "vsRestDb": -13.87
+                },
+                "breach": {
+                  "rmsDb": -37.75,
+                  "vsRestDb": -10.04
+                },
+                "cannon": {
+                  "rmsDb": -55.33,
+                  "vsRestDb": -28.05
+                },
+                "wind": {
+                  "rmsDb": -70.34,
+                  "vsRestDb": -43.04
+                },
+                "engine": {
+                  "rmsDb": -62.54,
+                  "vsRestDb": -35.24
+                },
+                "alarm": {
+                  "rmsDb": -42.5,
+                  "vsRestDb": -15.05,
+                  "peakHz": 426
+                }
+              }
+            }
+          },
+          {
+            "frame": 810,
+            "voices": [
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.22405116,
+                "pitch": 1,
+                "pan": -0.17371778,
+                "hz": 3001.4402,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.18904316,
+                "pitch": 0.98999995,
+                "pan": -0.17371778,
+                "hz": 3001.4402,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.23984796,
+                "pitch": 0.96999997,
+                "pan": 0.8,
+                "hz": 3349.0867,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.20237172,
+                "pitch": 0.96,
+                "pan": 0.8,
+                "hz": 3349.0867,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.071273364,
+                "pitch": 1.03,
+                "pan": 0.8,
+                "hz": 1974.0427,
+                "q": 1,
+                "start": 4.8
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.073412664,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5469,
+                "q": 1,
+                "start": 4.8
+              },
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9,
+                "pan": 0,
+                "hz": 3800,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.76,
+                "pan": 0,
+                "hz": 3800,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.155,
+                "pitch": 1.1,
+                "pan": 0,
+                "hz": 18000,
+                "q": 1,
+                "start": 5
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -10.14,
+              "cues": {
+                "radio": {
+                  "rmsDb": -28.56,
+                  "vsRestDb": 3.95
+                },
+                "impactL": {
+                  "rmsDb": -42.28,
+                  "vsRestDb": -15.09
+                },
+                "tear": {
+                  "rmsDb": -38.43,
+                  "vsRestDb": -11.18
+                },
+                "impactR": {
+                  "rmsDb": -41.56,
+                  "vsRestDb": -14.41
+                },
+                "breach": {
+                  "rmsDb": -37.97,
+                  "vsRestDb": -10.61
+                },
+                "cannon": {
+                  "rmsDb": -53.02,
+                  "vsRestDb": -26.1
+                },
+                "wind": {
+                  "rmsDb": -70.81,
+                  "vsRestDb": -43.89
+                },
+                "engine": {
+                  "rmsDb": -63.46,
+                  "vsRestDb": -36.54
+                },
+                "alarm": {
+                  "rmsDb": -40.69,
+                  "vsRestDb": -13.52,
+                  "peakHz": 470
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flightOffline": {
+      "44100": {
+        "delta": {
+          "robot": [
+            {
+              "rmsDb": -53.44,
+              "vsRestDb": -27.35
+            },
+            null
+          ],
+          "alarm": [
+            {
+              "rmsDb": -40.85,
+              "vsRestDb": -14.62,
+              "peakHz": 426
+            },
+            {
+              "rmsDb": -39.11,
+              "vsRestDb": -13.16,
+              "peakHz": 470
+            }
+          ],
+          "breach": [
+            {
+              "rmsDb": -36.63,
+              "vsRestDb": -10.27
+            },
+            {
+              "rmsDb": -36.9,
+              "vsRestDb": -11.05
+            }
+          ],
+          "tear": [
+            {
+              "rmsDb": -37.03,
+              "vsRestDb": -10.57
+            },
+            {
+              "rmsDb": -37.32,
+              "vsRestDb": -11.28
+            }
+          ],
+          "impactL": [
+            {
+              "rmsDb": -40.18,
+              "vsRestDb": -14.11
+            },
+            {
+              "rmsDb": -41.37,
+              "vsRestDb": -15.45
+            }
+          ],
+          "impactR": [
+            null,
+            {
+              "rmsDb": -40.62,
+              "vsRestDb": -14.71
+            }
+          ],
+          "radio": [
+            {
+              "rmsDb": -27.07,
+              "vsRestDb": 5.11
+            },
+            {
+              "rmsDb": -27.15,
+              "vsRestDb": 3.96
+            }
+          ]
+        },
+        "trace": [
+          [
+            [
+              "cannon",
+              0.029013419523835182,
+              0.8,
+              0.9900000095367432
+            ],
+            [
+              "cannon",
+              0.07454802840948105,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "breach",
+              0.21393617987632751,
+              -0.7605323850525672,
+              1.0299999713897705
+            ],
+            [
+              "impactL",
+              0.25355398654937744,
+              -0.7605323850525672,
+              1.0399999618530273
+            ],
+            [
+              "tear",
+              0.1922254115343094,
+              -0.16855570738273087,
+              0.9700000286102295
+            ],
+            [
+              "robot",
+              0.23672296106815338,
+              0,
+              1
+            ],
+            [
+              "alarm",
+              1
+            ]
+          ],
+          [
+            [
+              "cannon",
+              0.07327593117952347,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "cannon",
+              0.07114063203334808,
+              0.8,
+              1.0299999713897705
+            ],
+            [
+              "breach",
+              0.2024354487657547,
+              0.8,
+              0.9599999785423279
+            ],
+            [
+              "impactR",
+              0.23992350697517395,
+              0.8,
+              0.9700000286102295
+            ],
+            [
+              "tear",
+              0.18910272419452667,
+              -0.17371788880904962,
+              0.9900000095367432
+            ],
+            [
+              "impactL",
+              0.22412174940109253,
+              -0.17371788880904962,
+              1
+            ],
+            [
+              "alarm",
+              1.100000023841858
+            ]
+          ]
+        ],
+        "meter": {
+          "whole": {
+            "peakDb": -9.957,
+            "rmsDb": -32.028,
+            "loudest50Db": -18.586,
+            "stereoDeltaDb": -35.089,
+            "clipped": 0,
+            "nonzero": 616700,
+            "approx4xDb": -9.911
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "effectsMeter": {
+          "whole": {
+            "peakDb": -13.726,
+            "rmsDb": -34.261,
+            "loudest50Db": -18.586,
+            "stereoDeltaDb": -35.539,
+            "clipped": 0,
+            "nonzero": 616700,
+            "approx4xDb": -13.726
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "master": 0.6700000166893005,
+        "muted": 0,
+        "resumed": 0.6700000166893005,
+        "routes": [
+          [
+            4,
+            0.9331011176109314,
+            -0.030244983732700348
+          ],
+          [
+            5,
+            0.909590482711792,
+            0.3281936049461365
+          ]
+        ],
+        "packets": 48,
+        "maxFX": 6,
+        "maxDry": 1.0000000223517418
+      },
+      "48000": {
+        "delta": {
+          "robot": [
+            {
+              "rmsDb": -53.44,
+              "vsRestDb": -27.45
+            },
+            null
+          ],
+          "alarm": [
+            {
+              "rmsDb": -40.85,
+              "vsRestDb": -14.74,
+              "peakHz": 426
+            },
+            {
+              "rmsDb": -39.13,
+              "vsRestDb": -13.07,
+              "peakHz": 470
+            }
+          ],
+          "breach": [
+            {
+              "rmsDb": -36.63,
+              "vsRestDb": -10.24
+            },
+            {
+              "rmsDb": -36.92,
+              "vsRestDb": -10.78
+            }
+          ],
+          "tear": [
+            {
+              "rmsDb": -37.03,
+              "vsRestDb": -10.68
+            },
+            {
+              "rmsDb": -37.34,
+              "vsRestDb": -11.07
+            }
+          ],
+          "impactL": [
+            {
+              "rmsDb": -40.17,
+              "vsRestDb": -14.16
+            },
+            {
+              "rmsDb": -41.41,
+              "vsRestDb": -15.31
+            }
+          ],
+          "impactR": [
+            null,
+            {
+              "rmsDb": -40.68,
+              "vsRestDb": -14.56
+            }
+          ],
+          "radio": [
+            {
+              "rmsDb": -27.06,
+              "vsRestDb": 5.12
+            },
+            {
+              "rmsDb": -27.11,
+              "vsRestDb": 4.01
+            }
+          ]
+        },
+        "trace": [
+          [
+            [
+              "cannon",
+              0.02900870144367218,
+              0.8,
+              0.9900000095367432
+            ],
+            [
+              "cannon",
+              0.07469851523637772,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "breach",
+              0.21390140056610107,
+              -0.7605323850525672,
+              1.0299999713897705
+            ],
+            [
+              "impactL",
+              0.25351276993751526,
+              -0.7605323850525672,
+              1.0399999618530273
+            ],
+            [
+              "tear",
+              0.1921941637992859,
+              -0.16855570738273087,
+              0.9700000286102295
+            ],
+            [
+              "robot",
+              0.23668445646762848,
+              0,
+              1
+            ],
+            [
+              "alarm",
+              1
+            ]
+          ],
+          [
+            [
+              "cannon",
+              0.07341266423463821,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "cannon",
+              0.07127337157726288,
+              0.8,
+              1.0299999713897705
+            ],
+            [
+              "breach",
+              0.20237170159816742,
+              0.8,
+              0.9599999785423279
+            ],
+            [
+              "impactR",
+              0.23984792828559875,
+              0.8,
+              0.9700000286102295
+            ],
+            [
+              "tear",
+              0.18904316425323486,
+              -0.17371788880904962,
+              0.9900000095367432
+            ],
+            [
+              "impactL",
+              0.22405116260051727,
+              -0.17371788880904962,
+              1
+            ],
+            [
+              "alarm",
+              1.100000023841858
+            ]
+          ]
+        ],
+        "meter": {
+          "whole": {
+            "peakDb": -8.899,
+            "rmsDb": -32.095,
+            "loudest50Db": -18.579,
+            "stereoDeltaDb": -34.916,
+            "clipped": 0,
+            "nonzero": 670972,
+            "approx4xDb": -8.899
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "effectsMeter": {
+          "whole": {
+            "peakDb": -13.711,
+            "rmsDb": -34.292,
+            "loudest50Db": -18.579,
+            "stereoDeltaDb": -35.339,
+            "clipped": 0,
+            "nonzero": 670972,
+            "approx4xDb": -13.71
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "master": 0.6700000166893005,
+        "muted": 0,
+        "resumed": 0.6700000166893005,
+        "routes": [
+          [
+            4,
+            0.9331011176109314,
+            -0.030244983732700348
+          ],
+          [
+            5,
+            0.909590482711792,
+            0.3281936049461365
+          ]
+        ],
+        "packets": 48,
+        "maxFX": 6,
+        "maxDry": 1.000000011175871
+      },
+      "chrome": "159.0.8154.113"
+    },
+    "worldCount": 254,
+    "normalizedWorldHash": "6f334fe5b4f40ac4f222bf73bbec04cb47a6dba75d9fa98d9442f043d6d808eb",
+    "radioHash": "f35aeea91802b8caacfcece7da4fe568faf6b079f82ffc5b07032a139ce3af63",
+    "wavSha256": "1bb9e468d3ca7c8ee6fb97c5e6ec8ef510f41cc59219d70142445909d0cc3c4c"
+  },
+  "after": {
+    "sha256": {
+      "Damage.cs": "f4f3dee26e32cde9461e93bc0b3bfd38f0a5499fc5e9e788fc90967d69da3399",
+      "Soundings.cs": "6573092e4b5d75c528b679a5fdb57558b0ae1129be18a35a9b246b94e04b1ad5",
+      "audio.js": "0335656910851e909f1fcca7fafcbbc2a77217660daccbba660aee40c992bfac"
+    },
+    "signals": [
+      {
+        "id": 42,
+        "ship": 34,
+        "who": 2,
+        "frame": 444,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 2 \u2022 Cannon",
+        "at": {
+          "x": -47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 44,
+        "ship": 1,
+        "who": 0,
+        "frame": 453,
+        "victim": 0,
+        "kind": "breach",
+        "text": "Hull breached \u2022 losing air",
+        "at": {
+          "x": -5,
+          "y": 1249.8694,
+          "z": 1.4805415
+        }
+      },
+      {
+        "id": 45,
+        "ship": 34,
+        "who": 2,
+        "frame": 453,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 Hull hit",
+        "at": {
+          "x": -5,
+          "y": 1249.8694,
+          "z": 1.4805415
+        }
+      },
+      {
+        "id": 46,
+        "ship": 1,
+        "who": 1,
+        "frame": 600,
+        "victim": 0,
+        "kind": "patch",
+        "text": "Deploying nanite tool \u2022 Hull",
+        "at": {
+          "x": 0,
+          "y": 1250,
+          "z": 0
+        }
+      },
+      {
+        "id": 48,
+        "ship": 36,
+        "who": 3,
+        "frame": 679,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 1 \u2022 Cannon",
+        "at": {
+          "x": 47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 50,
+        "ship": 34,
+        "who": 2,
+        "frame": 681,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 2 \u2022 Cannon",
+        "at": {
+          "x": -47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 52,
+        "ship": 1,
+        "who": 0,
+        "frame": 690,
+        "victim": 0,
+        "kind": "breach",
+        "text": "Hull breached \u2022 losing air",
+        "at": {
+          "x": -4.9923353,
+          "y": 1249.7175,
+          "z": 1.4375074
+        }
+      },
+      {
+        "id": 53,
+        "ship": 34,
+        "who": 2,
+        "frame": 690,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 Hull hit",
+        "at": {
+          "x": -4.9923353,
+          "y": 1249.7175,
+          "z": 1.4375074
+        }
+      },
+      {
+        "id": 55,
+        "ship": 1,
+        "who": 0,
+        "frame": 690,
+        "victim": 0,
+        "kind": "tear",
+        "text": "ForeSail damaged",
+        "at": {
+          "x": -4.6694894,
+          "y": 1259.7411,
+          "z": 13.547694
+        }
+      },
+      {
+        "id": 56,
+        "ship": 36,
+        "who": 3,
+        "frame": 690,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 ForeSail hit",
+        "at": {
+          "x": -4.6694894,
+          "y": 1259.7411,
+          "z": 13.547694
+        }
+      },
+      {
+        "id": 57,
+        "ship": 1,
+        "who": 1,
+        "frame": 690,
+        "victim": 0,
+        "kind": "robot",
+        "text": "Robot working \u2022 hands free",
+        "at": {
+          "x": 0,
+          "y": 1250,
+          "z": 0
+        }
+      },
+      {
+        "id": 59,
+        "ship": 34,
+        "who": 2,
+        "frame": 801,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 2 \u2022 Cannon",
+        "at": {
+          "x": -47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 61,
+        "ship": 36,
+        "who": 3,
+        "frame": 801,
+        "victim": 0,
+        "kind": "cannon",
+        "text": "Battery 1 \u2022 Cannon",
+        "at": {
+          "x": 47.52801,
+          "y": 1248.5013,
+          "z": 9.805346
+        }
+      },
+      {
+        "id": 63,
+        "ship": 1,
+        "who": 0,
+        "frame": 810,
+        "victim": 0,
+        "kind": "breach",
+        "text": "Hull breached \u2022 losing air",
+        "at": {
+          "x": 4.9636354,
+          "y": 1249.6278,
+          "z": 1.3142426
+        }
+      },
+      {
+        "id": 64,
+        "ship": 36,
+        "who": 3,
+        "frame": 810,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 Hull hit",
+        "at": {
+          "x": 4.9636354,
+          "y": 1249.6278,
+          "z": 1.3142426
+        }
+      },
+      {
+        "id": 66,
+        "ship": 1,
+        "who": 0,
+        "frame": 810,
+        "victim": 0,
+        "kind": "tear",
+        "text": "ForeSail damaged",
+        "at": {
+          "x": -4.730358,
+          "y": 1259.9773,
+          "z": 13.277475
+        }
+      },
+      {
+        "id": 67,
+        "ship": 34,
+        "who": 2,
+        "frame": 810,
+        "victim": 0,
+        "kind": "impact",
+        "text": "Cannon \u00b7 Keelwing \u2022 ForeSail hit",
+        "at": {
+          "x": -4.730358,
+          "y": 1259.9773,
+          "z": 13.277475
+        }
+      },
+      {
+        "id": 68,
+        "ship": 1,
+        "who": 0,
+        "frame": 1140,
+        "victim": 0,
+        "kind": "seal",
+        "text": "Hull restored",
+        "at": {
+          "x": 0,
+          "y": 1250,
+          "z": 0
+        }
+      }
+    ],
+    "managedMaster": [
+      0.83,
+      0,
+      0.83
+    ],
+    "syntheticBlocks": 24,
+    "soundingsCount": 84,
+    "mixFixCount": 9,
+    "clients": {
+      "Flight": {
+        "soundings": {
+          "live_counts": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial": {
+            "cannon": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            },
+            "impact": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            }
+          },
+          "rooms": {
+            "room0": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0151,
+              "wind": 0.006
+            },
+            "room3": {
+              "impact_gain": 0.602,
+              "impact_hz": 8565,
+              "engine": 0.0162,
+              "wind": 0.01
+            },
+            "vacuum": {
+              "impact_gain": 0.219,
+              "impact_hz": 685,
+              "engine": 0.0035,
+              "wind": 0.0014
+            },
+            "full": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0799,
+              "wind": 0.0405
+            }
+          },
+          "alarms_in_12s": {
+            "leak": 2,
+            "low": 3,
+            "dry": 5,
+            "suit": 3,
+            "keel": 5
+          },
+          "peak_budget": {
+            "max_transients": 9,
+            "worst_unfiltered_sum_db": -2.65,
+            "worst_case": "coincident"
+          },
+          "pcm": {
+            "impact_over_beds_50ms_db": {
+              "room0": 31.46,
+              "room3": 33.34,
+              "vacuum": 37.82,
+              "full": 16.75
+            },
+            "dry_bank_vs_full_idle_loops": {
+              "room0": {
+                "cue": "alarm",
+                "margin_db": 15.81
+              },
+              "room3": {
+                "cue": "alarm",
+                "margin_db": 14.26
+              }
+            },
+            "stereo_reference_dbtp": {
+              "broadside": -8.6,
+              "salvo": -9.4,
+              "overlap": -9.53,
+              "pileup": -11.95,
+              "coincident": -3.99
+            }
+          }
+        },
+        "exteriorBells": [
+          690,
+          810,
+          882
+        ],
+        "pairs": [
+          {
+            "frame": 690,
+            "voices": [
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.76,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.029008702299812093,
+                "pitch": 0.99,
+                "pan": 0.8,
+                "hz": 1974.0428518330175,
+                "q": 0.7079457843841379,
+                "start": 0.7
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07469851649401585,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5466804376074,
+                "q": 0.7079457843841379,
+                "start": 0.8
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.14,
+                "pitch": 1.2,
+                "pan": 0,
+                "hz": 18000,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.21390139523839988,
+                "pitch": 1.03,
+                "pan": -0.7605323850525672,
+                "hz": 3564.849012641753,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.25351276472699247,
+                "pitch": 1.04,
+                "pan": -0.7605323850525672,
+                "hz": 3564.849012641753,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.19219416040114456,
+                "pitch": 0.97,
+                "pan": -0.16855570738273087,
+                "hz": 2997.476176976308,
+                "q": 0.7079457843841379,
+                "start": 1
+              },
+              {
+                "name": "patch",
+                "loop": false,
+                "gain": 0.23668446083963524,
+                "pitch": 0.74,
+                "pan": 0,
+                "hz": 18000,
+                "q": 0.7079457843841379,
+                "start": 1
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -14.0,
+              "cues": {
+                "radio": {
+                  "rmsDb": -30.42,
+                  "vsRestDb": 3.89
+                },
+                "wind": {
+                  "rmsDb": -72.35,
+                  "vsRestDb": -43.46
+                },
+                "engine": {
+                  "rmsDb": -64.44,
+                  "vsRestDb": -35.54
+                },
+                "cannon": {
+                  "rmsDb": -57.29,
+                  "vsRestDb": -28.39
+                },
+                "alarm": {
+                  "rmsDb": -43.82,
+                  "vsRestDb": -14.76,
+                  "peakHz": 512
+                },
+                "breach": {
+                  "rmsDb": -39.91,
+                  "vsRestDb": -10.66
+                },
+                "impactL": {
+                  "rmsDb": -43.36,
+                  "vsRestDb": -14.39
+                },
+                "tear": {
+                  "rmsDb": -40.52,
+                  "vsRestDb": -11.27
+                },
+                "robot": {
+                  "rmsDb": -40.5,
+                  "vsRestDb": -11.22
+                }
+              }
+            }
+          },
+          {
+            "frame": 810,
+            "voices": [
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.76,
+                "pan": 0,
+                "hz": 3800,
+                "q": 0.7079457843841379,
+                "start": 0
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07341266553818056,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5466804376074,
+                "q": 0.7079457843841379,
+                "start": 4.8
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07127337528193613,
+                "pitch": 1.03,
+                "pan": 0.8,
+                "hz": 1974.0428518330175,
+                "q": 0.7079457843841379,
+                "start": 4.8
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.17500000000000002,
+                "pitch": 1.34,
+                "pan": 0,
+                "hz": 18000,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.20237169486627785,
+                "pitch": 0.96,
+                "pan": 0.8,
+                "hz": 3349.0865128157934,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.23984793465632925,
+                "pitch": 0.97,
+                "pan": 0.8,
+                "hz": 3349.0865128157934,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.18904316780926197,
+                "pitch": 0.99,
+                "pan": -0.17371788880904962,
+                "hz": 3001.4405136298014,
+                "q": 0.7079457843841379,
+                "start": 5
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.22405116184801419,
+                "pitch": 1,
+                "pan": -0.17371788880904962,
+                "hz": 3001.4405136298014,
+                "q": 0.7079457843841379,
+                "start": 5
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -11.56,
+              "cues": {
+                "radio": {
+                  "rmsDb": -30.42,
+                  "vsRestDb": 4.0
+                },
+                "wind": {
+                  "rmsDb": -72.82,
+                  "vsRestDb": -43.74
+                },
+                "engine": {
+                  "rmsDb": -65.36,
+                  "vsRestDb": -36.28
+                },
+                "cannon": {
+                  "rmsDb": -54.99,
+                  "vsRestDb": -25.89
+                },
+                "alarm": {
+                  "rmsDb": -42.36,
+                  "vsRestDb": -13.04,
+                  "peakHz": 572
+                },
+                "breach": {
+                  "rmsDb": -40.14,
+                  "vsRestDb": -10.81
+                },
+                "impactR": {
+                  "rmsDb": -43.53,
+                  "vsRestDb": -14.2
+                },
+                "tear": {
+                  "rmsDb": -40.76,
+                  "vsRestDb": -11.33
+                },
+                "impactL": {
+                  "rmsDb": -44.27,
+                  "vsRestDb": -14.98
+                }
+              }
+            }
+          }
+        ]
+      },
+      "Unity": {
+        "soundings": {
+          "live_counts": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "spatial": {
+            "cannon": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            },
+            "impact": {
+              "port_pan": -0.8,
+              "starboard_pan": 0.8,
+              "distance_drop_db": 10.67,
+              "near_hz": 8565,
+              "far_hz": 1301
+            }
+          },
+          "rooms": {
+            "room0": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0151,
+              "wind": 0.006
+            },
+            "room3": {
+              "impact_gain": 0.602,
+              "impact_hz": 8565,
+              "engine": 0.0162,
+              "wind": 0.01
+            },
+            "vacuum": {
+              "impact_gain": 0.219,
+              "impact_hz": 685,
+              "engine": 0.0035,
+              "wind": 0.0014
+            },
+            "full": {
+              "impact_gain": 0.445,
+              "impact_hz": 1708,
+              "engine": 0.0799,
+              "wind": 0.0405
+            }
+          },
+          "alarms_in_12s": {
+            "leak": 2,
+            "low": 3,
+            "dry": 5,
+            "suit": 3,
+            "keel": 5
+          },
+          "peak_budget": {
+            "max_transients": 9,
+            "worst_unfiltered_sum_db": -2.65,
+            "worst_case": "coincident"
+          },
+          "pcm": {
+            "impact_over_beds_50ms_db": {
+              "room0": 31.62,
+              "room3": 33.34,
+              "vacuum": 38.13,
+              "full": 16.86
+            },
+            "dry_bank_vs_full_idle_loops": {
+              "room0": {
+                "cue": "alarm",
+                "margin_db": 15.81
+              },
+              "room3": {
+                "cue": "alarm",
+                "margin_db": 14.26
+              }
+            },
+            "stereo_reference_dbtp": {
+              "broadside": -8.59,
+              "salvo": -9.21,
+              "overlap": -9.29,
+              "pileup": -11.94,
+              "coincident": -3.98
+            }
+          }
+        },
+        "exteriorBells": [
+          690,
+          810,
+          882
+        ],
+        "pairs": [
+          {
+            "frame": 690,
+            "voices": [
+              {
+                "name": "patch",
+                "loop": false,
+                "gain": 0.23668444,
+                "pitch": 0.74,
+                "pan": 0,
+                "hz": 18000,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.19219412,
+                "pitch": 0.96999997,
+                "pan": -0.16855563,
+                "hz": 2997.4758,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.25351286,
+                "pitch": 1.04,
+                "pan": -0.7605395,
+                "hz": 3564.8513,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.21390145,
+                "pitch": 1.03,
+                "pan": -0.7605395,
+                "hz": 3564.8513,
+                "q": 1,
+                "start": 1
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.07469851,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5469,
+                "q": 1,
+                "start": 0.8
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.029008698,
+                "pitch": 0.98999995,
+                "pan": 0.8,
+                "hz": 1974.0427,
+                "q": 1,
+                "start": 0.7
+              },
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9000045,
+                "pan": 0,
+                "hz": 3800.0112,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.7600109,
+                "pan": 0,
+                "hz": 3800.0112,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.14,
+                "pitch": 1.2,
+                "pan": 0,
+                "hz": 18000,
+                "q": 1,
+                "start": 1
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -11.83,
+              "cues": {
+                "radio": {
+                  "rmsDb": -28.56,
+                  "vsRestDb": 3.67
+                },
+                "robot": {
+                  "rmsDb": -38.63,
+                  "vsRestDb": -11.29
+                },
+                "tear": {
+                  "rmsDb": -38.2,
+                  "vsRestDb": -10.91
+                },
+                "impactL": {
+                  "rmsDb": -41.38,
+                  "vsRestDb": -14.18
+                },
+                "breach": {
+                  "rmsDb": -37.75,
+                  "vsRestDb": -10.43
+                },
+                "cannon": {
+                  "rmsDb": -55.33,
+                  "vsRestDb": -28.38
+                },
+                "wind": {
+                  "rmsDb": -70.34,
+                  "vsRestDb": -43.38
+                },
+                "engine": {
+                  "rmsDb": -62.54,
+                  "vsRestDb": -35.58
+                },
+                "alarm": {
+                  "rmsDb": -41.96,
+                  "vsRestDb": -14.88,
+                  "peakHz": 512
+                }
+              }
+            }
+          },
+          {
+            "frame": 810,
+            "voices": [
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.22405116,
+                "pitch": 1,
+                "pan": -0.17371778,
+                "hz": 3001.4402,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "tear",
+                "loop": false,
+                "gain": 0.18904316,
+                "pitch": 0.98999995,
+                "pan": -0.17371778,
+                "hz": 3001.4402,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "impact",
+                "loop": false,
+                "gain": 0.23984796,
+                "pitch": 0.96999997,
+                "pan": 0.8,
+                "hz": 3349.0867,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "breach",
+                "loop": false,
+                "gain": 0.20237172,
+                "pitch": 0.96,
+                "pan": 0.8,
+                "hz": 3349.0867,
+                "q": 1,
+                "start": 5
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.071273364,
+                "pitch": 1.03,
+                "pan": 0.8,
+                "hz": 1974.0427,
+                "q": 1,
+                "start": 4.8
+              },
+              {
+                "name": "cannon",
+                "loop": false,
+                "gain": 0.073412664,
+                "pitch": 1.01,
+                "pan": -0.8,
+                "hz": 2056.5469,
+                "q": 1,
+                "start": 4.8
+              },
+              {
+                "name": "wind",
+                "loop": true,
+                "gain": 0.01,
+                "pitch": 0.9,
+                "pan": 0,
+                "hz": 3800,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "engine",
+                "loop": true,
+                "gain": 0.01176,
+                "pitch": 0.76,
+                "pan": 0,
+                "hz": 3800,
+                "q": 1,
+                "start": 0
+              },
+              {
+                "name": "alarm",
+                "loop": false,
+                "gain": 0.17500001,
+                "pitch": 1.34,
+                "pan": 0,
+                "hz": 18000,
+                "q": 1,
+                "start": 5
+              }
+            ],
+            "reference": {
+              "estimated4xDb": -10.07,
+              "cues": {
+                "radio": {
+                  "rmsDb": -28.56,
+                  "vsRestDb": 3.77
+                },
+                "impactL": {
+                  "rmsDb": -42.28,
+                  "vsRestDb": -15.04
+                },
+                "tear": {
+                  "rmsDb": -38.43,
+                  "vsRestDb": -11.12
+                },
+                "impactR": {
+                  "rmsDb": -41.56,
+                  "vsRestDb": -14.37
+                },
+                "breach": {
+                  "rmsDb": -37.97,
+                  "vsRestDb": -10.57
+                },
+                "cannon": {
+                  "rmsDb": -53.02,
+                  "vsRestDb": -26.06
+                },
+                "wind": {
+                  "rmsDb": -70.81,
+                  "vsRestDb": -43.85
+                },
+                "engine": {
+                  "rmsDb": -63.46,
+                  "vsRestDb": -36.5
+                },
+                "alarm": {
+                  "rmsDb": -40.5,
+                  "vsRestDb": -13.33,
+                  "peakHz": 572
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "flightOffline": {
+      "44100": {
+        "delta": {
+          "robot": [
+            {
+              "rmsDb": -37.13,
+              "vsRestDb": -11.04
+            },
+            null
+          ],
+          "alarm": [
+            {
+              "rmsDb": -40.36,
+              "vsRestDb": -14.52,
+              "peakHz": 512
+            },
+            {
+              "rmsDb": -38.97,
+              "vsRestDb": -13.02,
+              "peakHz": 572
+            }
+          ],
+          "breach": [
+            {
+              "rmsDb": -36.66,
+              "vsRestDb": -10.71
+            },
+            {
+              "rmsDb": -36.91,
+              "vsRestDb": -11
+            }
+          ],
+          "tear": [
+            {
+              "rmsDb": -37.06,
+              "vsRestDb": -10.98
+            },
+            {
+              "rmsDb": -37.33,
+              "vsRestDb": -11.21
+            }
+          ],
+          "impactL": [
+            {
+              "rmsDb": -40.31,
+              "vsRestDb": -14.58
+            },
+            {
+              "rmsDb": -41.39,
+              "vsRestDb": -15.4
+            }
+          ],
+          "impactR": [
+            null,
+            {
+              "rmsDb": -40.64,
+              "vsRestDb": -14.67
+            }
+          ],
+          "radio": [
+            {
+              "rmsDb": -27.09,
+              "vsRestDb": 3.68
+            },
+            {
+              "rmsDb": -27.14,
+              "vsRestDb": 3.79
+            }
+          ]
+        },
+        "trace": [
+          [
+            [
+              "cannon",
+              0.029013419523835182,
+              0.8,
+              0.9900000095367432
+            ],
+            [
+              "cannon",
+              0.07454802840948105,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "breach",
+              0.21393617987632751,
+              -0.7605323850525672,
+              1.0299999713897705
+            ],
+            [
+              "impactL",
+              0.25355398654937744,
+              -0.7605323850525672,
+              1.0399999618530273
+            ],
+            [
+              "tear",
+              0.1922254115343094,
+              -0.16855570738273087,
+              0.9700000286102295
+            ],
+            [
+              "robot",
+              0.23672296106815338,
+              0,
+              0.7400000095367432
+            ],
+            [
+              "alarm",
+              1.2000000476837158
+            ]
+          ],
+          [
+            [
+              "cannon",
+              0.07327593117952347,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "cannon",
+              0.07114063203334808,
+              0.8,
+              1.0299999713897705
+            ],
+            [
+              "breach",
+              0.2024354487657547,
+              0.8,
+              0.9599999785423279
+            ],
+            [
+              "impactR",
+              0.23992350697517395,
+              0.8,
+              0.9700000286102295
+            ],
+            [
+              "tear",
+              0.18910272419452667,
+              -0.17371788880904962,
+              0.9900000095367432
+            ],
+            [
+              "impactL",
+              0.22412174940109253,
+              -0.17371788880904962,
+              1
+            ],
+            [
+              "alarm",
+              1.340000033378601
+            ]
+          ]
+        ],
+        "meter": {
+          "whole": {
+            "peakDb": -9.748,
+            "rmsDb": -31.945,
+            "loudest50Db": -18.586,
+            "stereoDeltaDb": -35.096,
+            "clipped": 0,
+            "nonzero": 616700,
+            "approx4xDb": -9.696
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "effectsMeter": {
+          "whole": {
+            "peakDb": -13.051,
+            "rmsDb": -34.061,
+            "loudest50Db": -18.586,
+            "stereoDeltaDb": -35.544,
+            "clipped": 0,
+            "nonzero": 616700,
+            "approx4xDb": -13.051
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "master": 0.6700000166893005,
+        "muted": 0,
+        "resumed": 0.6700000166893005,
+        "routes": [
+          [
+            4,
+            0.9331011176109314,
+            -0.030244983732700348
+          ],
+          [
+            5,
+            0.909590482711792,
+            0.3281936049461365
+          ]
+        ],
+        "packets": 48,
+        "maxFX": 6,
+        "maxDry": 1.0000000223517418
+      },
+      "48000": {
+        "delta": {
+          "robot": [
+            {
+              "rmsDb": -37.12,
+              "vsRestDb": -11.19
+            },
+            null
+          ],
+          "alarm": [
+            {
+              "rmsDb": -40.37,
+              "vsRestDb": -14.63,
+              "peakHz": 512
+            },
+            {
+              "rmsDb": -39.01,
+              "vsRestDb": -12.95,
+              "peakHz": 572
+            }
+          ],
+          "breach": [
+            {
+              "rmsDb": -36.66,
+              "vsRestDb": -10.75
+            },
+            {
+              "rmsDb": -36.93,
+              "vsRestDb": -10.9
+            }
+          ],
+          "tear": [
+            {
+              "rmsDb": -37.05,
+              "vsRestDb": -11.14
+            },
+            {
+              "rmsDb": -37.36,
+              "vsRestDb": -11.18
+            }
+          ],
+          "impactL": [
+            {
+              "rmsDb": -40.21,
+              "vsRestDb": -14.59
+            },
+            {
+              "rmsDb": -41.44,
+              "vsRestDb": -15.44
+            }
+          ],
+          "impactR": [
+            null,
+            {
+              "rmsDb": -40.7,
+              "vsRestDb": -14.69
+            }
+          ],
+          "radio": [
+            {
+              "rmsDb": -27.09,
+              "vsRestDb": 3.69
+            },
+            {
+              "rmsDb": -27.13,
+              "vsRestDb": 3.81
+            }
+          ]
+        },
+        "trace": [
+          [
+            [
+              "cannon",
+              0.02900870144367218,
+              0.8,
+              0.9900000095367432
+            ],
+            [
+              "cannon",
+              0.07469851523637772,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "breach",
+              0.21390140056610107,
+              -0.7605323850525672,
+              1.0299999713897705
+            ],
+            [
+              "impactL",
+              0.25351276993751526,
+              -0.7605323850525672,
+              1.0399999618530273
+            ],
+            [
+              "tear",
+              0.1921941637992859,
+              -0.16855570738273087,
+              0.9700000286102295
+            ],
+            [
+              "robot",
+              0.23668445646762848,
+              0,
+              0.7400000095367432
+            ],
+            [
+              "alarm",
+              1.2000000476837158
+            ]
+          ],
+          [
+            [
+              "cannon",
+              0.07341266423463821,
+              -0.8,
+              1.0099999904632568
+            ],
+            [
+              "cannon",
+              0.07127337157726288,
+              0.8,
+              1.0299999713897705
+            ],
+            [
+              "breach",
+              0.20237170159816742,
+              0.8,
+              0.9599999785423279
+            ],
+            [
+              "impactR",
+              0.23984792828559875,
+              0.8,
+              0.9700000286102295
+            ],
+            [
+              "tear",
+              0.18904316425323486,
+              -0.17371788880904962,
+              0.9900000095367432
+            ],
+            [
+              "impactL",
+              0.22405116260051727,
+              -0.17371788880904962,
+              1
+            ],
+            [
+              "alarm",
+              1.340000033378601
+            ]
+          ]
+        ],
+        "meter": {
+          "whole": {
+            "peakDb": -8.779,
+            "rmsDb": -31.946,
+            "loudest50Db": -18.579,
+            "stereoDeltaDb": -34.922,
+            "clipped": 0,
+            "nonzero": 670972,
+            "approx4xDb": -8.779
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "effectsMeter": {
+          "whole": {
+            "peakDb": -13.038,
+            "rmsDb": -34.092,
+            "loudest50Db": -18.579,
+            "stereoDeltaDb": -35.344,
+            "clipped": 0,
+            "nonzero": 670972,
+            "approx4xDb": -13.038
+          },
+          "left": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          },
+          "muted": {
+            "peakDb": null,
+            "rmsDb": null,
+            "loudest50Db": null,
+            "stereoDeltaDb": null,
+            "clipped": 0,
+            "nonzero": 0
+          }
+        },
+        "master": 0.6700000166893005,
+        "muted": 0,
+        "resumed": 0.6700000166893005,
+        "routes": [
+          [
+            4,
+            0.9331011176109314,
+            -0.030244983732700348
+          ],
+          [
+            5,
+            0.909590482711792,
+            0.3281936049461365
+          ]
+        ],
+        "packets": 48,
+        "maxFX": 6,
+        "maxDry": 1.000000011175871
+      },
+      "chrome": "159.0.8154.113"
+    },
+    "worldCount": 254,
+    "normalizedWorldHash": "6f334fe5b4f40ac4f222bf73bbec04cb47a6dba75d9fa98d9442f043d6d808eb",
+    "radioHash": "f35aeea91802b8caacfcece7da4fe568faf6b079f82ffc5b07032a139ce3af63",
+    "wavSha256": "a255b648e1e8a825a2e5f2c3ddddfc751ebefac00626de6835ff373f800c0093"
+  }
+}

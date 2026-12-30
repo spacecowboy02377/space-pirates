@@ -1,0 +1,618 @@
+{
+  "baseline": {
+    "grating/enlist": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 3,
+        "examples": [
+          [
+            2,
+            3,
+            "identical"
+          ],
+          [
+            2,
+            4,
+            0.925
+          ],
+          [
+            3,
+            4,
+            0.925
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 3,
+        "examples": [
+          [
+            2,
+            3,
+            "identical"
+          ],
+          [
+            2,
+            4,
+            0.925
+          ],
+          [
+            3,
+            4,
+            0.925
+          ]
+        ]
+      }
+    },
+    "grating/Pip-Vale": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 1,
+        "examples": [
+          [
+            4,
+            3,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 1,
+        "examples": [
+          [
+            4,
+            3,
+            0.875
+          ]
+        ]
+      }
+    },
+    "grating/defence": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 3,
+        "examples": [
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            "identical"
+          ],
+          [
+            3,
+            4,
+            0.925
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 3,
+        "examples": [
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            "identical"
+          ],
+          [
+            3,
+            4,
+            0.925
+          ]
+        ]
+      }
+    },
+    "02 below": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 66,
+        "examples": [
+          [
+            1,
+            2,
+            0.875
+          ],
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 66,
+        "examples": [
+          [
+            1,
+            2,
+            0.875
+          ],
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            0.875
+          ]
+        ]
+      }
+    },
+    "12 board + 12": {
+      "Unity": {
+        "separatedByBound": 144,
+        "unresolved": 0,
+        "confirmed": 132,
+        "examples": [
+          [
+            101,
+            102,
+            0.875
+          ],
+          [
+            101,
+            103,
+            0.875
+          ],
+          [
+            101,
+            104,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 144,
+        "unresolved": 0,
+        "confirmed": 132,
+        "examples": [
+          [
+            101,
+            102,
+            0.875
+          ],
+          [
+            101,
+            103,
+            0.875
+          ],
+          [
+            101,
+            104,
+            0.875
+          ]
+        ]
+      }
+    },
+    "guarded landing, staggered": {
+      "Unity": {
+        "separatedByBound": 143,
+        "unresolved": 0,
+        "confirmed": 133,
+        "examples": [
+          [
+            101,
+            1,
+            0.875
+          ],
+          [
+            101,
+            2,
+            0.875
+          ],
+          [
+            101,
+            3,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 143,
+        "unresolved": 0,
+        "confirmed": 133,
+        "examples": [
+          [
+            101,
+            1,
+            0.875
+          ],
+          [
+            101,
+            2,
+            0.875
+          ],
+          [
+            101,
+            3,
+            0.875
+          ]
+        ]
+      }
+    },
+    "stopped party after 8t": {
+      "Unity": {
+        "separatedByBound": 155,
+        "unresolved": 0,
+        "confirmed": 121,
+        "examples": [
+          [
+            102,
+            103,
+            "identical"
+          ],
+          [
+            102,
+            104,
+            0.925
+          ],
+          [
+            102,
+            105,
+            0.925
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 155,
+        "unresolved": 0,
+        "confirmed": 121,
+        "examples": [
+          [
+            102,
+            103,
+            "identical"
+          ],
+          [
+            102,
+            104,
+            0.925
+          ],
+          [
+            102,
+            105,
+            0.925
+          ]
+        ]
+      }
+    },
+    "forced hatch 24": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 276,
+        "examples": [
+          [
+            101,
+            102,
+            0.875
+          ],
+          [
+            101,
+            103,
+            0.875
+          ],
+          [
+            101,
+            104,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 276,
+        "examples": [
+          [
+            101,
+            102,
+            0.875
+          ],
+          [
+            101,
+            103,
+            0.875
+          ],
+          [
+            101,
+            104,
+            0.875
+          ]
+        ]
+      }
+    },
+    "market shared hall 24": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 276,
+        "examples": [
+          [
+            1,
+            2,
+            0.875
+          ],
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 276,
+        "examples": [
+          [
+            1,
+            2,
+            0.875
+          ],
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            0.875
+          ]
+        ]
+      }
+    },
+    "12 stopped at bow": {
+      "Unity": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 66,
+        "examples": [
+          [
+            1,
+            2,
+            0.875
+          ],
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            0.875
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 0,
+        "unresolved": 0,
+        "confirmed": 66,
+        "examples": [
+          [
+            1,
+            2,
+            0.875
+          ],
+          [
+            1,
+            3,
+            0.875
+          ],
+          [
+            1,
+            4,
+            0.875
+          ]
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "grating/enlist": {
+      "Unity": {
+        "separatedByBound": 3,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 3,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "grating/Pip-Vale": {
+      "Unity": {
+        "separatedByBound": 1,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 1,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "grating/defence": {
+      "Unity": {
+        "separatedByBound": 3,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 3,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "02 below": {
+      "Unity": {
+        "separatedByBound": 66,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 66,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "12 board + 12": {
+      "Unity": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "guarded landing, staggered": {
+      "Unity": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "stopped party after 8t": {
+      "Unity": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "forced hatch 24": {
+      "Unity": {
+        "separatedByBound": 251,
+        "unresolved": 22,
+        "confirmed": 3,
+        "examples": [
+          [
+            105,
+            10,
+            0.025
+          ],
+          [
+            106,
+            11,
+            1.075
+          ],
+          [
+            108,
+            9,
+            0.025
+          ]
+        ]
+      },
+      "Flight": {
+        "separatedByBound": 251,
+        "unresolved": 22,
+        "confirmed": 3,
+        "examples": [
+          [
+            106,
+            11,
+            0.525
+          ],
+          [
+            107,
+            7,
+            0.025
+          ],
+          [
+            110,
+            8,
+            0.025
+          ]
+        ]
+      }
+    },
+    "market shared hall 24": {
+      "Unity": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 276,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    },
+    "12 stopped at bow": {
+      "Unity": {
+        "separatedByBound": 66,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      },
+      "Flight": {
+        "separatedByBound": 66,
+        "unresolved": 0,
+        "confirmed": 0,
+        "examples": []
+      }
+    }
+  }
+}

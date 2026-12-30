@@ -1,0 +1,29 @@
+{
+  "stock": {
+    "flight.js": {
+      "sha256": "ad6852265739a97986d6b2f0da746fdc47e6236c3a3edd9f3c7c59e926adfe51",
+      "bytes": 1578602
+    },
+    "pcm.js": {
+      "sha256": "aa43b583cb218f619e2f30e7154ea8f6af54273bf721e641946a09d259539146",
+      "bytes": 603
+    },
+    "changed": []
+  },
+  "both": {
+    "flight.js": {
+      "sha256": "f8a867ed1a295d12d09e3ce7df3fca0eb6091664645885ff55b4d4033444f767",
+      "bytes": 1579618
+    },
+    "pcm.js": {
+      "sha256": "aa43b583cb218f619e2f30e7154ea8f6af54273bf721e641946a09d259539146",
+      "bytes": 603
+    },
+    "changed": [
+      "Playtest/src/motion.js",
+      "Playtest/src/optics.js"
+    ]
+  },
+  "patch": "2a5580b8ca1f7ea149e6ed8040a633d5f869ab0d3e615d3ef537e3136ecfd154",
+  "growth": 1016
+}

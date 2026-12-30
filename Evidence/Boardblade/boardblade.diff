@@ -1,0 +1,302 @@
+--- a/Playtest/src/fencing.js
++++ b/Playtest/src/fencing.js
+@@ -57,19 +57,24 @@
+       const dx = target.last.x - this.last.x, dz = target.last.z - this.last.z;
+       if (dx * dx + dz * dz > .001) this.goal = atan2(dx, dz);
+     }
+-    const turn = this.goal - this.yaw;
+-    this.yaw += atan2(sin(turn), cos(turn)) * (1 - exp(-dt * (this.attack || this.hit ? 48 : 15)));
+-  }
+-  pose(time, bank) {
++    const turn = this.goal - this.yaw, acting = this.attack || this.hit;
++    let step = atan2(sin(turn), cos(turn));
++    // At exactly astern the float and double sine disagree on the turn direction.
++    if (acting && step < -PI + .00001) step += 2 * PI;
++    this.yaw += step * (1 - exp(-dt * (acting ? 48 : 15)));
++  }
++  pose(time, bank, post) {
+     const sway = sin(this.stride), w = this.walk;
+-    const breath = sin(time * 2.2 + this.seed) * (1 - w);
+     const t = this.attack?.age ?? 1;
++    // Unwind the same turn before the post takes over, even at a half-turn.
++    const settle = post ? clamp((min(t, this.hit?.age ?? 1) - .24) / .2) : 0;
++    const breath = sin(time * 2.2 + this.seed) * (1 - w) * (1 - settle);
+     const kick = this.attack?.gun ? clamp(1 - t / .19) ** 2 : 0;
+     const swing = this.attack && !this.attack.gun ? clamp(1 - (t - .09) / .22) : 0;
+     const twist = swing * (.32 - .9 * clamp(t / .105));
+     const impact = this.hit ? this.hit.age - this.hit.contact : -1;
+     const flinch = impact < 0 ? 0 : clamp(1 - impact / .26) ** 2;
+-    const up = this.room === 7 ? -1 : 1, heading = this.yaw + up * twist;
++    const up = this.room === 7 ? -1 : 1, heading = this.yaw + (rest(this.p) - this.yaw) * settle + up * twist;
+     let pitch = .008 * breath + w * (.123 + .018 * cos(2 * this.stride))
+       + .16 * swing * clamp(t / .07) - .17 * kick;
+     let roll = .004 * breath + .043 * sway * w + .09 * swing + .045 * kick;
+@@ -152,17 +157,22 @@
+     const a = socket(this.a, s.from, anchors[s.from.p.rank] ?? anchors[0], s.gun);
+     const b = socket(this.b, s.to, chest), up = s.from.room === 7 ? -1 : 1;
+     const tint = s.gun ? ember : ice, n = s.gun ? 6 : 12;
+-    const side = this.side.set(b.z - a.z, 0, a.x - b.x);
++    // A cut stays on the bevel and thins away before the wrist returns.
++    if (!s.gun && after >= .105) { this.flash(b, after / span, .57, up, tint); return; }
++    const base = s.gun ? a : s.from.last;
++    const side = this.side.set(b.z - base.z, 0, base.x - b.x);
+     if (side.lengthSq() < .0001) side.set(1, 0, 0);
+     side.normalize().multiplyScalar(up);
+-    const tail = clamp((after - .015) / (span - .015)), head = min(1, .23 + .77 * s.age / s.contact);
++    const drive = clamp(s.age / s.contact), tail = s.gun ? clamp((after - .015) / (span - .015)) : 0;
++    const head = s.gun ? min(1, .23 + .77 * s.age / s.contact) : .08 + .92 * drive;
++    const breadth = s.gun ? .067 * (1 - tail) : (.042 + .11 * drive) * (1 - clamp(after / .105));
+     let prev = this.prev, next = this.next;
+     for (let i = 0; i <= n; i++) {
+       const t = i / n, u = tail + (head - tail) * t;
+       const arc = s.gun ? 0 : 4 * u * (1 - u);
+       const p = this.center.lerpVectors(a, b, u).addScaledVector(side, .68 * arc);
+       p.y += up * .42 * arc;
+-      const width = (s.gun ? .067 : .175) * (1 - tail) * Math.sqrt(4 * t * (1 - t));
++      const width = breadth * Math.sqrt(4 * t * (1 - t));
+       next[0].copy(p).addScaledVector(side, .48 * width);
+       next[1].copy(p).y += up * .55 * width;
+       next[2].copy(p).addScaledVector(side, -width);
+@@ -194,6 +204,7 @@
+     this.bodies = new Map();
+     this.bank = new PoseBank();
+     this.seen = new Map();
++    this.posted = new Set();
+     this.live = [];
+     this.reset();
+   }
+@@ -207,12 +218,15 @@
+     this.bodies.clear(); this.live.length = 0; this.parent = null;
+     this.trails?.dispose(); this.trails = null;
+   }
++  fresh(e) {
++    return e.victim && (e.kind === 'bullet' || e.kind === 'cutlass') && e.frame <= this.frame &&
++      this.frame - e.frame <= 7 && !this.seen.has(e.id);
++  }
+   signals(events) {
+     // Network snapshots repeat. Deduplicate by opaque (signed) ID, not a high-water mark.
+     for (const [id, at] of this.seen) if (this.frame - at > 7) this.seen.delete(id);
+     for (const e of events) {
+-      if (!e.victim || (e.kind !== 'bullet' && e.kind !== 'cutlass') || e.frame > this.frame ||
+-          this.frame - e.frame > 7 || this.seen.has(e.id)) continue;
++      if (!this.fresh(e)) continue;
+       this.seen.set(e.id, e.frame);
+       if (!this.parent || e.ship !== this.ship) continue;
+       const from = this.bodies.get(e.who), to = this.bodies.get(e.victim);
+@@ -234,7 +248,15 @@
+     if (world.frame < this.frame) this.reset();
+     this.frame = world.frame;
+     const parent = people.get(hand.id)?.parent ?? people.values().next().value?.parent;
+-    if (!walking(hand.room) || !parent || ship.mode === 3 || ship.mode === 4) {
++    // The helm and lookout can repel a boarder without leaving their post.
++    // Only participants in a fresh or still-live strike borrow the walking rig.
++    const post = hand.room === 1 || hand.room === 4;
++    this.posted.clear();
++    if (post) {
++      for (const s of this.live) this.posted.add(s.from.p.id).add(s.to.p.id);
++      for (const e of world.events) if (e.ship === ship.id && this.fresh(e)) this.posted.add(e.who).add(e.victim);
++    }
++    if ((!walking(hand.room) && !this.posted.size) || !parent || ship.mode === 3 || ship.mode === 4) {
+       if (this.parent) this.leave();
+       this.signals(world.events);
+       return;
+@@ -244,6 +266,7 @@
+     this.time += max(0, dt); dt = min(.1, max(0, dt));
+     for (const b of this.bodies.values()) b.present = false;
+     for (const p of world.people) {
++      if (post && !this.posted.has(p.id)) continue;
+       const o = people.get(p.id);
+       if (!o?.visible || o.parent !== parent || p.hp <= 0 || layer(p.room) !== layer(hand.room)) continue;
+       let b = this.bodies.get(p.id);
+@@ -256,7 +279,10 @@
+       if (!b.present) { b.release(); this.bodies.delete(id); }
+     }
+     this.signals(world.events);
+-    for (const b of this.bodies.values()) { b.face(this.bodies, dt); b.pose(this.time, this.bank); }
++    for (const b of this.bodies.values()) {
++      if (post && !b.attack && !b.hit) { b.release(); this.bodies.delete(b.p.id); continue; }
++      b.face(this.bodies, dt); b.pose(this.time, this.bank, post);
++    }
+     // Finish both root poses before aiming into the other actor's chest.
+     for (const b of this.bodies.values()) b.articulate();
+     if (this.live.length && !this.trails) this.trails = new Trails(parent);
+--- a/Playtest/src/PoseRig.js
++++ b/Playtest/src/PoseRig.js
+@@ -178,13 +178,14 @@
+     const hand = s>0 ? this.hand.set(.394,.924,.247) : this.rank ?
+       this.hand.set(-.368,this.rank===2 ? .982 : 1.044,.254) : this.hand.set(-.353,.87,.144);
+     const blade = s>0 ? cut : 0, raise = s<0 ? gun : 0;
+-    const reach = blade*(.22+.94*u) + raise*(.94-.25*kick);
+-    this.place(i,upper,upper,this.turn(.53*lead-reach+(s<0 ? .31*cut : 0),0,.19*blade));
++    const brace = this.rank ? raise : 0;
++    const reach = blade*(.22+.94*u) + raise*(.94-.25*kick) + .23*brace;
++    this.place(i,upper,upper,this.turn(.53*lead-reach+(s<0 ? .31*cut : 0),0,.19*blade-.32*brace));
+     const pivot = this.joint.copy(elbow).applyMatrix4(this.bones[i].matrixWorld);
+     this.place(i+1,elbow,pivot,this.turn(.34*lead+blade*(-.95+.48*u)-raise*(.32+.34*kick),
+-      blade*(.44-.86*u)+.24*raise));
++      blade*(.44-.86*u)+.24*raise-.45*brace));
+     pivot.copy(hand).applyMatrix4(this.bones[i+1].matrixWorld);
+-    const q = this.turn(.21*lead-.52*raise+blade*(-.31+.3*u),blade*(.45-1.62*u),blade*(.72-.39*u));
++    const q = this.turn(.21*lead-.52*raise+blade*(-.42+.72*u),blade*(.52-2.22*u),blade*(.98-.86*u));
+     if (raise && this.rank) {
+       // The bore is 111 mm above the grip. Aim the ray through the live
+       // chest, not a parallel ray passing through the wrist instead.
+@@ -201,8 +202,8 @@
+     if (this.mesh.visible) point.applyMatrix4(this.bones[gun ? 9 : 12].matrixWorld);
+   }
+   pose(w,stride,pitch,roll,attack) {
+-    const age = attack?.age ?? 1, u = ease(age/.145);
+-    const cut = attack && !attack.gun ? 1-ease((age-.145)/.2) : 0;
++    const age = attack?.age ?? 1, u = ease((age-.025)/.135);
++    const cut = attack && !attack.gun ? 1-ease((age-.18)/.18) : 0;
+     const gun = attack?.gun ? 1-ease((age-.17)/.17) : 0;
+     const active = w>.008 || cut+gun>0;
+     this.group.visible = !active; this.mesh.visible = active;
+--- a/Unity/Assets/Scripts/Client/Fencing.cs
++++ b/Unity/Assets/Scripts/Client/Fencing.cs
+@@ -11,6 +11,7 @@
+         readonly Dictionary<int, Body> bodies = new Dictionary<int, Body>();
+         readonly List<int> removed = new List<int>();
+         readonly Dictionary<int, int> seen = new Dictionary<int, int>();
++        readonly HashSet<int> posted = new HashSet<int>();
+         readonly List<Strike> live = new List<Strike>();
+         Transform parent;
+         Room room;
+@@ -84,18 +85,23 @@
+                     var dir = target.last - last;
+                     if (dir.x * dir.x + dir.z * dir.z > .001f) goal = Atan2(dir.x, dir.z);
+                 }
+-                float turn = goal - yaw;
+-                yaw += Atan2(Sin(turn), Cos(turn)) * (1 - Exp(-dt * (attack != null || hit != null ? 48 : 15)));
+-            }
+-            public void Pose(float time, PoseRig.Bank bank) {
+-                float breath = Sin(time * 2.2f + seed) * (1 - walk);
++                bool acting = attack != null || hit != null;
++                float turn = goal - yaw, step = Atan2(Sin(turn), Cos(turn));
++                // At exactly astern the float and double sine disagree on the turn direction.
++                if (acting && step < -PI + .00001f) step += 2 * PI;
++                yaw += step * (1 - Exp(-dt * (acting ? 48 : 15)));
++            }
++            public void Pose(float time, PoseRig.Bank bank, bool post) {
+                 float t = attack?.age ?? 1;
++                // Unwind the same turn before the post takes over, even at a half-turn.
++                float settle = post ? Clamp01((Min(t, hit?.age ?? 1) - .24f) / .2f) : 0;
++                float breath = Sin(time * 2.2f + seed) * (1 - walk) * (1 - settle);
+                 float kick = attack != null && attack.gun ? Pow(Clamp01(1 - t / .19f), 2) : 0;
+                 float swing = attack != null && !attack.gun ? Clamp01(1 - (t - .09f) / .22f) : 0;
+                 float twist = swing * (.32f - .9f * Clamp01(t / .105f));
+                 float contact = hit == null ? -1 : hit.age - hit.contact;
+                 float flinch = contact < 0 ? 0 : Pow(Clamp01(1 - contact / .26f), 2);
+-                float up = room == Room.Underbelly ? -1 : 1, heading = yaw + up * twist;
++                float up = room == Room.Underbelly ? -1 : 1, heading = Lerp(yaw, Rest(hand), settle) + up * twist;
+                 pitch = .008f * breath + walk * (.123f + .018f * Cos(2 * stride))
+                     + .16f * swing * Clamp01(t / .07f) - .17f * kick;
+                 roll = .004f * breath + .043f * Sin(stride) * walk + .09f * swing + .045f * kick;
+@@ -182,16 +188,21 @@
+                 var b = s.to.Socket(Chest);
+                 float up = s.from.room == Room.Underbelly ? -1 : 1;
+                 int tint = s.gun ? Ember : Ice, n = s.gun ? 6 : 12;
+-                var side = new Vector3(b.z - a.z, 0, a.x - b.x);
++                // A cut stays on the bevel and thins away before the wrist returns.
++                if (!s.gun && after >= .105f) { Flash(b, after / span, .57f, up, tint); return; }
++                var origin = s.gun ? a : s.from.model.localPosition;
++                var side = new Vector3(b.z - origin.z, 0, origin.x - b.x);
+                 side = (side.sqrMagnitude < .0001f ? Vector3.right : side.normalized) * up;
+-                float tail = Clamp01((after - .015f) / (span - .015f)), head = Min(1, .23f + .77f * s.age / s.contact);
++                float drive = Clamp01(s.age / s.contact), tail = s.gun ? Clamp01((after - .015f) / (span - .015f)) : 0;
++                float head = s.gun ? Min(1, .23f + .77f * s.age / s.contact) : .08f + .92f * drive;
++                float breadth = s.gun ? .067f * (1 - tail) : (.042f + .11f * drive) * (1 - Clamp01(after / .105f));
+                 var prev = ringA; var next = ringB;
+                 for (int i = 0; i <= n; i++) {
+                     float t = (float)i / n, u = Lerp(tail, head, t);
+                     float arc = s.gun ? 0 : 4 * u * (1 - u);
+                     var p = Vector3.Lerp(a, b, u) + side * (.68f * arc);
+                     p.y += up * .42f * arc;
+-                    float width = (s.gun ? .067f : .175f) * (1 - tail) * Sqrt(4 * t * (1 - t));
++                    float width = breadth * Sqrt(4 * t * (1 - t));
+                     next[0] = p + side * (.48f * width);
+                     next[1] = p + Vector3.up * (up * .55f * width);
+                     next[2] = p - side * width;
+@@ -227,13 +238,14 @@
+             bodies.Clear(); live.Clear(); parent = null;
+             trails?.Dispose(); trails = null;
+         }
++        bool Fresh(Signal e) => e.victim != 0 && (e.kind == "bullet" || e.kind == "cutlass") &&
++            e.frame <= frame && frame - e.frame <= 7 && !seen.ContainsKey(e.id);
+         void Signals(List<Signal> events) {
+             removed.Clear();
+             foreach (var pair in seen) if (frame - pair.Value > 7) removed.Add(pair.Key);
+             foreach (int id in removed) seen.Remove(id);
+             foreach (var e in events) {
+-                if (e.victim == 0 || (e.kind != "bullet" && e.kind != "cutlass") || e.frame > frame ||
+-                    frame - e.frame > 7 || seen.ContainsKey(e.id)) continue;
++                if (!Fresh(e)) continue;
+                 seen.Add(e.id, e.frame);
+                 if (!parent || e.ship != shipId || !bodies.TryGetValue(e.who, out var a) ||
+                     !bodies.TryGetValue(e.victim, out var b) || a == b) continue;
+@@ -255,7 +267,14 @@
+             people.TryGetValue(hand.id, out var anchor);
+             if (!anchor) foreach (var item in people.Values) if (item) { anchor = item; break; }
+             var pivot = anchor ? anchor.transform.parent : null;
+-            if (!Walking(hand.room) || !pivot || ship.Lost()) {
++            // A posted defender only animates the participants in a real deck strike.
++            bool post = hand.room == Room.Helm || hand.room == Room.Lookout;
++            posted.Clear();
++            if (post) {
++                foreach (var s in live) { posted.Add(s.from.hand.id); posted.Add(s.to.hand.id); }
++                foreach (var e in world.events) if (e.ship == ship.id && Fresh(e)) { posted.Add(e.who); posted.Add(e.victim); }
++            }
++            if ((!Walking(hand.room) && posted.Count == 0) || !pivot || ship.Lost()) {
+                 if (parent || bodies.Count != 0 || trails != null) Leave();
+                 Signals(world.events);
+                 return;
+@@ -265,6 +284,7 @@
+             time += Max(0, dt); dt = Clamp(dt, 0, .1f);
+             foreach (var b in bodies.Values) b.present = false;
+             foreach (var p in world.people) {
++                if (post && !posted.Contains(p.id)) continue;
+                 if (p.hp <= 0 || World.Layer(p) != World.Layer(hand) || !people.TryGetValue(p.id, out var o) || !o || !o.activeSelf || o.transform.parent != parent) continue;
+                 if (!bodies.TryGetValue(p.id, out var b) || b.model != o.transform || b.room != p.room) {
+                     b?.Release(); bodies[p.id] = b = new Body(o.transform, p);
+@@ -275,7 +295,12 @@
+             foreach (var pair in bodies) if (!pair.Value.present) { pair.Value.Release(); removed.Add(pair.Key); }
+             foreach (int id in removed) bodies.Remove(id);
+             Signals(world.events);
+-            foreach (var b in bodies.Values) { b.Face(bodies, dt); b.Pose(time, bank); }
++            removed.Clear();
++            foreach (var b in bodies.Values) {
++                if (post && b.attack == null && b.hit == null) { b.Release(); removed.Add(b.hand.id); continue; }
++                b.Face(bodies, dt); b.Pose(time, bank, post);
++            }
++            foreach (int id in removed) bodies.Remove(id);
+             foreach (var b in bodies.Values) b.Articulate(); // both chest transforms are now current
+             if (live.Count != 0 && trails == null) trails = new Trails(kit, parent);
+             trails?.Draw(live);
+@@ -474,13 +499,14 @@
+             var hand=s>0 ? new Vector3(.394f,.924f,.247f) : rank>0 ?
+                 new Vector3(-.368f,rank==2 ? .982f : 1.044f,.254f) : new Vector3(-.353f,.87f,.144f);
+             float blade=s>0?cut:0, raise=s<0?gun:0;
+-            float reach=blade*(.22f+.94f*u)+raise*(.94f-.25f*kick);
+-            var shoulder=Turn(.53f*lead-reach+(s<0 ? .31f*cut : 0),0,.19f*blade);
++            float brace=rank>0?raise:0;
++            float reach=blade*(.22f+.94f*u)+raise*(.94f-.25f*kick)+.23f*brace;
++            var shoulder=Turn(.53f*lead-reach+(s<0 ? .31f*cut : 0),0,.19f*blade-.32f*brace);
+             Place(i,upper,upper,shoulder);
+             var pivot=upper+shoulder*(elbow-upper);
+-            var forearm=Turn(.34f*lead+blade*(-.95f+.48f*u)-raise*(.32f+.34f*kick),blade*(.44f-.86f*u)+.24f*raise);
++            var forearm=Turn(.34f*lead+blade*(-.95f+.48f*u)-raise*(.32f+.34f*kick),blade*(.44f-.86f*u)+.24f*raise-.45f*brace);
+             Place(i+1,elbow,pivot,forearm); pivot+=forearm*(hand-elbow);
+-            var q=Turn(.21f*lead-.52f*raise+blade*(-.31f+.3f*u),blade*(.45f-1.62f*u),blade*(.72f-.39f*u));
++            var q=Turn(.21f*lead-.52f*raise+blade*(-.42f+.72f*u),blade*(.52f-2.22f*u),blade*(.98f-.86f*u));
+             var delta=aim-pivot;
+             if (raise>0 && rank>0 && delta.sqrMagnitude>.12f) {
+                 // Aim from the 111 mm-high bore, not the grip.
+@@ -496,7 +522,7 @@
+             return wrist.localPosition+wrist.localRotation*point;
+         }
+         internal void Pose(float w, float stride, float pitch, float roll, float age, bool shot, Vector3 aim) {
+-            float u=Ease(age/.145f), cut=shot ? 0 : 1-Ease((age-.145f)/.2f);
++            float u=Ease((age-.025f)/.135f), cut=shot ? 0 : 1-Ease((age-.18f)/.18f);
+             float gun=shot ? 1-Ease((age-.17f)/.17f) : 0;
+             bool moving=w>.008f || cut+gun>0;
+             if (moving != active) { active=moving; source.enabled=!active; item.SetActive(active); }

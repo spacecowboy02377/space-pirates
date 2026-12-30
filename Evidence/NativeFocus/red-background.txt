@@ -1,0 +1,34 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 8e96a90324e8fcaf35d22d454c2da53e5c143ca2a51b6c7317ff39a03c741a7f
+Linked production sources sha256 89858f48a1a81d8b3f25db935e857beabe549cc75c7f21d10e0ba011b86ff093
+
+NativeFocus build exit=0 | suite inputs sha256 566dcda8ce70ca462020047536dae6cd7caf583bb217cde39d9146c78af3b4ca
+PASS controller first, menu and fresh V
+PASS radio first, menu and fresh V
+PASS immediate pause/resume
+PASS immediate mute/unmute
+PASS join and key-down during the same poll
+PASS missing vessel after valid admission
+PASS focus loss, suspend, refocus, then resume
+PASS suspend, focus loss, resume, then refocus
+PASS background guest polls and sends one neutral
+PASS disabled controller closes its radio and helm
+PASS bounded active solo debt survives pause
+PASS host repays hitches and sends menu snapshots
+PASS Esc resume excludes previous paused interval
+PASS no carry-over of a seven-second backlog
+PASS hull 02 held W+D versus 60 Hz
+PASS hull 05 held W+D versus 60 Hz
+PASS hull 10 held W+D versus 60 Hz
+PASS hull 24 held W+D versus 60 Hz
+PASS guest movement through host catch-up
+PASS context E cannot become inherited lift
+PASS gun order includes hitch-time trim
+PASS fresh controls after explicit rescue button
+PASS fresh controls after Space rescue
+PASS no held speech or movement across medbay
+PASS OS input reset cannot manufacture fresh edges on refocus
+FAIL OS input reset cannot re-arm background presses: recreated down edges replayed held controls: mic=True, z=1, x=1, trim=0.04
+PASS six seconds at nine common refresh rates
+26 passed; 1 failed
+NativeFocus exit=1

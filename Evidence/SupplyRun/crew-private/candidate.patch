@@ -1,0 +1,37 @@
+--- a/Unity/Assets/Scripts/Session/ShipLog.cs
++++ b/Unity/Assets/Scripts/Session/ShipLog.cs
+@@ -56,6 +56,10 @@
+                     Service(w,s,h);
+                     Signals(w,s,h,start,incomplete);
+                     Casualties(s,h);
++                }else if(last.lost){
++                    // A crew can relaunch and dock between views. The contract travels, not the wreck's hold.
++                    last.loaded=false;last.cargo=last.gold=0;
++                    Signals(w,s,h,start,incomplete);
+                 }
+             }
+             Remember(w,s,last.player==0?w.events.Count:start,incomplete);
+--- a/Unity/Assets/Scripts/Session/GameSession.cs
++++ b/Unity/Assets/Scripts/Session/GameSession.cs
+@@ -131,7 +131,8 @@
+         }
+         Refusal outstanding;
+         Refusal Track(Hand h,string op,int target,string reason){
+-            if(op!="dock"&&op!="buy"&&op!="quest"&&op!="strike"&&op!="flare")return null;
++            if(op!="dock"&&op!="buy"&&op!="quest"&&op!="strike"&&op!="flare"&&
++                (op!="mine"||target<=0||h.mine!=0))return null;
+             return new Refusal{actor=h.id,hull=World.On(h),op=op,target=target,reason=reason,after=State.events.LastOrDefault()?.id??0};
+         }
+         public void Warn(string message){Notice=message;NoticeId++;actionDenied=false;outstanding=null;}
+@@ -144,6 +145,11 @@
+             // Never discard an unrelated receipt or predict the promotion on a guest.
+             if(actionDenied&&Self is Hand actor&&Explain.RankClears(actor,Notice)){Warn("");return;}
+             if(outstanding==null||Self==null||outstanding.actor!=Id||World.On(Self)!=outstanding.hull)return;
++            // A crew cut has no actor in the event feed. Confirm the exact hand and deposit instead.
++            if(outstanding.op=="mine"){
++                if(Self.mine==outstanding.target)Warn("");
++                return;
++            }
+             // A denied approach expires on clearance, not on a different order or ship.
+             if(outstanding.op=="dock"&&Vessel is Ship ship&&!ship.docked&&State.DockBlock(Self,ship)==""){
+                 Warn("");return;

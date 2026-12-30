@@ -1,0 +1,52 @@
+WorldSoak | .NET 8.0.21 Release | logical CPUs 1 | real World.Step + Codec.Snapshot/Decode | offline
+02 control inputs | brake frame 2395, P frame 2485, range 2561.94 m, tangent 17.91 m | +180 s nav -1, range 2623.93 m, throttle 0.000, speed 0.004 m/s
+02 control inputs | brake frame 2485, P frame 2575, range 2557.17 m, tangent 160.76 m | +180 s nav 0, range 72.64 m, throttle 0.000, speed 0.000 m/s
+Route grid | hulls 02/05/10/24 | local yaw 0..315 every 45 deg | stop factors 0,+/-0.99,+/-1.01 | timeout 180 s + 2 s settle
+Late clock diagnostic only | frame preset to day 7, four 300-tick windows: 600 repeated float timestamps, max Moon step 4.17 m
+Rule | passed/total | first miss
+FAIL P from opposite side (controls only) | 0/4 | hull 02, projection 17.91, end 2623.93 m
+PASS P after sailing 3 s farther (control) | 4/4
+FAIL port / exact antipode | 0/32 | hull 02 yaw 0, projected 0.00/81, end 2624.0 m, nav -1
+FAIL port / 99% stop, far side | 0/64 | hull 02 yaw 0, projected 80.19/81, end 2622.8 m, nav -1
+PASS port / 101% stop, far side | 64/64
+FAIL ore / exact antipode | 0/32 | hull 02 yaw 0, projected 0.00/26, end 2500.0 m, nav 2
+FAIL ore / 99% stop, far side | 0/64 | hull 02 yaw 0, projected 25.74/26, end 2499.9 m, nav 2
+PASS ore / 101% stop, far side | 64/64
+FAIL ship / exact antipode | 0/32 | hull 02 yaw 0, projected 0.00/100, end 2500.0 m, nav 2
+FAIL ship / 99% stop, far side | 0/64 | hull 02 yaw 0, projected 99.00/100, end 2498.0 m, nav 2
+PASS ship / 101% stop, far side | 64/64
+FAIL disabled / exact antipode | 0/32 | hull 02 yaw 0, projected 0.00/32, end 2500.0 m, nav 2
+FAIL disabled / 99% stop, far side | 0/64 | hull 02 yaw 0, projected 31.68/32, end 2499.8 m, nav 2
+PASS disabled / 101% stop, far side | 64/64
+PASS remaining cardinal and near-pole to port | 224/224
+FAIL -Y cardinal to port (near antipode) | 0/32 | hull 02 yaw 0, axis 4, end 2623.18 m
+PASS moving intercept at 60 s (slower quarry) | 32/32
+PASS launch to every seeded deposit | 128/128
+PASS compact polar orbit: signed lap and return | 32/32
+FAIL floor speed vs last 1 s displacement | 0/4 | hull 02, moved 0.0000 m, HUD 17.00 + snapshot 17.00 m/s
+PASS floor brake recovery | 4/4
+FAIL floor after radial ship contact | 0/4 | hull 02, 144/150 outside, peak 0.567 m, wire radius 1059.433
+PASS floor after separation | 4/4
+FAIL ceiling speed vs last 1 s displacement | 0/4 | hull 02, moved 0.0000 m, HUD 17.00 + snapshot 17.00 m/s
+PASS ceiling brake recovery | 4/4
+FAIL ceiling after radial ship contact | 0/4 | hull 02, 144/150 outside, peak 0.566 m, wire radius 1590.566
+PASS ceiling after separation | 4/4
+PASS free-sail defaults | 4/4
+PASS raid nearest target by default | 4/4
+PASS retarget then neutral input | 4/4
+PASS manual yaw interrupts course | 4/4
+PASS home overrides held yaw | 4/4
+PASS brake cancels course and settles | 4/4
+PASS docked target cleared | 4/4
+PASS lost target cleared | 4/4
+PASS replacement hull does not inherit pursuit | 4/4
+FAIL no dead course action on recharging ore | 0/4 | hull 02, node 2, 90 s recharge, Set course, rejected
+PASS N selects active replacement | 4/4
+PASS in-flight depletion clears steering | 4/4
+PASS station anchor agrees with HUD, chart and pilot | 4/4
+PASS three market booths, position and prompt | 12/12
+PASS cast off without inherited market input | 4/4
+PASS dynamic aim, heading, Moon and wind | 3640/3640
+Far-side arrival totals | exact or 99%: 0/384; 101%: 256/256
+3890498 ticks; 5451740 ship-frames; 784 snapshot roundtrips, max 2066 B; minimum surface gaps Earth 94.433 m, Moon 1033.000 m
+END

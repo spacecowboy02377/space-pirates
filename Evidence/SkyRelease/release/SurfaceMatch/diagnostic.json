@@ -1,0 +1,828 @@
+{
+  "counts": {
+    "axisWitnesses": 2611,
+    "batches": 322,
+    "glbWitnesses": 2417,
+    "maskErrors": 0,
+    "maskPixels": 6291456,
+    "misregistered": 672,
+    "nativeReversed": 0,
+    "reversedX": 0,
+    "reversedY": 2417,
+    "samples": 3864
+  },
+  "failure": "crew: 257 reversedY; crew: 360 misregistered; flag: 40 reversedY; hull: 1197 reversedY; lod-flag: 44 reversedY; lod-hull: 290 reversedY; lod-sail: 196 reversedY; sail: 197 reversedY; station: 196 reversedY; station: 312 misregistered",
+  "groups": {
+    "crew": {
+      "axisWitnesses": 257,
+      "batches": 30,
+      "byFamily": {
+        "cloth": 84,
+        "glass": 72,
+        "gold": 60,
+        "metal": 144
+      },
+      "highSmoothnessClamp": 36,
+      "maxBaseDelta": 0.14696193911054856,
+      "maxTintDelta": 5.825173116091875e-08,
+      "maxUVErrorTexels": 508.6075620651245,
+      "meanAbsMAS": [
+        0.03633333333333332,
+        0.031581127216878446,
+        0.14916748158001947
+      ],
+      "minX": 0.9024782975604336,
+      "minimumFlatRoughnessHits": 56,
+      "misregistered": 360,
+      "nativeReversed": 0,
+      "outside01": 305,
+      "painted": 0,
+      "rangeY": [
+        -1.0,
+        -0.8956028185157633
+      ],
+      "reversedX": 0,
+      "reversedY": 257,
+      "samples": 360,
+      "unmappedLowMetal": 120
+    },
+    "fittings": {
+      "axisWitnesses": 194,
+      "batches": 26,
+      "byFamily": {
+        "cloth": 24,
+        "glass": 132,
+        "gold": 36,
+        "metal": 72,
+        "wood": 48
+      },
+      "highSmoothnessClamp": 0,
+      "maxBaseDelta": 4.918322205060832e-08,
+      "maxTintDelta": 6.276643793601266e-08,
+      "maxUVErrorTexels": 0.0,
+      "meanAbsMAS": [
+        0.0655769230769231,
+        0.02736348644840959,
+        0.03692094004205464
+      ],
+      "minX": 0.9950903334355955,
+      "minimumFlatRoughnessHits": 45,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 0,
+      "painted": 0,
+      "rangeY": [
+        0.9999999999698972,
+        1.0
+      ],
+      "reversedX": 0,
+      "reversedY": 0,
+      "samples": 312,
+      "unmappedLowMetal": 204
+    },
+    "flag": {
+      "axisWitnesses": 40,
+      "batches": 4,
+      "bothSigns": [
+        -1.0,
+        1.0
+      ],
+      "byFamily": {
+        "cloth": 48
+      },
+      "explicitAngleP50P95": [
+        11.22362963771158,
+        30.415689963288678
+      ],
+      "explicitEqualGainP50P95": [
+        3.287965913916493,
+        16.25276951179261
+      ],
+      "highSmoothnessClamp": 0,
+      "maxBaseDelta": 4.1844390730183534e-08,
+      "maxTintDelta": 0.0,
+      "maxUVErrorTexels": 1.9073486328125e-05,
+      "meanAbsMAS": [
+        0.07249999999999994,
+        0.03665919454692326,
+        0.057286216185743345
+      ],
+      "minX": 0.9952032618163033,
+      "minimumFlatRoughnessHits": 0,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 0,
+      "painted": 48,
+      "rangeY": [
+        -0.9963503516177832,
+        -0.8022404282318548
+      ],
+      "reversedX": 0,
+      "reversedY": 40,
+      "samples": 48,
+      "unmappedLowMetal": 48
+    },
+    "hull": {
+      "axisWitnesses": 1197,
+      "batches": 151,
+      "bothSigns": [
+        -1.0,
+        1.0
+      ],
+      "byFamily": {
+        "glass": 504,
+        "gold": 336,
+        "metal": 756,
+        "wood": 216
+      },
+      "explicitAngleP50P95": [
+        4.380217590448293,
+        19.63559577119198
+      ],
+      "explicitEqualGainP50P95": [
+        3.195281449661768,
+        15.143983518547179
+      ],
+      "highSmoothnessClamp": 276,
+      "maxBaseDelta": 1.4302878429406363e-06,
+      "maxTintDelta": 6.276066366606159e-08,
+      "maxUVErrorTexels": 9.1552734375e-05,
+      "meanAbsMAS": [
+        0.01152317880794703,
+        0.021611983185340588,
+        0.1321575610852964
+      ],
+      "minX": 0.81789354007286,
+      "minimumFlatRoughnessHits": 443,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 814,
+      "painted": 0,
+      "rangeY": [
+        -1.0,
+        -0.6811400877228719
+      ],
+      "reversedX": 0,
+      "reversedY": 1197,
+      "samples": 1812,
+      "unmappedLowMetal": 324
+    },
+    "lod-flag": {
+      "axisWitnesses": 44,
+      "batches": 4,
+      "bothSigns": [
+        -1.0,
+        1.0
+      ],
+      "byFamily": {
+        "cloth": 48
+      },
+      "explicitAngleP50P95": [
+        12.167476935303018,
+        32.120815135987314
+      ],
+      "explicitEqualGainP50P95": [
+        4.284413038207138,
+        17.33386703646143
+      ],
+      "highSmoothnessClamp": 0,
+      "maxBaseDelta": 1.950977712716906e-08,
+      "maxTintDelta": 0.0,
+      "maxUVErrorTexels": 2.288818359375e-05,
+      "meanAbsMAS": [
+        0.07250000070780516,
+        0.03946225172587323,
+        0.06288053113277463
+      ],
+      "minX": 0.9781747496651534,
+      "minimumFlatRoughnessHits": 0,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 0,
+      "painted": 48,
+      "rangeY": [
+        -0.9988485327109395,
+        -0.9016126761547222
+      ],
+      "reversedX": 0,
+      "reversedY": 44,
+      "samples": 48,
+      "unmappedLowMetal": 48
+    },
+    "lod-hull": {
+      "axisWitnesses": 290,
+      "batches": 41,
+      "bothSigns": [
+        -1.0,
+        1.0
+      ],
+      "byFamily": {
+        "glass": 144,
+        "metal": 348
+      },
+      "explicitAngleP50P95": [
+        5.218082911251511,
+        22.746861789300382
+      ],
+      "explicitEqualGainP50P95": [
+        4.061294290237894,
+        17.763007558920133
+      ],
+      "highSmoothnessClamp": 156,
+      "maxBaseDelta": 4.0731163697405037e-07,
+      "maxTintDelta": 4.77973559620537e-08,
+      "maxUVErrorTexels": 5.340576171875e-05,
+      "meanAbsMAS": [
+        0.020487805546783828,
+        0.022049601286209086,
+        0.12364154938599016
+      ],
+      "minX": 0.6878969365818328,
+      "minimumFlatRoughnessHits": 144,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 46,
+      "painted": 336,
+      "rangeY": [
+        -1.0,
+        -0.6231185904148736
+      ],
+      "reversedX": 0,
+      "reversedY": 290,
+      "samples": 492,
+      "unmappedLowMetal": 144
+    },
+    "lod-sail": {
+      "axisWitnesses": 196,
+      "batches": 20,
+      "bothSigns": [
+        -1.0,
+        1.0
+      ],
+      "byFamily": {
+        "cloth": 240
+      },
+      "explicitAngleP50P95": [
+        14.156765955497066,
+        32.12378618814821
+      ],
+      "explicitEqualGainP50P95": [
+        5.718979877493354,
+        17.301078067856448
+      ],
+      "highSmoothnessClamp": 0,
+      "maxBaseDelta": 3.605818887919554e-07,
+      "maxTintDelta": 0.0,
+      "maxUVErrorTexels": 3.0517578125e-05,
+      "meanAbsMAS": [
+        0.10650000181049109,
+        0.04134455904146097,
+        0.05436659660898283
+      ],
+      "minX": 0.968632702514532,
+      "minimumFlatRoughnessHits": 0,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 0,
+      "painted": 240,
+      "rangeY": [
+        -0.9999923153116184,
+        -0.5806548468406781
+      ],
+      "reversedX": 0,
+      "reversedY": 196,
+      "samples": 240,
+      "unmappedLowMetal": 240
+    },
+    "sail": {
+      "axisWitnesses": 197,
+      "batches": 20,
+      "bothSigns": [
+        -1.0,
+        1.0
+      ],
+      "byFamily": {
+        "cloth": 240
+      },
+      "explicitAngleP50P95": [
+        12.67847230766992,
+        35.12435036814565
+      ],
+      "explicitEqualGainP50P95": [
+        4.5705784190184815,
+        19.063677734943504
+      ],
+      "highSmoothnessClamp": 0,
+      "maxBaseDelta": 5.571011665927994e-06,
+      "maxTintDelta": 0.0,
+      "maxUVErrorTexels": 3.0517578125e-05,
+      "meanAbsMAS": [
+        0.10649999999999973,
+        0.050651894032161006,
+        0.04829848983008021
+      ],
+      "minX": 0.8829958851951561,
+      "minimumFlatRoughnessHits": 0,
+      "misregistered": 0,
+      "nativeReversed": 0,
+      "outside01": 0,
+      "painted": 240,
+      "rangeY": [
+        -0.9999586293882443,
+        -0.6024322631608748
+      ],
+      "reversedX": 0,
+      "reversedY": 197,
+      "samples": 240,
+      "unmappedLowMetal": 240
+    },
+    "station": {
+      "axisWitnesses": 196,
+      "batches": 26,
+      "byFamily": {
+        "cloth": 60,
+        "glass": 96,
+        "gold": 48,
+        "metal": 96,
+        "wood": 12
+      },
+      "highSmoothnessClamp": 24,
+      "maxBaseDelta": 0.1399971234382118,
+      "maxTintDelta": 5.755461568446307e-08,
+      "maxUVErrorTexels": 508.8490295410156,
+      "meanAbsMAS": [
+        0.05000000000000004,
+        0.028867070866964165,
+        0.1600329515561499
+      ],
+      "minX": 0.9157508682961588,
+      "minimumFlatRoughnessHits": 74,
+      "misregistered": 312,
+      "nativeReversed": 0,
+      "outside01": 306,
+      "painted": 0,
+      "rangeY": [
+        -1.0,
+        -0.9157508682960669
+      ],
+      "reversedX": 0,
+      "reversedY": 196,
+      "samples": 312,
+      "unmappedLowMetal": 144
+    }
+  },
+  "height": {
+    "cloth": {
+      "xAgainstMinusColumn": 0.9999399124445189,
+      "yAgainstPlusRow": 0.9999400284133261
+    },
+    "glass": {
+      "xAgainstMinusColumn": 0.9844456739606671,
+      "yAgainstPlusRow": 0.994518399554995
+    },
+    "gold": {
+      "xAgainstMinusColumn": 0.9995829217261344,
+      "yAgainstPlusRow": 0.9995848486367338
+    },
+    "metal": {
+      "xAgainstMinusColumn": 0.998747701248036,
+      "yAgainstPlusRow": 0.9998666994555531
+    },
+    "rock": {
+      "xAgainstMinusColumn": 0.9999549921092609,
+      "yAgainstPlusRow": 0.999955795877567
+    },
+    "wood": {
+      "xAgainstMinusColumn": 0.9992361933025572,
+      "yAgainstPlusRow": 0.9999171346712011
+    }
+  },
+  "inputs": {
+    "hdrp": {
+      "Lit.shader": "92bc7a7faf452b04eeb0a7ffad19daa133fbe334823707c310b778f2a99b87e5",
+      "LitDataIndividualLayer.hlsl": "b5381cc7757174bbaec2e06c100b7aea5a299b6641b7f2111196eb97e814ed19"
+    },
+    "lockedApproved": 26,
+    "sha256": {
+      "Art/Fitout/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+      "Art/Fitout/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "Art/Fitout/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+      "Art/Harbor/Web/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+      "Art/Harbor/Web/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+      "Art/Harbor/Web/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+      "Art/Harbor/Web/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+      "Art/Harbor/Web/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+      "Art/Harbor/forge.py": "5413270ef1de39e6dac5d13edd4fb77b85f72bdcdc924efbf54d1ef64733d542",
+      "Art/Locked/02_keelwing/Concept.jpg": "63a111c6932484a83f14dfed9459538b77dc923b97d0f6014e63cd9bebacc3fc",
+      "Art/Locked/02_keelwing/front.jpg": "3a366bcc0f10305823b5b3c283e6cecd1675bf11097894f7beee699d3ba25091",
+      "Art/Locked/02_keelwing/plate.jpg": "f4cc88462208e8cda81c56a8e9fb3000328fb608b3974c8da8817834bf572acd",
+      "Art/Locked/02_keelwing/profile.jpg": "9b2432d20414c6c1798b17661f558f414739094406babf8c891ca338c6eeeb46",
+      "Art/Locked/02_keelwing/stern.jpg": "ff75e838a4dff533ff983d33550fc98e0d3a92c0e44071f1ab6f2eccac4813a7",
+      "Art/Locked/02_keelwing/top.jpg": "0dd83b06ab96c90533f6979ee770b70503b816232f45c05a2453365e3294e50e",
+      "Art/Locked/05_silk_knife/Concept.jpg": "45831b238a92b74b1be9d1b72a109d27dcb37ac012086fcd05c748cf923af56b",
+      "Art/Locked/05_silk_knife/front.jpg": "0b4ea7d9cf685ec3183b1740e92400b34d7a42098449729e9eb0a66062bf08b8",
+      "Art/Locked/05_silk_knife/plate.jpg": "ae9d4d6d01b3c0f1a3c917b7a9d89636cdd753d778dc7e939ced79605f8e7a5b",
+      "Art/Locked/05_silk_knife/profile.jpg": "0f1613791790ca21bbd09f7f0db1588e60e3d4a1752d5b6fd7c17bff0148adde",
+      "Art/Locked/05_silk_knife/stern.jpg": "1be177fc592589fb4bdc39733bc5925d65b93bceaafcaa28a6c3cf90f5733096",
+      "Art/Locked/05_silk_knife/top.jpg": "1152efe434ca7392d8292e0bb773ba52b7bf9fe021fdb9d2dfa38b3be1a92e37",
+      "Art/Locked/10_shearwater/Concept.jpg": "30438e02fa97e65d3fead56d018f4fddcab862724374ff490757553337928de8",
+      "Art/Locked/10_shearwater/front.jpg": "97cab06ab628fd8be9bd99c23910ee90281573848e6799e3a9f77803c0b99981",
+      "Art/Locked/10_shearwater/plate.jpg": "95f5293688983214689a598f46c33280dc3d1833aec1024b053523cbc491dd75",
+      "Art/Locked/10_shearwater/profile.jpg": "7e899a291a0b35148d3ff7c0d5aebef191f07dcee9b2c7e450093bd5b38cd79e",
+      "Art/Locked/10_shearwater/stern.jpg": "49d0e0230f84e8719f81e0c5a9c71750f4db67a33b2242aa1c7ba9caa33d961e",
+      "Art/Locked/10_shearwater/top.jpg": "82d2034f3ea5e8eeaf7f072312a00e8f3dbbdc517094ade37a4ed7fbcc9dcff4",
+      "Art/Locked/24_secondhand_ghost/Aft-quarter.jpg": "80bb615ccc3730820402c6726ae902518c7e63186b30c78faa59e69ecab1ccb2",
+      "Art/Locked/24_secondhand_ghost/Bow.jpg": "1d113e1b7bff819ce901bc9be390b5c45a4316d8ab77e76291bfbed385afac6d",
+      "Art/Locked/24_secondhand_ghost/Broadside.jpg": "27d3f06e11fba851a1cf72565f4be5249c738fb79e01394b269023974ca7780f",
+      "Art/Locked/24_secondhand_ghost/Concept.jpg": "41c307d02b6937dc2d3022cca2e5dff2e97adc2a7e0c538894d6fbc8cd75f9b4",
+      "Art/Locked/24_secondhand_ghost/Drive-detail.jpg": "b77a079e34ff8df59b25f0b29513473ed534582f277cdac27c70d30a52d26158",
+      "Art/Locked/24_secondhand_ghost/Overhead.jpg": "cf8ffb982fdca03ed1c3ff4e80f1b66832713ddc7079ad79cfa5a415ae66cf93",
+      "Art/Locked/24_secondhand_ghost/Secondhand-Ghost.jpg": "7b8234e72e8f9b035067f50b524f1c2f940946f072c74edb1a2e71f1cad50cb6",
+      "Art/Locked/24_secondhand_ghost/Stern.jpg": "f95b1078f185a7312cb90d5ed9da89c51136b23b7b78a7613c1f1a9772b26a33",
+      "Art/Locked/approved.json": "1e1617345d59f77b3bfb28e9f19a8c7186535b8e03a3c8e4da49a25c29c7f9a0",
+      "Art/Observatory/materials.py": "fc34705c615be12faeaa8b4daa319c97a17c98001d0ccb6e995d86fe1b46da2f",
+      "Art/ShipLOD/Web/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "Art/ShipLOD/Web/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "Art/ShipLOD/Web/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "Art/ShipLOD/Web/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "Art/Shipyard/Web/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "Art/Shipyard/Web/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "Art/Shipyard/Web/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "Art/Shipyard/Web/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "Art/Shipyard/exchange.py": "d7e8fbaa825669467c55e10da136aaf84153e542d734547580064c3a278a105b",
+      "Evidence/Builds/Stage-M/flight-build.json": "a03d3bd92f2e72ae43d5562e3901ffb70bf5cc94b1fab4b460e8665053e1bbaa",
+      "Playtest/src/PoseRig.js": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64",
+      "Playtest/src/assets.js": "03a3e6c882b589eb18e983ed0df42c8ecd45e9e21ed147f9927d1642ac87fc67",
+      "Playtest/src/earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/Unity.Burst.dll": "0c8175c0b1c1a104bef5b5c87d154dc8b82f1e6d5a3ead1cd88629b82b41adef",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/Unity.Mathematics.dll": "7ee3b674ed628d93aaafb5a181d93cb72ac8080c12b210af0699ff7b4d94ed5b",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/Unity.RenderPipelines.Core.Runtime.dll": "8221b91c5eecb648b2a2ab08ff7db31c1f8c8aa62f7db2e5098b2f7aa618fadc",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/Unity.RenderPipelines.HighDefinition.Config.Runtime.dll": "60d90f1aeec452bf75932c603bf533e25c694838f1f0ec2421cfd9863cbc3ff3",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/Unity.RenderPipelines.HighDefinition.Runtime.dll": "ea711a4edca1e909b7191314a70eaea01be655961b8b682a718d0a34546438ea",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/Unity.VisualEffectGraph.Runtime.dll": "5bd45488c6549cc481d4f030771aaccaae02cf1b807bea74763026d594f71c30",
+      "Tests/UnityCompile/bin/Release/netstandard2.1/UnityEngine.UI.dll": "c7316770e9120af17ecb8ff353e6033de547f76ae2fb9f5ef7012d25c3fd474a",
+      "Unity/Assets/Editor/RenderAssets.cs": "58f161ac643d48638688e45be6381bb1c251d6af58fabe04ab0690ff522ce460",
+      "Unity/Assets/Editor/SurfaceImporter.cs": "f881b2758554e8468b8d27f0bf5911655d9c8e469a3b0fad80f9d1972d65d4f7",
+      "Unity/Assets/Resources/Fleet/02.bytes": "e1f540df4df6c0bd01b85674826547a707949f70101f4112a521d4bc5dd4688e",
+      "Unity/Assets/Resources/Fleet/05.bytes": "71cbcc5bccbeb852849974b71e102a86025b41f2bc2e590216fd07175c96c3a7",
+      "Unity/Assets/Resources/Fleet/10.bytes": "16e02bc53e7a75cf1e686d26b2e41cd9eda209031ef7ee5f1eb738e6f4039707",
+      "Unity/Assets/Resources/Fleet/24.bytes": "d269360d1b1b069423975fe0a87484bb84848cf309a2eda0d3f67c5b468a7ae7",
+      "Unity/Assets/Resources/FleetLOD/02.bytes": "cd1964c0386d9ebd10241131be844391da30a75d3b2d7be3135187170dc74bc0",
+      "Unity/Assets/Resources/FleetLOD/05.bytes": "3f56560dd78edc32f7026b182ab10f5ceef3c6dbe7566709593049a1f38ed0e0",
+      "Unity/Assets/Resources/FleetLOD/10.bytes": "3a68fa53c9b41223c79e64b3c3acd97d57faf13e05ac0a21af047bbd2fef10d3",
+      "Unity/Assets/Resources/FleetLOD/24.bytes": "2ea674943a9f4c9256c2fb055a386f88e71d9c0278edff1b292a83c0a131c134",
+      "Unity/Assets/Resources/Harbor/Captain.bytes": "2ef9c0cade100b2da213e6ffb3e152e9cd959dd102659a53620613946ecdf932",
+      "Unity/Assets/Resources/Harbor/Crew.bytes": "2bf9a9404a5750fc7cc86ee10d8c9da9a153dea09451d2477b656ececac5e7d4",
+      "Unity/Assets/Resources/Harbor/Market.bytes": "1cfb535f013bb5e656f8e7842d054cc3a391c54af9e06ba94a8d0e057df6f67a",
+      "Unity/Assets/Resources/Harbor/Officer.bytes": "bb299c04c4b280a53463e11f6dbd0250715090bd8dd27087731cc81527a49bb9",
+      "Unity/Assets/Resources/Harbor/Port.bytes": "b6bbbac66fd29458c92748205fa298fcb558a27cff623a098bd7cefee921adc4",
+      "Unity/Assets/Resources/Surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+      "Unity/Assets/Resources/Surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+      "Unity/Assets/Resources/Surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+      "Unity/Assets/Resources/Surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+      "Unity/Assets/Resources/Surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+      "Unity/Assets/Resources/Surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+      "Unity/Assets/Resources/Surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+      "Unity/Assets/Resources/Surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+      "Unity/Assets/Resources/Surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+      "Unity/Assets/Resources/Surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+      "Unity/Assets/Resources/Surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+      "Unity/Assets/Resources/Surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+      "Unity/Assets/Resources/Surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+      "Unity/Assets/Resources/Surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+      "Unity/Assets/Resources/Surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+      "Unity/Assets/Resources/Surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+      "Unity/Assets/Resources/Surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+      "Unity/Assets/Resources/Surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7",
+      "Unity/Assets/Resources/Surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+      "Unity/Assets/Resources/Surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+      "Unity/Assets/Resources/Surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+      "Unity/Assets/Resources/Surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+      "Unity/Assets/Scripts/Art/Compartment.cs": "b56593954ad1daf01e91aa528949bbfd2b94880627f21b74c71be7416d25c6b5",
+      "Unity/Assets/Scripts/Art/FleetMesh.cs": "19b5549ac037f4109495e7ea2da1ec649d92994852ab38135b1173616430d9bd",
+      "Unity/Assets/Scripts/Art/Harbor.cs": "9db486cd3dd6961c8c967543686ac5621c54b25d03de91f441d239f9fe2cad94",
+      "Unity/Assets/Scripts/Client/StageKit.cs": "4dc10eb7449500e20f317971e816f9c7924e6eb422a3c00e60497cca6e621814",
+      "Unity/Assets/Scripts/Rendering/Finish.cs": "ab3ec93715915f91f23152f844c61cfba91023aabde0ecb623f13802b929d546",
+      "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+      "Unity/Packages/manifest.json": "350f768dc961d4322f241867057f63ce92c32aa8929e48476c2d4ef91e1231b0"
+    },
+    "stageMIdenticalFiles": 38
+  },
+  "mode": "--live",
+  "packing": {
+    "cloth": {
+      "mismatch": 0,
+      "packedORM": "961cb66b230973c1d7b951d2da9a91d234d4f79782595c02b55f5d2bbfad6af9",
+      "pixels": 1048576,
+      "straightMaskRGBA": "bdcc085b4db63e986c418e1e8fa86521dcdc3fbccfd48d5a585c52e4fbfbafc2"
+    },
+    "glass": {
+      "mismatch": 0,
+      "packedORM": "1db12ee121c0310512e12101b0b82f31a0289f1960adcc7d11d0fb17edabf052",
+      "pixels": 1048576,
+      "straightMaskRGBA": "d40f2aca8d4bde2ba6b1a032a4edc197163ef6ff56f569d9abe5ae9e556dacbe"
+    },
+    "gold": {
+      "mismatch": 0,
+      "packedORM": "9fe2ad67588ce24a57a4fbc9ff27b4ff5a416c7663679dd38b79d0b168477315",
+      "pixels": 1048576,
+      "straightMaskRGBA": "f8ced3fade5a551925a7d90610dcf4a9e6c7112367b52aa375ba0b26a74dadd3"
+    },
+    "metal": {
+      "mismatch": 0,
+      "packedORM": "774300f93fcef52acdf0fca18a46887bf8e7664c83a2bbe9a3f6a2ed0fb31d0f",
+      "pixels": 1048576,
+      "straightMaskRGBA": "fcd5908c989c564819e864935857c741e6260474e8f4fb1c10fc79e6ee9daa39"
+    },
+    "rock": {
+      "mismatch": 0,
+      "packedORM": "6f7569dc488da4c818fa8592184e94c74d81af9190d6366839692ae0deddae91",
+      "pixels": 1048576,
+      "straightMaskRGBA": "b3ec8c8af61a33b6aa35d07a5009e377dfb6d206d0e7837cee07ce628bcee346"
+    },
+    "wood": {
+      "mismatch": 0,
+      "packedORM": "4cfba9ffe6c38e0a8dda0cdf5b6b093436d403c88a0af6b77e4663d2340ffc3d",
+      "pixels": 1048576,
+      "straightMaskRGBA": "c2d64ce1045a7ebd8c9db48935c78741896e74b3b0f7a9b2a7fc0cf22f446373"
+    }
+  },
+  "policy": {
+    "Surface/cloth.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": true,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/cloth_M.png": {
+      "alpha": "FromInput",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/cloth_N.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC5",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "NormalMap",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/glass.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": true,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/glass_M.png": {
+      "alpha": "FromInput",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/glass_N.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC5",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "NormalMap",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/gold.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": true,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/gold_M.png": {
+      "alpha": "FromInput",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/gold_N.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC5",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "NormalMap",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/metal.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": true,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/metal_M.png": {
+      "alpha": "FromInput",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/metal_N.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC5",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "NormalMap",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/rock.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": true,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/rock_M.png": {
+      "alpha": "FromInput",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/rock_N.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC5",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "NormalMap",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/wood.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": true,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/wood_M.png": {
+      "alpha": "FromInput",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC7",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "Default",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    },
+    "Surface/wood_N.png": {
+      "alpha": "None",
+      "convert": false,
+      "flipGreen": false,
+      "format": "BC5",
+      "preserve": false,
+      "srgb": false,
+      "transparency": false,
+      "type": "NormalMap",
+      "wrapU": "Repeat",
+      "wrapV": "Repeat"
+    }
+  },
+  "primitiveControl": {
+    "fileSHA256": "a11e3e24520676183b3750564b4d9f5a90e8f41fd3523cbfb0c49f3989453da2",
+    "objects": {
+      "Cube": {
+        "id": 10202,
+        "triangles": 12,
+        "uvExtrema": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ],
+        "vertices": 24
+      },
+      "Cylinder": {
+        "id": 10206,
+        "triangles": 80,
+        "uvExtrema": [
+          [
+            0.0006936856079846621,
+            0.00045373811735771596
+          ],
+          [
+            0.9997491240501404,
+            0.999430775642395
+          ]
+        ],
+        "vertices": 88
+      }
+    },
+    "samples": {
+      "Cube": {
+        "count": 153,
+        "layers": {
+          "cabin": 90,
+          "deck": 60,
+          "robot": 3
+        },
+        "minFlightAxisCos": 0.999999999941063,
+        "minPositiveAxisCos": 1.0,
+        "sameChartPoint": 127
+      },
+      "Cylinder": {
+        "count": 159,
+        "layers": {
+          "cabin": 54,
+          "deck": 24,
+          "robot": 81
+        },
+        "minFlightAxisCos": 0.9921339807977995,
+        "minPositiveAxisCos": 0.8797512492594769,
+        "sameChartPoint": 0
+      }
+    },
+    "serializedVersion": "2022.3.54f1"
+  }
+}

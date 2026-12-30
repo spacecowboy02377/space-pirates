@@ -1,0 +1,41 @@
+{
+  "trial": false,
+  "ships": "6d279b1279fab186c15038a0ab32c47425065cffef11102bc0807b2e5f76005d",
+  "sail": {
+    "shots": 57,
+    "placements": 114,
+    "curtains": 20,
+    "maxDrift": 3.8266474299528865e-15,
+    "maxError": 1.7763568394002505e-15,
+    "maxScanner": 0,
+    "inputs": "d8df2022fc5e33d8fb3698cff65a9ab997c258eef68d57931ddf168be6cb2157",
+    "exactMatch": "07000b79bca40a2e218a0807d6666e59f5676f24bae27fe11afa5fadb9a00caa"
+  },
+  "far": {
+    "ranges": [
+      290,
+      291,
+      226,
+      225
+    ],
+    "tested": {
+      "10": 576,
+      "24": 789,
+      "02": 913,
+      "05": 700
+    },
+    "hits": 2978,
+    "matched": {
+      "hits.json": "c210f0eec3dd83f3cf9d594ac3349f8aa2d64bb495fd615026d8bdc657716bcc",
+      "handoff.json": "672b0b9dfaa8472057fdea86bc0bec640a789c62c8edad47934c6ad51ce93dee",
+      "02-near-glb.json": "aa6943ccda56e98556b67564b9c6dd383ef1c47332b815c142ea357cadc7b502",
+      "02-far-glb.json": "831f6887bcb7fab1ecb33f750457e3b8d4d7bf853ea2ae6b5bc177fa7aa0303d",
+      "05-near-glb.json": "02e6d7c123e9cf609def729fc17d0df4556c417f97b882aeba6e410495461494",
+      "05-far-glb.json": "6374e1555093dabb696ee5e25ebc48326147029bbe9489a73a96c611152e62be",
+      "10-near-glb.json": "cb0c92d39afb74dc5c32732e1e1efc97051eba1d19c0bc8b9bb75cfafb0e220b",
+      "10-far-glb.json": "456d9947173bcbf355fa72ff9c968f73160f237987195b06e62c9c72eebcd786",
+      "24-near-glb.json": "a4c2176525cf9fa74ce988ed70920d60678886a86b033e844a02947f8e8a8f44",
+      "24-far-glb.json": "3cb5ddcda60226e558a0d1a66759ffc52037310818113dd7c5e40c623c2762fa"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "note": "Initial 5-process runs, default CLR settings, before controlling collections. Variable cold allocations including a higher median in the current-tree run. Not the controlled final cost gate.",
+  "samples": {
+    "before": [
+      {
+        "coldEightTiers": 145610784,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25613608
+      },
+      {
+        "coldEightTiers": 145616400,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25613000
+      },
+      {
+        "coldEightTiers": 145616400,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25615320
+      },
+      {
+        "coldEightTiers": 145624376,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25612888
+      },
+      {
+        "coldEightTiers": 145616912,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25612920
+      }
+    ],
+    "owned": [
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25612160
+      },
+      {
+        "coldEightTiers": 145622352,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610384
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25616200
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610408
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610456
+      }
+    ],
+    "paired": [
+      {
+        "coldEightTiers": 145608048,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610384
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610400
+      },
+      {
+        "coldEightTiers": 145606840,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25611744
+      },
+      {
+        "coldEightTiers": 145608048,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610920
+      },
+      {
+        "coldEightTiers": 145608048,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610328
+      }
+    ],
+    "unwired": [
+      {
+        "coldEightTiers": 145613224,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25611624
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610416
+      },
+      {
+        "coldEightTiers": 145608048,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610368
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610376
+      },
+      {
+        "coldEightTiers": 145616024,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610416
+      }
+    ],
+    "bridge": [
+      {
+        "coldEightTiers": 145622352,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610448
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25614944
+      },
+      {
+        "coldEightTiers": 145615696,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610384
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25617064
+      },
+      {
+        "coldEightTiers": 145608048,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610424
+      }
+    ],
+    "current": [
+      {
+        "coldEightTiers": 145620848,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25610368
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25614320
+      },
+      {
+        "coldEightTiers": 145614536,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25612760
+      },
+      {
+        "coldEightTiers": 145620728,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25612304
+      },
+      {
+        "coldEightTiers": 145620728,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25614320
+      }
+    ]
+  }
+}

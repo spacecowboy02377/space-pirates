@@ -1,0 +1,44 @@
+> dotnet build Tests/Slipstream/Check.csproj -c Release --disable-build-servers -m:1
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Check -> D:\space pirates\Tests\Slipstream\bin\Release\net8.0\Check.dll
+  Check -> D:\space pirates\Tests\Slipstream\bin\Release\netstandard2.1\Check.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.40
+
+> dotnet Tests/Slipstream/bin/Release/net8.0/Check.dll Tests/Slipstream/obj/trace.jsonl
+Unity stage API: Slipstream(StageKit), Draw(World, Ship, Hand, float), Reset(), Dispose()
+Managed: 24 ribbons aligned with Instruments wind at tick 240
+Camera, aim centre and stalled snapshots clear; 1000 managed batches: 0 B; simulation unchanged
+All rooms, vessel states, berth and mining exclusions OK
+Session: 135 wire snapshots across four hulls
+
+> node Tests/Slipstream/flight.mjs
+Flight: 24 ribbons on the reflected wind
+Flight: helm-only open space gating OK
+Flight stage API: Slipstream(scene), draw(w,s,h,dt), reset(), dispose(); travel, stall, rewind and teardown OK
+
+> node Tests/Slipstream/parity.mjs
+{
+  "snapshots": 135,
+  "active": 120,
+  "designs": [
+    2,
+    5,
+    10,
+    24
+  ],
+  "ribbons": 2880,
+  "minDot": 0.9999999999942634,
+  "maxOffset": 0.0002831650483159191,
+  "maxWidth": 0.0000036032760523645874,
+  "maxInk": 0.0000017119565867973474,
+  "withWind": true,
+  "against": true
+}
+
+PASS

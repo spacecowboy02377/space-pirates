@@ -1,0 +1,75 @@
+{
+  "duration": 23.700033,
+  "wallMs": 23711,
+  "verifiedStageFiles": 75,
+  "decoded": 1409,
+  "distinctTransitions": 1408,
+  "changesPerSecond": 59.41,
+  "maxChangedGapMs": 63.6,
+  "p95IntervalMs": 17.9,
+  "largestIntervalMs": 63.6,
+  "largestGapSeconds": [
+    1.2381,
+    1.3017
+  ],
+  "intervalsOverOneThirtieth": 7,
+  "maxTimestampErrorUs": 0.0,
+  "fractionChangedP10MedianP90": [
+    0.0339,
+    0.0993,
+    0.2223
+  ],
+  "changesInEachFullSecond": [
+    59,
+    57,
+    59,
+    60,
+    59,
+    60,
+    58,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    59,
+    58,
+    60,
+    59,
+    60,
+    59,
+    59,
+    60,
+    60,
+    60
+  ],
+  "missileHullPct": [
+    45,
+    14
+  ],
+  "missileRounds": [
+    68,
+    67
+  ],
+  "approachMetres": [
+    184,
+    29
+  ],
+  "firstObservedMs": {
+    "volley": 5767,
+    "missileSelected": 7929,
+    "missileLaunched": 8531,
+    "disabled": 9969,
+    "boarded": 19326,
+    "surrender": 22208
+  },
+  "sha256": {
+    "Underway.mp4": "40fd62868366d1ebb4e41965243ad060e244da98b3413f7ad41059a23530e22a",
+    "Contact.jpg": "5c924b060ebd806f049e06f43de3bc305e869e66c2b405134638c25ae9f8d0a7",
+    "take.json": "38767e438c413b5527e87538019f0964c0cf85cd1baae713cbcd6982cf69a0ec",
+    "samples.json": "e1749aaac06afac7356aca76933a67c08d5ca3438cd2eb376faa67539ea96e52",
+    "Details.png": "8d9ce3c7c436fd327636f53a0b664439ad6f414b284b7545f1ab52cce041bb82",
+    "measurements.json": "9ceabc593409ae9f83135294f146064da4dd16944af6e392540e4a31c921c532"
+  }
+}

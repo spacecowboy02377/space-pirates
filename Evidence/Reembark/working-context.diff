@@ -1,0 +1,38 @@
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -11,3 +11,3 @@
+ const axis=(a,b)=>Number(held.has(b))-Number(held.has(a));
+-let renewal,opener,trimAt=0,blurred=false,hudHidden=false;
++let renewal,joinTimer,opener,trimAt=0,blurred=false,hudHidden=false;
+ const send=(d)=>{if(ws?.readyState===1)ws.send(d instanceof Uint8Array?d:JSON.stringify(d));};
+@@ -50,3 +50,3 @@
+   const lost=signalLost();
+-  if(!inGame){inGame=true;loading=false;$('menu').hidden=true;$('loading').hidden=true;$('game').hidden=false;$('sky').focus();readout.reset();recentFrame=0;frames=fps=0;
++  if(!inGame){stopJoinTimer();inGame=true;loading=false;$('menu').hidden=true;$('loading').hidden=true;$('game').hidden=false;$('sky').focus();readout.reset();recentFrame=0;frames=fps=0;
+    sound.start();scene.reset();uiRefresh=true;
+@@ -102,3 +102,3 @@
+   started=true;send(config);say('progress',mode==='join'?'Joining your captain…':'Clearing the mooring ring…');
+-  setTimeout(()=>{if(started&&n===run&&loading)report('Join timed out. Confirm the address, crew code and port.');},18000);
++  joinTimer=setTimeout(()=>{if(started&&n===run&&loading)report('Join timed out. Confirm the address, crew code and port.');},18000);
+  }catch(err){if(n===run){
+@@ -119,2 +119,3 @@
+ function signalLost(){return ship?.mode===3||ship?.mode===4;}
++function stopJoinTimer(){if(joinTimer!=null){clearTimeout(joinTimer);joinTimer=undefined;}}
+ function stopRenewal(){if(renewal!=null){clearInterval(renewal);renewal=undefined;}}
+@@ -166,4 +167,5 @@
+ function leave(reset=true){
+- run++;resetInput(true);started=loading=inGame=pause=false;mouseTrack=hudHidden=false;opener=null;
++ run++;stopJoinTimer();resetInput(true);started=loading=inGame=pause=false;mouseTrack=hudHidden=false;opener=null;
+  send({op:'stop'});sound.end();state=ship=hand=null;
++ if(scene?.packet)scene.reset();
+  $('game').hidden=true;$('loading').hidden=true;$('menu').hidden=false;$('loss').hidden=true;
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -78,2 +78,7 @@
+   this.grapnels?.reset();this.salvos?.reset();this.wreckage?.reset();this.slipstream?.reset();
++  if(this.packet){
++   this.home=this.s=this.hand=null;this.market.visible=this.cabin.visible=false;
++   // No next draw on the menu to release render items or the last bound attributes.
++   this.r.renderLists.dispose();this.r.resetState();
++  }
+   if(this.weather)this.weather.visible=false;

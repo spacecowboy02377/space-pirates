@@ -1,0 +1,45 @@
+{
+  "tier": "fast",
+  "started_utc": "20261229T094938Z",
+  "seconds": 9.09,
+  "passed": 3,
+  "failed": 0,
+  "timeout": 300,
+  "results": [
+    {
+      "name": "Simulation",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.83,
+      "log": "Simulation.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "Session",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.12,
+      "log": "Session.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "Trials",
+      "args": [
+        "short"
+      ],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.14,
+      "log": "Trials.log",
+      "diagnostics": [],
+      "scenarios": {}
+    }
+  ]
+}

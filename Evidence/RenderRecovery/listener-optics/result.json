@@ -1,0 +1,2625 @@
+{
+  "kind": "Stage-J + probe-refresh.diff",
+  "origin": "http://127.0.0.1:39463",
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "optics": true,
+  "bundle": "33d97b13bc37c7a38b56fc8e379222f943145caa58f90126da0982c22cf38878",
+  "dll": "798eb5756d0056e21b3f02beaca6fb25c48702611a0ee880781905a9fe243b73",
+  "saves": "D:\\space pirates\\Evidence\\RenderRecovery\\listener-optics\\private-vznkMW\\Saves",
+  "starts": 1,
+  "pages": 1,
+  "sockets": 1,
+  "drops": 0,
+  "backwards": false,
+  "errors": [],
+  "blocked": [],
+  "messages": [
+    "[DOM] Input elements should have autocomplete attributes (suggested: \"username\"): (More info: https://goo.gl/9p2vKq) %o",
+    "THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.",
+    "[.WebGL-0x1f9400629600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1f9400629600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1f9400629600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1f9400629600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+    "THREE.WebGLRenderer: Context Lost.",
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "THREE.WebGLRenderer: Context Restored.",
+    "THREE.WebGLRenderer: Context Lost.",
+    "THREE.WebGLRenderer: Context Restored."
+  ],
+  "controls": [
+    {
+      "op": "start"
+    },
+    {
+      "op": "move",
+      "z": 0,
+      "at": 0
+    },
+    {
+      "op": "press",
+      "key": "ore",
+      "at": 64
+    },
+    {
+      "op": "press",
+      "key": "course",
+      "at": 64
+    },
+    {
+      "op": "press",
+      "key": "tab:4",
+      "at": 574
+    },
+    {
+      "op": "press",
+      "key": "tab:0",
+      "at": 591
+    },
+    {
+      "op": "press",
+      "key": "tab:4",
+      "at": 873
+    },
+    {
+      "op": "press",
+      "key": "tab:0",
+      "at": 891
+    },
+    {
+      "op": "move",
+      "z": 1,
+      "at": 896
+    },
+    {
+      "op": "move",
+      "z": 1,
+      "at": 897
+    },
+    {
+      "op": "move",
+      "z": 0,
+      "at": 901
+    },
+    {
+      "op": "press",
+      "key": "brake",
+      "at": 972
+    }
+  ],
+  "cycles": [
+    {
+      "lost": {
+        "type": "webglcontextlost",
+        "trusted": true,
+        "prevented": true,
+        "lost": true,
+        "ms": 15039
+      },
+      "lossFrame": 337,
+      "during": {
+        "isLost": true,
+        "hud": {
+          "game": true,
+          "hud": true,
+          "visible": true,
+          "code": "Hull 02  /  #1",
+          "ship": "Keelwing",
+          "berth": "Captain   /   Helm",
+          "target": "Iron · 2",
+          "distance": "40 m",
+          "speeds": "SOL +97   /   ALT 285 m   /   0.0 m/s",
+          "readiness": "Ready   /   70 rounds   /   6 flares   /   0% sail",
+          "radar": 84792,
+          "scope": 2415,
+          "muted": true,
+          "calls": 0
+        },
+        "wire": {
+          "frame": 343,
+          "id": 1,
+          "ship": 1,
+          "design": 2,
+          "lock": 2,
+          "throttle": 0,
+          "nav": 0,
+          "position": {
+            "x": 25.275423,
+            "y": 1246.146,
+            "z": 94.76663
+          },
+          "speed": 2.8319658e-7,
+          "room": 1,
+          "paused": false,
+          "online": false
+        }
+      },
+      "restored": {
+        "type": "webglcontextrestored",
+        "trusted": true,
+        "prevented": false,
+        "lost": false,
+        "ms": 15525
+      },
+      "after": {
+        "frames": [
+          {
+            "errors": [],
+            "hull": {
+              "draws": 21,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 55,
+                "format": 35907,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal.png",
+                "range": 46,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58d0f44ff835c4b5e2969c45c0469e1ff96fa20f6da127d68d92c9c3287d8229"
+              },
+              "normalMap": {
+                "id": 59,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal_N.png",
+                "range": 189,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "00fd1a4e0f409dd810eacc6f4a791be1f513c15b3ab21dda990ef97a23c2ef7a"
+              },
+              "roughnessMap": {
+                "id": 58,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 206,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "1cf8f286d573dd8ab59c4e06c63453980f65d9f5ba121afc2345d5dd10d1753e"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "sail": {
+              "draws": 8,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 76,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "emissiveMap": {
+                "id": 76,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "normalMap": {
+                "id": 71,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/cloth_N.png",
+                "range": 201,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43b144db8bac09812c2cb4035effcc539723b2c42127fcb60f35b177ae32b58c"
+              },
+              "roughnessMap": {
+                "id": 70,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "281feddb929efa267c4ceee399b264bb7ae98faaffefbfa848010b0770276506"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "stone": {
+              "draws": 1,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 80,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "bumpMap": {
+                "id": 80,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "crystal": {
+              "draws": 1,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 81,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "emissiveMap": {
+                "id": 81,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "motion": {
+              "draws": 62,
+              "screen": false,
+              "target": 83,
+              "zbuffer": {
+                "id": 53,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              }
+            },
+            "taa": {
+              "draws": 1,
+              "screen": false,
+              "target": 84,
+              "current": {
+                "id": 52,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 1.8003990650177002,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "f0df20fc2aa50b0461aabb2cf90e588292c587891ebf0edd79a1bce8ec417309"
+              },
+              "velocity": {
+                "id": 83,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 836.5006642341614,
+                "nonzero": 0.5353054470486112,
+                "patch": [
+                  384,
+                  384
+                ],
+                "coverage": 78934,
+                "motion": 78934,
+                "sha256": "fbca69363ac0e9c112a2ac68164ab1a2727afd5bc4585a5bf2a42c0c81ed8e40"
+              },
+              "zbuffer": {
+                "id": 53,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              },
+              "history": {
+                "id": 86,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 1.2945351600646973,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "4beceee7ff1560863d8087626f56705a8ca00beda5e5f2711db506750b2fa962"
+              },
+              "out": {
+                "id": 84,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8770520687103271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "87256006feec052fc88b127e1522bd8e151ff66d8eb1e0dfd9b210d90ef788af"
+              },
+              "hold": 1,
+              "shutter": 0.2999999999999782
+            },
+            "glow": {
+              "draws": 1,
+              "screen": false,
+              "target": 85,
+              "tex": {
+                "id": 84,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8770520687103271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "87256006feec052fc88b127e1522bd8e151ff66d8eb1e0dfd9b210d90ef788af"
+              },
+              "out": {
+                "id": 85,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.13671875,
+                "nonzero": 0.0916358024691358,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "8601d8dc94f497ef929fe12b8690275be38047d604903f04966850249c8a6954"
+              }
+            },
+            "present": {
+              "draws": 1,
+              "screen": true,
+              "tex": {
+                "id": 84,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8770520687103271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "87256006feec052fc88b127e1522bd8e151ff66d8eb1e0dfd9b210d90ef788af"
+              },
+              "halo": {
+                "id": 85,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.13671875,
+                "nonzero": 0.0916358024691358,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "8601d8dc94f497ef929fe12b8690275be38047d604903f04966850249c8a6954"
+              }
+            },
+            "lost": false,
+            "rgb": {
+              "range": 255,
+              "nonzero": 0.9999054783950617
+            }
+          },
+          {
+            "errors": [],
+            "hull": {
+              "draws": 21,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 55,
+                "format": 35907,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal.png",
+                "range": 46,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58d0f44ff835c4b5e2969c45c0469e1ff96fa20f6da127d68d92c9c3287d8229"
+              },
+              "normalMap": {
+                "id": 59,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal_N.png",
+                "range": 189,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "00fd1a4e0f409dd810eacc6f4a791be1f513c15b3ab21dda990ef97a23c2ef7a"
+              },
+              "roughnessMap": {
+                "id": 58,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 206,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "1cf8f286d573dd8ab59c4e06c63453980f65d9f5ba121afc2345d5dd10d1753e"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "sail": {
+              "draws": 8,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 76,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "emissiveMap": {
+                "id": 76,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "normalMap": {
+                "id": 71,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/cloth_N.png",
+                "range": 201,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43b144db8bac09812c2cb4035effcc539723b2c42127fcb60f35b177ae32b58c"
+              },
+              "roughnessMap": {
+                "id": 70,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "281feddb929efa267c4ceee399b264bb7ae98faaffefbfa848010b0770276506"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "stone": {
+              "draws": 1,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 80,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "bumpMap": {
+                "id": 80,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "crystal": {
+              "draws": 1,
+              "screen": false,
+              "target": 52,
+              "depth": 53,
+              "map": {
+                "id": 81,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "emissiveMap": {
+                "id": 81,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "envMap": {
+                "id": 49,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "motion": {
+              "draws": 59,
+              "screen": false,
+              "target": 83,
+              "zbuffer": {
+                "id": 53,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              }
+            },
+            "taa": {
+              "draws": 1,
+              "screen": false,
+              "target": 86,
+              "current": {
+                "id": 52,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 1.4146547317504883,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "a027aefab4f2b4bc96e051805af05bf4a01e6e0ee068172d503d60e9eafa4632"
+              },
+              "velocity": {
+                "id": 83,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 86.06255722045898,
+                "nonzero": 0.3152058919270833,
+                "patch": [
+                  384,
+                  384
+                ],
+                "coverage": 46479,
+                "motion": 46479,
+                "sha256": "ca82b05b0d08890be291d38134f80ed8c9f86ef4431bcdd05c8acf1a19c0a57a"
+              },
+              "zbuffer": {
+                "id": 53,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              },
+              "history": {
+                "id": 84,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8770520687103271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "87256006feec052fc88b127e1522bd8e151ff66d8eb1e0dfd9b210d90ef788af"
+              },
+              "out": {
+                "id": 86,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8677630424499512,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "bd4d2d9df658f5af28f1a35c65b94744bbc35e4388b08beb5b2676a8fa845329"
+              },
+              "hold": 1,
+              "shutter": 0.2999999999999782
+            },
+            "glow": {
+              "draws": 1,
+              "screen": false,
+              "target": 85,
+              "tex": {
+                "id": 86,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8677630424499512,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "bd4d2d9df658f5af28f1a35c65b94744bbc35e4388b08beb5b2676a8fa845329"
+              },
+              "out": {
+                "id": 85,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.59765625,
+                "nonzero": 0.09037037037037036,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "d6bf27acb2c0850a2dc4ec051209ed1c43807bc8728d28ee2553d3c0268cef2b"
+              }
+            },
+            "present": {
+              "draws": 1,
+              "screen": true,
+              "tex": {
+                "id": 86,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8677630424499512,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "bd4d2d9df658f5af28f1a35c65b94744bbc35e4388b08beb5b2676a8fa845329"
+              },
+              "halo": {
+                "id": 85,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.59765625,
+                "nonzero": 0.09037037037037036,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "d6bf27acb2c0850a2dc4ec051209ed1c43807bc8728d28ee2553d3c0268cef2b"
+              }
+            },
+            "lost": false,
+            "rgb": {
+              "range": 255,
+              "nonzero": 0.9999440586419753
+            }
+          }
+        ],
+        "hud": {
+          "game": true,
+          "hud": true,
+          "visible": true,
+          "code": "Hull 02  /  #1",
+          "ship": "Keelwing",
+          "berth": "Captain   /   Helm",
+          "target": "Iron · 2",
+          "distance": "40 m",
+          "speeds": "SOL +100   /   ALT 285 m   /   0.0 m/s",
+          "readiness": "Ready   /   70 rounds   /   6 flares   /   0% sail",
+          "radar": 84826,
+          "scope": 2447,
+          "muted": true,
+          "calls": 209
+        },
+        "wire": {
+          "frame": 507,
+          "id": 1,
+          "ship": 1,
+          "design": 2,
+          "lock": 2,
+          "throttle": 0,
+          "nav": 0,
+          "position": {
+            "x": 25.275423,
+            "y": 1246.146,
+            "z": 94.76663
+          },
+          "speed": 9.892242e-14,
+          "room": 1,
+          "paused": false,
+          "online": false
+        }
+      },
+      "panel": {
+        "name": "Repairs",
+        "closed": true
+      }
+    },
+    {
+      "lost": {
+        "type": "webglcontextlost",
+        "trusted": true,
+        "prevented": true,
+        "lost": true,
+        "ms": 23933
+      },
+      "lossFrame": 604,
+      "during": {
+        "isLost": true,
+        "hud": {
+          "game": true,
+          "hud": true,
+          "visible": true,
+          "code": "Hull 02  /  #1",
+          "ship": "Keelwing",
+          "berth": "Captain   /   Helm",
+          "target": "Iron · 2",
+          "distance": "40 m",
+          "speeds": "SOL +79   /   ALT 285 m   /   0.0 m/s",
+          "readiness": "Ready   /   70 rounds   /   6 flares   /   0% sail",
+          "radar": 84826,
+          "scope": 2447,
+          "muted": true,
+          "calls": 0
+        },
+        "wire": {
+          "frame": 629,
+          "id": 1,
+          "ship": 1,
+          "design": 2,
+          "lock": 2,
+          "throttle": 0,
+          "nav": 0,
+          "position": {
+            "x": 25.275423,
+            "y": 1246.146,
+            "z": 94.76663
+          },
+          "speed": 1.5562175e-18,
+          "room": 1,
+          "paused": false,
+          "online": false
+        }
+      },
+      "restored": {
+        "type": "webglcontextrestored",
+        "trusted": true,
+        "prevented": false,
+        "lost": false,
+        "ms": 25054
+      },
+      "after": {
+        "frames": [
+          {
+            "errors": [],
+            "hull": {
+              "draws": 21,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 97,
+                "format": 35907,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal.png",
+                "range": 46,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58d0f44ff835c4b5e2969c45c0469e1ff96fa20f6da127d68d92c9c3287d8229"
+              },
+              "normalMap": {
+                "id": 101,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal_N.png",
+                "range": 189,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "00fd1a4e0f409dd810eacc6f4a791be1f513c15b3ab21dda990ef97a23c2ef7a"
+              },
+              "roughnessMap": {
+                "id": 100,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 206,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "1cf8f286d573dd8ab59c4e06c63453980f65d9f5ba121afc2345d5dd10d1753e"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "sail": {
+              "draws": 8,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 118,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "emissiveMap": {
+                "id": 118,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "normalMap": {
+                "id": 113,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/cloth_N.png",
+                "range": 201,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43b144db8bac09812c2cb4035effcc539723b2c42127fcb60f35b177ae32b58c"
+              },
+              "roughnessMap": {
+                "id": 112,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "281feddb929efa267c4ceee399b264bb7ae98faaffefbfa848010b0770276506"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "stone": {
+              "draws": 1,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 122,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "bumpMap": {
+                "id": 122,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "crystal": {
+              "draws": 1,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 123,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "emissiveMap": {
+                "id": 123,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "motion": {
+              "draws": 62,
+              "screen": false,
+              "target": 125,
+              "zbuffer": {
+                "id": 95,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              }
+            },
+            "taa": {
+              "draws": 1,
+              "screen": false,
+              "target": 128,
+              "current": {
+                "id": 94,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 1.8003990650177002,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "0b288d7437eb038e784656e46c2a1619e3617e217af0fdef4701ead4a3e8707c"
+              },
+              "velocity": {
+                "id": 125,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 2758.0015954971313,
+                "nonzero": 0.5498996310763888,
+                "patch": [
+                  384,
+                  384
+                ],
+                "coverage": 81086,
+                "motion": 81086,
+                "sha256": "861bf4debd7436b9cd6f72eb469106ff67ec0592308c8f100532d54d4a766cc1"
+              },
+              "zbuffer": {
+                "id": 95,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              },
+              "history": {
+                "id": 126,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 1.2945351600646973,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "079987db80d784e8bdbf8e38c550840ee03325044f5d5af916b9d203862744cb"
+              },
+              "out": {
+                "id": 128,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8765637874603271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "a01d653fa40ad0a3526203fbfec05fc66c7522bd39b7c7f83831e8c8f68520fc"
+              },
+              "hold": 1,
+              "shutter": 0.2999999999999782
+            },
+            "glow": {
+              "draws": 1,
+              "screen": false,
+              "target": 127,
+              "tex": {
+                "id": 128,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8765637874603271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "a01d653fa40ad0a3526203fbfec05fc66c7522bd39b7c7f83831e8c8f68520fc"
+              },
+              "out": {
+                "id": 127,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.13671875,
+                "nonzero": 0.09268518518518519,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "9104735a7c2489e64cf4940c71632108858d2d8d815e4aab7fb4c9358cfda1af"
+              }
+            },
+            "present": {
+              "draws": 1,
+              "screen": true,
+              "tex": {
+                "id": 128,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8765637874603271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "a01d653fa40ad0a3526203fbfec05fc66c7522bd39b7c7f83831e8c8f68520fc"
+              },
+              "halo": {
+                "id": 127,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.13671875,
+                "nonzero": 0.09268518518518519,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "9104735a7c2489e64cf4940c71632108858d2d8d815e4aab7fb4c9358cfda1af"
+              }
+            },
+            "lost": false,
+            "rgb": {
+              "range": 255,
+              "nonzero": 0.9999054783950617
+            }
+          },
+          {
+            "errors": [],
+            "hull": {
+              "draws": 21,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 97,
+                "format": 35907,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal.png",
+                "range": 46,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58d0f44ff835c4b5e2969c45c0469e1ff96fa20f6da127d68d92c9c3287d8229"
+              },
+              "normalMap": {
+                "id": 101,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/metal_N.png",
+                "range": 189,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "00fd1a4e0f409dd810eacc6f4a791be1f513c15b3ab21dda990ef97a23c2ef7a"
+              },
+              "roughnessMap": {
+                "id": 100,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 206,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "1cf8f286d573dd8ab59c4e06c63453980f65d9f5ba121afc2345d5dd10d1753e"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "sail": {
+              "draws": 8,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 118,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "emissiveMap": {
+                "id": 118,
+                "format": 35907,
+                "w": 1024,
+                "h": 768,
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+              },
+              "normalMap": {
+                "id": 113,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "/surface/cloth_N.png",
+                "range": 201,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43b144db8bac09812c2cb4035effcc539723b2c42127fcb60f35b177ae32b58c"
+              },
+              "roughnessMap": {
+                "id": 112,
+                "format": 32856,
+                "w": 1024,
+                "h": 1024,
+                "src": "canvas",
+                "range": 248,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "281feddb929efa267c4ceee399b264bb7ae98faaffefbfa848010b0770276506"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "stone": {
+              "draws": 1,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 122,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "bumpMap": {
+                "id": 122,
+                "format": 32856,
+                "w": 256,
+                "h": 256,
+                "src": "Uint8Array",
+                "range": 242,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "crystal": {
+              "draws": 1,
+              "screen": false,
+              "target": 94,
+              "depth": 95,
+              "map": {
+                "id": 123,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "emissiveMap": {
+                "id": 123,
+                "format": 32856,
+                "w": 192,
+                "h": 128,
+                "src": "Uint8Array",
+                "range": 235,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+              },
+              "envMap": {
+                "id": 91,
+                "format": 34842,
+                "w": 1536,
+                "h": 2048,
+                "range": 0.08013916015625,
+                "nonzero": 0.75,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+              }
+            },
+            "motion": {
+              "draws": 59,
+              "screen": false,
+              "target": 125,
+              "zbuffer": {
+                "id": 95,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              }
+            },
+            "taa": {
+              "draws": 1,
+              "screen": false,
+              "target": 126,
+              "current": {
+                "id": 94,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 1.4146473407745361,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "9fd0ac971f9b21dd958fc788621e3e7062436873402937a003352c4e9c459b26"
+              },
+              "velocity": {
+                "id": 125,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 86.06255722045898,
+                "nonzero": 0.3152058919270833,
+                "patch": [
+                  384,
+                  384
+                ],
+                "coverage": 46479,
+                "motion": 46479,
+                "sha256": "b2ef4ed98959d6c172daaab265f1b6c51907103e8fa3d548da0b9f3bcfc80334"
+              },
+              "zbuffer": {
+                "id": 95,
+                "format": 33190,
+                "w": 960,
+                "h": 540
+              },
+              "history": {
+                "id": 128,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8765637874603271,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "a01d653fa40ad0a3526203fbfec05fc66c7522bd39b7c7f83831e8c8f68520fc"
+              },
+              "out": {
+                "id": 126,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8687396049499512,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "4dc42b33bbf0822b7d2f3ac904c9b999248bfb8478e9dad79b0858a8dabab4d4"
+              },
+              "hold": 1,
+              "shutter": 0.2999999999999782
+            },
+            "glow": {
+              "draws": 1,
+              "screen": false,
+              "target": 127,
+              "tex": {
+                "id": 126,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8687396049499512,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "4dc42b33bbf0822b7d2f3ac904c9b999248bfb8478e9dad79b0858a8dabab4d4"
+              },
+              "out": {
+                "id": 127,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.40234375,
+                "nonzero": 0.09104938271604938,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "715f2f9889e0a7f12c424f3c0436bc93554b06c84b9c5ef8b185da9d63253759"
+              }
+            },
+            "present": {
+              "draws": 1,
+              "screen": true,
+              "tex": {
+                "id": 126,
+                "format": 34842,
+                "w": 960,
+                "h": 540,
+                "range": 0.8687396049499512,
+                "nonzero": 1,
+                "patch": [
+                  64,
+                  64
+                ],
+                "sha256": "4dc42b33bbf0822b7d2f3ac904c9b999248bfb8478e9dad79b0858a8dabab4d4"
+              },
+              "halo": {
+                "id": 127,
+                "format": 34842,
+                "w": 240,
+                "h": 135,
+                "range": 5.40234375,
+                "nonzero": 0.09104938271604938,
+                "patch": [
+                  240,
+                  135
+                ],
+                "sha256": "715f2f9889e0a7f12c424f3c0436bc93554b06c84b9c5ef8b185da9d63253759"
+              }
+            },
+            "lost": false,
+            "rgb": {
+              "range": 255,
+              "nonzero": 0.9999440586419753
+            }
+          }
+        ],
+        "hud": {
+          "game": true,
+          "hud": true,
+          "visible": true,
+          "code": "Hull 02  /  #1",
+          "ship": "Keelwing",
+          "berth": "Captain   /   Helm",
+          "target": "Iron · 2",
+          "distance": "40 m",
+          "speeds": "SOL +15   /   ALT 285 m   /   0.0 m/s",
+          "readiness": "Ready   /   70 rounds   /   6 flares   /   0% sail",
+          "radar": 84826,
+          "scope": 2447,
+          "muted": true,
+          "calls": 209
+        },
+        "wire": {
+          "frame": 799,
+          "id": 1,
+          "ship": 1,
+          "design": 2,
+          "lock": 2,
+          "throttle": 0,
+          "nav": 0,
+          "position": {
+            "x": 25.275423,
+            "y": 1246.146,
+            "z": 94.76663
+          },
+          "speed": 0,
+          "room": 1,
+          "paused": false,
+          "online": false
+        }
+      },
+      "panel": {
+        "name": "Repairs",
+        "closed": true
+      }
+    }
+  ],
+  "finished": true,
+  "chrome": "159.0.8154.113",
+  "candidate": "62e0e3d0496ee23472e791150b9eaaa5a3a4958a772c401538a458cf4ec1061f",
+  "patch": "ab7bc36fd3b675920f0aa2e70e5df4b26a1f6d96f2c7cc556e9050ffa9c52ac7",
+  "listener": "  // Three restores its renderer first. The GPU-only light probe needs a new bake.\n  e.addEventListener('webglcontextrestored',()=>{\n   if(!this.yard.ibl)return;\n   this.yard.ibl=C0(this.r,this.yard.sky);\n   this.scene.environment=this.yard.ibl.texture;\n  });",
+  "served": "62e0e3d0496ee23472e791150b9eaaa5a3a4958a772c401538a458cf4ec1061f",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "before": {
+    "frames": [
+      {
+        "errors": [],
+        "hull": {
+          "draws": 21,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 11,
+            "format": 35907,
+            "w": 1024,
+            "h": 1024,
+            "src": "/surface/metal.png",
+            "range": 46,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "58d0f44ff835c4b5e2969c45c0469e1ff96fa20f6da127d68d92c9c3287d8229"
+          },
+          "normalMap": {
+            "id": 15,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "/surface/metal_N.png",
+            "range": 189,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "00fd1a4e0f409dd810eacc6f4a791be1f513c15b3ab21dda990ef97a23c2ef7a"
+          },
+          "roughnessMap": {
+            "id": 14,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "canvas",
+            "range": 206,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "1cf8f286d573dd8ab59c4e06c63453980f65d9f5ba121afc2345d5dd10d1753e"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "sail": {
+          "draws": 8,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 32,
+            "format": 35907,
+            "w": 1024,
+            "h": 768,
+            "range": 248,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+          },
+          "emissiveMap": {
+            "id": 32,
+            "format": 35907,
+            "w": 1024,
+            "h": 768,
+            "range": 248,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+          },
+          "normalMap": {
+            "id": 27,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "/surface/cloth_N.png",
+            "range": 201,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43b144db8bac09812c2cb4035effcc539723b2c42127fcb60f35b177ae32b58c"
+          },
+          "roughnessMap": {
+            "id": 26,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "canvas",
+            "range": 248,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "281feddb929efa267c4ceee399b264bb7ae98faaffefbfa848010b0770276506"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "stone": {
+          "draws": 1,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 36,
+            "format": 32856,
+            "w": 256,
+            "h": 256,
+            "src": "Uint8Array",
+            "range": 242,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+          },
+          "bumpMap": {
+            "id": 36,
+            "format": 32856,
+            "w": 256,
+            "h": 256,
+            "src": "Uint8Array",
+            "range": 242,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "crystal": {
+          "draws": 1,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 37,
+            "format": 32856,
+            "w": 192,
+            "h": 128,
+            "src": "Uint8Array",
+            "range": 235,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+          },
+          "emissiveMap": {
+            "id": 37,
+            "format": 32856,
+            "w": 192,
+            "h": 128,
+            "src": "Uint8Array",
+            "range": 235,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "motion": {
+          "draws": 63,
+          "screen": false,
+          "target": 39,
+          "zbuffer": {
+            "id": 9,
+            "format": 33190,
+            "w": 960,
+            "h": 540
+          }
+        },
+        "taa": {
+          "draws": 1,
+          "screen": false,
+          "target": 42,
+          "current": {
+            "id": 8,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 1.461555004119873,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d3d5172f5bebfaa39e238a8ad13f5b2a7074e2b9b6f7e14e8aec9257913514ff"
+          },
+          "velocity": {
+            "id": 39,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 842.5005202293396,
+            "nonzero": 0.5364718967013888,
+            "patch": [
+              384,
+              384
+            ],
+            "coverage": 79106,
+            "motion": 79106,
+            "sha256": "9c475bb4554ec1c0566333c7410c009a1a0f22430c25fe9d5f913a1a0a52ca63"
+          },
+          "zbuffer": {
+            "id": 9,
+            "format": 33190,
+            "w": 960,
+            "h": 540
+          },
+          "history": {
+            "id": 40,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 0.900975227355957,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "8dd4045ed541e579ec797b35fa95ee69ee30244ba37f3fb1e9cd9f78e878c90a"
+          },
+          "out": {
+            "id": 42,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 1.15486741065979,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "b29a0bed844e9e239bded76bbcd5fcb6aaded9b3e4392dadde9720148132e543"
+          },
+          "hold": 1,
+          "shutter": 0.3000000000000109
+        },
+        "glow": {
+          "draws": 1,
+          "screen": false,
+          "target": 41,
+          "tex": {
+            "id": 42,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 1.15486741065979,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "b29a0bed844e9e239bded76bbcd5fcb6aaded9b3e4392dadde9720148132e543"
+          },
+          "out": {
+            "id": 41,
+            "format": 34842,
+            "w": 240,
+            "h": 135,
+            "range": 5.515625,
+            "nonzero": 0.0909567901234568,
+            "patch": [
+              240,
+              135
+            ],
+            "sha256": "6c6b0a53494cd402263243a1144222c7bac38b84403289f3015fdf22c200b1ec"
+          }
+        },
+        "present": {
+          "draws": 1,
+          "screen": true,
+          "tex": {
+            "id": 42,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 1.15486741065979,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "b29a0bed844e9e239bded76bbcd5fcb6aaded9b3e4392dadde9720148132e543"
+          },
+          "halo": {
+            "id": 41,
+            "format": 34842,
+            "w": 240,
+            "h": 135,
+            "range": 5.515625,
+            "nonzero": 0.0909567901234568,
+            "patch": [
+              240,
+              135
+            ],
+            "sha256": "6c6b0a53494cd402263243a1144222c7bac38b84403289f3015fdf22c200b1ec"
+          }
+        },
+        "lost": false,
+        "rgb": {
+          "range": 255,
+          "nonzero": 0.9999266975308642
+        }
+      },
+      {
+        "errors": [],
+        "hull": {
+          "draws": 21,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 11,
+            "format": 35907,
+            "w": 1024,
+            "h": 1024,
+            "src": "/surface/metal.png",
+            "range": 46,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "58d0f44ff835c4b5e2969c45c0469e1ff96fa20f6da127d68d92c9c3287d8229"
+          },
+          "normalMap": {
+            "id": 15,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "/surface/metal_N.png",
+            "range": 189,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "00fd1a4e0f409dd810eacc6f4a791be1f513c15b3ab21dda990ef97a23c2ef7a"
+          },
+          "roughnessMap": {
+            "id": 14,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "canvas",
+            "range": 206,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "1cf8f286d573dd8ab59c4e06c63453980f65d9f5ba121afc2345d5dd10d1753e"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "sail": {
+          "draws": 8,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 32,
+            "format": 35907,
+            "w": 1024,
+            "h": 768,
+            "range": 248,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+          },
+          "emissiveMap": {
+            "id": 32,
+            "format": 35907,
+            "w": 1024,
+            "h": 768,
+            "range": 248,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "58038ce70a7b7cdb1410abf6c47bb72d9bcbc98affa2a30316e2971b03cbbdfd"
+          },
+          "normalMap": {
+            "id": 27,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "/surface/cloth_N.png",
+            "range": 201,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43b144db8bac09812c2cb4035effcc539723b2c42127fcb60f35b177ae32b58c"
+          },
+          "roughnessMap": {
+            "id": 26,
+            "format": 32856,
+            "w": 1024,
+            "h": 1024,
+            "src": "canvas",
+            "range": 248,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "281feddb929efa267c4ceee399b264bb7ae98faaffefbfa848010b0770276506"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "stone": {
+          "draws": 1,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 36,
+            "format": 32856,
+            "w": 256,
+            "h": 256,
+            "src": "Uint8Array",
+            "range": 242,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+          },
+          "bumpMap": {
+            "id": 36,
+            "format": 32856,
+            "w": 256,
+            "h": 256,
+            "src": "Uint8Array",
+            "range": 242,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d3cfc9e0b3378bc5f15d7adfb05c713510f7e2e847e7f3451ab246bbb71ea7db"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "crystal": {
+          "draws": 1,
+          "screen": false,
+          "target": 8,
+          "depth": 9,
+          "map": {
+            "id": 37,
+            "format": 32856,
+            "w": 192,
+            "h": 128,
+            "src": "Uint8Array",
+            "range": 235,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+          },
+          "emissiveMap": {
+            "id": 37,
+            "format": 32856,
+            "w": 192,
+            "h": 128,
+            "src": "Uint8Array",
+            "range": 235,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "d70ec5eb835477787d7a1e55c242489e8cc94a78e7b6a995a973ecedccda86bd"
+          },
+          "envMap": {
+            "id": 5,
+            "format": 34842,
+            "w": 1536,
+            "h": 2048,
+            "range": 0.08013916015625,
+            "nonzero": 0.75,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "43c7fbc7f231bdc7de4a0de56b71b1256b16f066cbdf10c77ae6bf5f3dbfd465"
+          }
+        },
+        "motion": {
+          "draws": 60,
+          "screen": false,
+          "target": 39,
+          "zbuffer": {
+            "id": 9,
+            "format": 33190,
+            "w": 960,
+            "h": 540
+          }
+        },
+        "taa": {
+          "draws": 1,
+          "screen": false,
+          "target": 40,
+          "current": {
+            "id": 8,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 1.479149580001831,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "aa99436fd382b78462962a77f6ae039b42dfa833eca1df5d1970453185d98241"
+          },
+          "velocity": {
+            "id": 39,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 85.87505686283112,
+            "nonzero": 0.3149888780381944,
+            "patch": [
+              384,
+              384
+            ],
+            "coverage": 46447,
+            "motion": 46447,
+            "sha256": "78aeb8d43b19b4f691be3714d393182376ee85a117a7d8ab1642064789d7acbd"
+          },
+          "zbuffer": {
+            "id": 9,
+            "format": 33190,
+            "w": 960,
+            "h": 540
+          },
+          "history": {
+            "id": 42,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 1.15486741065979,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "b29a0bed844e9e239bded76bbcd5fcb6aaded9b3e4392dadde9720148132e543"
+          },
+          "out": {
+            "id": 40,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 0.871668815612793,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "172b4083f14880f10925c99b4ba5b0b357f644c5d46506770e33a347e4cb5eb8"
+          },
+          "hold": 1,
+          "shutter": 0.3000000000000109
+        },
+        "glow": {
+          "draws": 1,
+          "screen": false,
+          "target": 41,
+          "tex": {
+            "id": 40,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 0.871668815612793,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "172b4083f14880f10925c99b4ba5b0b357f644c5d46506770e33a347e4cb5eb8"
+          },
+          "out": {
+            "id": 41,
+            "format": 34842,
+            "w": 240,
+            "h": 135,
+            "range": 5.63671875,
+            "nonzero": 0.08811728395061728,
+            "patch": [
+              240,
+              135
+            ],
+            "sha256": "b424e579a6b8a69b3b3d862c073aaa20e20193f33013679f8786372a18bd4054"
+          }
+        },
+        "present": {
+          "draws": 1,
+          "screen": true,
+          "tex": {
+            "id": 40,
+            "format": 34842,
+            "w": 960,
+            "h": 540,
+            "range": 0.871668815612793,
+            "nonzero": 1,
+            "patch": [
+              64,
+              64
+            ],
+            "sha256": "172b4083f14880f10925c99b4ba5b0b357f644c5d46506770e33a347e4cb5eb8"
+          },
+          "halo": {
+            "id": 41,
+            "format": 34842,
+            "w": 240,
+            "h": 135,
+            "range": 5.63671875,
+            "nonzero": 0.08811728395061728,
+            "patch": [
+              240,
+              135
+            ],
+            "sha256": "b424e579a6b8a69b3b3d862c073aaa20e20193f33013679f8786372a18bd4054"
+          }
+        },
+        "lost": false,
+        "rgb": {
+          "range": 255,
+          "nonzero": 0.999940200617284
+        }
+      }
+    ],
+    "hud": {
+      "game": true,
+      "hud": true,
+      "visible": true,
+      "code": "Hull 02  /  #1",
+      "ship": "Keelwing",
+      "berth": "Captain   /   Helm",
+      "target": "Iron · 2",
+      "distance": "40 m",
+      "speeds": "SOL +96   /   ALT 285 m   /   0.0 m/s",
+      "readiness": "Ready   /   70 rounds   /   6 flares   /   0% sail",
+      "radar": 84792,
+      "scope": 2415,
+      "muted": true,
+      "calls": 210
+    },
+    "wire": {
+      "frame": 240,
+      "id": 1,
+      "ship": 1,
+      "design": 2,
+      "lock": 2,
+      "throttle": 0,
+      "nav": 0,
+      "position": {
+        "x": 25.275064,
+        "y": 1246.1461,
+        "z": 94.76565
+      },
+      "speed": 0.0032156527,
+      "room": 1,
+      "paused": false,
+      "online": false
+    }
+  },
+  "throttle": {
+    "wire": {
+      "frame": 923,
+      "id": 1,
+      "ship": 1,
+      "design": 2,
+      "lock": 2,
+      "throttle": 0.4350001,
+      "nav": 0,
+      "position": {
+        "x": 28.000027,
+        "y": 1245.5701,
+        "z": 101.34597
+      },
+      "speed": 15.591122,
+      "room": 1,
+      "paused": false,
+      "online": false
+    },
+    "hud": {
+      "game": true,
+      "hud": true,
+      "visible": true,
+      "code": "Hull 02  /  #1",
+      "ship": "Keelwing",
+      "berth": "Captain   /   Helm",
+      "target": "Iron · 2",
+      "distance": "40 m",
+      "speeds": "SOL -5   /   ALT 285 m   /   1.5 m/s",
+      "readiness": "Ready   /   70 rounds   /   6 flares   /   15% sail",
+      "radar": 84826,
+      "scope": 2465,
+      "muted": true,
+      "calls": 215
+    },
+    "move": true,
+    "neutral": true,
+    "braked": true
+  },
+  "released": true,
+  "privateRemoved": true,
+  "unchanged": true,
+  "failures": []
+}

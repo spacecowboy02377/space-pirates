@@ -1,0 +1,916 @@
+{
+  "env": {
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "w": 1280,
+    "h": 720,
+    "three": "174",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "timer": true,
+    "hdr": true
+  },
+  "meta": {
+    "archive": "dc4db93861d2f0dbe471c26e7f1365ce413aa8e03307bd8af08d624277265e10",
+    "stage": "ad6852265739a97986d6b2f0da746fdc47e6236c3a3edd9f3c7c59e926adfe51",
+    "rebuiltExact": true,
+    "source": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+    "variant": "044a9b975c0899b9c2eaf525cf119653ea2041849ede05ccbc8fb103380bcd07",
+    "patch": "2a5580b8ca1f7ea149e6ed8040a633d5f869ab0d3e615d3ef537e3136ecfd154",
+    "bundle": "bed5e9ef3748f32a5ee7d415354dce281561492fed775c423fa90a17fbeecf80",
+    "tape": "0973867b5ec31d31175d7e62079c878f12e4844f8d434567f7f649f3a0490bc7",
+    "files": [
+      "style.css",
+      "cards/02.jpg",
+      "mark.svg",
+      "fonts/barlow-condensed.woff2",
+      "fonts/cinzel.woff2",
+      "fonts/ibm-plex-mono.woff2",
+      "mark.svg",
+      "hull/02.glb",
+      "hull/05.glb",
+      "hull/10.glb",
+      "hull/24.glb",
+      "hull/Officer.glb",
+      "hull/Captain.glb",
+      "hull/Crew.glb",
+      "hull/Port.glb",
+      "hull/Market.glb",
+      "hull/lod/02.glb",
+      "hull/lod/05.glb",
+      "hull/lod/10.glb",
+      "hull/lod/24.glb",
+      "hull/cabin.json",
+      "hull/deck.json",
+      "hull/robot.json",
+      "surface/Sky.hdr",
+      "surface/Earth.png",
+      "surface/Clouds.png",
+      "surface/Night.png",
+      "surface/Moon.png",
+      "surface/cloth.png",
+      "surface/cloth_N.png",
+      "surface/cloth_M.png",
+      "surface/metal.png",
+      "surface/metal_N.png",
+      "surface/metal_M.png",
+      "surface/gold.png",
+      "surface/gold_N.png",
+      "surface/gold_M.png",
+      "surface/wood.png",
+      "surface/wood_N.png",
+      "surface/wood_M.png",
+      "surface/glass.png",
+      "surface/glass_N.png",
+      "surface/glass_M.png",
+      "surface/rock.png",
+      "surface/rock_N.png",
+      "surface/rock_M.png"
+    ],
+    "motion": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960",
+    "pose": "2d160b8634f934e2cedf39dc268a210957fed05e97c5be8659c1ff770ebb618f",
+    "browser": "159.0.8154.113"
+  },
+  "rows": [
+    {
+      "frame": 28,
+      "origin": 28,
+      "level": 1,
+      "step": 29,
+      "delay": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 142574,
+        "changed": 7887,
+        "ge8": 2868,
+        "peak": 129
+      },
+      "trial": {
+        "eligible": 142574,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 29,
+      "origin": 28,
+      "level": 1,
+      "step": 30,
+      "delay": 1,
+      "stockHoldOff": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 3219,
+        "ge8": 337,
+        "peak": 38
+      },
+      "trialHoldOff": 0,
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 30,
+      "origin": 28,
+      "level": 1,
+      "step": 31,
+      "delay": 2,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 2444,
+        "ge8": 10,
+        "peak": 14
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 31,
+      "origin": 28,
+      "level": 1,
+      "step": 32,
+      "delay": 3,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 1844,
+        "ge8": 0,
+        "peak": 5
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 32,
+      "origin": 28,
+      "level": 1,
+      "step": 1,
+      "delay": 4,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 136,
+      "origin": 136,
+      "level": 1,
+      "step": 17,
+      "delay": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 148274,
+        "changed": 8880,
+        "ge8": 4898,
+        "peak": 164
+      },
+      "trial": {
+        "eligible": 148274,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 137,
+      "origin": 136,
+      "level": 1,
+      "step": 18,
+      "delay": 1,
+      "stockHoldOff": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 7386,
+        "ge8": 1765,
+        "peak": 101
+      },
+      "trialHoldOff": 0,
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 138,
+      "origin": 136,
+      "level": 1,
+      "step": 19,
+      "delay": 2,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 6819,
+        "ge8": 481,
+        "peak": 33
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 139,
+      "origin": 136,
+      "level": 1,
+      "step": 20,
+      "delay": 3,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 5943,
+        "ge8": 16,
+        "peak": 17
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 140,
+      "origin": 136,
+      "level": 1,
+      "step": 21,
+      "delay": 4,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 4437,
+        "ge8": 0,
+        "peak": 7
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 141,
+      "origin": 136,
+      "level": 1,
+      "step": 22,
+      "delay": 5,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 2808,
+        "ge8": 0,
+        "peak": 3
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 142,
+      "origin": 136,
+      "level": 1,
+      "step": 23,
+      "delay": 6,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 1541,
+        "ge8": 0,
+        "peak": 2
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 166,
+      "origin": 166,
+      "level": 1,
+      "step": 47,
+      "delay": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 135321,
+        "changed": 6751,
+        "ge8": 1968,
+        "peak": 129
+      },
+      "trial": {
+        "eligible": 135321,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 167,
+      "origin": 166,
+      "level": 1,
+      "step": 48,
+      "delay": 1,
+      "stockHoldOff": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 2107,
+        "ge8": 64,
+        "peak": 36
+      },
+      "trialHoldOff": 0,
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 168,
+      "origin": 166,
+      "level": 1,
+      "step": 49,
+      "delay": 2,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 1186,
+        "ge8": 0,
+        "peak": 5
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 169,
+      "origin": 166,
+      "level": 1,
+      "step": 50,
+      "delay": 3,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 573,
+        "ge8": 0,
+        "peak": 2
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 170,
+      "origin": 166,
+      "level": 1,
+      "step": 51,
+      "delay": 4,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 219,
+        "ge8": 0,
+        "peak": 2
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 171,
+      "origin": 166,
+      "level": 1,
+      "step": 52,
+      "delay": 5,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 108,
+        "ge8": 0,
+        "peak": 1
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 172,
+      "origin": 166,
+      "level": 1,
+      "step": 53,
+      "delay": 6,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 45,
+        "ge8": 0,
+        "peak": 1
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 28,
+      "origin": 28,
+      "level": 2,
+      "step": 29,
+      "delay": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 142575,
+        "changed": 7904,
+        "ge8": 2862,
+        "peak": 129
+      },
+      "trial": {
+        "eligible": 142575,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 29,
+      "origin": 28,
+      "level": 2,
+      "step": 30,
+      "delay": 1,
+      "stockHoldOff": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 3221,
+        "ge8": 334,
+        "peak": 38
+      },
+      "trialHoldOff": 0,
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 30,
+      "origin": 28,
+      "level": 2,
+      "step": 31,
+      "delay": 2,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 2368,
+        "ge8": 12,
+        "peak": 14
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 31,
+      "origin": 28,
+      "level": 2,
+      "step": 32,
+      "delay": 3,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 1866,
+        "ge8": 0,
+        "peak": 5
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 32,
+      "origin": 28,
+      "level": 2,
+      "step": 1,
+      "delay": 4,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 136,
+      "origin": 136,
+      "level": 2,
+      "step": 17,
+      "delay": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 148275,
+        "changed": 8896,
+        "ge8": 4884,
+        "peak": 164
+      },
+      "trial": {
+        "eligible": 148275,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 137,
+      "origin": 136,
+      "level": 2,
+      "step": 18,
+      "delay": 1,
+      "stockHoldOff": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 7289,
+        "ge8": 1770,
+        "peak": 101
+      },
+      "trialHoldOff": 0,
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 138,
+      "origin": 136,
+      "level": 2,
+      "step": 19,
+      "delay": 2,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 6782,
+        "ge8": 489,
+        "peak": 33
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 139,
+      "origin": 136,
+      "level": 2,
+      "step": 20,
+      "delay": 3,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 5854,
+        "ge8": 19,
+        "peak": 17
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 140,
+      "origin": 136,
+      "level": 2,
+      "step": 21,
+      "delay": 4,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 4388,
+        "ge8": 0,
+        "peak": 7
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 141,
+      "origin": 136,
+      "level": 2,
+      "step": 22,
+      "delay": 5,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 2806,
+        "ge8": 0,
+        "peak": 3
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 142,
+      "origin": 136,
+      "level": 2,
+      "step": 23,
+      "delay": 6,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 1522,
+        "ge8": 0,
+        "peak": 1
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 166,
+      "origin": 166,
+      "level": 2,
+      "step": 47,
+      "delay": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 135518,
+        "changed": 6610,
+        "ge8": 1869,
+        "peak": 130
+      },
+      "trial": {
+        "eligible": 135518,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 167,
+      "origin": 166,
+      "level": 2,
+      "step": 48,
+      "delay": 1,
+      "stockHoldOff": 0,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 2055,
+        "ge8": 61,
+        "peak": 36
+      },
+      "trialHoldOff": 0,
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 168,
+      "origin": 166,
+      "level": 2,
+      "step": 49,
+      "delay": 2,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 1129,
+        "ge8": 0,
+        "peak": 5
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 169,
+      "origin": 166,
+      "level": 2,
+      "step": 50,
+      "delay": 3,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 576,
+        "ge8": 0,
+        "peak": 2
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 170,
+      "origin": 166,
+      "level": 2,
+      "step": 51,
+      "delay": 4,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 241,
+        "ge8": 0,
+        "peak": 1
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 171,
+      "origin": 166,
+      "level": 2,
+      "step": 52,
+      "delay": 5,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 117,
+        "ge8": 0,
+        "peak": 1
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    },
+    {
+      "frame": 172,
+      "origin": 166,
+      "level": 2,
+      "step": 53,
+      "delay": 6,
+      "aafp": 0,
+      "aa": 0,
+      "stock": {
+        "eligible": 0,
+        "changed": 36,
+        "ge8": 0,
+        "peak": 1
+      },
+      "trial": {
+        "eligible": 0,
+        "changed": 0,
+        "ge8": 0,
+        "peak": 0
+      }
+    }
+  ],
+  "files": {
+    "28-0-stock.png": "f67b3688ad8548cacf81b79016ef2488e8af35b48c7315fe8b3989acdf284f93",
+    "28-0-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "28-1-stock.png": "48d912e919221c2947cc0c55196710a6e1236d198d1cac628b4a440504072256",
+    "28-1-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "28-2-stock.png": "e6b66a2418d06113d45ab815daceacdb2f493deb783a1cd7980ab32f43d42c19",
+    "28-2-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "28-3-stock.png": "cce68a2dca4a36837e7e2e052d0670d1b709fe67a8ca5d31185b4b7e4bbb9ec1",
+    "28-3-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "28-4-stock.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "28-4-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "136-0-stock.png": "50d8f8611045e4b0ee06256b47e9c80cdb1c327c109b13ea94228da6c35f2a53",
+    "136-0-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "136-1-stock.png": "680e426f098f08ce6d7adb95a0e99b136321c60f43ee6233df352bf85bef34e2",
+    "136-1-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "136-2-stock.png": "c0a8410c9f9e7f6aeaee158473ba19481469fceced338ba4620c0d96f568bf35",
+    "136-2-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "136-3-stock.png": "b14321d2c204a7df379dfec6b873a224ecd1a54f477306cb4cb73bb5cff565c6",
+    "136-3-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "136-4-stock.png": "cc503ce2799833ebc1dc11b9af2c8288250388a67f6d59cfa6390bc68aaac5f8",
+    "136-4-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "166-0-stock.png": "58c5693f648832bd6a70bb620d4dbce39ed34b0a194048df45801be20269f209",
+    "166-0-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "166-1-stock.png": "0b1dc81dfe418b83f3af6a818d6ef424a3be083157cb9513b3f9610a898d3f0c",
+    "166-1-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "166-2-stock.png": "74a493d4a00de88436f1aa8829cfafae85c1b5fe66763672fe1cee5df18bfd01",
+    "166-2-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "166-3-stock.png": "de90cda00787073d0f8343b7c40cbad82a7c1c3152ab8a53f780f4b20ca3d623",
+    "166-3-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+    "166-4-stock.png": "a6625381e698e275c83f820c0aa8dc3e2e3822af17d79de691a866ba3c7a750d",
+    "166-4-trial.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7"
+  }
+}

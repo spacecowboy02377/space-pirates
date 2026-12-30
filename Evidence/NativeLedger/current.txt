@@ -1,0 +1,40 @@
+current | .NET SDK 8.0.408 | managed Flight callbacks; in-memory Wire, prefs and JsonUtility stand-in
+Controller harness and original linked inputs sha256 19d65cb2b95027a0b14abfb62a28d91c4af5ed63e79acc9508325cd21a2fe5c9
+Original Flight.cs sha256 9a8beee3f8744dae2e4fd43e608c99489b6b96e9c3f6115e1190fee1a06d8c9c
+Original SoloSlot.cs sha256 6bb9d4fcf5c9e1b0efb398915bde2fb7333102a0a1d76d995c2384b8b446dee1
+Original VoyageFile.cs sha256 20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29
+Unity references / .NET Standard 2.1 / C# 9 compile exit=0
+
+managed compile exit=0
+PASS four hulls: dock, save receipts, paid kit/contract, Raid and Free sail
+PASS failed and successful migration; disk beats stale prefs
+PASS managed child kill after sale, live lease conflict, restart, repair, rotate
+PASS private host and crew purchases, disconnect and same-controller switching
+PASS backup repairs, invalid pairs refused, orphan ignored, lease released
+PASS externally restored paid record survives purchase and final save
+PASS locked primary: stale fallback must not overwrite accessible paid bank
+PASS idle retries honour backoff and preserve prior bank
+PASS OnDestroy retries while idle timer is pending
+FAIL release before immediate cast-off: released lock: disk {"credits":250,"kit":0,"blade":0,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}, paid {"credits":165,"kit":1,"blade":0,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}
+FAIL release before next purchase: released lock: disk {"credits":250,"kit":0,"blade":0,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}, paid {"credits":65,"kit":1,"blade":1,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}
+PASS paid primary with BOM and trailing newline vs older stock backup
+PASS reordered fields and extension metadata; byte-stable dock, purchase, recovery
+11 passed; 2 failed
+managed run exit=1
+
+unity compile exit=0
+PASS four hulls: dock, save receipts, paid kit/contract, Raid and Free sail
+PASS failed and successful migration; disk beats stale prefs
+PASS managed child kill after sale, live lease conflict, restart, repair, rotate
+PASS private host and crew purchases, disconnect and same-controller switching
+PASS backup repairs, invalid pairs refused, orphan ignored, lease released
+PASS externally restored paid record survives purchase and final save
+PASS locked primary: stale fallback must not overwrite accessible paid bank
+PASS idle retries honour backoff and preserve prior bank
+PASS OnDestroy retries while idle timer is pending
+FAIL release before immediate cast-off: released lock: disk {"credits":250,"kit":0,"blade":0,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}, paid {"credits":165,"kit":1,"blade":0,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}
+FAIL release before next purchase: released lock: disk {"credits":250,"kit":0,"blade":0,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}, paid {"credits":65,"kit":1,"blade":1,"gun":0,"design":2,"plates":0,"rig":0,"level":0,"contract":0,"crawl":false}
+FAIL paid primary with BOM and trailing newline vs older stock backup: formatted paid primary replaced=True, kit=0, notice=Recovered solo design 02 from backup.
+FAIL reordered fields and extension metadata; byte-stable dock, purchase, recovery: formatted paid primary replaced=True, kit=0, notice=Recovered solo design 02 from backup.
+9 passed; 4 failed
+unity run exit=1

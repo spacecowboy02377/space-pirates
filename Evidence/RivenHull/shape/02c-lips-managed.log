@@ -1,0 +1,7 @@
+PASS offline API compile C# 9 -warnaserror+ 64 files
+Current C# orders match four Fairlead hits; exposed ends: [(2, [1.6400003, 1.6399999, 1.6399999, 1.6400003]), (5, [1.6400003, 1.6399999, 1.6399999, 1.6400003]), (10, [1.6400003, 1.6399999, 1.6399999, 1.6400003]), (24, [1.6400003, 1.6399999, 1.6399999, 1.6400003])]
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\RivenHull\managed.py", line 43, in <module>
+    assert all(len(r['exposed'])==4 and min(r['exposed'])>=24 for r in data['rows']), 'No exposed ribs in managed cavities'
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: No exposed ribs in managed cavities

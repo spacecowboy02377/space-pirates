@@ -1,0 +1,81 @@
+TAP version 13
+# Flight in-memory build: [ 1196222, 603 ] bytes
+# Subtest: private bridge loss offers one manual reload to a clean menu, not a restored berth
+ok 1 - private bridge loss offers one manual reload to a clean menu, not a restored berth
+  ---
+  duration_ms: 2972.006
+  ...
+# Subtest: a host can start a new private match, not restore the old one
+ok 2 - a host can start a new private match, not restore the old one
+  ---
+  duration_ms: 396.6859
+  ...
+# Subtest: solo explains the last successful per-design port save, not a checkpoint
+ok 3 - solo explains the last successful per-design port save, not a checkpoint
+  ---
+  duration_ms: 1002.0223
+  ...
+# Subtest: a cleanly closed bridge at the menu offers reload without claiming a match was lost
+ok 4 - a cleanly closed bridge at the menu offers reload without claiming a match was lost
+  ---
+  duration_ms: 265.7148
+  ...
+# Subtest: loss with D/E/W, trim and live V held stops capture, queued playback and late frames
+ok 5 - loss with D/E/W, trim and live V held stops capture, queued playback and late frames
+  ---
+  duration_ms: 439.7143
+  ...
+# Subtest: permission granted after disconnect disposes of the late track without transmitting
+ok 6 - permission granted after disconnect disposes of the late track without transmitting
+  ---
+  duration_ms: 382.3973
+  ...
+# Subtest: a refused initial bridge offers retry without inventing a lost session
+ok 7 - a refused initial bridge offers retry without inventing a lost session
+  ---
+  duration_ms: 230.1965
+  ...
+# Subtest: error then close cancels pending preparation exactly once; stale callbacks cannot restart it
+ok 8 - error then close cancels pending preparation exactly once; stale callbacks cannot restart it
+  ---
+  duration_ms: 301.4659
+  ...
+# Subtest: leaving the page deliberately ends input and mic without prompting or reconnecting
+ok 9 - leaving the page deliberately ends input and mic without prompting or reconnecting
+  ---
+  duration_ms: 472.7656
+  ...
+# Subtest: a page restored from browser history cannot resume voice or auto-rejoin
+ok 10 - a page restored from browser history cannot resume voice or auto-rejoin
+  ---
+  duration_ms: 388.4032
+  ...
+# Subtest: join rejection and remote host departure keep the bridge live for an explicit retry
+ok 11 - join rejection and remote host departure keep the bridge live for an explicit retry
+  ---
+  duration_ms: 555.204
+  ...
+# Subtest: cancel and End hosted match stay on the live bridge with no recovery card
+ok 12 - cancel and End hosted match stay on the live bridge with no recovery card
+  ---
+  duration_ms: 469.5583
+  ...
+# Subtest: recovery stays actionable by keyboard after a failed fullscreen request
+ok 13 - recovery stays actionable by keyboard after a failed fullscreen request
+  ---
+  duration_ms: 503.7155
+  ...
+# Subtest: unmodified Flight bundle handles repeated bridge closures under the player CSP
+ok 14 - unmodified Flight bundle handles repeated bridge closures under the player CSP
+  ---
+  duration_ms: 543.9207
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9167.2538

@@ -1,0 +1,68 @@
+{
+  "added_vtx_tri": {
+    "Bow_iron": [
+      70,
+      56
+    ],
+    "Bow_brass": [
+      1960,
+      1568
+    ],
+    "Bow_inset": [
+      1658,
+      880
+    ]
+  },
+  "near_total": [
+    45,
+    141609,
+    169706
+  ],
+  "extra_faces": 2504,
+  "base_faces": 167202,
+  "bounds_m": [
+    [
+      -1.1882460117340088,
+      0.25315526127815247,
+      20.886999130249023
+    ],
+    [
+      1.1882460117340088,
+      2.5775835514068604,
+      22.277000427246094
+    ]
+  ],
+  "reverified": [
+    "bounds",
+    "lance",
+    "guns",
+    "drives",
+    "trim",
+    "driveExtras",
+    "sails",
+    "sailHits",
+    "deck"
+  ],
+  "lance": {
+    "group": "Bow",
+    "mesh": "Bow_brass",
+    "center": [
+      0,
+      3,
+      21.727577
+    ],
+    "direction": [
+      0,
+      0,
+      1
+    ],
+    "kind": "projected",
+    "seat": [
+      0,
+      3,
+      9
+    ]
+  },
+  "lance_gap_m": 0.23199996948242185,
+  "glb_sha": "a59e9a190a2ecde1e6168e04db6f9dae603b897407500d565d1a8782f8e3325f"
+}

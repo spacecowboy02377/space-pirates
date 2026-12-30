@@ -1,0 +1,37 @@
+DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 dotnet run --project Tests/Geometry -c Release --artifacts-path 'D:/space pirates/Evidence/ArcSafety/.runs/r01/after-Geometry' -p:UseSharedCompilation=false -p:NuGetAudit=false
+Gunnery / .NET 8.0.21 / Microsoft Windows NT 10.0.22631.0
+65 m broadside: Drive 42 at (5.00,-1.55,-18.21); ForeSail 24 at (-1.31,10.55,12.17)
+02 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+02 8/8 cloth contacts near individual curtain anchors
+  Curtain_Moonwake             1440 probes  156.43/156.43 m²  100.00%
+  Curtain_Topsail              1440 probes   96.17/ 96.17 m²  100.00%
+  Curtain_Royals               1440 probes   59.50/ 59.50 m²  100.00%
+  Curtain_Forescythe           1824 probes   80.29/ 80.30 m²   99.98%
+  Curtain_WingForePort          720 probes   66.37/ 78.51 m²   84.54%
+  Curtain_WingAftPort           720 probes   86.86/102.15 m²   85.03%
+  Curtain_WingForeStarboard     720 probes   66.37/ 78.51 m²   84.54%
+  Curtain_WingAftStarboard      720 probes   86.86/102.15 m²   85.03%
+Drill 02 -> 05: Drifting, Drive 42 at (-4.35,-0.78,-20.40), hull 100
+05 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+05 4/4 cloth contacts near individual curtain anchors
+  Curtain_Jib                  1824 probes   59.07/ 59.26 m²   99.67%
+  Curtain_Razor                1824 probes  109.89/109.89 m²  100.00%
+  Curtain_Scimitar             1824 probes  137.21/137.21 m²  100.00%
+  Curtain_Stiletto             1824 probes   40.86/ 41.11 m²   99.38%
+Drill 05 -> 10: Drifting, Drive 42 at (-3.44,-0.69,-20.64), hull 100
+10 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+10 2/2 cloth contacts near individual curtain anchors
+  Curtain_AmberKnife           3732 probes   67.48/ 68.08 m²   99.12%
+  Curtain_SunShred             3692 probes   85.49/ 86.08 m²   99.31%
+Drill 10 -> 24: Drifting, Drive 42 at (-5.00,-1.44,-19.96), hull 100
+24 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+24 6/6 cloth contacts near individual curtain anchors
+  Curtain_PixelSkull           3756 probes  200.63/200.63 m²  100.00%
+  Curtain_StaticCrown          3756 probes   84.96/ 85.43 m²   99.45%
+  Curtain_Violet               3752 probes  135.79/135.79 m²  100.00%
+  Curtain_Flash                3780 probes   63.46/ 63.46 m²  100.00%
+  Curtain_Afterimage           3756 probes   59.04/ 59.24 m²   99.66%
+  Curtain_Cache                1824 probes   46.56/ 47.10 m²   98.86%
+Drill 24 -> 02: Drifting, Drive 42 at (-3.88,-3.18,-20.98), hull 100
+Geometry PASS
+exit 0

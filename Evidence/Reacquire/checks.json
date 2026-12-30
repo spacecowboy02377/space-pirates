@@ -1,0 +1,100 @@
+{
+  "pairs": 25,
+  "matched": 21000,
+  "frames": 73500,
+  "arrivals": 8034,
+  "boundaries": 8,
+  "interlocks": [
+    "correction",
+    "deck position",
+    "pilot rank",
+    "mining",
+    "new spawn grace",
+    "live bolt",
+    "contact",
+    "relaunch",
+    "room: helm",
+    "slot",
+    "recovery UI",
+    "host",
+    "gun",
+    "lookout",
+    "boarding",
+    "cabin",
+    "viewer",
+    "respawn",
+    "hp",
+    "exile",
+    "design",
+    "hull",
+    "dock",
+    "mode",
+    "wreck",
+    "combat",
+    "defending",
+    "foe",
+    "sight",
+    "tray",
+    "cooldown",
+    "local intent / focus / reset",
+    "rollback",
+    "render suspension",
+    "bad position",
+    "floor",
+    "turn",
+    "brake"
+  ],
+  "gunnery": {
+    "duels": 12,
+    "shots": 96,
+    "samples": 25836,
+    "held": [
+      {
+        "rtt": 0,
+        "key": "salvo",
+        "ms": 600
+      },
+      {
+        "rtt": 0,
+        "key": "inFlight",
+        "ms": 1100
+      },
+      {
+        "rtt": 60,
+        "key": "salvo",
+        "ms": 650
+      },
+      {
+        "rtt": 60,
+        "key": "inFlight",
+        "ms": 1100
+      },
+      {
+        "rtt": 140,
+        "key": "salvo",
+        "ms": 683.333
+      },
+      {
+        "rtt": 140,
+        "key": "inFlight",
+        "ms": 1100
+      },
+      {
+        "rtt": 300,
+        "key": "salvo",
+        "ms": 766.667
+      },
+      {
+        "rtt": 300,
+        "key": "inFlight",
+        "ms": 1200
+      }
+    ]
+  },
+  "flightInterlocks": 76,
+  "matches": 53550,
+  "maxRoot": 0.0002688191619844124,
+  "maxOffset": 0.00013553243866454954,
+  "cleanSamples": 36750,
+  "releaseMatches": 50
+}

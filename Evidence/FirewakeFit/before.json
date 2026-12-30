@@ -1,0 +1,526 @@
+{
+  "glb_sha256": "28112771639d136bcfd24ba97dba4938c658c2896492336815c1fe0b8193e604",
+  "broadside_sha256": "3c4edf51fb69176a81ce84ce364f4570294a4b388036e00d02bb82c4059186e6",
+  "triangles": 5292,
+  "bounds": [
+    [
+      -3.6397736072540283,
+      0.6299999952316284,
+      -21.461000442504883
+    ],
+    [
+      3.6397736072540283,
+      10.854000091552734,
+      23.75150489807129
+    ]
+  ],
+  "saved_blade_point_gaps_m": [
+    2.7129945830978175e-07,
+    3.358203813001693e-08,
+    2.7129945830978175e-07,
+    3.358203813001693e-08
+  ],
+  "axes": {
+    "battery": {
+      "count": 8,
+      "minimum": 6.096951
+    },
+    "lance": {
+      "count": 1,
+      "minimum": 0.425032
+    },
+    "visual_ports": {
+      "count": 72,
+      "minimum": 0.466616
+    },
+    "trim_hardware": {
+      "count": 4,
+      "minimum": 3.637414
+    },
+    "trim_wake": {
+      "count": 4,
+      "minimum": 3.775796
+    },
+    "drive_bell": {
+      "count": 2,
+      "minimum": 8.856639
+    },
+    "auxiliary": {
+      "count": 1,
+      "minimum": 9.499594
+    }
+  },
+  "helmet": {
+    "eye": [
+      -0.004287,
+      3.707,
+      -9.912018
+    ],
+    "gap_m": 0.252298,
+    "base_mesh": "AftSail_inset",
+    "base_hit_m": 5.893905
+  },
+  "station_errors": [],
+  "sight_errors": [],
+  "bind_hits": [
+    {
+      "client": "Flight",
+      "foot": [
+        -1.9976,
+        2.1,
+        15.4
+      ],
+      "material": "ice",
+      "crest": "Bow_Firewake_Umber/Firewake_Umber",
+      "point": [
+        -3.062701,
+        2.897119,
+        16.12716
+      ]
+    },
+    {
+      "client": "Flight",
+      "foot": [
+        -1.9976,
+        2.1,
+        15.4
+      ],
+      "material": "steel",
+      "crest": "Bow_Firewake_Umber/Firewake_Umber",
+      "point": [
+        -3.054883,
+        2.903195,
+        16.118626
+      ]
+    },
+    {
+      "client": "Unity",
+      "foot": [
+        1.9976,
+        2.1,
+        15.4
+      ],
+      "material": "ice",
+      "crest": "Bow_Firewake_Umber/Firewake_Umber",
+      "point": [
+        3.062701,
+        2.897119,
+        16.12716
+      ]
+    },
+    {
+      "client": "Unity",
+      "foot": [
+        1.9976,
+        2.1,
+        15.4
+      ],
+      "material": "steel",
+      "crest": "Bow_Firewake_Umber/Firewake_Umber",
+      "point": [
+        3.054883,
+        2.903195,
+        16.118626
+      ]
+    }
+  ],
+  "envelopes_m": {
+    "foot_to_crest": 1.0749071426862238,
+    "captain_bind_radius": 1.311151734638602,
+    "captain_yaw_gap": -0.23624459195237812,
+    "captain_walk_radius_bound": 1.4330871121387985,
+    "captain_walk_gap": -0.3581799694525747,
+    "outlet_to_crest": 1.4478975541051835,
+    "scanner_radius": 1.4658908554186427,
+    "scanner_gap": -0.01799330131345922,
+    "body_radius": 1.1577888930080238,
+    "body_gap": 0.2901086610971597
+  },
+  "scans": [
+    {
+      "client": "Unity",
+      "frame": 1399,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 4765,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 5707,
+      "hit": true
+    },
+    {
+      "client": "Flight",
+      "frame": 8505,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 10001,
+      "hit": true
+    },
+    {
+      "client": "Flight",
+      "frame": 10689,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 10943,
+      "hit": true
+    },
+    {
+      "client": "Flight",
+      "frame": 11646,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 13053,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 13995,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 950,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 1892,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 2117,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 3059,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 4002,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 7667,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 10494,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 10719,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 11661,
+      "hit": true
+    },
+    {
+      "client": "Flight",
+      "frame": 11916,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 12604,
+      "hit": true
+    },
+    {
+      "client": "Flight",
+      "frame": 12873,
+      "hit": true
+    },
+    {
+      "client": "Unity",
+      "frame": 13546,
+      "hit": true
+    }
+  ],
+  "flight": {
+    "triangles": 5292,
+    "walk": [
+      {
+        "foot": [
+          -1.9976,
+          2.1,
+          15.4
+        ],
+        "hit": true
+      },
+      {
+        "foot": [
+          1.9976,
+          2.1,
+          15.4
+        ],
+        "hit": false
+      }
+    ],
+    "scanner": [
+      {
+        "frame": 8505,
+        "hit": true
+      },
+      {
+        "frame": 10689,
+        "hit": true
+      },
+      {
+        "frame": 11646,
+        "hit": true
+      },
+      {
+        "frame": 11916,
+        "hit": true
+      },
+      {
+        "frame": 12873,
+        "hit": true
+      }
+    ],
+    "legacyLaunch": [
+      {
+        "index": 0,
+        "hit": true
+      },
+      {
+        "index": 1,
+        "hit": true
+      },
+      {
+        "index": 2,
+        "hit": true
+      },
+      {
+        "index": 3,
+        "hit": true
+      },
+      {
+        "index": 4,
+        "hit": true
+      },
+      {
+        "index": 5,
+        "hit": true
+      },
+      {
+        "index": 6,
+        "hit": true
+      },
+      {
+        "index": 7,
+        "hit": true
+      },
+      {
+        "index": 8,
+        "hit": true
+      },
+      {
+        "index": 9,
+        "hit": true
+      },
+      {
+        "index": 10,
+        "hit": true
+      },
+      {
+        "index": 21,
+        "hit": true
+      },
+      {
+        "index": 22,
+        "hit": true
+      },
+      {
+        "index": 23,
+        "hit": true
+      },
+      {
+        "index": 24,
+        "hit": true
+      },
+      {
+        "index": 25,
+        "hit": true
+      },
+      {
+        "index": 26,
+        "hit": true
+      },
+      {
+        "index": 27,
+        "hit": true
+      },
+      {
+        "index": 28,
+        "hit": true
+      },
+      {
+        "index": 30,
+        "hit": true
+      },
+      {
+        "index": 32,
+        "hit": true
+      },
+      {
+        "index": 34,
+        "hit": true
+      },
+      {
+        "index": 36,
+        "hit": true
+      },
+      {
+        "index": 38,
+        "hit": true
+      }
+    ],
+    "salvos": [
+      {
+        "index": 0,
+        "hit": true
+      },
+      {
+        "index": 1,
+        "hit": true
+      },
+      {
+        "index": 2,
+        "hit": true
+      },
+      {
+        "index": 3,
+        "hit": true
+      },
+      {
+        "index": 4,
+        "hit": true
+      },
+      {
+        "index": 5,
+        "hit": true
+      },
+      {
+        "index": 6,
+        "hit": true
+      },
+      {
+        "index": 7,
+        "hit": true
+      },
+      {
+        "index": 8,
+        "hit": true
+      },
+      {
+        "index": 9,
+        "hit": true
+      },
+      {
+        "index": 10,
+        "hit": true
+      },
+      {
+        "index": 21,
+        "hit": true
+      },
+      {
+        "index": 22,
+        "hit": true
+      },
+      {
+        "index": 23,
+        "hit": true
+      },
+      {
+        "index": 24,
+        "hit": true
+      },
+      {
+        "index": 25,
+        "hit": true
+      },
+      {
+        "index": 26,
+        "hit": true
+      },
+      {
+        "index": 27,
+        "hit": true
+      },
+      {
+        "index": 28,
+        "hit": true
+      },
+      {
+        "index": 30,
+        "hit": true
+      },
+      {
+        "index": 32,
+        "hit": true
+      },
+      {
+        "index": 34,
+        "hit": true
+      },
+      {
+        "index": 36,
+        "hit": true
+      },
+      {
+        "index": 38,
+        "hit": true
+      }
+    ]
+  },
+  "segments": {
+    "lance_crossings": {
+      "recorded": 13,
+      "crossed": 13,
+      "first": 0,
+      "first_without_sim_hit": 0,
+      "shifted": 0
+    },
+    "station_crossings": {
+      "recorded": 15,
+      "crossed": 15,
+      "first": 0,
+      "first_without_sim_hit": 0,
+      "shifted": 0
+    },
+    "raking": {
+      "recorded": 33,
+      "crossed": 33,
+      "first": 19,
+      "first_without_sim_hit": 16,
+      "shifted": 0
+    }
+  },
+  "deck_fit_failures": [
+    "bind_hits",
+    "Flight posed blade",
+    "scanner",
+    "captain_yaw_gap",
+    "captain_walk_gap",
+    "scanner_gap"
+  ]
+}

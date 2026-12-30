@@ -1,0 +1,458 @@
+{
+  "glb_sha256": "90af0fe8dcccf8ebff9ae2f147a8cdfeb98644a15f7724835b3888d7b2f55ec1",
+  "broadside_sha256": "3c4edf51fb69176a81ce84ce364f4570294a4b388036e00d02bb82c4059186e6",
+  "triangles": 5292,
+  "bounds": [
+    [
+      -3.6397736072540283,
+      0.6299999952316284,
+      -21.461000442504883
+    ],
+    [
+      3.6397736072540283,
+      10.854000091552734,
+      23.75150489807129
+    ]
+  ],
+  "saved_blade_point_gaps_m": [
+    0.21499014016170245,
+    0.22583009326633052,
+    0.21499014016170245,
+    0.22583009326633052
+  ],
+  "axes": {
+    "battery": {
+      "count": 8,
+      "minimum": 6.096951
+    },
+    "lance": {
+      "count": 1,
+      "minimum": 0.425032
+    },
+    "visual_ports": {
+      "count": 72,
+      "minimum": 0.466616
+    },
+    "trim_hardware": {
+      "count": 4,
+      "minimum": 3.637414
+    },
+    "trim_wake": {
+      "count": 4,
+      "minimum": 3.775796
+    },
+    "drive_bell": {
+      "count": 2,
+      "minimum": 8.856639
+    },
+    "auxiliary": {
+      "count": 1,
+      "minimum": 9.499594
+    }
+  },
+  "helmet": {
+    "eye": [
+      -0.004287,
+      3.707,
+      -9.912018
+    ],
+    "gap_m": 0.252298,
+    "base_mesh": "AftSail_inset",
+    "base_hit_m": 5.893905
+  },
+  "station_errors": [],
+  "sight_errors": [],
+  "bind_hits": [],
+  "envelopes_m": {
+    "foot_to_crest": 1.4630329825593162,
+    "captain_bind_radius": 1.311151734638602,
+    "captain_yaw_gap": 0.15188124792071434,
+    "captain_walk_radius_bound": 1.4330871121387985,
+    "captain_walk_gap": 0.029945870420517773,
+    "outlet_to_crest": 1.7428784333120033,
+    "scanner_radius": 1.4658908554186427,
+    "scanner_gap": 0.2769875778933606,
+    "body_radius": 1.1577888930080238,
+    "body_gap": 0.5850895403039795
+  },
+  "scans": [
+    {
+      "client": "Unity",
+      "frame": 1399,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 4765,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 5707,
+      "hit": false
+    },
+    {
+      "client": "Flight",
+      "frame": 8505,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 10001,
+      "hit": false
+    },
+    {
+      "client": "Flight",
+      "frame": 10689,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 10943,
+      "hit": false
+    },
+    {
+      "client": "Flight",
+      "frame": 11646,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 13053,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 13995,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 950,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 1892,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 2117,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 3059,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 4002,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 7667,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 10494,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 10719,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 11661,
+      "hit": false
+    },
+    {
+      "client": "Flight",
+      "frame": 11916,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 12604,
+      "hit": false
+    },
+    {
+      "client": "Flight",
+      "frame": 12873,
+      "hit": false
+    },
+    {
+      "client": "Unity",
+      "frame": 13546,
+      "hit": false
+    }
+  ],
+  "flight": {
+    "triangles": 5292,
+    "walk": [
+      {
+        "foot": [
+          -1.9976,
+          2.1,
+          15.4
+        ],
+        "hit": false
+      },
+      {
+        "foot": [
+          1.9976,
+          2.1,
+          15.4
+        ],
+        "hit": false
+      }
+    ],
+    "scanner": [
+      {
+        "frame": 8505,
+        "hit": false
+      },
+      {
+        "frame": 10689,
+        "hit": false
+      },
+      {
+        "frame": 11646,
+        "hit": false
+      },
+      {
+        "frame": 11916,
+        "hit": false
+      },
+      {
+        "frame": 12873,
+        "hit": false
+      }
+    ],
+    "legacyLaunch": [
+      {
+        "index": 0,
+        "hit": true
+      },
+      {
+        "index": 1,
+        "hit": true
+      },
+      {
+        "index": 2,
+        "hit": true
+      },
+      {
+        "index": 3,
+        "hit": true
+      },
+      {
+        "index": 4,
+        "hit": true
+      },
+      {
+        "index": 5,
+        "hit": true
+      },
+      {
+        "index": 6,
+        "hit": true
+      },
+      {
+        "index": 7,
+        "hit": true
+      },
+      {
+        "index": 8,
+        "hit": true
+      },
+      {
+        "index": 9,
+        "hit": true
+      },
+      {
+        "index": 10,
+        "hit": true
+      },
+      {
+        "index": 21,
+        "hit": true
+      },
+      {
+        "index": 22,
+        "hit": true
+      },
+      {
+        "index": 23,
+        "hit": true
+      },
+      {
+        "index": 24,
+        "hit": true
+      },
+      {
+        "index": 25,
+        "hit": true
+      },
+      {
+        "index": 26,
+        "hit": true
+      },
+      {
+        "index": 27,
+        "hit": true
+      },
+      {
+        "index": 28,
+        "hit": true
+      },
+      {
+        "index": 30,
+        "hit": true
+      },
+      {
+        "index": 32,
+        "hit": true
+      },
+      {
+        "index": 34,
+        "hit": true
+      },
+      {
+        "index": 36,
+        "hit": true
+      },
+      {
+        "index": 38,
+        "hit": true
+      }
+    ],
+    "salvos": [
+      {
+        "index": 0,
+        "hit": true
+      },
+      {
+        "index": 1,
+        "hit": true
+      },
+      {
+        "index": 2,
+        "hit": true
+      },
+      {
+        "index": 3,
+        "hit": true
+      },
+      {
+        "index": 4,
+        "hit": true
+      },
+      {
+        "index": 5,
+        "hit": true
+      },
+      {
+        "index": 6,
+        "hit": true
+      },
+      {
+        "index": 7,
+        "hit": true
+      },
+      {
+        "index": 8,
+        "hit": true
+      },
+      {
+        "index": 9,
+        "hit": true
+      },
+      {
+        "index": 10,
+        "hit": true
+      },
+      {
+        "index": 21,
+        "hit": true
+      },
+      {
+        "index": 22,
+        "hit": true
+      },
+      {
+        "index": 23,
+        "hit": true
+      },
+      {
+        "index": 24,
+        "hit": true
+      },
+      {
+        "index": 25,
+        "hit": true
+      },
+      {
+        "index": 26,
+        "hit": true
+      },
+      {
+        "index": 27,
+        "hit": true
+      },
+      {
+        "index": 28,
+        "hit": true
+      },
+      {
+        "index": 30,
+        "hit": true
+      },
+      {
+        "index": 32,
+        "hit": true
+      },
+      {
+        "index": 34,
+        "hit": true
+      },
+      {
+        "index": 36,
+        "hit": true
+      },
+      {
+        "index": 38,
+        "hit": true
+      }
+    ]
+  },
+  "segments": {
+    "lance_crossings": {
+      "recorded": 13,
+      "crossed": 13,
+      "first": 0,
+      "first_without_sim_hit": 0,
+      "shifted": 0
+    },
+    "station_crossings": {
+      "recorded": 15,
+      "crossed": 15,
+      "first": 0,
+      "first_without_sim_hit": 0,
+      "shifted": 6
+    },
+    "raking": {
+      "recorded": 33,
+      "crossed": 33,
+      "first": 19,
+      "first_without_sim_hit": 16,
+      "shifted": 0
+    }
+  },
+  "deck_fit_failures": []
+}

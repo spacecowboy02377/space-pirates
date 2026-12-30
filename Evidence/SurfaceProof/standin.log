@@ -1,0 +1,114 @@
+Stock clients and actor assets. No edited pose tests.
+
+$ python -B Tests/PoseRig/native.py
+PASS: standalone & Harbor/Livery C# 9 Unity/HDRP API compile, warnings as errors.
+PASS native Crew: boots [-0.879,0.510], held weapon, materials, Livery, settle, remount, death & double reset
+PASS native Officer: boots [-0.541,0.848], held weapon, materials, Livery, settle, remount, death & double reset
+PASS native Captain: boots [-0.877,0.512], held weapon, materials, Livery, settle, remount, death & double reset
+PASS Crew: 14402 matched vertices, 112 active poses, 28 trail origins; max component error 4.710e-6
+PASS Officer: 16900 matched vertices, 112 active poses, 28 trail origins; max component error 4.713e-6
+PASS Captain: 18478 matched vertices, 112 active poses, 28 trail origins; max component error 4.679e-6
+
+$ node --no-warnings --test Tests/PoseRig/pose.test.mjs
+TAP version 13
+# Subtest: Crew: alternate real boots and opposing gauntlets, keep shoulder fittings seated
+ok 1 - Crew: alternate real boots and opposing gauntlets, keep shoulder fittings seated
+  ---
+  duration_ms: 25.7068
+  ...
+# Subtest: Officer: alternate real boots and opposing gauntlets, keep shoulder fittings seated
+ok 2 - Officer: alternate real boots and opposing gauntlets, keep shoulder fittings seated
+  ---
+  duration_ms: 9.8858
+  ...
+# Subtest: Captain: alternate real boots and opposing gauntlets, keep shoulder fittings seated
+ok 3 - Captain: alternate real boots and opposing gauntlets, keep shoulder fittings seated
+  ---
+  duration_ms: 6.5204
+  ...
+# Subtest: Crew: held blade sweeps from backswing through contact, trail from the real edge
+ok 4 - Crew: held blade sweeps from backswing through contact, trail from the real edge
+  ---
+  duration_ms: 7.4187
+  ...
+# Subtest: Officer: held blade sweeps from backswing through contact, trail from the real edge
+ok 5 - Officer: held blade sweeps from backswing through contact, trail from the real edge
+  ---
+  duration_ms: 3.9383
+  ...
+# Subtest: Captain: held blade sweeps from backswing through contact, trail from the real edge
+ok 6 - Captain: held blade sweeps from backswing through contact, trail from the real edge
+  ---
+  duration_ms: 1.9878
+  ...
+# Subtest: Officer: muzzle and bore track live chest in deck space
+ok 7 - Officer: muzzle and bore track live chest in deck space
+  ---
+  duration_ms: 10.2442
+  ...
+# Subtest: Captain: muzzle and bore track live chest in deck space
+ok 8 - Captain: muzzle and bore track live chest in deck space
+  ---
+  duration_ms: 3.0199
+  ...
+# Subtest: idle costs no skinning; shared assets survive independent dress, replay, replacement, death and teardown
+ok 9 - idle costs no skinning; shared assets survive independent dress, replay, replacement, death and teardown
+  ---
+  duration_ms: 15.2075
+  ...
+# Subtest: a changed index stream fails closed, with no partial skin or hidden clothing
+ok 10 - a changed index stream fails closed, with no partial skin or hidden clothing
+  ---
+  duration_ms: 4.2637
+  ...
+# Subtest: a custom replacement cuff cannot borrow a warm template just by sharing its first batch
+ok 11 - a custom replacement cuff cannot borrow a warm template just by sharing its first batch
+  ---
+  duration_ms: 10.5517
+  ...
+# Subtest: planted soles stay on deck; the shin bands do not inflate and the joints stay seated
+ok 12 - planted soles stay on deck; the shin bands do not inflate and the joints stay seated
+  ---
+  duration_ms: 14.5658
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 217.2799
+
+Optional emission.diff SHA256 e3f820b0cc4e37335f30050bd897109def06085b7b2f3c4fb6652455ddea4cb3; generated stand-ins only. Stock near/far assets.
+
+$ python -B -m unittest discover -s Tests/LodLoad -v
+test_managed_loader (test_load.FleetTest.test_managed_loader) ... ok
+test_resources (test_load.FleetTest.test_resources) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.282s
+
+OK
+
+$ python -B -m unittest discover -s Tests/Heraldry -v
+02 matched GLTFLoader vertices, normals, PBR, roots, breakup, reuse
+05 matched GLTFLoader vertices, normals, PBR, roots, breakup, reuse
+10 matched GLTFLoader vertices, normals, PBR, roots, breakup, reuse
+24 matched GLTFLoader vertices, normals, PBR, roots, breakup, reuse
+10 managed FleetMesh hierarchy and Three parity OK
+24 managed FleetMesh hierarchy and Three parity OK
+02 managed FleetMesh hierarchy and Three parity OK
+05 managed FleetMesh hierarchy and Three parity OK
+test_bad_kit_is_never_silently_reinterpreted (test_heraldry.Heraldry.test_bad_kit_is_never_silently_reinterpreted) ... ok
+test_multiple_primitives_preserve_all_faces_and_finish_groups (test_heraldry.Heraldry.test_multiple_primitives_preserve_all_faces_and_finish_groups) ... ok
+test_nested_transforms_batched_by_finish (test_heraldry.Heraldry.test_nested_transforms_batched_by_finish) ... ok
+test_outputs_match_and_publish_only_after_all_four_validate (test_heraldry.Heraldry.test_outputs_match_and_publish_only_after_all_four_validate) ... ok
+test_web_and_managed_parity_on_real_damage_roots (test_heraldry.Heraldry.test_web_and_managed_parity_on_real_damage_roots) ... ok
+test_wide_primitive_and_empty_stern_keep_their_index_space (test_heraldry.Heraldry.test_wide_primitive_and_empty_stern_keep_their_index_space) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.076s
+
+OK

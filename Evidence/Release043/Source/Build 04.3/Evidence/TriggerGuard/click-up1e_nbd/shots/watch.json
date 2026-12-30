@@ -1,0 +1,481 @@
+{
+  "errors": [],
+  "stages": [
+    {
+      "step": "Same-design rivals, first locked, captain ready",
+      "orders": [
+        "tab:1",
+        "target:34",
+        "tab:1"
+      ],
+      "launches": [],
+      "views": {
+        "Meridian": {
+          "tick": 358,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 75.74107,
+          "target": "#34 Silk Knife",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 34,
+          "explicit": 34,
+          "station": "Helm",
+          "crew": [
+            1
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Reef": {
+          "tick": 357,
+          "ship": 34,
+          "id": 2,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 80.33827,
+          "target": "Anchorage",
+          "primary": "Dock",
+          "wait": 0,
+          "lock": -1,
+          "explicit": -1,
+          "station": "Helm",
+          "crew": [
+            2
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        },
+        "Gale": {
+          "tick": 357,
+          "ship": 36,
+          "id": 3,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#1 Keelwing",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            3
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "First rival docked. Replacement visible before release",
+      "orders": [
+        "tab:1",
+        "target:34",
+        "tab:1"
+      ],
+      "launches": [],
+      "views": {
+        "Meridian": {
+          "tick": 370,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#36 Silk Knife",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 36,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            1
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Reef": {
+          "tick": 369,
+          "ship": 34,
+          "id": 2,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": true,
+          "nav": 0,
+          "range": 80.33823,
+          "target": "Anchorage",
+          "primary": "Market",
+          "wait": 0,
+          "lock": -1,
+          "explicit": -1,
+          "station": "Helm",
+          "crew": [
+            2
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        },
+        "Gale": {
+          "tick": 369,
+          "ship": 36,
+          "id": 3,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#1 Keelwing",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            3
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "No command sent by stale release, no cooldown, no hit",
+      "orders": [
+        "tab:1",
+        "target:34",
+        "tab:1"
+      ],
+      "launches": [],
+      "views": {
+        "Meridian": {
+          "tick": 398,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#36 Silk Knife",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 36,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            1
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Reef": {
+          "tick": 396,
+          "ship": 34,
+          "id": 2,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": true,
+          "nav": 0,
+          "range": 80.33823,
+          "target": "Anchorage",
+          "primary": "Market",
+          "wait": 0,
+          "lock": -1,
+          "explicit": -1,
+          "station": "Helm",
+          "crew": [
+            2
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        },
+        "Gale": {
+          "tick": 396,
+          "ship": 36,
+          "id": 3,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#1 Keelwing",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            3
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "One fresh trigger, one launch, one real wound on the newly selected rival",
+      "orders": [
+        "tab:1",
+        "target:34",
+        "tab:1",
+        "primary:1:1:0:1:0:36:1:0:0::Storm lance"
+      ],
+      "launches": [
+        [
+          39,
+          {
+            "target": 36,
+            "kind": 4,
+            "area": 1
+          }
+        ]
+      ],
+      "views": {
+        "Meridian": {
+          "tick": 409,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#36 Silk Knife",
+          "primary": "Storm lance",
+          "wait": 17.633339,
+          "lock": 36,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            1
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Reef": {
+          "tick": 408,
+          "ship": 34,
+          "id": 2,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": true,
+          "nav": 0,
+          "range": 80.33823,
+          "target": "Anchorage",
+          "primary": "Market",
+          "wait": 0,
+          "lock": -1,
+          "explicit": -1,
+          "station": "Helm",
+          "crew": [
+            2
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        },
+        "Gale": {
+          "tick": 408,
+          "ship": 36,
+          "id": 3,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#1 Keelwing",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            3
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": [
+            [
+              41,
+              1,
+              42
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": "All three left",
+      "orders": [
+        "tab:1",
+        "target:34",
+        "tab:1",
+        "primary:1:1:0:1:0:36:1:0:0::Storm lance"
+      ],
+      "launches": [
+        [
+          39,
+          {
+            "target": 36,
+            "kind": 4,
+            "area": 1
+          }
+        ]
+      ],
+      "views": {
+        "Meridian": {
+          "tick": 419,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#36 Silk Knife",
+          "primary": "Storm lance",
+          "wait": 17.30001,
+          "lock": 36,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            1
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Reef": {
+          "tick": 417,
+          "ship": 34,
+          "id": 2,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": true,
+          "nav": 0,
+          "range": 80.33823,
+          "target": "Anchorage",
+          "primary": "Market",
+          "wait": 0,
+          "lock": -1,
+          "explicit": -1,
+          "station": "Helm",
+          "crew": [
+            2
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        },
+        "Gale": {
+          "tick": 417,
+          "ship": 36,
+          "id": 3,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "docked": false,
+          "nav": 0,
+          "range": 52.496136,
+          "target": "#1 Keelwing",
+          "primary": "Storm lance",
+          "wait": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            3
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": [
+            [
+              41,
+              1,
+              42
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "outcome": "pass",
+  "orders": {
+    "Meridian": [
+      "tab:1",
+      "target:34",
+      "tab:1",
+      "primary:1:1:0:1:0:36:1:0:0::Storm lance"
+    ],
+    "Reef": [
+      "home",
+      "dock"
+    ],
+    "Gale": []
+  }
+}

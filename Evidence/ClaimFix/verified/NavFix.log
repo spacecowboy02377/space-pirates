@@ -1,0 +1,20 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\NavFix\\NavFix.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-h8zld0dq\\b", "-o", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-h8zld0dq\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.17
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-h8zld0dq\\out\\NavFix.dll"]
+Exact opposition holds bearing and accelerates: 12/12
+Floor tangent speed and immediate reversal: 12/12
+Floor coincident, glancing and pinned contacts: 12/12
+Ceiling tangent speed and immediate reversal: 12/12
+Ceiling coincident, glancing and pinned contacts: 12/12
+Only ordered bot escorts await port service: 12/12
+Watch retries after combat, services and releases escort: 12/12
+NavFix: 84/84 hull/axis trials passed
+
+[run: PASS, exit 0]

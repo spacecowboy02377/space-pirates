@@ -1,0 +1,20 @@
+{
+  "stage": "D:\\space pirates\\Evidence\\PortProof\\faults-ddotg5hu\\stage",
+  "url": "http://127.0.0.1:39494",
+  "ok": false,
+  "phase": "loopback health",
+  "hosts": [
+    {
+      "phase": "loopback",
+      "pid": 153056,
+      "saves": "bank",
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "exeSha256": "1506512336858c2e6e1f64b22bb2a8c8d61ceb0c48845a0872f52b690ea6d4f4",
+  "error": "HTTP 404 /flight.js",
+  "cleaned": true,
+  "seconds": 0.97
+}

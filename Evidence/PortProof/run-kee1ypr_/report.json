@@ -1,0 +1,20 @@
+{
+  "stage": "D:\\space pirates\\Evidence\\PortProof\\faults-corl4lk0\\stage",
+  "url": "http://127.0.0.1:39494",
+  "ok": false,
+  "phase": "loopback health",
+  "hosts": [
+    {
+      "phase": "loopback",
+      "pid": 138808,
+      "saves": "bank",
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "exeSha256": "6542b09a2aeffe789f44f393862b234aaf7eea8df648b92315e3f67a64a9cb5f",
+  "error": "HTTP 404 /flight.js",
+  "cleaned": true,
+  "seconds": 0.97
+}

@@ -1,0 +1,6 @@
+DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 dotnet run --project Tests/TradeAudit -c Release --artifacts-path 'D:/space pirates/Evidence/ArcSafety/.runs/r01/controls-TradeAudit' -p:UseSharedCompilation=false -p:NuGetAudit=false -- fire-refreshes-both-locks escort-defends-while-mining unallied-bot-rearms-only-after-combat
+PASS fire-refreshes-both-locks
+PASS escort-defends-while-mining
+PASS unallied-bot-rearms-only-after-combat
+3 cases: 3 passed, 0 failed, 0 errors
+exit 0

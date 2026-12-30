@@ -1,0 +1,14 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\ClaimFix\\ClaimFix.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\ClaimFix\\red\\w-dgzpx2yn\\b", "-o", "D:\\space pirates\\Evidence\\ClaimFix\\red\\w-dgzpx2yn\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.17
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\ClaimFix\\red\\w-dgzpx2yn\\out\\ClaimFix.dll"]
+f300 winner nav=5 order=0 throttle=0.95, runner-up nav=5 order=0 throttle=0.97, escort nav=5 order=5 throttle=1.00, other nav=6 order=0 throttle=1.00
+FAIL payout published a spent course or powered throttle
+
+[run: FAIL, exit 1]

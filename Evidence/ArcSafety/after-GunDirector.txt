@@ -1,0 +1,15 @@
+DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 dotnet run --project Tests/GunDirector -c Release --artifacts-path 'D:/space pirates/Evidence/ArcSafety/.runs/r01/after-GunDirector' -p:UseSharedCompilation=false -p:NuGetAudit=false
+PASS measured ranges and flight times: 144 live launches
+PASS 265 live traverse/range probes
+0: 235m ~1.6s · Wind L12m U4m · Lead L12m | measured miss 1.1, 4.2m
+1: 235m ~2.0s · Wind L7m U2m · Lead L17m | measured miss 10.5, 2.7m
+2: 235m ~0.8s · Wind L6m U2m · Lead L6m | measured miss 0.6, 2.0m
+3: 235m ~0.5s · Wind L5m U1m · Lead L4m | measured miss -0.2, 1.4m
+4: 235m ~1.1s · Wind L4m U1m · Lead L8m · Guns: starboard | measured miss 5.0, 1.6m
+PASS 60 crosswind flights (56 contacts), worst transverse error 1.21m
+PASS 144 helm turns followed by live fire (crossing targets, full/damaged rigs)
+PASS eligibility, visibility, snapshot parity and read-only orders
+PASS 40 live sightlines including fields and nonblocking allies
+PASS changing solar wind, range rate, close drift and shield
+PASS vertical sights, shot life and locked helm
+exit 0

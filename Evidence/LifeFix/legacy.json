@@ -1,0 +1,65 @@
+{
+  "Shipyard": [
+    "2: 46 batches, 145854 faces, 8 curtains",
+    "5: 43 batches, 130980 faces, 4 curtains",
+    "10: 41 batches, 157740 faces, 2 curtains",
+    "24: 45 batches, 167202 faces, 6 curtains"
+  ],
+  "LOD": [
+    "02 19 10596 10018",
+    "05 15 10416 10062",
+    "10 15 10628 10853",
+    "24 16 11880 12191"
+  ],
+  "Harbor": [
+    "PASS Captain 18478 vertices 9696 triangles 11 submeshes shared across instances",
+    "PASS Crew 14402 vertices 7452 triangles 9 submeshes shared across instances",
+    "PASS Officer 16900 vertices 8812 triangles 10 submeshes shared across instances",
+    "PASS Port 72898 vertices 40512 triangles 12 submeshes shared across instances",
+    "PASS Market 55716 vertices 30424 triangles 14 submeshes shared across instances"
+  ],
+  "Signs": [],
+  "signsSha256": "ada0456c422911a48111e06869d3f313b9f37f9b5a73f7bda0fb18721b3a38d3",
+  "Livery": [
+    "PASS: Unity API recorder: actual Harbor/Livery, role, fleet, mutiny, 3,000 refits, 135 owned assets scheduled once, restart."
+  ],
+  "Berth": [
+    "PASS: 40 managed signals / real World.Act & Step"
+  ],
+  "berthSha256": "ee8434b881e5182e0f8bdd386e87d993f7dd3a535021c899c7cfd6e1ce010fc6",
+  "FarTears": [
+    "2978 simulated sail hits / 8748 triggers"
+  ],
+  "byteIdentical": {
+    "hits.json": "c210f0eec3dd83f3cf9d594ac3349f8aa2d64bb495fd615026d8bdc657716bcc",
+    "native-handoff.json": "f5e82ffb0dcbbb1b56a2672f162b67ca2a5546dff269024715239bdad85ab4e5",
+    "02-far-scf.json": "f43d057b07cc6c393a44b20688d8c148e19681bd8d88a3b81db660b1e2fed75b",
+    "02-near-scf.json": "012fad2c35df8e1543ea768a1d7955f158a24a74b39cc342841daf70e75a0507",
+    "05-far-scf.json": "4e8267b8d70aee3f099948be97bb907a70ed81cb99f3b9929127a7ae8b4e1414",
+    "05-near-scf.json": "7de787e537d20d3e983bcc7698eecbefeb458953301592c7828e4ccbbf009e71",
+    "10-far-scf.json": "0e79c551512560f36b4a647b1f1736659142cf717cac811be3c32fd6a698c9c1",
+    "10-near-scf.json": "7555ca72715cf1e2af5d77c2deaa802ca7c045c9c2d1538b05b291aecb0945ce",
+    "24-far-scf.json": "48e5c001e4342a437c5a961824ff276f53684326556f6aa5f0ef22a0a4ff45e0",
+    "24-near-scf.json": "bd02a683774af1527231f1a84f3ff7a4c5fb7dfdeefc9d0a715c03c9a8854401"
+  },
+  "handoff": {
+    "ranges": [
+      290,
+      291,
+      226,
+      225
+    ],
+    "tested": {
+      "02": 913,
+      "05": 700,
+      "10": 576,
+      "24": 789
+    }
+  },
+  "sources": {
+    "Art/Shipyard/Tests/LoaderContract.cs": "2f6c8402c431c8e0941f8d1b64ad313f48cf8486ebd74e519a7f36d91b0d1fb4",
+    "Art/Harbor/Testing/LoaderCheck.cs": "2350ea583160cea99b1676ea3ee5425eb00f6ffd170a8f09202e8fad357789d5",
+    "Tests/StallSigns/Contract.cs": "1f16e8346a3e834b9e4f1d3ef7e26b5f7709ffbfbad7fdc72fc505181af7b489",
+    "Tests/FarTears/StaticScene.cs": "7a6509a7fdc77a8e56ee04b6b47014aaae6d609d1c5899ebd2ad52cffa5df1b2"
+  }
+}

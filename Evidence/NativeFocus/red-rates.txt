@@ -1,0 +1,32 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 1e08d7c23e4a2969fc6175bba6c845b8ec48614a6ceccb217c68ca504ecc8f66
+
+NativeFocus build exit=0
+PASS controller first, menu and fresh V
+PASS radio first, menu and fresh V
+PASS immediate pause/resume
+PASS immediate mute/unmute
+PASS join and key-down during the same poll
+PASS missing vessel after valid admission
+PASS focus loss, suspend, refocus, then resume
+PASS suspend, focus loss, resume, then refocus
+PASS background guest polls and sends one neutral
+PASS disabled controller closes its radio and helm
+PASS bounded active solo debt survives pause
+PASS host repays hitches and sends menu snapshots
+PASS Esc resume excludes previous paused interval
+PASS no carry-over of a seven-second backlog
+PASS hull 02 held W+D versus 60 Hz
+PASS hull 05 held W+D versus 60 Hz
+PASS hull 10 held W+D versus 60 Hz
+PASS hull 24 held W+D versus 60 Hz
+PASS guest movement through host catch-up
+PASS context E cannot become inherited lift
+PASS gun order includes hitch-time trim
+PASS fresh controls after explicit rescue button
+PASS fresh controls after Space rescue
+PASS no held speech or movement across medbay
+PASS OS input reset cannot manufacture fresh edges on refocus
+FAIL six seconds at nine common refresh rates: six-second boundary mismatch: 25 Hz: 179, 50 Hz: 179, 100 Hz: 179, 165 Hz: 179
+25 passed; 1 failed
+NativeFocus exit=1

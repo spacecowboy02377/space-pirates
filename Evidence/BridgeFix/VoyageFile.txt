@@ -1,0 +1,6 @@
+PASS previous ledger survives truncation
+PASS primary preference, fallback and atomic repair
+PASS interrupted write, blocked replacement and read-only recovery
+PASS 16 simultaneous duplicates and 24 competing saves with readers
+PASS Ledger.Load/Capture, exact original and v1 text, UTF-8 and parser rejection
+PASS killed a staging writer, reloaded a complete ledger and saved again

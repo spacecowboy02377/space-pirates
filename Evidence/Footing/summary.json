@@ -1,0 +1,244 @@
+{
+  "baseline": {
+    "regular": {
+      "count": 136,
+      "crowded": 133,
+      "coincidentPairs": 8178,
+      "under90cmPairs": 8179,
+      "minimumMetres": 0.0
+    },
+    "PipValeMetres": 0.0,
+    "forcedHatch24": [
+      276,
+      276,
+      0.0
+    ],
+    "guardReleaseMetres": 0.0,
+    "travel": [
+      1830,
+      7363,
+      9252
+    ],
+    "travelBreakdown": {
+      "path": [
+        422,
+        25,
+        645
+      ],
+      "shared walk": [
+        8,
+        528,
+        528
+      ],
+      "overload": [
+        240,
+        210,
+        1314
+      ],
+      "cross": [
+        1020,
+        0,
+        132
+      ],
+      "bow": [
+        100,
+        6600,
+        6600
+      ],
+      "route": [
+        40,
+        0,
+        33
+      ]
+    },
+    "bladePairings": {
+      "02": [
+        24,
+        24
+      ],
+      "03": [
+        36,
+        36
+      ],
+      "04": [
+        48,
+        48
+      ],
+      "05": [
+        60,
+        60
+      ],
+      "06": [
+        72,
+        72
+      ],
+      "07": [
+        84,
+        84
+      ],
+      "08": [
+        96,
+        96
+      ],
+      "09": [
+        108,
+        108
+      ],
+      "10": [
+        120,
+        120
+      ],
+      "11": [
+        132,
+        132
+      ],
+      "12": [
+        144,
+        144
+      ]
+    },
+    "repair": "PASS drive dispatch 40 ticks, radius 0.9469m, 90 + 450 ticks, restoration frame 596"
+  },
+  "candidate": {
+    "regular": {
+      "count": 136,
+      "crowded": 0,
+      "coincidentPairs": 0,
+      "under90cmPairs": 0,
+      "minimumMetres": 0.92
+    },
+    "PipValeMetres": 1.84,
+    "forcedHatch24": [
+      0,
+      29,
+      0.525
+    ],
+    "guardReleaseMetres": 1.9646,
+    "travel": [
+      1841,
+      316,
+      1727
+    ],
+    "travelBreakdown": {
+      "path": [
+        413,
+        4,
+        216
+      ],
+      "shared walk": [
+        8,
+        0,
+        0
+      ],
+      "overload": [
+        260,
+        12,
+        420
+      ],
+      "cross": [
+        1020,
+        0,
+        60
+      ],
+      "bow": [
+        100,
+        300,
+        1010
+      ],
+      "route": [
+        40,
+        0,
+        21
+      ]
+    },
+    "bladePairings": {
+      "02": [
+        18,
+        24
+      ],
+      "03": [
+        27,
+        36
+      ],
+      "04": [
+        39,
+        48
+      ],
+      "05": [
+        51,
+        60
+      ],
+      "06": [
+        56,
+        72
+      ],
+      "07": [
+        61,
+        84
+      ],
+      "08": [
+        72,
+        96
+      ],
+      "09": [
+        83,
+        108
+      ],
+      "10": [
+        87,
+        120
+      ],
+      "11": [
+        91,
+        132
+      ],
+      "12": [
+        94,
+        144
+      ]
+    },
+    "repair": "PASS drive dispatch 40 ticks, radius 0.9469m, 90 + 450 ticks, restoration frame 596"
+  },
+  "travelFields": [
+    "sampledTicks",
+    "coincidentPairTicks",
+    "under90cmPairTicks"
+  ],
+  "hatchFields": [
+    "coincidentPairs",
+    "under90cmPairs",
+    "minimumMetres"
+  ],
+  "bindCoreRadiusMax": 0.4280509405664646,
+  "unchangedExceptWallTime": [
+    "Simulation",
+    "Reach",
+    "BoardBalance",
+    "Trials",
+    "StationRace"
+  ],
+  "repairSites": 459,
+  "sourceDelta": [
+    "Simulation/Fleet.cs",
+    "Simulation/Navigation.cs"
+  ],
+  "stationRace": "12/12 passed; 42353 checks; no failures",
+  "contactReportSha256": "8dbdd24c96692cba185de7a9281cd243aac2f27c40376f1406e70c67f7f249c8",
+  "patchSha256": "48e7484e5570bceb3e1343dcd46a06acadf7e3f5221be947458927c6ad54907e",
+  "inputManifestSha256": "a17aa5ab5aa277f8b4b48f91a348605d0a77ffe26b4f15d0ac1f5f5103f3df4b",
+  "suiteManifestSha256": "3929a5a9b9f84ab5bc85f3bd88af507787fb415cfb76b5f6abc280835a64aac4",
+  "logs": {
+    "baseline-BoardBalance.log": "590ba76aa02df0e471904cb3753c35bc68e66fdb6b5c11ceef8a6c38f71c316c",
+    "baseline-Footing.log": "3b2707af34f9c7d5c676ef86226cce647dea86b2bec75c51f3f720b33bfffdfc",
+    "baseline-Reach.log": "6e21895588493c89606aee6dfedf6d4a5b5d9ee7f84c6c9f4af786b0e7499a72",
+    "baseline-Simulation.log": "ee2e0095501a141a637ba0d9828efd28547786b15d2b0fdd1d4ba51b9ee273aa",
+    "baseline-StationRace.log": "8f6aedf13b60457323a9382b2d906e65c6140f9311b04e5b0a1d10d8a8dbb9ec",
+    "baseline-Trials.log": "d93a5c16caacf1c0a551cdee41ac637c9fb4ee084c5c32356c5eadc849e62b68",
+    "candidate-BoardBalance.log": "590ba76aa02df0e471904cb3753c35bc68e66fdb6b5c11ceef8a6c38f71c316c",
+    "candidate-Footing.log": "f2b20f5b2f0303ff36d5cc2dd9c3e244a68d028b72f3e21e38a739eeb70cfc90",
+    "candidate-Reach.log": "6e21895588493c89606aee6dfedf6d4a5b5d9ee7f84c6c9f4af786b0e7499a72",
+    "candidate-Simulation.log": "ee2e0095501a141a637ba0d9828efd28547786b15d2b0fdd1d4ba51b9ee273aa",
+    "candidate-StationRace.log": "8f6aedf13b60457323a9382b2d906e65c6140f9311b04e5b0a1d10d8a8dbb9ec",
+    "candidate-Trials.log": "d93a5c16caacf1c0a551cdee41ac637c9fb4ee084c5c32356c5eadc849e62b68"
+  }
+}

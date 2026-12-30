@@ -1,0 +1,103 @@
+$ bash Tests/Reach/run.sh --rules
+Isolated linked sources; suite results only. Reach checks also appear in run.txt. Each rules build: 0 warnings, 0 errors.
+:: FrameTime
+PASS FrameTime.Life: four suit deadlines, HP and watch handoff clocks
+:: Simulation
+PASS  Four distinct fleets: 3-12 crew, 2 officers, 2:1 captain health & 3:2 officer ratio
+PASS  Breach leaks for 18s; three-second placement then robot independent of position
+PASS  Keel needs crawl access inside, exposed vents need suit, interruptions release patch
+PASS  Suit lasts 30s, cabin refills, one leak is eventually fatal, structural split is immediate
+PASS  Helm belongs to captain, crews walk, yaw & climb are bounded, helm returns stop stale axis
+PASS  A powered orbit takes 2-5 min across all designs; sail tear slows ship and turn
+PASS  Boarding windows require a disabled engine, a healthy engine can recover
+PASS  Captain can fire one special but cannot operate remote cannons; aimed shots wound real sectors
+PASS  All projectile types curve, lookout can mark and intercept but is supply limited
+PASS  Combat docking denial, walk to proper vendor & spend only owned credits
+PASS  Surveyable gold deposits take real extraction time, pay at dock not in flight, then refresh
+PASS  Navigator crosses horizon, stops inside mining reach and returns to port
+PASS  Board, accept, demote rival then appoint officer and break fealty with morale loss
+PASS  Mutiny requires explicit hostile choice; promotion by captain kill, no third officer
+PASS  Scuttle yields less, lookout can repel a boarder, sword not available from another ship
+PASS  Raid spawns four hulls · crew hold, man separate ports and fire on order
+PASS  AI watch helps with real nanites and obeys captain standby
+PASS  AI opens fire after grace period; defeated human crew return together, retaining gear
+PASS  Repeated defeats recycle fleet slots without duplicating crew
+PASS  Prize captains obey a live flagship course until they desert
+PASS  A bounty removes defenders but they relaunch as one party, without an extra prize
+PASS  Disconnect releases tools, passes captaincy to a human and preserves combat lockout
+PASS  Open leak drops cabin pressure, interior sealing repressurises without creating new air
+PASS  Cannon operators face the breech, never stand inside it
+PASS  Market remains in docking range but clears the launch plane and inbound pilot
+PASS  The Moon goes around Earth's centre at constant radius rather than tracing a polar small circle
+PASS  Bulkheads block strikes; boarders can take a hatch, not an enemy station or remote repair
+PASS  Ship's watch leaves hidden gun stations to fight a boarding party and returns once safe
+PASS  Boarding does not allow a hand to halt their own captain's helm or interfere with another raider's yields
+PASS  Top-deck bounds keep a pirate inside the cutwater and out of the stern galleries on all 4 hulls
+PASS  Small manoeuvring ducts spool with commanded yaw and coast to idle without applying thrust
+31 scenarios complete
+:: Session
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS Handshake assigns independent identities and distinguishes crew vs rival
+PASS New hand inherits officer berth and sanitized name
+PASS Host rejects noncaptain helm input and explains why
+PASS Snapshots contain authoritative motion
+PASS Proximity: hear nearby crew, reject invalid and exclude distant peer
+PASS Reconnect restores identity and replaces bridge bot
+PASS Malformed command packets cannot corrupt the host
+PASS Breach state is shared
+PASS Bounded roundtrip
+PASS Host-only intent, AI clocks and rescue state never reach a client
+PASS Lost connection leaves the game without erasing the reconnect ticket
+PASS Loadout does not restore live combat state
+:: Triage
+PASS changing leaks, ship isolation, pressure vs reserve, exact suffocation tick
+PASS staggered robots, new leak mid-repair, loss before seal on same tick
+PASS watch reservations, targeted panel repair, interruption, E retry, 3+15 stages
+PASS crawlway, skin EVA, suit refill margin, hands-free exit, reserve-limited cabin recovery
+PASS real deck route, suit budget for approach + placement, abort vs immediate EVA exit
+PASS boarder return, no false EVA clearance on a fatal deadline, inactive hands
+PASS same-zone, same-displayed-loss target identification
+PASS 96 simultaneous/staggered trajectories (80 losses), read-only snapshot parity, longest line 62 chars
+:: ShipLog
+PASS shared delivery, credit split, individual purchases and contracts
+PASS confirmed deployments, fire, boarding and personal takedowns
+PASS surrender, capture, bounty, salvage, recapture and rank changes
+PASS suit, respawn, split, relaunch, air loss and joining a wreck
+PASS exile, rescue and mutiny distinguish loss from being downed
+PASS same-frame replays, late snapshots, new identity and reset
+PASS rapid dock, contract-only payment and evicted receipt
+PASS no snapshot mutation; 10000 unchanged views allocated 0 bytes
+PASS compact crew rows and stable prior summaries
+PASS remote readout waits for host settlement and serializes crew entries
+PASS personal takedown spans a rapid promotion without inherited claims
+:: FirstWatch
+PASS Keelwing: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS Silk Knife: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS Shearwater: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS Secondhand Ghost: factor, pilot, interrupted cut, iron run, paid 259 cr
+PASS restored ledger, leak, deployment, drive loss, EVA, relaunch and resume
+PASS wrong ore, claim, cooldown, braking, unrelated loot, port lock and stall overshoot
+PASS Keelwing raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS Silk Knife raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS Shearwater raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS Secondhand Ghost raid: target, lance hit, disable, close, board, captain, terms, prize
+PASS solo-only, observer purity, clock independence and warning precedence
+PASS raid readiness, approach, both repairs, strict boarding range, deck and suit
+PASS wrong cut, repair with iron aboard, second contract and reset
+PASS target switch in flight, lance recharge, allied targets and no rivals
+:: Trials
+Lap Keelwing: 161.3s, altitude 285.0
+Lap Silk Knife: 148.6s, altitude 285.0
+Lap Shearwater: 185.3s, altitude 285.0
+Lap Secondhand Ghost: 171.0s, altitude 285.0
+Drive drill Keelwing vs Silk Knife: Drifting • Drive → Sailing, range 47, fleet 2, hold 160 / 
+Drive drill Silk Knife vs Shearwater: Drifting • Drive → Sailing, range 46, fleet 2, hold 160 / 
+Drive drill Shearwater vs Secondhand Ghost: Drifting • Drive → Sailing, range 50, fleet 2, hold 160 / 
+Drive drill Secondhand Ghost vs Keelwing: Drifting • Drive → Sailing, range 48, fleet 2, hold 160 / 
+Soak: 108000 ticks • 60 game minutes • 22 max simultaneous breaches • avg snapshot 3921 B / worst 5078 B • wall 4.38s
+Exit: 0

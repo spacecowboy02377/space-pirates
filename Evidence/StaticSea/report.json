@@ -1,0 +1,1320 @@
+{
+  "method": "Offline geometry and managed importer settings; not imported cubemap, GPU or player evidence",
+  "settings": {
+    "api": {
+      "editor": "2022.3.57f1",
+      "hdrp": "14.0.11"
+    },
+    "serializedOverrides": {},
+    "dimensions": {
+      "Earth": [
+        4096,
+        2048
+      ],
+      "Night": [
+        4096,
+        2048
+      ],
+      "Clouds": [
+        4096,
+        2048
+      ],
+      "Moon": [
+        4096,
+        2048
+      ]
+    },
+    "default": [
+      -88,
+      30,
+      72
+    ],
+    "rotations": [
+      "10,62+time*.17f,-24",
+      "10,62+time*.42f,-24",
+      "0,time*.72f,0"
+    ],
+    "bearing": 231.34,
+    "rotation": 187.16,
+    "hazeAxis": [
+      -0.65,
+      0.55,
+      -0.52
+    ],
+    "diameter": 0.533,
+    "lux": 72000,
+    "clip": [
+      0.1,
+      12000
+    ],
+    "farMin": 6000,
+    "fov": 52,
+    "height": [
+      3.9,
+      6.1
+    ],
+    "limits": [
+      -58,
+      80,
+      35,
+      132
+    ],
+    "three": "0.174.0",
+    "focusSide": 17,
+    "cloud": 7,
+    "haze": 31,
+    "moon": 227,
+    "focusRise": 22,
+    "jsDefault": [
+      88,
+      30,
+      72
+    ],
+    "night": 0.45,
+    "ssr": [
+      0.39,
+      0.63
+    ],
+    "jsLens": [
+      51,
+      0.14,
+      12000
+    ],
+    "jsLimits": [
+      -53,
+      78,
+      32,
+      152
+    ],
+    "import": [
+      "Sky.hdr TextureCube BC6H AutoCubemap linear",
+      "Earth.png Texture2D BC7 Clamp sRGB",
+      "Clouds.png Texture2D BC7 Clamp sRGB",
+      "Moon.png Texture2D BC7 Clamp sRGB",
+      "Night.png Texture2D BC7 Clamp sRGB"
+    ]
+  },
+  "orbit": {
+    "floor": 1060,
+    "radius": 1250,
+    "ceiling": 1590,
+    "earth": 965,
+    "dt": 0.03333334,
+    "port": {
+      "x": 0,
+      "y": 1310.36035156,
+      "z": -65.57266998
+    },
+    "key": {
+      "x": -0.74051433,
+      "y": 0.31730467,
+      "z": -0.59241563
+    },
+    "poses": 4841,
+    "seconds": 161.33334351,
+    "angleDeg": 360.06451432,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "model": "World.Launch(2), full throttle helm, Navigate only; settled poses"
+  },
+  "sky": {
+    "width": 4096,
+    "height": 2048,
+    "peak": 53050.2144,
+    "peakXY": [
+      2713,
+      813
+    ],
+    "bands": [
+      {
+        "fraction": 0.5,
+        "axis": {
+          "x": 0.49548329,
+          "y": 0.31731453,
+          "z": 0.80858382
+        },
+        "pixels": 26,
+        "lonLatDeg": [
+          58.50090228,
+          18.50059637
+        ],
+        "equivalentDiameterDeg": 0.49244853
+      },
+      {
+        "fraction": 0.1,
+        "axis": {
+          "x": 0.49551583,
+          "y": 0.31730489,
+          "z": 0.80856767
+        },
+        "pixels": 37,
+        "lonLatDeg": [
+          58.49871596,
+          18.50001411
+        ],
+        "equivalentDiameterDeg": 0.58745524
+      },
+      {
+        "fraction": 0.01,
+        "axis": {
+          "x": 0.49549677,
+          "y": 0.31730065,
+          "z": 0.80858101
+        },
+        "pixels": 44,
+        "lonLatDeg": [
+          58.50011894,
+          18.49975816
+        ],
+        "equivalentDiameterDeg": 0.64063067
+      }
+    ]
+  },
+  "observations": {
+    "hdrDiskDifferenceDeg": 38.26052159,
+    "skyParity": [
+      -1,
+      -1
+    ],
+    "skyRotationDeg": 81.59486324,
+    "northPoleOffsetDeg": 66.80428378,
+    "pmremMaxEntryDelta": 0,
+    "shadowCasting": {
+      "unityBodies": false,
+      "flightBodies": [
+        false,
+        false,
+        false
+      ],
+      "flightKey": true
+    },
+    "moonEmissiveFlight": 0,
+    "disk": {
+      "unity": {
+        "x": -0.74050104,
+        "y": 0.31730489,
+        "z": -0.59243212
+      },
+      "flight": {
+        "x": -0.40785318,
+        "y": 0.8355718,
+        "z": -0.36807002
+      },
+      "ibl": {
+        "x": -0.40785318,
+        "y": 0.8355718,
+        "z": -0.36807002
+      }
+    },
+    "alignmentOracle": {
+      "columnMajor": [
+        -0.12464058,
+        0,
+        0.99220196,
+        0,
+        1,
+        0,
+        -0.99220196,
+        0,
+        -0.12464058
+      ],
+      "quaternionXYZW": [
+        0,
+        -0.74988018,
+        0,
+        0.66157366
+      ],
+      "diskResidualDeg": 0
+    },
+    "globeParity": [
+      -1,
+      1
+    ],
+    "unityKey": {
+      "x": -0.74051433,
+      "y": 0.31730467,
+      "z": -0.59241563
+    },
+    "flightKey": {
+      "x": -0.40784412,
+      "y": 0.83558308,
+      "z": -0.36805445
+    },
+    "unityHaze": {
+      "x": -0.65150018,
+      "y": 0.55126938,
+      "z": -0.52120014
+    },
+    "unityHazeErrorDeg": 14.95414077,
+    "keyDeltaDeg": 38.26174187,
+    "unityDiskErrorDeg": 0.00121346,
+    "flightDiskErrorDeg": 0.00121777,
+    "unitySkySpinReversedControlDeg": 13.57520329,
+    "flightWithoutXReflectionControlDeg": 79.56259609,
+    "unityAxisInFlight": {
+      "x": 0.74051433,
+      "y": 0.31730467,
+      "z": -0.59241563
+    },
+    "flightIblDiskErrorDeg": 0.00121777
+  },
+  "flightAttitudeColumnMajor": [
+    0.70648604,
+    -0.63159784,
+    0.31931434,
+    -0.06236044,
+    0.39387319,
+    0.91704694,
+    -0.70497422,
+    -0.66779344,
+    0.23887919
+  ],
+  "pmremColumnMajor": [
+    0.70648604,
+    -0.63159784,
+    0.31931434,
+    -0.06236044,
+    0.39387319,
+    0.91704694,
+    -0.70497422,
+    -0.66779344,
+    0.23887919
+  ],
+  "cameras": {
+    "unity": {
+      "shells": {
+        "earth": 965,
+        "cloud": 972,
+        "haze": 996
+      },
+      "limits": [
+        -58,
+        80,
+        35,
+        132
+      ],
+      "near": 0.1,
+      "far": 12000,
+      "floor": [
+        {
+          "offset": 3.9,
+          "minEye": 954.52411203,
+          "defaultClearance": 136.66601563,
+          "crossings": {
+            "earth": {
+              "clearance": -10.47588797,
+              "minShipRadiusAtMaxZoom": 1070.60408668,
+              "maxZoomAtFloor": 118.9319956,
+              "minPitchAtFloorDeg": -50.8745693
+            },
+            "cloud": {
+              "clearance": -17.47588797,
+              "minShipRadiusAtMaxZoom": 1077.62241214,
+              "maxZoomAtFloor": 110.32342748,
+              "minPitchAtFloorDeg": -46.67607771
+            },
+            "haze": {
+              "clearance": -41.47588797,
+              "minShipRadiusAtMaxZoom": 1101.68327953,
+              "maxZoomAtFloor": 81.04041809,
+              "minPitchAtFloorDeg": -34.00780368
+            }
+          }
+        },
+        {
+          "offset": 6.1,
+          "minEye": 956.7182104,
+          "defaultClearance": 138.86249597,
+          "crossings": {
+            "earth": {
+              "clearance": -8.2817896,
+              "minShipRadiusAtMaxZoom": 1068.40408668,
+              "maxZoomAtFloor": 121.63811503,
+              "minPitchAtFloorDeg": -52.2617405
+            },
+            "cloud": {
+              "clearance": -15.2817896,
+              "minShipRadiusAtMaxZoom": 1075.42241214,
+              "maxZoomAtFloor": 113.02040148,
+              "minPitchAtFloorDeg": -47.95632771
+            },
+            "haze": {
+              "clearance": -39.2817896,
+              "minShipRadiusAtMaxZoom": 1099.48327953,
+              "maxZoomAtFloor": 83.7077205,
+              "minPitchAtFloorDeg": -35.08570442
+            }
+          }
+        }
+      ],
+      "ranges": [
+        {
+          "shipRadius": 1060,
+          "eye": 1101.66601563,
+          "dip": 28.84286062,
+          "tilt": 33.24465077,
+          "y": 454.77357042
+        },
+        {
+          "shipRadius": 1250,
+          "eye": 1291.40621417,
+          "dip": 41.64749726,
+          "tilt": 32.76752644,
+          "y": 712.98076087
+        },
+        {
+          "shipRadius": 1590,
+          "eye": 1631.09227513,
+          "dip": 53.7273726,
+          "tilt": 32.19085213,
+          "y": 976.93894274
+        }
+      ],
+      "outerEye": 1726.24680936,
+      "minFarMargin": 7196.75295583
+    },
+    "flight": {
+      "shells": {
+        "earth": 965,
+        "cloud": 973,
+        "haze": 992
+      },
+      "limits": [
+        -53,
+        78,
+        32,
+        152
+      ],
+      "near": 0.14,
+      "far": 12000,
+      "floor": [
+        {
+          "offset": 3.9,
+          "minEye": 946.93613353,
+          "defaultClearance": 136.66601563,
+          "crossings": {
+            "earth": {
+              "clearance": -18.06386647,
+              "minShipRadiusAtMaxZoom": 1078.28777983,
+              "maxZoomAtFloor": 127.4853353,
+              "minPitchAtFloorDeg": -43.71052082
+            },
+            "cloud": {
+              "clearance": -26.06386647,
+              "minShipRadiusAtMaxZoom": 1086.32365728,
+              "maxZoomAtFloor": 116.8282942,
+              "minPitchAtFloorDeg": -40.02122852
+            },
+            "haze": {
+              "clearance": -45.06386647,
+              "minShipRadiusAtMaxZoom": 1105.40653221,
+              "maxZoomAtFloor": 91.77992224,
+              "minPitchAtFloorDeg": -31.84470819
+            }
+          }
+        },
+        {
+          "offset": 6.1,
+          "minEye": 949.12586813,
+          "defaultClearance": 138.86249597,
+          "crossings": {
+            "earth": {
+              "clearance": -15.87413187,
+              "minShipRadiusAtMaxZoom": 1076.08777983,
+              "maxZoomAtFloor": 130.41832668,
+              "minPitchAtFloorDeg": -44.75267873
+            },
+            "cloud": {
+              "clearance": -23.87413187,
+              "minShipRadiusAtMaxZoom": 1084.12365728,
+              "maxZoomAtFloor": 119.74415687,
+              "minPitchAtFloorDeg": -41.01093854
+            },
+            "haze": {
+              "clearance": -42.87413187,
+              "minShipRadiusAtMaxZoom": 1103.20653221,
+              "maxZoomAtFloor": 94.65742651,
+              "minPitchAtFloorDeg": -32.75097401
+            }
+          }
+        }
+      ],
+      "ranges": [
+        {
+          "shipRadius": 1060,
+          "eye": 1101.66601563,
+          "dip": 28.84286062,
+          "tilt": 33.24465077,
+          "y": 452.85148972
+        },
+        {
+          "shipRadius": 1250,
+          "eye": 1291.40621417,
+          "dip": 41.64749726,
+          "tilt": 32.76752644,
+          "y": 716.88193312
+        },
+        {
+          "shipRadius": 1590,
+          "eye": 1631.09227513,
+          "dip": 53.7273726,
+          "tilt": 32.19085213,
+          "y": 986.79306794
+        }
+      ],
+      "outerEye": 1745.06461519,
+      "minFarMargin": 7177.93515
+    }
+  },
+  "stats": {
+    "shadowCameraToKeyDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00000121,
+      "minFrame": 0,
+      "maxFrame": 603,
+      "last": 0
+    },
+    "flightLightDriftDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00000121,
+      "minFrame": 0,
+      "maxFrame": 588,
+      "last": 0
+    },
+    "jsHazeKeyDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 8.5e-7,
+      "minFrame": 0,
+      "maxFrame": 2,
+      "last": 0
+    },
+    "jsNightKeyDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 8.5e-7,
+      "minFrame": 0,
+      "maxFrame": 2,
+      "last": 0
+    },
+    "jsReflectionKeyDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 8.5e-7,
+      "minFrame": 0,
+      "maxFrame": 2,
+      "last": 0
+    },
+    "moonCentreDriftM": {
+      "first": 0,
+      "min": 0,
+      "max": 0,
+      "minFrame": 0,
+      "maxFrame": 0,
+      "last": 0
+    },
+    "cameraOffsetM": {
+      "first": 0.00002461,
+      "min": 0.00000316,
+      "max": 0.00012459,
+      "minFrame": 3565,
+      "maxFrame": 1667,
+      "last": 0.00004046
+    },
+    "headingErrorDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00005375,
+      "minFrame": 0,
+      "maxFrame": 4443,
+      "last": 0.00001053
+    },
+    "screenRightErrorDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00005219,
+      "minFrame": 0,
+      "maxFrame": 4374,
+      "last": 0
+    },
+    "rollBasisErrorDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00004718,
+      "minFrame": 0,
+      "maxFrame": 344,
+      "last": 0.00001049
+    },
+    "horizonDeltaPx": {
+      "first": 3.90115416,
+      "min": 3.90036489,
+      "max": 3.90213178,
+      "minFrame": 4390,
+      "maxFrame": 2380,
+      "last": 3.90134963
+    },
+    "unityHorizonY": {
+      "first": 712.98077895,
+      "min": 712.97982462,
+      "max": 712.9878902,
+      "minFrame": 4501,
+      "maxFrame": 2333,
+      "last": 712.98116061
+    },
+    "flightHorizonY": {
+      "first": 716.88193312,
+      "min": 716.88159342,
+      "max": 716.8885126,
+      "minFrame": 703,
+      "maxFrame": 2335,
+      "last": 716.88251024
+    },
+    "threeProjectionResidualPx": {
+      "first": 0,
+      "min": 0,
+      "max": 0,
+      "minFrame": 1883,
+      "maxFrame": 1745,
+      "last": 0
+    },
+    "unitySunAltDeg": {
+      "first": 18.50000069,
+      "min": -42.22475019,
+      "max": 42.22475238,
+      "minFrame": 1578,
+      "maxFrame": 4037,
+      "last": 18.45968306
+    },
+    "flightSunAltDeg": {
+      "first": 56.67660175,
+      "min": -65.93052204,
+      "max": 65.93049628,
+      "minFrame": 2091,
+      "maxFrame": 4533,
+      "last": 56.63334014
+    },
+    "shadowBearingErrorDeg": {
+      "first": 3.40432202,
+      "min": 0.01230349,
+      "max": 55.47596881,
+      "minFrame": 2383,
+      "maxFrame": 4148,
+      "last": 3.46024596
+    },
+    "bothAboveShadowDeltaDeg": {
+      "first": 3.40432202,
+      "min": 0.0328585,
+      "max": 55.47596881,
+      "minFrame": 4793,
+      "maxFrame": 4148,
+      "last": 3.46024596
+    },
+    "moonScreenDeltaPx": {
+      "first": 13.39103212,
+      "min": 5.95151419,
+      "max": 14.49447959,
+      "minFrame": 988,
+      "maxFrame": 2698,
+      "last": 14.49447959
+    },
+    "unityMoonPhaseDeg": {
+      "first": 60.1142298,
+      "min": 36.21309189,
+      "max": 66.19934716,
+      "minFrame": 3950,
+      "maxFrame": 1033,
+      "last": 43.45903916
+    },
+    "flightMoonPhaseDeg": {
+      "first": 64.16907236,
+      "min": 45.26681318,
+      "max": 92.28880937,
+      "minFrame": 4840,
+      "maxFrame": 1925,
+      "last": 45.26681318
+    },
+    "moonPhaseDeltaDeg": {
+      "first": 4.05484256,
+      "min": 1.80777402,
+      "max": 38.26174132,
+      "minFrame": 4840,
+      "maxFrame": 2541,
+      "last": 1.80777402
+    },
+    "flightKeyIntensity": {
+      "first": 3.1,
+      "min": 3.1,
+      "max": 3.1,
+      "minFrame": 0,
+      "maxFrame": 0,
+      "last": 3.1
+    },
+    "altitudeRadiusM": {
+      "first": 1250,
+      "min": 1249.9996773,
+      "max": 1250.00625409,
+      "minFrame": 703,
+      "maxFrame": 2335,
+      "last": 1250.00054859
+    },
+    "moonPhaseDeltaWhenFramedDeg": {
+      "first": 4.05484256,
+      "min": 4.05484256,
+      "max": 38.26174132,
+      "minFrame": 0,
+      "maxFrame": 2541,
+      "last": 37.99560436
+    },
+    "moonOuterDistanceM": {
+      "first": 3200.20524411,
+      "min": 3200.11963129,
+      "max": 4265.14535054,
+      "minFrame": 5,
+      "maxFrame": 3709,
+      "last": 3345.81706114
+    },
+    "moonOrbitRadiusM": {
+      "first": 2849.99993822,
+      "min": 2849.99971793,
+      "max": 2850.00023481,
+      "minFrame": 910,
+      "maxFrame": 487,
+      "last": 2849.99987469
+    },
+    "reconciledFeatureDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00000121,
+      "minFrame": 0,
+      "maxFrame": 1946,
+      "last": 0
+    },
+    "earthPoleDeg": {
+      "first": 17.12252153,
+      "min": 7.71199415,
+      "max": 17.12252153,
+      "minFrame": 3723,
+      "maxFrame": 0,
+      "last": 9.04319386
+    },
+    "earthMapCentreDeg": {
+      "first": 160.72191433,
+      "min": 156.12008581,
+      "max": 173.84160341,
+      "minFrame": 4840,
+      "maxFrame": 2136,
+      "last": 156.12008581
+    },
+    "earthQuarterUDeg": {
+      "first": 25.11620044,
+      "min": 7.06391652,
+      "max": 25.11620044,
+      "minFrame": 2567,
+      "maxFrame": 0,
+      "last": 22.44712287
+    },
+    "cloudsPoleDeg": {
+      "first": 17.12252153,
+      "min": 7.56552881,
+      "max": 38.84896849,
+      "minFrame": 1368,
+      "maxFrame": 4840,
+      "last": 38.84896849
+    },
+    "cloudsMapCentreDeg": {
+      "first": 160.72191433,
+      "min": 91.11555652,
+      "max": 173.88518384,
+      "minFrame": 4840,
+      "maxFrame": 800,
+      "last": 91.11555652
+    },
+    "cloudsQuarterUDeg": {
+      "first": 25.11620044,
+      "min": 6.82951399,
+      "max": 97.1010363,
+      "minFrame": 959,
+      "maxFrame": 4840,
+      "last": 97.1010363
+    },
+    "moonPoleDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0,
+      "minFrame": 0,
+      "maxFrame": 0,
+      "last": 0
+    },
+    "moonMapCentreDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 179.9806458,
+      "minFrame": 0,
+      "maxFrame": 3686,
+      "last": 123.67163472
+    },
+    "moonQuarterUDeg": {
+      "first": 180,
+      "min": 0.0193542,
+      "max": 180,
+      "minFrame": 3686,
+      "maxFrame": 0,
+      "last": 56.32836528
+    },
+    "reflectionWorldRayDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00000435,
+      "minFrame": 0,
+      "maxFrame": 1626,
+      "last": 0
+    },
+    "reflectionGroundUVErrorDeg": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00000121,
+      "minFrame": 0,
+      "maxFrame": 348,
+      "last": 0
+    },
+    "reflectionLightResidual": {
+      "first": 0,
+      "min": 0,
+      "max": 0,
+      "minFrame": 1035,
+      "maxFrame": 385,
+      "last": 0
+    },
+    "nadirReflectionUnityY": {
+      "first": 1819.77193366,
+      "min": 1819.76988574,
+      "max": 1819.78277695,
+      "minFrame": 4501,
+      "maxFrame": 2333,
+      "last": 1819.77231139
+    },
+    "cloudLayerParallaxDeg": {
+      "first": 1.38262865,
+      "min": 1.38262775,
+      "max": 1.38262971,
+      "minFrame": 4101,
+      "maxFrame": 1626,
+      "last": 1.38262866
+    },
+    "solarViewEyeDeltaM": {
+      "first": 0,
+      "min": 0,
+      "max": 0.00000298,
+      "minFrame": 0,
+      "maxFrame": 1626,
+      "last": 1e-8
+    },
+    "unityFocusSideM": {
+      "first": 17,
+      "min": 17,
+      "max": 17,
+      "minFrame": 0,
+      "maxFrame": 0,
+      "last": 17
+    },
+    "flightFocusSideM": {
+      "first": -16,
+      "min": -16,
+      "max": -16,
+      "minFrame": 0,
+      "maxFrame": 0,
+      "last": -16
+    },
+    "focusEyeDeltaM": {
+      "first": 33,
+      "min": 33,
+      "max": 33,
+      "minFrame": 0,
+      "maxFrame": 1626,
+      "last": 33
+    },
+    "focusHeadingDeltaDeg": {
+      "first": 24.72242587,
+      "min": 24.72242543,
+      "max": 24.72242639,
+      "minFrame": 4101,
+      "maxFrame": 1626,
+      "last": 24.72242587
+    },
+    "focusSeparationPx": {
+      "first": 378.98820033,
+      "min": 378.98819774,
+      "max": 378.98820335,
+      "minFrame": 4101,
+      "maxFrame": 1626,
+      "last": 378.98820033
+    },
+    "unityLockX": {
+      "first": 1152.92042128,
+      "min": 1152.9204195,
+      "max": 1152.92042336,
+      "minFrame": 4101,
+      "maxFrame": 1626,
+      "last": 1152.92042129
+    },
+    "flightLockX": {
+      "first": 773.98561732,
+      "min": 773.98561627,
+      "max": 773.98561822,
+      "minFrame": 1626,
+      "maxFrame": 4101,
+      "last": 773.98561732
+    },
+    "unityFloorBoundErrorM": {
+      "first": 0.00005789,
+      "min": 0.00000315,
+      "max": 0.00017996,
+      "minFrame": 2,
+      "maxFrame": 35,
+      "last": 0.00000315
+    },
+    "flightFloorBoundErrorM": {
+      "first": 0,
+      "min": 0,
+      "max": 1.8e-7,
+      "minFrame": 0,
+      "maxFrame": 1626,
+      "last": 0
+    },
+    "alternateSunDeltaPx": {
+      "first": 797.93081745,
+      "min": 776.63334953,
+      "max": 809.90054634,
+      "minFrame": 3137,
+      "maxFrame": 3355,
+      "last": 809.90054634
+    }
+  },
+  "events": {
+    "oppositeSolarHemispheres": {
+      "ticks": 1018,
+      "windows": [
+        {
+          "startFrame": 394,
+          "endFrame": 895
+        },
+        {
+          "startFrame": 2831,
+          "endFrame": 3348
+        }
+      ],
+      "seconds": 33.93333333,
+      "fraction": 0.21033058
+    },
+    "shipInEarthShadowUnity": {
+      "ticks": 497,
+      "windows": [
+        {
+          "startFrame": 1331,
+          "endFrame": 1828
+        }
+      ],
+      "seconds": 16.56666667,
+      "fraction": 0.10268595
+    },
+    "shipInEarthShadowFlight": {
+      "ticks": 1271,
+      "windows": [
+        {
+          "startFrame": 1476,
+          "endFrame": 2747
+        }
+      ],
+      "seconds": 42.36666667,
+      "fraction": 0.26260331
+    },
+    "differentEarthOccultation": {
+      "ticks": 1064,
+      "windows": [
+        {
+          "startFrame": 1331,
+          "endFrame": 1476
+        },
+        {
+          "startFrame": 1828,
+          "endFrame": 2747
+        }
+      ],
+      "seconds": 35.46666667,
+      "fraction": 0.21983471
+    },
+    "moonInEarthShadowUnity": {
+      "ticks": 0,
+      "windows": [],
+      "seconds": 0,
+      "fraction": 0
+    },
+    "moonInEarthShadowFlight": {
+      "ticks": 0,
+      "windows": [],
+      "seconds": 0,
+      "fraction": 0
+    },
+    "defaultUnitySunCentre": {
+      "ticks": 0,
+      "windows": [],
+      "seconds": 0,
+      "fraction": 0
+    },
+    "defaultFlightSunCentre": {
+      "ticks": 0,
+      "windows": [],
+      "seconds": 0,
+      "fraction": 0
+    },
+    "defaultUnityMoonCentre": {
+      "ticks": 2699,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 2699
+        }
+      ],
+      "seconds": 89.96666667,
+      "fraction": 0.55764463
+    },
+    "defaultFlightMoonCentre": {
+      "ticks": 2699,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 2699
+        }
+      ],
+      "seconds": 89.96666667,
+      "fraction": 0.55764463
+    },
+    "moonFaceCentreOppositeLight": {
+      "ticks": 763,
+      "windows": [
+        {
+          "startFrame": 1557,
+          "endFrame": 2320
+        }
+      ],
+      "seconds": 25.43333333,
+      "fraction": 0.15764463
+    },
+    "framedMoonOppositeLight": {
+      "ticks": 763,
+      "windows": [
+        {
+          "startFrame": 1557,
+          "endFrame": 2320
+        }
+      ],
+      "seconds": 25.43333333,
+      "fraction": 0.15764463
+    },
+    "earthMapCentreDifferentDay": {
+      "ticks": 2632,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 2632
+        }
+      ],
+      "seconds": 87.73333333,
+      "fraction": 0.54380165
+    },
+    "cloudsMapCentreDifferentDay": {
+      "ticks": 878,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 878
+        }
+      ],
+      "seconds": 29.26666667,
+      "fraction": 0.18140496
+    },
+    "moonMapCentreDifferentDay": {
+      "ticks": 2700,
+      "windows": [
+        {
+          "startFrame": 2140,
+          "endFrame": 4840
+        }
+      ],
+      "seconds": 90,
+      "fraction": 0.55785124
+    },
+    "nadirReflectionOffscreenUnity": {
+      "ticks": 4840,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 4840
+        }
+      ],
+      "seconds": 161.33333333,
+      "fraction": 1
+    },
+    "alternateUnitySunCentre": {
+      "ticks": 1072,
+      "windows": [
+        {
+          "startFrame": 2284,
+          "endFrame": 3356
+        }
+      ],
+      "seconds": 35.73333333,
+      "fraction": 0.2214876
+    },
+    "alternateFlightSunCentre": {
+      "ticks": 750,
+      "windows": [
+        {
+          "startFrame": 2970,
+          "endFrame": 3720
+        }
+      ],
+      "seconds": 25,
+      "fraction": 0.15495868
+    },
+    "alternateBothSunCentres": {
+      "ticks": 386,
+      "windows": [
+        {
+          "startFrame": 2970,
+          "endFrame": 3356
+        }
+      ],
+      "seconds": 12.86666667,
+      "fraction": 0.07975207
+    },
+    "focusOppositeSides": {
+      "ticks": 4840,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 4840
+        }
+      ],
+      "seconds": 161.33333333,
+      "fraction": 1
+    },
+    "unityInsideEarthAtFloorExtreme": {
+      "ticks": 4840,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 4840
+        }
+      ],
+      "seconds": 161.33333333,
+      "fraction": 1
+    },
+    "flightInsideEarthAtFloorExtreme": {
+      "ticks": 4840,
+      "windows": [
+        {
+          "startFrame": 0,
+          "endFrame": 4840
+        }
+      ],
+      "seconds": 161.33333333,
+      "fraction": 1
+    }
+  },
+  "tests": [
+    {
+      "name": "Unity Core panorama vs direct sun",
+      "value": 0.00121346,
+      "limit": 0.2665,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Flight disk vs direct sun",
+      "value": 0.00121777,
+      "limit": 0.2665,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Flight PMREM rotation vs visible sky",
+      "value": 0,
+      "limit": 0.000001,
+      "unit": "coefficient",
+      "pass": true
+    },
+    {
+      "name": "Flight actual shadow frustum vs directional light",
+      "value": 0.00000121,
+      "limit": 0.001,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Camera shell analytic bound vs client poses",
+      "value": 0.00017996,
+      "limit": 0.001,
+      "unit": "m",
+      "pass": true
+    },
+    {
+      "name": "Counterfactual alignment control",
+      "value": 0.00000121,
+      "limit": 0.001,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Both sky mappings have same parity",
+      "value": 0,
+      "limit": 0,
+      "unit": "different",
+      "pass": true
+    },
+    {
+      "name": "Flight haze/night/reflection vs light",
+      "value": 0.00000121,
+      "limit": 0.001,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Moon world position",
+      "value": 0,
+      "limit": 0.001,
+      "unit": "m",
+      "pass": true
+    },
+    {
+      "name": "Default helm location",
+      "value": 0.00012459,
+      "limit": 0.001,
+      "unit": "m",
+      "pass": true
+    },
+    {
+      "name": "Default view and screen basis",
+      "value": 0.00005375,
+      "limit": 0.001,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Three actual projection vs independent pinhole",
+      "value": 0,
+      "limit": 0.001,
+      "unit": "px",
+      "pass": true
+    },
+    {
+      "name": "Analytic reflection orientation",
+      "value": 0.00000435,
+      "limit": 0.001,
+      "unit": "deg",
+      "pass": true
+    },
+    {
+      "name": "Far-plane outer bound",
+      "value": -7177.93515,
+      "limit": 0,
+      "unit": "m overflow",
+      "pass": true
+    },
+    {
+      "name": "Unity haze vs solar light",
+      "value": 14.95414077,
+      "limit": 0.2665,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "Clients share solar axis",
+      "value": 38.26174187,
+      "limit": 0.2665,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "Directional shadows when both above tangent",
+      "value": 55.47596881,
+      "limit": 1,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "Clients share Moon phase",
+      "value": 38.26174132,
+      "limit": 1,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "Globe UV handedness",
+      "value": 1,
+      "limit": 0,
+      "unit": "different",
+      "pass": false
+    },
+    {
+      "name": "earth orientation landmarks",
+      "value": 173.84160341,
+      "limit": 1,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "clouds orientation landmarks",
+      "value": 173.88518384,
+      "limit": 1,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "moon orientation landmarks",
+      "value": 180,
+      "limit": 1,
+      "unit": "deg",
+      "pass": false
+    },
+    {
+      "name": "Helm geometric horizon",
+      "value": 3.90213178,
+      "limit": 2,
+      "unit": "px",
+      "pass": false
+    },
+    {
+      "name": "Focus side / lock position",
+      "value": 378.98820335,
+      "limit": 2,
+      "unit": "px",
+      "pass": false
+    },
+    {
+      "name": "unity floor clearance",
+      "value": 10.57588797,
+      "limit": 0,
+      "unit": "m intrusion incl near",
+      "pass": false
+    },
+    {
+      "name": "flight floor clearance",
+      "value": 18.20386647,
+      "limit": 0,
+      "unit": "m intrusion incl near",
+      "pass": false
+    },
+    {
+      "name": "Flight cloud hit vs shell at 0.95 Earth radius",
+      "value": 1.38262971,
+      "limit": 0.5,
+      "unit": "deg",
+      "pass": false
+    }
+  ]
+}

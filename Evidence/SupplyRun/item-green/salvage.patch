@@ -1,0 +1,46 @@
+--- a/Unity/Assets/Scripts/Session/ShipLog.cs
++++ b/Unity/Assets/Scripts/Session/ShipLog.cs
+@@ -11,7 +11,7 @@
+             public int deliveries,contracts,shots,robots,boardings,takedowns;
+             public int claims,captures,bounties,salvage,taken,lost,down;
+             public string lossTip,downTip;
+-            public string capture,loot,other,bonus,sale,split,share,empty;
++            public string capture,loot,other,bonus,recovered,sale,split,share,empty;
+             public int services;
+             public long pay,iron,gold;
+         }
+@@ -156,6 +156,17 @@
+             if(batch.bounties>0)Count(ref total.bounties,batch.bounties);
+             // Only infer a missing receipt from a dock edge if service wasn't explicitly deferred.
+             bool settled=batch.services>0||!lastDeferred&&!last.docked&&s.docked;
++            if(batch.salvage>0){
++                // Only a single, continuously observed transfer can explain a hold delta.
++                total.recovered="Salvage · haul not itemised";
++                if(!incomplete&&!settled&&!s.Lost()&&batch.salvage==1&&batch.captures==0){
++                    int cargo=s.cargo-last.cargo-batch.iron,gold=s.gold-last.gold-batch.gold;
++                    if(cargo>=0&&gold>=0){
++                        string detail=$"Salvage: Cargo {cargo} · Gold {gold} cr";
++                        total.recovered=detail.Length<=33?detail:$"Salvage +{(long)cargo+gold} cr to hold";
++                    }
++                }
++            }
+             if(batch.captures>0){
+                 Count(ref total.captures,batch.captures);
+                 Capture(w,s,batch,start,incomplete,settled);
+@@ -287,7 +298,7 @@
+             // Keep ordinary crew rows within the HUD's 33-character compact layout.
+             bool mined=total.iron>0||total.gold>0;
+             int count=7+(mined?1:0)+(total.services>0?1:0)+(total.taken>0?1:0);
+-            count+=Line(total.capture)+Line(total.loot)+Line(total.other)+Line(total.bonus);
++            count+=Line(total.capture)+Line(total.loot)+Line(total.other)+Line(total.bonus)+Line(total.recovered);
+             count+=Line(total.sale)+Line(total.split)+Line(total.share)+Line(total.empty);
+             rows=new string[count+Line(total.lossTip)+Line(total.downTip)];
+             int i=0;
+@@ -298,6 +309,7 @@
+             if(total.loot!=null)rows[i++]=total.loot;
+             if(total.other!=null)rows[i++]=total.other;
+             if(total.bonus!=null)rows[i++]=total.bonus;
++            if(total.recovered!=null)rows[i++]=total.recovered;
+             if(total.sale!=null)rows[i++]=total.sale;
+             if(total.split!=null)rows[i++]=total.split;
+             if(total.share!=null)rows[i++]=total.share;

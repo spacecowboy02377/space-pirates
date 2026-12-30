@@ -1,0 +1,80 @@
+{
+  "stage": "Builds\\Playtest",
+  "hosts": [
+    {
+      "phase": "duel",
+      "pid": 143024,
+      "saves": "disposable",
+      "servedSha256": {
+        "/": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "/flight.js": "052f99b442d51fa1d0a935cdf5206ff834f4724982bf08967fd7e1015e83fe50",
+        "/style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "ok": true,
+  "phase": "duel",
+  "traceSHA256": "7dc06e210accc110857cbc15c02b634557e1835b1f86a5107246e69cf8b31d23",
+  "checks": {
+    "self HP": 4322,
+    "clear duel": 2875,
+    "duel line": 1447,
+    "duel cooldown": 1447,
+    "marker vs HUD": 1447,
+    "terms action": 517
+  },
+  "errors": {},
+  "first": {},
+  "ships": {
+    "2": {
+      "draws": 966,
+      "duelDraws": 286,
+      "frames": 73,
+      "hp": [
+        240,
+        191,
+        141,
+        92
+      ]
+    },
+    "5": {
+      "draws": 1153,
+      "duelDraws": 408,
+      "frames": 103,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    },
+    "10": {
+      "draws": 1011,
+      "duelDraws": 343,
+      "frames": 86,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    },
+    "24": {
+      "draws": 1192,
+      "duelDraws": 410,
+      "frames": 103,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "controls": {
+    "stock": "60 retained scenes, 60 launches with stale deadline",
+    "fx-lists-only": "6 departures kept an FX buffer"
+  },
+  "rows": [
+    {
+      "variant": "stage-q",
+      "started": "2026-12-29T13:08:46.342Z",
+      "finished": "2026-12-29T13:17:23.783Z",
+      "input": "52f762c773433b3fdfd2415bf102eff321f494e371ddd6c9c58595d12ef6fe62",
+      "dll": "517f1a9b0b87c5687cf352f8f2f92c0e634960a7446b292d8b057ff9fc3b4431",
+      "staticAssets": 71,
+      "result": "28c5514a670e36b7476d9bc568e07d651349febf6d0777680401e009135a4ac5",
+      "tape": "7bfa78f0f04acc1de8a95e4e27856a18af662e22f639b3f2cc88fc47c671b623",
+      "launches": 35,
+      "normal": 30,
+      "forced": 5,
+      "designs": [
+        2,
+        5,
+        10,
+        24
+      ],
+      "packets": 305,
+      "worlds": 30,
+      "witnesses": 1720,
+      "menuRetained": 0,
+      "priorAlive": 0,
+      "staleTimers": 0,
+      "fxMenusRetained": 0,
+      "peak": 1,
+      "cleared": 35,
+      "timeoutMs": 18109.700000001118,
+      "afterCancel": 0,
+      "lateTimeouts": 1,
+      "extraWitnesses": 171,
+      "fullInventoryChecks": 16,
+      "idle": {
+        "three": {
+          "geometries": 260,
+          "textures": 39,
+          "programs": 41,
+          "usedTimes": 325
+        },
+        "gl": {
+          "Texture": 43,
+          "Program": 41,
+          "Buffer": 1076,
+          "VertexArray": 298,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "roots": 17,
+        "listeners": 24
+      },
+      "missingWorld": "Connection ended. Check with the host before rejoining.",
+      "rejoined": {
+        "id": 2,
+        "frames": [
+          0,
+          33
+        ]
+      },
+      "solo": {
+        "starts": [
+          24,
+          2,
+          24,
+          2
+        ],
+        "neutralTicks": [
+          539,
+          276
+        ],
+        "banks": [
+          {
+            "credits": 165,
+            "kit": 1,
+            "blade": 0,
+            "gun": 0,
+            "design": 24,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "contract": 0,
+            "crawl": false
+          },
+          {
+            "credits": 150,
+            "kit": 0,
+            "blade": 1,
+            "gun": 0,
+            "design": 2,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "contract": 0,
+            "crawl": false
+          }
+        ],
+        "normal": 3,
+        "forced": 1,
+        "served": [
+          "52f762c773433b3fdfd2415bf102eff321f494e371ddd6c9c58595d12ef6fe62",
+          "52f762c773433b3fdfd2415bf102eff321f494e371ddd6c9c58595d12ef6fe62"
+        ],
+        "portFree": true
+      }
+    },
+    {
+      "variant": "source",
+      "started": "2026-12-29T13:50:26.077Z",
+      "finished": "2026-12-29T13:57:19.464Z",
+      "input": "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b",
+      "dll": "10842400015aced3425e045d929ee6036cb14fb17dcac9c0c93fe4619f93f2fd",
+      "archive": "4b189f9630938df03bbb845af4f4548c0d67306b0e72127dc21cf8acd796b082",
+      "staticAssets": 71,
+      "sourceInputs": 78,
+      "flight": "c143a6f69a2082f92fa13f5e67d14504a2641612deb6df63d2dcc231937c09f3",
+      "stage": "76090a55c8c4a438f3b2aec4f214a2bbd9fd41313a49f67a8d5ccc0db7f5aaf2",
+      "result": "8baee2aaf5ada29c9594de902c602f60e38fa7989db6eb4c619b487e96940666",
+      "tape": "2c0f6472430cc685e86c3271f1433a0d86a308a71c2bf4c4b5b729699473a06c",
+      "launches": 35,
+      "normal": 30,
+      "forced": 5,
+      "designs": [
+        2,
+        5,
+        10,
+        24
+      ],
+      "packets": 305,
+      "worlds": 30,
+      "witnesses": 1720,
+      "menuRetained": 0,
+      "priorAlive": 0,
+      "staleTimers": 0,
+      "fxMenusRetained": 0,
+      "peak": 1,
+      "cleared": 35,
+      "timeoutMs": 18098.700000001118,
+      "afterCancel": 0,
+      "lateTimeouts": 1,
+      "extraWitnesses": 171,
+      "fullInventoryChecks": 16,
+      "idle": {
+        "three": {
+          "geometries": 260,
+          "textures": 39,
+          "programs": 41,
+          "usedTimes": 325
+        },
+        "gl": {
+          "Texture": 43,
+          "Program": 41,
+          "Buffer": 1076,
+          "VertexArray": 298,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "roots": 17,
+        "listeners": 25
+      },
+      "missingWorld": "Connection ended. Check with the host before rejoining.",
+      "rejoined": {
+        "id": 2,
+        "frames": [
+          0,
+          33
+        ]
+      },
+      "solo": {
+        "starts": [
+          24,
+          2,
+          24,
+          2
+        ],
+        "neutralTicks": [
+          354,
+          197
+        ],
+        "banks": [
+          {
+            "credits": 165,
+            "kit": 1,
+            "blade": 0,
+            "gun": 0,
+            "design": 24,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "contract": 0,
+            "crawl": false
+          },
+          {
+            "credits": 150,
+            "kit": 0,
+            "blade": 1,
+            "gun": 0,
+            "design": 2,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "contract": 0,
+            "crawl": false
+          }
+        ],
+        "normal": 3,
+        "forced": 1,
+        "served": [
+          "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b",
+          "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b"
+        ],
+        "portFree": true
+      }
+    }
+  ],
+  "refresh": {
+    "label": "q113-refresh",
+    "matched": "q113-ticket",
+    "changed": [
+      "Unity/Assets/Scripts/Session/ShipLog.cs"
+    ],
+    "input": "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b",
+    "tape": "2c0f6472430cc685e86c3271f1433a0d86a308a71c2bf4c4b5b729699473a06c",
+    "dll": "f0c814713ef27b318e12c876eff05b2b1fc8d3d41784469d7e8776e37c3a308a",
+    "archive": "55aa343c0dd60789518ce1626efb69d8b142b1161fae5a39d1c14e486d4493ab",
+    "result": "3e46ace93e90e9793abe90a927e7bb3994b6f3aceb521892a0936632971ec267",
+    "solo": {
+      "starts": [
+        24,
+        2,
+        24,
+        2
+      ],
+      "neutralTicks": [
+        418,
+        187
+      ],
+      "banks": [
+        {
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "gun": 0,
+          "design": 24,
+          "plates": 0,
+          "rig": 0,
+          "level": 0,
+          "contract": 0,
+          "crawl": false
+        },
+        {
+          "credits": 150,
+          "kit": 0,
+          "blade": 1,
+          "gun": 0,
+          "design": 2,
+          "plates": 0,
+          "rig": 0,
+          "level": 0,
+          "contract": 0,
+          "crawl": false
+        }
+      ],
+      "normal": 3,
+      "forced": 1,
+      "served": [
+        "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b",
+        "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b"
+      ],
+      "portFree": true
+    }
+  },
+  "cold": [
+    {
+      "label": "q113-coldQ",
+      "status": "FAIL (reproduced)",
+      "result": "2941fb9737a6e0c76a17806e342169593a7e569ad9b718b74dd548498bc46230",
+      "input": "52f762c773433b3fdfd2415bf102eff321f494e371ddd6c9c58595d12ef6fe62",
+      "requests": 2,
+      "loads": 2,
+      "packetAfter": false,
+      "visibleOldMarket": true,
+      "control": 17,
+      "after02": 44,
+      "after05": 44
+    },
+    {
+      "label": "q113-ticketCold",
+      "status": "FAIL (reproduced)",
+      "result": "e5e82e7e974b7eddbd28fe3f7ec51554640deb3b1cb221ccc9c42ba13bbeffdd",
+      "input": "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b",
+      "requests": 2,
+      "loads": 2,
+      "packetAfter": false,
+      "visibleOldMarket": true,
+      "control": 17,
+      "after02": 44,
+      "after05": 44,
+      "rejection": {
+        "loads": 3,
+        "reasons": [
+          "fixture-1",
+          "fixture-2",
+          "fixture-3"
+        ]
+      }
+    },
+    {
+      "label": "q113-ticketFix",
+      "status": "PASS (private only)",
+      "result": "07505f265bc2f5939979ea93bacf2c53258436c1d0fc2d49a362bac37a2466b2",
+      "input": "3ea8ddcd4e2fb4efe1499dd7bc6e1ff93b08bbb947b4283b39e7968add0556ae",
+      "patch": {
+        "diff": "d42a58a47629978c7d849b71b5d37f89aadace2a16997633aabb518ca2b28398",
+        "base": "db15cdc71d002f44926f2423adf93035809ebfb1a5c6974534962a9e3d70569b",
+        "stage": "b8498120afacb85a1fb92fab25743de2d9dd9e72cc043636802493570aaf1550"
+      },
+      "requests": 1,
+      "loads": 1,
+      "packetAfter": true,
+      "visibleOldMarket": false,
+      "control": 17,
+      "after02": 17,
+      "after05": 17,
+      "rejection": {
+        "loads": 2,
+        "reasons": [
+          "fixture-1",
+          "fixture-1",
+          "fixture-2"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+cd Tests/Receipts && export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_CLI_USE_MSBUILD_SERVER=0 && dotnet build Receipts.csproj -c Release --disable-build-servers --artifacts-path ../../Evidence/Receipts/build/Receipts -p:UseSharedCompilation=false && dotnet ../../Evidence/Receipts/build/Receipts/bin/Receipts/release/Receipts.dll
+Determining projects to restore...
+  All projects are up-to-date for restore.
+  Receipts -> D:\space pirates\Evidence\Receipts\build\Receipts\bin\Receipts\release\Receipts.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.02
+PASS empty service, real iron + contract 259 cr, mined gold and sparse sale
+PASS dry acceptance, repeat bounty denied; new cargo=False, no repeat contract or inherited claim
+PASS dry acceptance, repeat bounty denied; new cargo=True, no repeat contract or inherited claim
+PASS zero base share, zero personal share, no fabricated split after roster changes
+PASS same-view mined transfer, pre-existing hold, mixed salvage not attributed to a capture
+PASS partial provenance, unproven cargo, duplicate hull names; 10000 unchanged prize views 0 bytes
+PASS rolled event window, empty return after payday, large payout fits HUD
+PASS crew 1: 84 iron + 0 gold + 105 prize + 45 bounty = 234; shares [234], captain contract +175; redock +0
+PASS crew 1: 84 iron + 185 gold + 105 prize + 45 bounty = 419; shares [419], captain contract +175; redock +0
+PASS crew 2: 84 iron + 0 gold + 105 prize + 45 bounty = 234; shares [117,117], captain contract +175; redock +0
+PASS crew 2: 84 iron + 185 gold + 105 prize + 45 bounty = 419; shares [210,209], captain contract +175; redock +0
+PASS crew 3: 84 iron + 0 gold + 105 prize + 45 bounty = 234; shares [78,78,78], captain contract +175; redock +0
+PASS crew 3: 84 iron + 185 gold + 105 prize + 45 bounty = 419; shares [140,140,139], captain contract +175; redock +0
+PASS crew 12: 84 iron + 0 gold + 105 prize + 45 bounty = 234; shares [20,20,20,20,20,20,19,19,19,19,19,19], captain contract +175; redock +0
+PASS crew 12: 84 iron + 185 gold + 105 prize + 45 bounty = 419; shares [35,35,35,35,35,35,35,35,35,35,35,34], captain contract +175; redock +0

@@ -1,0 +1,94 @@
+{
+  "result": "PASS",
+  "hull": 5,
+  "control": 24,
+  "control_unchanged": true,
+  "boots": 3,
+  "purchases": 19,
+  "costs": {
+    "Pressure suit": 255,
+    "Foil weave": 405,
+    "Officer sidearm": 360,
+    "Keel crawlway": 155,
+    "Hull plating": 330,
+    "Arc cutlass": 300,
+    "Coil upgrade": 495
+  },
+  "spent": 2300,
+  "initial": 250,
+  "income": 2192,
+  "cargo": 967,
+  "bonuses": 1225,
+  "paid": {
+    "Iron run": 3,
+    "Gold run": 3,
+    "Take a prize": 1
+  },
+  "final": {
+    "credits": 142,
+    "kit": 3,
+    "blade": 3,
+    "gun": 3,
+    "design": 5,
+    "plates": 3,
+    "rig": 3,
+    "level": 3,
+    "contract": 0,
+    "crawl": true
+  },
+  "legs": [
+    {
+      "job": "Iron run",
+      "cargo": 84,
+      "bonus": 175,
+      "voyage_s": 17.57,
+      "port_wait_s": 0.03
+    },
+    {
+      "job": "Gold run",
+      "cargo": 185,
+      "bonus": 175,
+      "voyage_s": 34.13,
+      "port_wait_s": 0.03
+    },
+    {
+      "job": "Iron run",
+      "cargo": 84,
+      "bonus": 175,
+      "voyage_s": 27.57,
+      "port_wait_s": 0.03
+    },
+    {
+      "job": "Gold run",
+      "cargo": 185,
+      "bonus": 175,
+      "voyage_s": 36.63,
+      "port_wait_s": 0.03
+    },
+    {
+      "job": "Iron run",
+      "cargo": 84,
+      "bonus": 175,
+      "voyage_s": 19.43,
+      "port_wait_s": 0.03
+    },
+    {
+      "job": "Gold run",
+      "cargo": 185,
+      "bonus": 175,
+      "voyage_s": 34.17,
+      "port_wait_s": 0.03
+    },
+    {
+      "job": "Take a prize",
+      "cargo": 160,
+      "bonus": 175,
+      "voyage_s": 37.73,
+      "port_wait_s": 27.8
+    }
+  ],
+  "elapsed_to_max_s": 230.242,
+  "whole_test_s": 235.325,
+  "free_sail_prize_switches": [],
+  "warning": "Free sail offers a prize with no opponent and no swap. Reload same hull in Raid."
+}

@@ -1,0 +1,211 @@
+{
+  "method": "Existing SkyGate linked setup + real managed CoreRP ColorUtils defaults. Flight Ocean on StaticSea no-device boundary and live Orrery; RGBELoader and actual illuminate() input to PMREM, no convolution. DXBC constant-folded installed GetColorWithRotation and Flight dome color math (GLSL vec3 to float3). No native import, texture filtering or final framebuffer.",
+  "hdrp": [
+    {
+      "path": "Assets/Resources/Surface/SkyFlight.hdr",
+      "yaw": 0.0,
+      "mode": "Fixed",
+      "EV100": 14.0,
+      "compensation": 0.0,
+      "lensAttenuation": 0.65,
+      "exposure": 5.086263e-05,
+      "skyMultiplier": 19660.8,
+      "netViewGain": 1.0,
+      "tone": "ACES",
+      "bloom": 0.12
+    },
+    {
+      "path": "Assets/Resources/Surface/Sky.hdr",
+      "yaw": 187.16,
+      "mode": "Fixed",
+      "EV100": 14.0,
+      "compensation": 0.0,
+      "lensAttenuation": 0.65,
+      "exposure": 5.086263e-05,
+      "skyMultiplier": 19660.8,
+      "netViewGain": 1.0,
+      "tone": "ACES",
+      "bloom": 0.12
+    }
+  ],
+  "flight": {
+    "three": "174",
+    "exposure": 1.02,
+    "aces": true,
+    "sRGB": true,
+    "sceneEnvironmentIntensity": 2.35,
+    "sun": 3.1,
+    "rim": 1.37,
+    "hemisphere": 1.02,
+    "domeFragment": "uniform sampler2D atlas;uniform mat3 attitude;varying vec3 ray;\n   void main(){vec3 d=normalize(attitude*ray);\n    vec2 uv=vec2(.5+atan(d.z,d.x)*.159154943,.5+asin(clamp(d.y,-1.,1.))*.318309886);\n    vec3 hdr=texture2D(atlas,uv).rgb;\n    vec3 haze=min(hdr,vec3(.016,.025,.038));\n    vec3 color=haze*vec3(3.55,3.8,4.1)+(hdr-haze)*.92;\n    gl_FragColor=vec4(color,1.);\n    #include <tonemapping_fragment>\n    #include <colorspace_fragment>\n   }",
+    "source": {
+      "width": 4096,
+      "height": 2048,
+      "maxRGB": [
+        54720,
+        52928,
+        49344
+      ],
+      "peakY": 53050.2144,
+      "pixelsAboveY8": 65
+    },
+    "preConvolution": {
+      "width": 2048,
+      "height": 1024,
+      "maxRGB": [
+        8,
+        8,
+        8
+      ],
+      "peakY": 8,
+      "pixelsAboveY8": 0
+    }
+  },
+  "hdrpHalfMax": 65504.0,
+  "hdrpBakingChannelThresholdAtDefaultLens": 3.331705729166667,
+  "stagedRGBESourceTexelsWithChannelAboveThreshold": 227,
+  "sourcePeakPerChannel": [
+    54016.0,
+    52224.0,
+    48640.0
+  ],
+  "cases": [
+    {
+      "sourceRGB": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "baking": [
+        19.660801,
+        19.660801,
+        19.660801
+      ],
+      "view": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "flightVisibleBeforeTonemapping": [
+        0.00355,
+        0.0038,
+        0.0041
+      ]
+    },
+    {
+      "sourceRGB": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "baking": [
+        1966.080078,
+        1966.080078,
+        1966.080078
+      ],
+      "view": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "flightVisibleBeforeTonemapping": [
+        0.13408,
+        0.164,
+        0.21284
+      ]
+    },
+    {
+      "sourceRGB": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "baking": [
+        58982.402344,
+        58982.402344,
+        58982.402344
+      ],
+      "view": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "flightVisibleBeforeTonemapping": [
+        2.80208,
+        2.832,
+        2.88084
+      ]
+    },
+    {
+      "sourceRGB": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "baking": [
+        65504.0,
+        65504.0,
+        65504.0
+      ],
+      "view": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "flightVisibleBeforeTonemapping": [
+        7.40208,
+        7.432,
+        7.48084
+      ]
+    },
+    {
+      "sourceRGB": [
+        54016.0,
+        52224.0,
+        48640.0
+      ],
+      "baking": [
+        65504.0,
+        65504.0,
+        65504.0
+      ],
+      "view": [
+        54016.0,
+        52224.0,
+        48640.003906
+      ],
+      "flightVisibleBeforeTonemapping": [
+        49694.765625,
+        48046.152344,
+        44748.921875
+      ]
+    }
+  ],
+  "limitations": "Peak case uses independent channel maxima. Disk/clipping estimates refer to source RGBE at fixed exposure under package defaults, not a cubemap sample count. Scene intensity and display exposure have different units in the clients. No native or pixel equality inferred.",
+  "sha256": {
+    "Tests/SkyGate/Gate.cs": "6823738e11ea1590c3913449819542a8ab17051a20f45bae1e2fa7f9a7b844f2",
+    "Tests/SkyGate/check.py": "843f096d55bb94e481841582e080a616c9ca4ffd13ade7de89cebb3c123bea6d",
+    "Tests/SkyImport/Rig.cs": "35f8bfb9f1e5045a589fc499e940bb3efa41beb2f345e662946dabf1bb9fd2a2",
+    "Tests/StaticSea/sky.mjs": "c559094c39fd4182489f901bf1b525692a993d5f5c1a5134bf1921010c734b82",
+    "Tests/StaticSea/renderer.mjs": "183cfe0e6bffc59529f5091569b24bcc59de73f5c74c8676f602e77bae5c2344",
+    "Tests/StaticSea/offline.mjs": "e84944dad6a06831d1f7fbad5c1e7829e2ee66c05032f23f919be2bf1e872b30",
+    "Tests/StaticSea/radiance.py": "e494e51df73b2dbb44dfcbf24b1a42627dbf6c2107c6bf12516c8f4224c70694",
+    "Tests/StaticSea/managed.py": "dcfaa1eb6d2d2942ed6cce9bb31d6c178219e7602d2db7e6283a33541753bf35",
+    "Unity/Assets/Editor/RenderChecks.cs": "86fa7631611d30ee7993e123edcdda9ec9766eb8ed4d98e8a0ec485122aa463a",
+    "Unity/Assets/Editor/SurfaceImporter.cs": "f881b2758554e8468b8d27f0bf5911655d9c8e469a3b0fad80f9d1972d65d4f7",
+    "Unity/Assets/Editor/RenderAssets.cs": "58f161ac643d48638688e45be6381bb1c251d6af58fabe04ab0690ff522ce460",
+    "Unity/Assets/Scripts/Rendering/LightRig.cs": "33ec13ff3e0f4cbb8617ba1d4dde442e2b6412a7090d88ff361722dabb0d68e1",
+    "Unity/Assets/Scripts/Rendering/Finish.cs": "ab3ec93715915f91f23152f844c61cfba91023aabde0ecb623f13802b929d546",
+    "Unity/Assets/Resources/Surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "Unity/Assets/Resources/Surface/SkyFlight.hdr": "b031e44a0d6ed19bc72bc1b3211a82e48f57ac20b2f5d10c9d06aad40101eabc",
+    "Playtest/src/orrery.js": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4",
+    "Playtest/src/assets.js": "03a3e6c882b589eb18e983ed0df42c8ecd45e9e21ed147f9927d1642ac87fc67",
+    "Playtest/src/firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+    "Playtest/src/stage.js": "76090a55c8c4a438f3b2aec4f214a2bbd9fd41313a49f67a8d5ccc0db7f5aaf2",
+    "Tools/Rendering/check_shaders.py": "6120a09e0e0dc97d862914fed44d5d55cd6ce27bde8275ea94574c3418efbce6",
+    "com.unity.render-pipelines.high-definition/Runtime/Sky/HDRISky/HDRISky.shader": "396637db08de8909e6d03c9ae09bc0e3d4a8d847648b43544b29e4d8ea545cd3",
+    "com.unity.render-pipelines.core/Runtime/Utilities/ColorUtils.cs": "662acd7346ee06922aba5eae91e6a21a7ec1bab15db02aaad038916ba77c0186",
+    "com.unity.render-pipelines.core/ShaderLibrary/Common.hlsl": "807cd191090789c52a970fcf6bf43e2f146acd1c9d0619d67192a49ee31a6ec5",
+    "com.unity.render-pipelines.core/ShaderLibrary/Macros.hlsl": "0c9abad195fe375b0cda5356a25d3b0321489523e538f2f7e448f63af74de32b"
+  }
+}

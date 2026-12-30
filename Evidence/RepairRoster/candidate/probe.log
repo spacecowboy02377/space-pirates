@@ -1,0 +1,52 @@
+free t=3 P1 | Hull −7 (1/2) / Air leak · 2 [repair:37] | Hull −7 (2/2) / Air leak · 2 [repair:39]
+walking t=6 P1 | Hull −7 (1/2) · P3 ~2s / Crew en route [] | Hull −7 (2/2) · P2 ~2s / Crew en route []
+walking-guest t=6 P2 | Hull −7 (1/2) · P3 ~2s / Crew en route [] | Hull −7 (2/2) · P2 ~2s / You en route []
+nearing t=39 P1 | Hull −7 (1/2) · P3 ~1s / Crew en route [] | Hull −7 (2/2) · P2 ~1s / Crew en route []
+placing t=66 P1 | Hull −7 (1/2) P3 / Placing 3s [] | Hull −7 (2/2) P2 / Placing 3s []
+placing-guest t=66 P2 | Hull −7 (1/2) P3 / Placing 3s [] | Hull −7 (2/2) P2 / Hold 3s []
+left t=69 P1 | Hull −7 (1/2) / Air leak · 2 [repair:37] | Hull −7 (2/2) P2 / Placing 3s []
+relief t=75 P1 | Hull −7 (1/2) · B3 ~2s / Crew en route [] | Hull −7 (2/2) P2 / Placing 3s []
+final-hold t=155 P1 | Hull −7 (1/2) B3 / Placing 3s [] | Hull −7 (2/2) P2 / Placing 1s []
+weaving t=156 P1 | Hull −7 B3 / Placing 3s [] | Hull −7 · Weaving / Robot 15s []
+resumed t=159 P3 | Hull −7 / Air leak · 2 [repair:37] | Hull −7 · Weaving / Robot 15s []
+retry t=162 P1 | Hull −7 P3 / Placing 3s [] | Hull −7 · Weaving / Robot 15s []
+two-weaves t=249 P1 | Hull −7 · Weaving / Robot 12s [] | Hull −7 · Weaving / Robot 15s []
+final-weave t=605 P1 | Hull −7 · Weaving / Robot 1s [] | Hull −7 · Weaving / Robot 4s []
+skin t=606 P1 | Hull −7 · Weaving / Robot 4s [] | Hull skin −7 / Outer skin · 3 [repair:39]
+approaches t=39 P1 | Hull −4 · P2 ~2s · P3 ~1s / Crew en route []
+walk-up t=42 P1 | Hull −4 P3 / Placing 3s []
+interrupted t=45 P1 | Hull −4 / Air leak · 2 [repair:37]
+curtain-2 t=6 P1 | Fore curtain −16 (1/2) P12 / Crew walk ~2s [] | Fore curtain −16 (2/2) / Exposed · 3 [repair:48]
+curtain-pair-2 t=6 P1 | Fore curtain −16 (1/2) P12 / Crew walk ~2s [] | Fore curtain −16 (2/2) P1 / You walk ~1s []
+curtain-place-2 t=63 P1 | Fore −16 (1/2) P12 / Placing 3s [] | Fore −16 (2/2) P1 / Hold 3s []
+curtain-10 t=6 P1 | Fore curtain −16 (1/2) P12 / Crew walk ~2s [] | Fore curtain −16 (2/2) / Exposed · 3 [repair:48]
+curtain-pair-10 t=6 P1 | Fore curtain −16 (1/2) P12 / Crew walk ~2s [] | Fore curtain −16 (2/2) P1 / You walk ~1s []
+curtain-place-10 t=63 P1 | Fore −16 (1/2) P12 / Placing 3s [] | Fore −16 (2/2) P1 / Hold 3s []
+Managed H: 154 repaints, 600 row probes
+PASS repair roster
+use: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 35, walking 0; Fore=35, Stern=37
+repair: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 0, walking 37; Fore=35, Stern=37
+primary: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 0, walking 37; Fore=35, Stern=37
+row: E Patch Fore curtain −16 here · R route Stern −11 · H choose | Reserve 119s · Seal Stern −11 · EVA OK | started 35, walking 0; Fore=35, Stern=37
+PASS H distinguishes triage vs R, route ownership, cancellation, stale and explicit IDs
+PASS keel crawl=False: exact 90 placement + 450 robot ticks, seal vs skin, no duplicate orders, reserve
+After seal: open=False hull=83 | Keel skin −17 / Outer skin · 6 | E Climb to deck · R route Keel skin −17 · H choose | Reserve 82% · pressure rising · Patch Keel skin −17 · 6 EVA OK | Reserve 82% · pressure rising · Patch Keel skin −17 · 6 EVA OK
+PASS keel crawl=True: exact 90 placement + 450 robot ticks, seal vs skin, no duplicate orders, reserve
+PASS equal-loss rows, E approach before timing, overlapping assignments and independent robots
+PASS crew reservation suppresses R, not the legal walk-up
+PASS changing leaks, ship isolation, pressure vs reserve, exact suffocation tick
+PASS staggered robots, new leak mid-repair, loss before seal on same tick
+PASS watch reservations, targeted panel repair, interruption, E retry, 3+15 stages
+PASS crawlway, skin EVA, suit refill margin, hands-free exit, reserve-limited cabin recovery
+PASS real deck route, suit budget for approach + placement, abort vs immediate EVA exit
+PASS boarder return, no false EVA clearance on a fatal deadline, inactive hands
+PASS same-zone, same-displayed-loss target identification
+PASS 96 simultaneous/staggered trajectories (80 losses), read-only snapshot parity, longest line 62 chars
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS saturated sky: captain, battery, delayed watch, limit clears and same shot fires
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS RepairRoute, Triage and Session/DeckChecks

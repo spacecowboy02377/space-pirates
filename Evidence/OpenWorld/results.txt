@@ -1,0 +1,159 @@
+OpenWorld | .NET 8.0.21, C# 9 | 30 Hz | cold Begin, no ledger, offline
+
+raid | design=02 crew=6 raid=True hulls=4 rivals=3
+  f=0: Pursue Silk Knife #34, distance=161
+  f=0: lance zone=4 distance=160.5 us=100.0 target=100.0
+  f=87: boarded
+  f=174: claimed Silk Knife #34, claims=1 rivals=2
+  f=177: Pursue Shearwater #35, distance=1275
+  f=849: lance zone=1 distance=174.5 us=100.0 target=100.0
+  f=1389: lance zone=1 distance=103.0 us=74.4 target=58.0
+  f=1443: boarded
+  f=1530: claimed Shearwater #35, claims=2 rivals=1
+  f=1533: Pursue Secondhand Ghost #36, distance=1933
+  f=2748: lance zone=1 distance=178.3 us=62.9 target=100.0
+  f=3288: lance zone=1 distance=103.0 us=83.4 target=58.0
+  f=3336: boarded
+  f=3732: boarded
+  f=3759: claimed Secondhand Ghost #36, claims=3 rivals=0
+  f=3762: captures=3, prizes still afloat=3, total hulls=4
+  f=4768: offered=True, signed=True, contract=3, progress=0
+  f=112768: T selected Iron · 2, hulls=4 allies=4
+  f=112816: factor reply: Visit the factor with no active contract
+FAIL Raid supplies a new rival | peak chart rivals=0 over 3600s, AI hulls=0
+FAIL Factor avoids a blocked prize slot | offered=True, peak rivals=0 over 3600s, contract=3, progress=0, switch to iron=False, gold=False
+
+fleet | design=02 crew=6 raid=True hulls=4 rivals=3
+  f=0: Pursue Silk Knife #34, distance=161
+  f=0: lance zone=4 distance=160.5 us=100.0 target=100.0
+  f=87: boarded
+  f=174: claimed Silk Knife #34, claims=1 rivals=2
+  f=177: Pursue Shearwater #35, distance=1275
+  f=849: lance zone=1 distance=174.5 us=100.0 target=100.0
+  f=1389: lance zone=1 distance=103.0 us=74.4 target=58.0
+  f=1443: boarded
+  f=1530: claimed Shearwater #35, claims=2 rivals=1
+  f=1533: Pursue Secondhand Ghost #36, distance=1933
+  f=2748: lance zone=1 distance=178.3 us=62.9 target=100.0
+  f=3288: lance zone=1 distance=103.0 us=83.4 target=58.0
+  f=3336: boarded
+  f=3732: boarded
+  f=3759: claimed Secondhand Ghost #36, claims=3 rivals=0
+  f=3762: captures=3, prizes still afloat=3, total hulls=4
+  f=3762: all three prizes re-crewed and helms released
+  f=4768: offered=True, signed=True, contract=3, progress=0
+  f=112768: T selected Iron · 2, hulls=4 allies=4
+  f=112816: factor reply: Visit the factor with no active contract
+FAIL Raid supplies a new rival | peak chart rivals=0 over 3600s, AI hulls=3
+FAIL Factor avoids a blocked prize slot | offered=True, peak rivals=0 over 3600s, contract=3, progress=0, switch to iron=False, gold=False
+
+cap | design=02 crew=6 raid=True hulls=4 rivals=3
+  f=0: Pursue Silk Knife #34, distance=161
+  f=0: lance zone=4 distance=160.5 us=100.0 target=100.0
+  f=87: boarded
+  f=174: claimed Silk Knife #34, claims=1 rivals=2
+  f=177: Pursue Shearwater #35, distance=1275
+  f=849: lance zone=1 distance=174.5 us=100.0 target=100.0
+  f=1389: lance zone=1 distance=103.0 us=74.4 target=58.0
+  f=1443: boarded
+  f=1530: claimed Shearwater #35, claims=2 rivals=1
+  f=1533: Pursue Secondhand Ghost #36, distance=1933
+  f=2748: lance zone=1 distance=178.3 us=62.9 target=100.0
+  f=3288: lance zone=1 distance=103.0 us=83.4 target=58.0
+  f=3336: boarded
+  f=3732: boarded
+  f=3759: claimed Secondhand Ghost #36, claims=3 rivals=0
+  f=3762: captures=3, prizes still afloat=3, total hulls=4
+  f=6180: human #2 split hull 227 -> 253; hulls=5 prizes=3 rivals=1
+  f=7800: human #2 split hull 253 -> 279; hulls=5 prizes=3 rivals=1
+  f=9024: human #2 execute hull 279 -> 303; hulls=6 prizes=4 rivals=1
+  f=10226: human #2 execute hull 303 -> 326; hulls=7 prizes=5 rivals=1
+  f=11421: human #2 execute hull 326 -> 349; hulls=8 prizes=6 rivals=1
+  f=12616: human #2 execute hull 349 -> 373; hulls=9 prizes=7 rivals=1
+  f=13811: human #2 execute hull 373 -> 397; hulls=10 prizes=8 rivals=1
+  f=15006: human #2 execute hull 397 -> 420; hulls=11 prizes=9 rivals=1
+  f=16201: human #2 execute hull 420 -> 444; hulls=12 prizes=10 rivals=1
+  f=17396: human #2 execute hull 444 -> 468; hulls=12 prizes=10 rivals=1
+  f=18350: human #2 accept hull 468 -> 1; hulls=12 prizes=11 rivals=0
+PASS Fresh human prizes settle | wallet=2282, claims=14
+  f=22161: after 95s: fresh captain launch=False, online=1
+  f=22209: offered=True, signed=True, contract=3, progress=0
+  f=238209: T selected Gold · 33, hulls=12 allies=12
+  f=238257: factor reply: Visit the factor with no active contract
+FAIL Raid supplies a new rival | peak chart rivals=0 over 7200s, AI hulls=0
+FAIL Factor avoids a blocked prize slot | offered=True, peak rivals=0 over 7200s, contract=3, progress=0, switch to iron=False, gold=False
+FAIL Fresh captain can launch after raids | hulls=12, 11 empty prizes, own helm=False, host crew=True
+FAIL Late join route at crew limit | own helm accepted=False, host crew accepted=False, prizes accepted=0, connections=11
+PASS Human appointment restores a berth | new captain=5, ally=True
+PASS Human desertion restores a visible opponent | opponents=1
+  f=239404: human #5 execute hull 34 -> 533; hulls=12 prizes=10 rivals=1
+  f=239404: retook the deserter's previously claimed ship: contract=3, progress=0
+  f=240608: human #5 execute hull 533 -> 556; hulls=12 prizes=10 rivals=1
+PASS Fresh rescue hull can clear the blocked contract with player help | progress before dock=1, contract after=0
+
+free | design=02 crew=6 raid=False hulls=1 rivals=0
+  f=48: offered=True, signed=True, contract=3, progress=0
+  f=27048: T selected Gold · 33, hulls=1 allies=1
+  f=27096: factor reply: Visit the factor with no active contract
+FAIL Factor avoids a blocked prize slot | offered=True, peak rivals=0 over 900s, contract=3, progress=0, switch to iron=False, gold=False
+
+gold | design=02 crew=6 raid=False hulls=1 rivals=0
+  f=3888: gold free=0/11, iron free=21, min recharge=90.0s
+  f=6589: all gold returned after 2701 ticks; newcomer #12 plots to #33
+PASS Late gold contract pays after complete depletion | deposit value=185, wallet change=360, contract=0, hulls=12
+
+ore | design=02 crew=6 raid=True hulls=4 rivals=3
+  f=0: Pursue Silk Knife #34, distance=161
+  f=0: lance zone=4 distance=160.5 us=100.0 target=100.0
+  f=87: boarded
+  f=135: claimed Silk Knife #34, claims=1 rivals=2
+  f=138: Pursue Shearwater #35, distance=1292
+  f=807: lance zone=1 distance=177.8 us=100.0 target=100.0
+  f=1347: lance zone=1 distance=103.0 us=53.9 target=58.0
+  f=1398: boarded
+  f=1446: claimed Shearwater #35, claims=2 rivals=1
+  f=1449: Pursue Secondhand Ghost #36, distance=1934
+  f=2712: lance zone=1 distance=175.9 us=53.9 target=100.0
+  f=3252: lance zone=1 distance=102.9 us=40.5 target=58.0
+  f=3300: boarded
+  f=3492: relaunch
+  f=3834: boarded
+  f=3840: claimed Secondhand Ghost #36, claims=3 rivals=0
+  f=3843: captures=3, prizes still afloat=1, total hulls=4
+  f=5761: post-repair hulls=2, independent arrivals=4
+  f=6543: human #3 accept hull 214 -> 199; hulls=3 prizes=2 rivals=0
+  f=7624: human #4 accept hull 235 -> 199; hulls=4 prizes=3 rivals=0
+  f=8711: human #5 accept hull 257 -> 199; hulls=5 prizes=4 rivals=0
+  f=9795: human #6 accept hull 279 -> 199; hulls=6 prizes=5 rivals=0
+  f=10756: Six hulls, 6 players on one ship, no disconnects. Alternating deposit runs begin.
+  f=120396: 63 deliveries, crew earnings=19448, rivals now=0
+  f=233995: 126 deliveries, crew earnings=38997, rivals now=0
+  f=345301: 189 deliveries, crew earnings=58445, rivals now=0
+  f=458886: 252 deliveries, crew earnings=77994, rivals now=0
+PASS Post-capture iron and gold repeat and settle | 252 contracts on two deposits, +77994 credits in 14937s
+FAIL Raid repopulates during active trade | peak chart rivals over 448130 ticks=0, hulls=6
+  f=458934: offered=True, signed=True, contract=3, progress=0
+  f=462534: T selected Gold · 33, hulls=6 allies=6
+  f=462582: factor reply: Visit the factor with no active contract
+FAIL Factor avoids a blocked prize slot | offered=True, peak rivals=0 over 120s, contract=3, progress=0, switch to iron=False, gold=False
+
+ai6 | design=02 crew=6 raid=True hulls=4 rivals=3
+  f=0: join design/crew seed=2606, human captains launched then left; host docked
+  f=36000: hulls=6, targetable=5, losses=23, AI replacements=23, ore cuts=51, gold free=8, iron free=17
+  f=72000: hulls=6, targetable=4, losses=45, AI replacements=44, ore cuts=109, gold free=10, iron free=18
+  f=108000: hulls=6, targetable=3, losses=67, AI replacements=66, ore cuts=173, gold free=8, iron free=17
+PASS Destruction renews AI opposition | min targetable (1 Hz after grace)=2, AI replacements=66/67, wrecks pending=1
+PASS AI leaves mineable deposits | free minima at 1 Hz: gold=6, iron=13, mining completions=173
+PASS New helm available after departed captains' reservations expire | before requests: 6 hulls, 1 human, 0 reservations, 2 caretakers; launch=True, crew=True
+
+ai12 | design=02 crew=6 raid=True hulls=4 rivals=3
+  f=0: join design/crew seed=2612, human captains launched then left; host docked
+  f=36000: hulls=12, targetable=8, losses=78, AI replacements=76, ore cuts=57, gold free=6, iron free=19
+  f=72000: hulls=12, targetable=11, losses=157, AI replacements=157, ore cuts=119, gold free=5, iron free=17
+  f=108000: hulls=12, targetable=9, losses=239, AI replacements=237, ore cuts=175, gold free=9, iron free=18
+PASS Destruction renews AI opposition | min targetable (1 Hz after grace)=4, AI replacements=237/239, wrecks pending=2
+PASS AI leaves mineable deposits | free minima at 1 Hz: gold=4, iron=11, mining completions=175
+FAIL New helm available after departed captains' reservations expire | before requests: 12 hulls, 1 human, 0 reservations, 8 caretakers; launch=False, crew=True
+
+1180232 ticks; 23 checks; 12 failed
+END

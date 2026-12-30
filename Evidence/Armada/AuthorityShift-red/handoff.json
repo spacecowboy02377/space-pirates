@@ -1,0 +1,274 @@
+{
+  "status": "OPEN",
+  "summary": {
+    "staleWalkAccelerations": 6,
+    "transitions": 6,
+    "controls": 6
+  },
+  "rows": [
+    {
+      "timing": "Before",
+      "bind": "127.0.0.1:54129",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 0,
+      "throttle": 0,
+      "turnDegrees": 0,
+      "afterNeutralThrottle": 0,
+      "travelMetres": 0,
+      "changes": []
+    },
+    {
+      "timing": "InFlight",
+      "bind": "127.0.0.1:54132",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": [
+        {
+          "id": 3,
+          "clientFrame": 3,
+          "sentFrom": "Cabin",
+          "rank": 1,
+          "hostFrame": 3,
+          "appliedAt": "Helm",
+          "armed": true,
+          "x": 1,
+          "z": 1,
+          "ticksLeft": 12,
+          "throttleBefore": 0
+        }
+      ]
+    },
+    {
+      "timing": "NotNotified",
+      "bind": "127.0.0.1:54135",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": [
+        {
+          "id": 3,
+          "clientFrame": 3,
+          "sentFrom": "Cabin",
+          "rank": 1,
+          "hostFrame": 3,
+          "appliedAt": "Helm",
+          "armed": true,
+          "x": 1,
+          "z": 1,
+          "ticksLeft": 12,
+          "throttleBefore": 0
+        }
+      ]
+    },
+    {
+      "timing": "After",
+      "bind": "127.0.0.1:54138",
+      "senderFrame": 6,
+      "senderRoom": "Helm",
+      "rank": 2,
+      "disconnectFrame": 3,
+      "atMove": 6,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": []
+    },
+    {
+      "timing": "Before",
+      "bind": "127.0.0.1:54141",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 0,
+      "throttle": 0,
+      "turnDegrees": 0,
+      "afterNeutralThrottle": 0,
+      "travelMetres": 0,
+      "changes": []
+    },
+    {
+      "timing": "InFlight",
+      "bind": "127.0.0.1:54144",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": [
+        {
+          "id": 3,
+          "clientFrame": 3,
+          "sentFrom": "Cabin",
+          "rank": 1,
+          "hostFrame": 3,
+          "appliedAt": "Helm",
+          "armed": true,
+          "x": 1,
+          "z": 1,
+          "ticksLeft": 12,
+          "throttleBefore": 0
+        }
+      ]
+    },
+    {
+      "timing": "NotNotified",
+      "bind": "127.0.0.1:54147",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": [
+        {
+          "id": 3,
+          "clientFrame": 3,
+          "sentFrom": "Cabin",
+          "rank": 1,
+          "hostFrame": 3,
+          "appliedAt": "Helm",
+          "armed": true,
+          "x": 1,
+          "z": 1,
+          "ticksLeft": 12,
+          "throttleBefore": 0
+        }
+      ]
+    },
+    {
+      "timing": "After",
+      "bind": "127.0.0.1:54151",
+      "senderFrame": 6,
+      "senderRoom": "Helm",
+      "rank": 2,
+      "disconnectFrame": 3,
+      "atMove": 6,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": []
+    },
+    {
+      "timing": "Before",
+      "bind": "127.0.0.1:54154",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 0,
+      "throttle": 0,
+      "turnDegrees": 0,
+      "afterNeutralThrottle": 0,
+      "travelMetres": 0,
+      "changes": []
+    },
+    {
+      "timing": "InFlight",
+      "bind": "127.0.0.1:54157",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": [
+        {
+          "id": 3,
+          "clientFrame": 3,
+          "sentFrom": "Cabin",
+          "rank": 1,
+          "hostFrame": 3,
+          "appliedAt": "Helm",
+          "armed": true,
+          "x": 1,
+          "z": 1,
+          "ticksLeft": 12,
+          "throttleBefore": 0
+        }
+      ]
+    },
+    {
+      "timing": "NotNotified",
+      "bind": "127.0.0.1:54160",
+      "senderFrame": 3,
+      "senderRoom": "Cabin",
+      "rank": 1,
+      "disconnectFrame": 3,
+      "atMove": 3,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": [
+        {
+          "id": 3,
+          "clientFrame": 3,
+          "sentFrom": "Cabin",
+          "rank": 1,
+          "hostFrame": 3,
+          "appliedAt": "Helm",
+          "armed": true,
+          "x": 1,
+          "z": 1,
+          "ticksLeft": 12,
+          "throttleBefore": 0
+        }
+      ]
+    },
+    {
+      "timing": "After",
+      "bind": "127.0.0.1:54163",
+      "senderFrame": 6,
+      "senderRoom": "Helm",
+      "rank": 2,
+      "disconnectFrame": 3,
+      "atMove": 6,
+      "lease": 12,
+      "throttle": 0.087,
+      "turnDegrees": 5.672,
+      "afterNeutralThrottle": 0.087,
+      "travelMetres": 3.02,
+      "changes": []
+    }
+  ]
+}

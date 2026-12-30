@@ -1,0 +1,2338 @@
+{
+  "description": "Private QA only: current Flight source with parent-integration.diff applied in memory, not the Stage-Q package",
+  "rows": [
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  240 HP  /  11.0 m   ·   Ready",
+      "pressure": "88% / 76 kPa",
+      "heading": "Gunnery",
+      "calls": 102,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  240 HP",
+          "tint": "#ffce81",
+          "box": [
+            192,
+            259,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  3 s",
+          "tint": "#81ffed",
+          "box": [
+            128,
+            219,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          143,
+          249,
+          8,
+          2
+        ],
+        [
+          143,
+          249,
+          2,
+          8
+        ],
+        [
+          175,
+          249,
+          8,
+          2
+        ],
+        [
+          181,
+          249,
+          2,
+          8
+        ],
+        [
+          143,
+          289,
+          8,
+          2
+        ],
+        [
+          143,
+          283,
+          2,
+          8
+        ],
+        [
+          175,
+          289,
+          8,
+          2
+        ],
+        [
+          181,
+          283,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "board",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 115,
+          "y": 229,
+          "text": "FILLING  3 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 4963.199999999255,
+        "key": "› P2 Rook  240 HP | P2 Rook  240 HP",
+        "sequence": 1
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  191 HP  /  11.0 m   ·   0.7 s",
+      "pressure": "88% / 76 kPa",
+      "heading": "Gunnery",
+      "calls": 101,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  191 HP",
+          "tint": "#ffce81",
+          "box": [
+            192,
+            259,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  3 s",
+          "tint": "#81ffed",
+          "box": [
+            128,
+            219,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          143,
+          249,
+          8,
+          2
+        ],
+        [
+          143,
+          249,
+          2,
+          8
+        ],
+        [
+          175,
+          249,
+          8,
+          2
+        ],
+        [
+          181,
+          249,
+          2,
+          8
+        ],
+        [
+          143,
+          289,
+          8,
+          2
+        ],
+        [
+          143,
+          283,
+          2,
+          8
+        ],
+        [
+          175,
+          289,
+          8,
+          2
+        ],
+        [
+          181,
+          283,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "sidearm",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 115,
+          "y": 229,
+          "text": "FILLING  3 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 5648.0999999996275,
+        "key": "› P2 Rook  191 HP | P2 Rook  191 HP",
+        "sequence": 82
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  141 HP  /  11.0 m   ·   0.7 s",
+      "pressure": "87% / 75 kPa",
+      "heading": "",
+      "calls": 84,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  141 HP",
+          "tint": "#ffce81",
+          "box": [
+            237,
+            275,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  2 s",
+          "tint": "#81ffed",
+          "box": [
+            141,
+            210,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          184,
+          257,
+          8,
+          2
+        ],
+        [
+          184,
+          257,
+          2,
+          8
+        ],
+        [
+          220,
+          257,
+          8,
+          2
+        ],
+        [
+          226,
+          257,
+          2,
+          8
+        ],
+        [
+          184,
+          313,
+          8,
+          2
+        ],
+        [
+          184,
+          307,
+          2,
+          8
+        ],
+        [
+          220,
+          313,
+          8,
+          2
+        ],
+        [
+          226,
+          307,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "repel",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 128,
+          "y": 220,
+          "text": "FILLING  2 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 6214.699999999255,
+        "key": "› P2 Rook  141 HP | P2 Rook  141 HP",
+        "sequence": 143
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Top deck",
+      "readiness": "P2 Rook  /  160 HP  /  4.4 m   ·   Ready",
+      "pressure": "100% / 100 kPa",
+      "heading": "Crew",
+      "calls": 98,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  160 HP",
+          "tint": "#ffce81",
+          "box": [
+            267,
+            185,
+            161,
+            22
+          ]
+        }
+      ],
+      "corners": [
+        [
+          214,
+          163,
+          8,
+          2
+        ],
+        [
+          214,
+          163,
+          2,
+          8
+        ],
+        [
+          250,
+          163,
+          8,
+          2
+        ],
+        [
+          256,
+          163,
+          2,
+          8
+        ],
+        [
+          214,
+          227,
+          8,
+          2
+        ],
+        [
+          214,
+          221,
+          2,
+          8
+        ],
+        [
+          250,
+          227,
+          8,
+          2
+        ],
+        [
+          256,
+          221,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "mutiny",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [],
+      "lastTransition": {
+        "at": 6666.0999999996275,
+        "key": "› P2 Rook  160 HP | P2 Rook  160 HP",
+        "sequence": 193
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Top deck",
+      "readiness": "P3 Rook  /  111 HP  /  2.8 m   ·   0.7 s",
+      "pressure": "100% / 100 kPa",
+      "heading": "Crew",
+      "calls": 99,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P3 Rook  111 HP",
+          "tint": "#ffce81",
+          "box": [
+            146,
+            275,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            403,
+            106,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          316,
+          254,
+          8,
+          2
+        ],
+        [
+          316,
+          254,
+          2,
+          8
+        ],
+        [
+          342,
+          254,
+          8,
+          2
+        ],
+        [
+          348,
+          254,
+          2,
+          8
+        ],
+        [
+          316,
+          316,
+          8,
+          2
+        ],
+        [
+          316,
+          310,
+          2,
+          8
+        ],
+        [
+          342,
+          316,
+          8,
+          2
+        ],
+        [
+          348,
+          310,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "redflag",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 390,
+          "y": 116,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 7491.5,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 245
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Keel EVA",
+      "readiness": "P3 Rook  /  111 HP  /  3.2 m   ·   0.2 s",
+      "pressure": "100% / 99 kPa",
+      "heading": "Crew",
+      "calls": 86,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P3 Rook  111 HP",
+          "tint": "#ffce81",
+          "box": [
+            241,
+            165,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            375,
+            333,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          305,
+          196,
+          8,
+          2
+        ],
+        [
+          305,
+          196,
+          2,
+          8
+        ],
+        [
+          329,
+          196,
+          8,
+          2
+        ],
+        [
+          335,
+          196,
+          2,
+          8
+        ],
+        [
+          305,
+          252,
+          8,
+          2
+        ],
+        [
+          305,
+          246,
+          2,
+          8
+        ],
+        [
+          329,
+          252,
+          8,
+          2
+        ],
+        [
+          335,
+          246,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "keel",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 400,
+          "y": 320,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 7491.5,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 245
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "On foot   /   70 rounds   /   6 flares   /   0% sail",
+      "pressure": "100% / 100 kPa",
+      "heading": "",
+      "calls": 39,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [],
+      "corners": [],
+      "errors": [],
+      "tag": "pressure",
+      "speedHidden": false,
+      "compassGap": 116.125,
+      "pins": [],
+      "lastTransition": {
+        "at": 7491.5,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 245
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "On foot   /   70 rounds   /   6 flares   /   0% sail",
+      "pressure": "59% / 23 kPa",
+      "heading": "",
+      "calls": 61,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            139,
+            268,
+            50,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            614,
+            399,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [],
+      "errors": [],
+      "tag": "low",
+      "speedHidden": false,
+      "compassGap": 58.03125,
+      "pins": [
+        {
+          "x": 164,
+          "y": 301,
+          "text": "LEAK"
+        },
+        {
+          "x": 677,
+          "y": 409,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 7491.5,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 245
+      },
+      "mismatches": []
+    },
+    {
+      "width": 800,
+      "height": 520,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "P2 Rook  /  160 HP  /  2.7 m   ·   Ready",
+      "pressure": "55% / 16 kPa",
+      "heading": "Crew",
+      "calls": 64,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  160 HP",
+          "tint": "#ffce81",
+          "box": [
+            152,
+            208,
+            161,
+            22
+          ]
+        }
+      ],
+      "corners": [
+        [
+          208,
+          239,
+          8,
+          2
+        ],
+        [
+          208,
+          239,
+          2,
+          8
+        ],
+        [
+          248,
+          239,
+          8,
+          2
+        ],
+        [
+          254,
+          239,
+          2,
+          8
+        ],
+        [
+          208,
+          315,
+          8,
+          2
+        ],
+        [
+          208,
+          309,
+          2,
+          8
+        ],
+        [
+          248,
+          315,
+          8,
+          2
+        ],
+        [
+          254,
+          309,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "cabin",
+      "speedHidden": true,
+      "compassGap": 7.90625,
+      "pins": [],
+      "lastTransition": {
+        "at": 9258.099999999627,
+        "key": "› P2 Rook  160 HP | P2 Rook  160 HP",
+        "sequence": 398
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  240 HP  /  11.0 m   ·   Ready",
+      "pressure": "88% / 76 kPa",
+      "heading": "Gunnery",
+      "calls": 101,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  240 HP",
+          "tint": "#ffce81",
+          "box": [
+            229,
+            302,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  3 s",
+          "tint": "#81ffed",
+          "box": [
+            85,
+            230,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          176,
+          289,
+          8,
+          2
+        ],
+        [
+          176,
+          289,
+          2,
+          8
+        ],
+        [
+          212,
+          289,
+          8,
+          2
+        ],
+        [
+          218,
+          289,
+          2,
+          8
+        ],
+        [
+          176,
+          335,
+          8,
+          2
+        ],
+        [
+          176,
+          329,
+          2,
+          8
+        ],
+        [
+          212,
+          335,
+          8,
+          2
+        ],
+        [
+          218,
+          329,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "board",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 141,
+          "y": 263,
+          "text": "FILLING  3 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 10443.800000000745,
+        "key": "› P2 Rook  240 HP | P2 Rook  240 HP",
+        "sequence": 523
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  191 HP  /  11.0 m   ·   0.7 s",
+      "pressure": "88% / 76 kPa",
+      "heading": "Gunnery",
+      "calls": 101,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  191 HP",
+          "tint": "#ffce81",
+          "box": [
+            229,
+            302,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  3 s",
+          "tint": "#81ffed",
+          "box": [
+            85,
+            230,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          176,
+          289,
+          8,
+          2
+        ],
+        [
+          176,
+          289,
+          2,
+          8
+        ],
+        [
+          212,
+          289,
+          8,
+          2
+        ],
+        [
+          218,
+          289,
+          2,
+          8
+        ],
+        [
+          176,
+          335,
+          8,
+          2
+        ],
+        [
+          176,
+          329,
+          2,
+          8
+        ],
+        [
+          212,
+          335,
+          8,
+          2
+        ],
+        [
+          218,
+          329,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "sidearm",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 141,
+          "y": 263,
+          "text": "FILLING  3 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 11279.5,
+        "key": "› P2 Rook  191 HP | P2 Rook  191 HP",
+        "sequence": 615
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  141 HP  /  11.0 m   ·   0.7 s",
+      "pressure": "87% / 75 kPa",
+      "heading": "",
+      "calls": 83,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  141 HP",
+          "tint": "#ffce81",
+          "box": [
+            168,
+            266,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  2 s",
+          "tint": "#81ffed",
+          "box": [
+            100,
+            220,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          223,
+          297,
+          8,
+          2
+        ],
+        [
+          223,
+          297,
+          2,
+          8
+        ],
+        [
+          265,
+          297,
+          8,
+          2
+        ],
+        [
+          271,
+          297,
+          2,
+          8
+        ],
+        [
+          223,
+          363,
+          8,
+          2
+        ],
+        [
+          223,
+          357,
+          2,
+          8
+        ],
+        [
+          265,
+          363,
+          8,
+          2
+        ],
+        [
+          271,
+          357,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "repel",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 156,
+          "y": 253,
+          "text": "FILLING  2 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 11729.900000000373,
+        "key": "› P2 Rook  141 HP | P2 Rook  141 HP",
+        "sequence": 669
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Top deck",
+      "readiness": "P2 Rook  /  160 HP  /  4.4 m   ·   Ready",
+      "pressure": "100% / 100 kPa",
+      "heading": "Crew",
+      "calls": 98,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  160 HP",
+          "tint": "#ffce81",
+          "box": [
+            321,
+            215,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "P3 Rook  160 HP",
+          "tint": "#ff8469",
+          "box": [
+            364,
+            436,
+            135,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            537,
+            195,
+            50,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            197,
+            472,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          264,
+          189,
+          8,
+          2
+        ],
+        [
+          264,
+          189,
+          2,
+          8
+        ],
+        [
+          304,
+          189,
+          8,
+          2
+        ],
+        [
+          310,
+          189,
+          2,
+          8
+        ],
+        [
+          264,
+          261,
+          8,
+          2
+        ],
+        [
+          264,
+          255,
+          2,
+          8
+        ],
+        [
+          304,
+          261,
+          8,
+          2
+        ],
+        [
+          310,
+          255,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "mutiny",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 562,
+          "y": 228,
+          "text": "LEAK"
+        },
+        {
+          "x": 222,
+          "y": 505,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 12174.099999999627,
+        "key": "› P2 Rook  160 HP | P2 Rook  160 HP",
+        "sequence": 722
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Top deck",
+      "readiness": "P3 Rook  /  111 HP  /  2.8 m   ·   0.7 s",
+      "pressure": "100% / 100 kPa",
+      "heading": "Crew",
+      "calls": 99,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P3 Rook  111 HP",
+          "tint": "#ffce81",
+          "box": [
+            424,
+            318,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            478,
+            122,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          379,
+          293,
+          8,
+          2
+        ],
+        [
+          379,
+          293,
+          2,
+          8
+        ],
+        [
+          407,
+          293,
+          8,
+          2
+        ],
+        [
+          413,
+          293,
+          2,
+          8
+        ],
+        [
+          379,
+          363,
+          8,
+          2
+        ],
+        [
+          379,
+          357,
+          2,
+          8
+        ],
+        [
+          407,
+          363,
+          8,
+          2
+        ],
+        [
+          413,
+          357,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "redflag",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 465,
+          "y": 132,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 12617.699999999255,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 775
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Keel EVA",
+      "readiness": "P3 Rook  /  111 HP  /  3.2 m   ·   0.2 s",
+      "pressure": "100% / 99 kPa",
+      "heading": "Crew",
+      "calls": 86,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P3 Rook  111 HP",
+          "tint": "#ffce81",
+          "box": [
+            308,
+            196,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            455,
+            383,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          372,
+          227,
+          8,
+          2
+        ],
+        [
+          372,
+          227,
+          2,
+          8
+        ],
+        [
+          396,
+          227,
+          8,
+          2
+        ],
+        [
+          402,
+          227,
+          2,
+          8
+        ],
+        [
+          372,
+          289,
+          8,
+          2
+        ],
+        [
+          372,
+          283,
+          2,
+          8
+        ],
+        [
+          396,
+          289,
+          8,
+          2
+        ],
+        [
+          402,
+          283,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "keel",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 480,
+          "y": 370,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 12617.699999999255,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 775
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "On foot   /   70 rounds   /   6 flares   /   0% sail",
+      "pressure": "100% / 100 kPa",
+      "heading": "",
+      "calls": 39,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [],
+      "corners": [],
+      "errors": [],
+      "tag": "pressure",
+      "speedHidden": false,
+      "compassGap": 136.9375,
+      "pins": [],
+      "lastTransition": {
+        "at": 12617.699999999255,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 775
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "On foot   /   70 rounds   /   6 flares   /   0% sail",
+      "pressure": "59% / 23 kPa",
+      "heading": "",
+      "calls": 61,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            183,
+            314,
+            50,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            774,
+            438,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [],
+      "errors": [],
+      "tag": "low",
+      "speedHidden": false,
+      "compassGap": 78.5,
+      "pins": [
+        {
+          "x": 208,
+          "y": 347,
+          "text": "LEAK"
+        },
+        {
+          "x": 799,
+          "y": 471,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 12617.699999999255,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 775
+      },
+      "mismatches": []
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "P2 Rook  /  160 HP  /  2.7 m   ·   Ready",
+      "pressure": "55% / 16 kPa",
+      "heading": "Crew",
+      "calls": 64,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  160 HP",
+          "tint": "#ffce81",
+          "box": [
+            203,
+            245,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            79,
+            226,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          256,
+          276,
+          8,
+          2
+        ],
+        [
+          256,
+          276,
+          2,
+          8
+        ],
+        [
+          302,
+          276,
+          8,
+          2
+        ],
+        [
+          308,
+          276,
+          2,
+          8
+        ],
+        [
+          256,
+          362,
+          8,
+          2
+        ],
+        [
+          256,
+          356,
+          2,
+          8
+        ],
+        [
+          302,
+          362,
+          8,
+          2
+        ],
+        [
+          308,
+          356,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "cabin",
+      "speedHidden": true,
+      "compassGap": 16.375,
+      "pins": [
+        {
+          "x": 142,
+          "y": 236,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 14371.5,
+        "key": "› P2 Rook  160 HP | P2 Rook  160 HP",
+        "sequence": 986
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  240 HP  /  11.0 m   ·   Ready",
+      "pressure": "88% / 76 kPa",
+      "heading": "Gunnery",
+      "calls": 101,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  240 HP",
+          "tint": "#ffce81",
+          "box": [
+            298,
+            406,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  3 s",
+          "tint": "#81ffed",
+          "box": [
+            132,
+            318,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          239,
+          387,
+          8,
+          2
+        ],
+        [
+          239,
+          387,
+          2,
+          8
+        ],
+        [
+          281,
+          387,
+          8,
+          2
+        ],
+        [
+          287,
+          387,
+          2,
+          8
+        ],
+        [
+          239,
+          445,
+          8,
+          2
+        ],
+        [
+          239,
+          439,
+          2,
+          8
+        ],
+        [
+          281,
+          445,
+          8,
+          2
+        ],
+        [
+          287,
+          439,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "board",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 188,
+          "y": 351,
+          "text": "FILLING  3 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 15548.900000000373,
+        "key": "› P2 Rook  240 HP | P2 Rook  240 HP",
+        "sequence": 1126
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  191 HP  /  11.0 m   ·   0.7 s",
+      "pressure": "88% / 76 kPa",
+      "heading": "Gunnery",
+      "calls": 101,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  191 HP",
+          "tint": "#ffce81",
+          "box": [
+            298,
+            406,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  3 s",
+          "tint": "#81ffed",
+          "box": [
+            132,
+            318,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          239,
+          387,
+          8,
+          2
+        ],
+        [
+          239,
+          387,
+          2,
+          8
+        ],
+        [
+          281,
+          387,
+          8,
+          2
+        ],
+        [
+          287,
+          387,
+          2,
+          8
+        ],
+        [
+          239,
+          445,
+          8,
+          2
+        ],
+        [
+          239,
+          439,
+          2,
+          8
+        ],
+        [
+          281,
+          445,
+          8,
+          2
+        ],
+        [
+          287,
+          439,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "sidearm",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 188,
+          "y": 351,
+          "text": "FILLING  3 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 17388,
+        "key": "› P2 Rook  191 HP | P2 Rook  191 HP",
+        "sequence": 1347
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Bow watch",
+      "readiness": "P2 Rook  /  141 HP  /  11.0 m   ·   0.7 s",
+      "pressure": "87% / 75 kPa",
+      "heading": "",
+      "calls": 83,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  141 HP",
+          "tint": "#ffce81",
+          "box": [
+            251,
+            368,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "FILLING  2 s",
+          "tint": "#81ffed",
+          "box": [
+            152,
+            305,
+            112,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          301,
+          399,
+          8,
+          2
+        ],
+        [
+          301,
+          399,
+          2,
+          8
+        ],
+        [
+          353,
+          399,
+          8,
+          2
+        ],
+        [
+          359,
+          399,
+          2,
+          8
+        ],
+        [
+          301,
+          483,
+          8,
+          2
+        ],
+        [
+          301,
+          477,
+          2,
+          8
+        ],
+        [
+          353,
+          483,
+          8,
+          2
+        ],
+        [
+          359,
+          477,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "repel",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 208,
+          "y": 338,
+          "text": "FILLING  2 s"
+        }
+      ],
+      "lastTransition": {
+        "at": 17820.199999999255,
+        "key": "› P2 Rook  141 HP | P2 Rook  141 HP",
+        "sequence": 1399
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Top deck",
+      "readiness": "P2 Rook  /  160 HP  /  4.4 m   ·   Ready",
+      "pressure": "100% / 100 kPa",
+      "heading": "Crew",
+      "calls": 98,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  160 HP",
+          "tint": "#ffce81",
+          "box": [
+            304,
+            223,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "P3 Rook  160 HP",
+          "tint": "#ff8469",
+          "box": [
+            629,
+            534,
+            135,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            724,
+            271,
+            50,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            271,
+            640,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          356,
+          254,
+          8,
+          2
+        ],
+        [
+          356,
+          254,
+          2,
+          8
+        ],
+        [
+          404,
+          254,
+          8,
+          2
+        ],
+        [
+          410,
+          254,
+          2,
+          8
+        ],
+        [
+          356,
+          346,
+          8,
+          2
+        ],
+        [
+          356,
+          340,
+          2,
+          8
+        ],
+        [
+          404,
+          346,
+          8,
+          2
+        ],
+        [
+          410,
+          340,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "mutiny",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 749,
+          "y": 304,
+          "text": "LEAK"
+        },
+        {
+          "x": 296,
+          "y": 673,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 18263.5,
+        "key": "› P2 Rook  160 HP | P2 Rook  160 HP",
+        "sequence": 1452
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Top deck",
+      "readiness": "P3 Rook  /  111 HP  /  2.8 m   ·   0.7 s",
+      "pressure": "100% / 100 kPa",
+      "heading": "Crew",
+      "calls": 99,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P3 Rook  111 HP",
+          "tint": "#ffce81",
+          "box": [
+            450,
+            361,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            594,
+            144,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          510,
+          392,
+          8,
+          2
+        ],
+        [
+          510,
+          392,
+          2,
+          8
+        ],
+        [
+          542,
+          392,
+          8,
+          2
+        ],
+        [
+          548,
+          392,
+          2,
+          8
+        ],
+        [
+          510,
+          482,
+          8,
+          2
+        ],
+        [
+          510,
+          476,
+          2,
+          8
+        ],
+        [
+          542,
+          482,
+          8,
+          2
+        ],
+        [
+          548,
+          476,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "redflag",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 619,
+          "y": 177,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 18720.800000000745,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 1506
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Keel EVA",
+      "readiness": "P3 Rook  /  111 HP  /  3.2 m   ·   0.2 s",
+      "pressure": "100% / 99 kPa",
+      "heading": "Crew",
+      "calls": 86,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P3 Rook  111 HP",
+          "tint": "#ffce81",
+          "box": [
+            438,
+            274,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            615,
+            506,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          500,
+          305,
+          8,
+          2
+        ],
+        [
+          500,
+          305,
+          2,
+          8
+        ],
+        [
+          528,
+          305,
+          8,
+          2
+        ],
+        [
+          534,
+          305,
+          2,
+          8
+        ],
+        [
+          500,
+          385,
+          8,
+          2
+        ],
+        [
+          500,
+          379,
+          2,
+          8
+        ],
+        [
+          528,
+          385,
+          8,
+          2
+        ],
+        [
+          534,
+          379,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "keel",
+      "speedHidden": false,
+      "compassGap": null,
+      "pins": [
+        {
+          "x": 640,
+          "y": 493,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 18720.800000000745,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 1506
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "On foot   /   70 rounds   /   6 flares   /   0% sail",
+      "pressure": "100% / 100 kPa",
+      "heading": "",
+      "calls": 39,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [],
+      "corners": [],
+      "errors": [],
+      "tag": "pressure",
+      "speedHidden": false,
+      "compassGap": 186.34375,
+      "pins": [],
+      "lastTransition": {
+        "at": 18720.800000000745,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 1506
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "On foot   /   70 rounds   /   6 flares   /   0% sail",
+      "pressure": "59% / 23 kPa",
+      "heading": "",
+      "calls": 61,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            253,
+            430,
+            50,
+            20
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            1041,
+            596,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [],
+      "errors": [],
+      "tag": "low",
+      "speedHidden": false,
+      "compassGap": 122.6875,
+      "pins": [
+        {
+          "x": 278,
+          "y": 463,
+          "text": "LEAK"
+        },
+        {
+          "x": 1066,
+          "y": 629,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 18720.800000000745,
+        "key": "› P3 Rook  111 HP | P3 Rook  111 HP",
+        "sequence": 1506
+      },
+      "mismatches": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "berth": "Captain   /   Lower deck",
+      "readiness": "P2 Rook  /  160 HP  /  2.7 m   ·   Ready",
+      "pressure": "55% / 16 kPa",
+      "heading": "Crew",
+      "calls": 64,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "marks": [
+        {
+          "label": "› P2 Rook  160 HP",
+          "tint": "#ffce81",
+          "box": [
+            297,
+            339,
+            161,
+            22
+          ]
+        },
+        {
+          "label": "LEAK",
+          "tint": "#ffad78",
+          "box": [
+            164,
+            282,
+            50,
+            20
+          ]
+        }
+      ],
+      "corners": [
+        [
+          345,
+          370,
+          8,
+          2
+        ],
+        [
+          345,
+          370,
+          2,
+          8
+        ],
+        [
+          401,
+          370,
+          8,
+          2
+        ],
+        [
+          407,
+          370,
+          2,
+          8
+        ],
+        [
+          345,
+          482,
+          8,
+          2
+        ],
+        [
+          345,
+          476,
+          2,
+          8
+        ],
+        [
+          401,
+          482,
+          8,
+          2
+        ],
+        [
+          407,
+          476,
+          2,
+          8
+        ]
+      ],
+      "errors": [],
+      "tag": "cabin",
+      "speedHidden": false,
+      "compassGap": 1.6875,
+      "pins": [
+        {
+          "x": 189,
+          "y": 315,
+          "text": "LEAK"
+        }
+      ],
+      "lastTransition": {
+        "at": 20471.199999999255,
+        "key": "› P2 Rook  160 HP | P2 Rook  160 HP",
+        "sequence": 1717
+      },
+      "mismatches": []
+    }
+  ],
+  "errors": [],
+  "result": "PASS"
+}

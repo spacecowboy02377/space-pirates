@@ -1,0 +1,398 @@
+{
+  "scope": "Node CPU; no framebuffer, timings, GL, HUD or unrelated layers. Fresh + held snapshots, then Three scene traversal.",
+  "trial": true,
+  "controlSHA": "6d279b1279fab186c15038a0ab32c47425065cffef11102bc0807b2e5f76005d",
+  "actualSHA": "f025a0ae7ad0b7d478a576d874406a48cfebb33cc17e149907277d039e6cc114",
+  "canonicalSHA": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b",
+  "inputs": {
+    "Playtest/src/assets.js": "03a3e6c882b589eb18e983ed0df42c8ecd45e9e21ed147f9927d1642ac87fc67",
+    "Playtest/src/canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+    "Playtest/src/cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+    "Playtest/src/crests.js": "a78bcfd56fdd82c67d8ef43dfa5bb375c86453c1bcf636d404fcbe4430ab52fb",
+    "Playtest/src/fencing.js": "a18dd46e29b92b2aa47785a3333db2c64203c01dc2cd2c19f4360a62115f6bdb",
+    "Playtest/src/heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+    "Playtest/src/livery.js": "cfdee4d88208b88aca85997c7e3b87f88ed82bcfc4b7adbcc7d1e88d1f038352",
+    "Playtest/src/PoseRig.js": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64",
+    "Playtest/src/stage.js": "76090a55c8c4a438f3b2aec4f214a2bbd9fd41313a49f67a8d5ccc0db7f5aaf2",
+    "Playtest/src/wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+    "Playtest/src/wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+    "Art/Anchors/fleet.json": "a09974a56aafa023091981f2021c80d50a18cbae3fabe15589145d14915984e8",
+    "Tests/LeanScene/replay-current.mjs": "d6ba61e4e5935aac2ca3f906c8ea261e28ffeae87eec7ab6b6624921bc815f9b",
+    "Tests/LeanScene/overlay.mjs": "192e32646575b9601eed08e288ce790d653793b5334d95f8f0d12da6bb570649"
+  },
+  "node": "v20.11.0",
+  "three": "174",
+  "fixtures": {
+    "Art/Fitout/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "Art/Shipyard/Web/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "Art/Shipyard/Web/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "Art/Shipyard/Web/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "Art/Shipyard/Web/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "Art/ShipLOD/Web/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "Art/ShipLOD/Web/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "Art/ShipLOD/Web/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "Art/ShipLOD/Web/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "Art/Harbor/Web/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "Art/Harbor/Web/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "Art/Harbor/Web/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "Evidence/FleetPerf/I-match-fleet/replay.tsv.gz": "97f59fac64f1d2a500cc4c14b1ca61ead2455c725b71dbfb1644e624818e3fcd",
+    "Evidence/Wreckage/trace.jsonl": "d793215d2e37f6c8f687be54418536c9974e14024fa89deda76cca0dffd1a0d6",
+    "Evidence/Breakup/tape.jsonl.gz": "10a58448203c69b01b4a9770f72aad3adcbbc584c7781d98ea5d456971ba5778"
+  },
+  "totals": {
+    "frames": 1035,
+    "hulls": 3915,
+    "tools": 282,
+    "jets": 23490,
+    "panels": 6488,
+    "split": 682,
+    "retained": 58,
+    "vertices": 4774,
+    "swaps": 406
+  },
+  "savedPercent": {
+    "range": 41.17303081691129,
+    "packed": 40.35997533721294,
+    "split2": 27.087609159322312,
+    "split5": 26.605267688070235,
+    "split10": 26.519505398815745,
+    "split24": 27.104575714165335,
+    "coast": 24.76104598737602
+  },
+  "before": {
+    "range": {
+      "work": {
+        "before": 89400,
+        "extraMeshes": 65330,
+        "render": 81610,
+        "total": 171010
+      },
+      "tick77": {
+        "before": 541,
+        "extraMeshes": 438,
+        "render": 546,
+        "total": 1087
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 1280,
+        "tools": 102,
+        "jets": 7680,
+        "panels": 3200,
+        "split": 0,
+        "retained": 0,
+        "vertices": 0,
+        "swaps": 0
+      },
+      "worstM": 4.858782460041413e-13,
+      "pre": "73dc8d19651b4df3af9005ff77b848d5fccb575ace94f6e29c496a2c2441a16a",
+      "draw": "9d9e56e051ab41c96658d506b3d5f8842c47e3b2e0f5f4955b25c5898051a779"
+    },
+    "packed": {
+      "work": {
+        "before": 124904,
+        "extraMeshes": 88070,
+        "render": 111890,
+        "total": 236794
+      },
+      "tick77": {
+        "before": 820,
+        "extraMeshes": 633,
+        "render": 799,
+        "total": 1619
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 1920,
+        "tools": 180,
+        "jets": 11520,
+        "panels": 3200,
+        "split": 0,
+        "retained": 0,
+        "vertices": 0,
+        "swaps": 0
+      },
+      "worstM": 4.858782460041413e-13,
+      "pre": "e502f2ff4e8376cc84bfa14da815975fabf6cf9068b8c334b572098c426063b5",
+      "draw": "2cc0808c4467478717dafe9f3dd60e4a0fbc29606485de1d0ca32abc2d04dd9c"
+    },
+    "split2": {
+      "work": {
+        "before": 16358,
+        "extraMeshes": 6567,
+        "render": 8491,
+        "total": 24849
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 16,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 6.821325910548348e-13,
+      "pre": "f8632e5288384a9cd9b4021388f3c4c994289fb644bca545a8acc1dfa0287e46",
+      "draw": "e2e18f439a57cf5d4da3d9527864a55db6795664b6d0e6af171e8a2a655c5a66"
+    },
+    "split5": {
+      "work": {
+        "before": 15294,
+        "extraMeshes": 6018,
+        "render": 7942,
+        "total": 23236
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 8,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 4.548028586499771e-13,
+      "pre": "ff4a7f44f549fd930fe5f116b92f12210ed1e4ef8512c627b83281d1a0294762",
+      "draw": "67eefd1f21b7b183e07a7ed72f674e2344cc8c522405d51b108ef38682706188"
+    },
+    "split10": {
+      "work": {
+        "before": 15117,
+        "extraMeshes": 5927,
+        "render": 7851,
+        "total": 22968
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 4,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 4.548063276602602e-13,
+      "pre": "35e98c6fbceb8ec5ce492b118f549efdba9eb67e79f3a4687d8f0783f4ac8301",
+      "draw": "046def3847033c9ab24d390cd5574487632f3f93c759a3c7da4fb37dad0829b3"
+    },
+    "split24": {
+      "work": {
+        "before": 15541,
+        "extraMeshes": 6269,
+        "render": 8193,
+        "total": 23734
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 12,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 4.547527718650152e-13,
+      "pre": "66e12cc71425a4981e1694bd37cfcce71cf362981d55036707792914adfd8a0a",
+      "draw": "6a65ec63fce2e57062255b05fa2b2fc611dd4a2610bb5f8df7caf86bd7f680ba"
+    },
+    "coast": {
+      "work": {
+        "before": 11691,
+        "extraMeshes": 3852,
+        "render": 4944,
+        "total": 16635
+      },
+      "counts": {
+        "frames": 75,
+        "hulls": 75,
+        "tools": 0,
+        "jets": 450,
+        "panels": 48,
+        "split": 58,
+        "retained": 58,
+        "vertices": 406,
+        "swaps": 42
+      },
+      "worstM": 4.556346636343676e-13,
+      "pre": "89fd2f6b81a783656eb359a90a0991828e03815c91a87db197b9f4e0d7165be4",
+      "draw": "e99cc4a8ed4c772b59d98c035c41f157431e778f32e7f5cd753b58ddf9ebc6c3"
+    }
+  },
+  "after": {
+    "range": {
+      "work": {
+        "before": 18990,
+        "extraMeshes": 0,
+        "render": 81610,
+        "total": 100600
+      },
+      "tick77": {
+        "before": 65,
+        "extraMeshes": 0,
+        "render": 546,
+        "total": 611
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 1280,
+        "tools": 102,
+        "jets": 7680,
+        "panels": 3200,
+        "split": 0,
+        "retained": 0,
+        "vertices": 0,
+        "swaps": 0
+      },
+      "worstM": 4.858782460041413e-13,
+      "pre": "73dc8d19651b4df3af9005ff77b848d5fccb575ace94f6e29c496a2c2441a16a",
+      "draw": "9d9e56e051ab41c96658d506b3d5f8842c47e3b2e0f5f4955b25c5898051a779"
+    },
+    "packed": {
+      "work": {
+        "before": 29334,
+        "extraMeshes": 0,
+        "render": 111890,
+        "total": 141224
+      },
+      "tick77": {
+        "before": 123,
+        "extraMeshes": 0,
+        "render": 799,
+        "total": 922
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 1920,
+        "tools": 180,
+        "jets": 11520,
+        "panels": 3200,
+        "split": 0,
+        "retained": 0,
+        "vertices": 0,
+        "swaps": 0
+      },
+      "worstM": 4.858782460041413e-13,
+      "pre": "e502f2ff4e8376cc84bfa14da815975fabf6cf9068b8c334b572098c426063b5",
+      "draw": "2cc0808c4467478717dafe9f3dd60e4a0fbc29606485de1d0ca32abc2d04dd9c"
+    },
+    "split2": {
+      "work": {
+        "before": 9627,
+        "extraMeshes": 0,
+        "render": 8491,
+        "total": 18118
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 16,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 6.821325910548348e-13,
+      "pre": "f8632e5288384a9cd9b4021388f3c4c994289fb644bca545a8acc1dfa0287e46",
+      "draw": "e2e18f439a57cf5d4da3d9527864a55db6795664b6d0e6af171e8a2a655c5a66"
+    },
+    "split5": {
+      "work": {
+        "before": 9112,
+        "extraMeshes": 0,
+        "render": 7942,
+        "total": 17054
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 8,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 4.548028586499771e-13,
+      "pre": "ff4a7f44f549fd930fe5f116b92f12210ed1e4ef8512c627b83281d1a0294762",
+      "draw": "67eefd1f21b7b183e07a7ed72f674e2344cc8c522405d51b108ef38682706188"
+    },
+    "split10": {
+      "work": {
+        "before": 9026,
+        "extraMeshes": 0,
+        "render": 7851,
+        "total": 16877
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 4,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 4.548063276602602e-13,
+      "pre": "35e98c6fbceb8ec5ce492b118f549efdba9eb67e79f3a4687d8f0783f4ac8301",
+      "draw": "046def3847033c9ab24d390cd5574487632f3f93c759a3c7da4fb37dad0829b3"
+    },
+    "split24": {
+      "work": {
+        "before": 9108,
+        "extraMeshes": 0,
+        "render": 8193,
+        "total": 17301
+      },
+      "counts": {
+        "frames": 160,
+        "hulls": 160,
+        "tools": 0,
+        "jets": 960,
+        "panels": 12,
+        "split": 156,
+        "retained": 0,
+        "vertices": 1092,
+        "swaps": 91
+      },
+      "worstM": 4.547527718650152e-13,
+      "pre": "66e12cc71425a4981e1694bd37cfcce71cf362981d55036707792914adfd8a0a",
+      "draw": "6a65ec63fce2e57062255b05fa2b2fc611dd4a2610bb5f8df7caf86bd7f680ba"
+    },
+    "coast": {
+      "work": {
+        "before": 7572,
+        "extraMeshes": 0,
+        "render": 4944,
+        "total": 12516
+      },
+      "counts": {
+        "frames": 75,
+        "hulls": 75,
+        "tools": 0,
+        "jets": 450,
+        "panels": 48,
+        "split": 58,
+        "retained": 58,
+        "vertices": 406,
+        "swaps": 42
+      },
+      "worstM": 4.556346636343676e-13,
+      "pre": "89fd2f6b81a783656eb359a90a0991828e03815c91a87db197b9f4e0d7165be4",
+      "draw": "e99cc4a8ed4c772b59d98c035c41f157431e778f32e7f5cd753b58ddf9ebc6c3"
+    }
+  }
+}

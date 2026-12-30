@@ -1,0 +1,45 @@
+--- a/Unity/Assets/Scripts/Simulation/Guns.cs
++++ b/Unity/Assets/Scripts/Simulation/Guns.cs
+@@ -66,4 +66,5 @@
+         }
+         public float PostDelay(Ship s,Hand h)=>h.room==Room.Helm?s.special:Max(h.delay,PostDelay(s,h.room,h.slot));
++        internal const int HoldFire=1; // focus.k: zero retains the normal F/F toggle.
+         partial void CombatOrder(Hand h,Ship s,Order o,ref bool accepted){
+             if(s.docked||s.mode==Mode.Surrendered||h.aboard!=0)return;
+@@ -71,4 +72,12 @@
+                 s.flares--;s.shield=3.6f;s.rearm=6;s.combat=32;Say(s,"flare","Interception field • 3.6 s");accepted=true;return;
+             }
++            if(o.op=="focus"){
++                if(h.rank!=2||o.n<=0||(uint)o.m>6||(o.k!=0&&o.k!=HoldFire))return;
++                // Hold is bound to the advertised target, even after it leaves sight.
++                if(o.k==HoldFire){
++                    if(s.focus==o.n){s.focus=0;s.aim=o.m;}
++                    accepted=s.focus==0;return;
++                }
++            }
+             var t=Find(o.n);
+             if(!Enemy(s,t)||!Sight(s.p,t.p))return;
+@@ -76,5 +85,5 @@
+                 t.spot=14;CommitToCombat(s);Say(s,"click",t.name+" marked • lead assist");accepted=true;return;
+             }
+-            if(o.op=="focus"&&h.rank==2&&o.m>=0&&o.m<=6){s.focus=s.focus==t.id?0:t.id;s.aim=o.m;accepted=true;return;}
++            if(o.op=="focus"&&(s.focus==t.id||t.mode==Mode.Sailing)){s.focus=s.focus==t.id?0:t.id;s.aim=o.m;accepted=true;return;}
+             if(o.op=="special"&&Helm(h,s)&&s.special<=0)accepted=Fire(h,s,t,4,o.m,o.x,o.y);
+             if(o.op=="fire"&&h.room==Room.Gun&&o.k>=0&&o.k<4)accepted=Fire(h,s,t,o.k,o.m,o.x,o.y);
+@@ -230,5 +239,5 @@
+             for(int i=shots.Count-1;i>=0;i--){
+                 var b=shots[i];var owner=Find(b.owner);var lockOn=Find(b.target);V wind=Wind(b.p,Time());
+-                if(b.kind==1&&lockOn!=null&&b.life<4.35f){V goal=(Aim(lockOn,b.area)-b.p).Unit()*Speed[b.kind];b.v+=(goal-b.v)*(.83f*Dt);}
++                if(b.kind==1&&b.life<4.35f&&owner!=null&&Enemy(owner,lockOn)){V goal=(Aim(lockOn,b.area)-b.p).Unit()*Speed[b.kind];b.v+=(goal-b.v)*(.83f*Dt);}
+                 b.v+=wind.Plane(b.v.Unit())*(Dt*Bend[b.kind]);V step=b.v*Dt;float f=1;Ship hit=null;Area zone=Area.Hull;V local=default;bool shield=false;
+                 foreach(var s in ships){
+--- a/Unity/Assets/Scripts/Simulation/Prize.cs
++++ b/Unity/Assets/Scripts/Simulation/Prize.cs
+@@ -185,4 +185,7 @@
+             }
+             t.leader=fleet;t.grantor=s.id;t.lastHit=t.termsUntil=t.order=t.focus=0;t.deserter=false;
++            // A prize can desert before the next watch. Retire newly allied fire orders now.
++            foreach(var other in ships)
++                if(other.focus!=0&&other.Faction()==fleet&&Find(other.focus)?.Faction()==fleet)other.focus=0;
+             // Inheriting escorts can turn a boarding party friendly in either direction.
+             foreach(var p in people)

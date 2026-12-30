@@ -1,0 +1,81 @@
+cd 'D:/space pirates'
+$ dotnet build Tests/PrizeAudit -c Release --nologo
+Determining projects to restore...
+  All projects are up-to-date for restore.
+  PrizeAudit -> D:\space pirates\Tests\PrizeAudit\bin\Release\net8.0\PrizeAudit.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.69
+$ dotnet run --project Tests/PrizeAudit -c Release --no-build
+FAIL board-no-helm: officer boarding changed nav 3->0, throttle 0.98->0.00
+FAIL yield-withdrawal: 120s with no boarders: Surrendered, air=100, drive damage=42, can steer=False
+FAIL captain-down-abandoned: 120s after last invader leaves: Surrendered, captain hp=0, respawn=-0.00, boarders=0
+FAIL return-while-home-docked: home docked, B return denied; living officer still aboard #2
+FAIL allied-boarders: flagship shot loyal prize captain on same target; HP=190.4
+PASS captain-down-capture-once
+PASS prize-live-order
+FAIL prize-boarding-order: prize board/return: order=21 nav=0 leader=1, captain can restart course=False
+FAIL prize-undock-order: after service: order=20 nav=0, helm blocked=True
+FAIL prize-repair-order: repair erased order 21: leader=1 order=0 independent helm=True power=1.0
+FAIL deserter-relaunch: defeated without a victory, power 0.8->1.0, claims=0
+FAIL nested-prize-allegiance: new prize faction=2, fleet=1, own captor can shoot it=True
+PASS bot-prize-takeover
+PASS mutiny-by-combat
+FAIL rebel-succession: disconnect promoted Peer11 instead of Peer12; rebel kills=0, rebel now captain=True
+FAIL dead-succession: captain=Fallen, HP=0, respawn=10.2s despite living officer
+FAIL newcomer-dead-berth: new hand entered medbay with 10.2s left despite a free living berth
+FAIL newcomer-wallet: one 150 payout: captain 400, two late arrivals 400 and 400 (start 250)
+FAIL vacated-wallet: unrelated new player received departed officer's kit=1, credits=165, start=250
+FAIL stale-hit-salvage: third party destroyed only the flagship but got 2 claims; cargo 52->78 on automatic prize loss (Suffocated)
+FAIL empty-prize-salvage: shooting already paid, empty Shearwater gave a second claim and 26 cargo; mode=Split
+FAIL empty-prize-slot: 40s later: uncrewed wreck=Suffocated, age timer=0, 12 slots; replacement denied=True
+FAIL recapture-loop: same two players, same empty hull, 6 lance/surrender cycles: 6 claims, 630 cargo (first 105)
+FAIL rescue-last-slot: appointed=True, new arrival=True; after 120s hp=0, exiled=True, respawn=-0.03, ships=12
+FAIL rescue-then-accept: after quick recapture + accept: original captain hp=120, exiled=True, can act=False, now on second captor=True
+FAIL rescue-then-bounty: two bounties merged rescues: largest crew=13, first captain rank=0, first crew size=13
+PASS rescue-full-world
+  800 matchups: 512 accepted, 288 over-cap refusals followed by bounties; each followed by appointment and bot takeover
+PASS capture-matrix
+  80 mutinies, captain deaths, handovers and respawns
+PASS mutiny-matrix
+29 cases: 7 passed, 22 failed, 0 errors
+Exit code: 1. Repeat run: identical output and exit code.
+
+$ dotnet run --project Tests/PrizeAudit -c Release --no-build -- captain-down-capture-once prize-live-order bot-prize-takeover mutiny-by-combat rescue-full-world capture-matrix mutiny-matrix
+PASS captain-down-capture-once
+PASS prize-live-order
+PASS bot-prize-takeover
+PASS mutiny-by-combat
+PASS rescue-full-world
+  800 matchups: 512 accepted, 288 over-cap refusals followed by bounties; each followed by appointment and bot takeover
+PASS capture-matrix
+  80 mutinies, captain deaths, handovers and respawns
+PASS mutiny-matrix
+7 cases: 7 passed, 0 failed, 0 errors
+Exit code: 0.
+
+Source SHA-256 (before and after run):
+678845ea3e221a148f27e61eaf8eab9cc95cdc2df4d9a33aae611d93e7d50522 *Unity/Assets/Scripts/Simulation/Damage.cs
+7479307f53724c0ceed0caa95fad7effa9a402422dc802edce10e47cd47d3c94 *Unity/Assets/Scripts/Simulation/Exchange.cs
+a76a973763080435c720f68073606bbe8cec59f046a9cf45c91f381d6185e0cb *Unity/Assets/Scripts/Simulation/Fleet.cs
+dc3e55641b7ea4955893f49130abcc16285fe32e48bd0979b36627065c1633e4 *Unity/Assets/Scripts/Simulation/Guns.cs
+eeb97642bef3b04b0a031ac2c2d563c82f8a5b8306445cf2e9b9e075896510fb *Unity/Assets/Scripts/Simulation/Navigation.cs
+b4c25a559fcb3b219fbf78a10f99a5c417bd2f3d3f6fcf804fb14fc994a5d34e *Unity/Assets/Scripts/Simulation/Prize.cs
+6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d *Unity/Assets/Scripts/Simulation/Space.cs
+b0a0f23a132b9b802eb80d3ba49b901dc8befb678a77a6f36da3372c91635453 *Unity/Assets/Scripts/Simulation/Watch.cs
+0b7b0a4d137ae0a18b37ea8d0fe8876eb86577cb74ca5dbbc7031b4b18558f66 *Unity/Assets/Scripts/Session/Codec.cs
+e556f9aa63c77113ec941f8c21bac0ff9870b487617f1c00b48abdfb4275781b *Unity/Assets/Scripts/Session/Explain.cs
+eb2618d5ed10dabad91d9ee69c9ca148aec5cd448d474ed290f37534d0d472d7 *Unity/Assets/Scripts/Session/GameSession.cs
+dc3bafda967196ef853e9d40636b2930d6910e68ee434827fda3993f726ec6c2 *Unity/Assets/Scripts/Session/Instruments.cs
+074f0d7b45f3d51597a11a302899243b73e84d38454ac2997fe05724456f2d47 *Unity/Assets/Scripts/Session/Panels.cs
+fefce1aef0b9d27864831635d272a5ea41f8679b7485e9bb1aa609a009a6f797 *Tests/PrizeAudit/Boarding.cs
+d49047710edebc2e298768fb35fdaad622ce2b73b1e92dd12c59cc0b87b2e956 *Tests/PrizeAudit/Loyalty.cs
+fb4de2f1c11f66bff1a89ec13dd1bd3140a79288e3a41920d264a69ee1d4d850 *Tests/PrizeAudit/PrizeAudit.csproj
+952d8206d9fa93e930365504cadc6ae483aadb49256f2d4d9be444ad4c11ae6d *Tests/PrizeAudit/Program.cs
+54f1f630a8620ee9d952900174c158c290c183bdc869c60a32474e30bd179e75 *Tests/PrizeAudit/Rescue.cs
+7461867e5a780ac46a18519bfd3b4b695db1497fff43d002b7e994595ec0ceef *Tests/PrizeAudit/Settlement.cs
+c73e8a287e62b545d4302c328d81ecfb28b6a41525e528164d3ffd241aedbd54 *Tests/PrizeAudit/Stress.cs
+fd897897165a2ba9765a96e3800de626c6c9e03807acb79dd7acac5e5b80aa04 *Tests/PrizeAudit/Turnover.cs

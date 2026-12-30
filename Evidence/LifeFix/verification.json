@@ -1,0 +1,122 @@
+{
+  "matchedInputs": 161,
+  "changedProductionScripts": [
+    "Art/FleetMesh.cs",
+    "Art/Harbor.cs",
+    "Art/Livery.cs",
+    "Art/Lodes.cs",
+    "Art/StallSigns.cs",
+    "Client/Berth.cs",
+    "Client/IonWake.cs",
+    "Client/SailDamage.cs",
+    "Rendering/Finish.cs"
+  ],
+  "privateOnly": [
+    "Client/CombatArt.cs",
+    "Client/OrbitalStage.cs"
+  ],
+  "modes": {
+    "before": {
+      "expectedFailures": [
+        "berth",
+        "crest",
+        "far",
+        "finish",
+        "fleet",
+        "livery",
+        "lode",
+        "malformed",
+        "owners",
+        "png",
+        "reset",
+        "rootFirst",
+        "stage",
+        "swap",
+        "wake"
+      ],
+      "passedCases": 5,
+      "allocatedBytes": {
+        "coldEightTiers": 145602392,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25607048
+      },
+      "receipt": "83364fc66d9054a1f299c0350a34d419dcd9fdad48b5f73d486e8d671d5c6d66"
+    },
+    "owned": {
+      "expectedFailures": [
+        "berth",
+        "crest",
+        "finish",
+        "fleet",
+        "livery",
+        "png",
+        "rootFirst",
+        "stage",
+        "swap",
+        "wake"
+      ],
+      "passedCases": 10,
+      "allocatedBytes": {
+        "coldEightTiers": 145600136,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25604488
+      },
+      "receipt": "6df08c6c757b1259bc860ade46f28b94693db869d34ad54a54a79030fc15d922"
+    },
+    "paired": {
+      "expectedFailures": [],
+      "passedCases": 20,
+      "allocatedBytes": {
+        "coldEightTiers": 145600136,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25604488
+      },
+      "receipt": "f50986e736ad5a5462dc75a6df08f6b2a03e55cdcc0deed1e801b7e76bade447"
+    },
+    "unwired": {
+      "expectedFailures": [
+        "berth",
+        "crest",
+        "finish",
+        "fleet",
+        "livery",
+        "png",
+        "rootFirst",
+        "stage",
+        "swap",
+        "wake"
+      ],
+      "passedCases": 10,
+      "allocatedBytes": {
+        "coldEightTiers": 145600136,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25604488
+      },
+      "receipt": "c8f994d3b6f3a9694126fed55a643e5c43bdd6ba21dc78ae451e995d61405d7e"
+    },
+    "bridge": {
+      "expectedFailures": [],
+      "passedCases": 20,
+      "allocatedBytes": {
+        "coldEightTiers": 145600136,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25604488
+      },
+      "receipt": "9a53011122899939810437797cda0238e7959ccf93174f8b6c555401b44b0791"
+    }
+  },
+  "sha256": {
+    "check.py": "e0112601b8aba561cfa9630c4a1f652bfd22a3134037cd4187e8e2aed5d8107b",
+    "compare.py": "7afe0e51983b1bc65526bedb68dd6c65221b97dc167a06d09c85338072f23abf",
+    "legacy.py": "e78e5213bf9c3f518d306efeb3f086525c7e6572014882277700f2e19ed98664",
+    "Owners.cs": "71ed4806bcb6727af53aeed57c8bd7ef323bd1be41f842a7b23e5c129f836f06",
+    "experiment.json": "d1d888d203b9dab85eac07665ffdc7858cc30553b1944197f9e051cd2a1043a8",
+    "legacy.json": "cda14e2c0c1e8e08eae179cd73f556016e69684ab44f69f441041231cd3be83b",
+    "integration.diff": "aa4b862e363f5e2b06efc450edb8392935676672c0b6bf8b114c887b95909a54",
+    "test-boundaries.diff": "d3fc118137d25b3a20d4da3b4be01691391316693c1b5c4299e5f535366363e6",
+    "before.zip": "1b042ab92f7299df100154b5ee01fed20856a442568ba78d70189c86ba71f47d",
+    "pre-wiring.zip": "317a51e3ae1e5a378028436cf78ac1b5334f49ae47bb2d23010d02f03fe6e595",
+    "candidate.diff": "e8e9ea2a767e7424f155c39385b155f3e91ef4c0cafcb6ef941b78b8443ac89c",
+    "inputs.json": "4d73447881732c03f7e3d318de0a4ba9dba3296d7bc7b39ee21d838aaace1103"
+  }
+}

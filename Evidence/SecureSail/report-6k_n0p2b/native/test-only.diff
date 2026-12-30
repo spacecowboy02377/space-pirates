@@ -1,0 +1,11 @@
+--- Wire.cs
++++ TestWire.cs
+@@ -512,7 +512,7 @@
+             return stream.AuthenticateAsClientAsync(new SslClientAuthenticationOptions
+             {
+                 TargetHost = target, EnabledSslProtocols = Versions, AllowRenegotiation = false,
+-                CertificateRevocationCheckMode = X509RevocationMode.Online,
++                CertificateChainPolicy = Relay.Trusted.Policy(),
+ #if NET8_0_OR_GREATER
+                 AllowTlsResume = false,
+ #endif

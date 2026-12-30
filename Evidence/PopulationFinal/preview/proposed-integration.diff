@@ -1,0 +1,26 @@
+--- a/Unity/Assets/Scripts/Simulation/Exchange.cs
++++ b/Unity/Assets/Scripts/Simulation/Exchange.cs
+@@ -91,6 +91,6 @@
+             }
+             if(!s.docked||h.room!=Room.Market)return;
+-            int booth=Vendor(h),item=o.n;
+-            if(o.op=="quest"&&booth==2&&item>=1&&item<=3&&h.contract==0){h.contract=item;h.progress=0;Say(s,"buy","Contract signed",h.id);accepted=true;}
++            int item=o.n;
++            if(o.op=="quest"&&CanSignContract(h,s,item)){h.contract=item;h.progress=0;Say(s,"buy","Contract signed",h.id);accepted=true;}
+             if(o.op=="buy"&&PurchaseBlock(this,h,s,item)==""){
+                 if(item<4)BackRefit(h,s);
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -156,6 +156,10 @@
+                     r.Row(block==""?"buy:"+i:"",World.Goods[i]+"  "+World.Level(H,S,i),block==""?World.Prices[i]+" cr":block);
+                 }
+-            }else if(H.contract==0)for(int i=1;i<=3;i++)r.Row("quest:"+i,Contracts[i],"+175 cr");
+-            else r.Row("","Signed • "+Contracts[H.contract],"+175 cr");
++            }else{
++                if(H.contract!=0)r.Row("","Signed • "+Contracts[H.contract],"+175 cr");
++                if(H.contract==3&&W.CanSignContract(H,S,1))r.Row("","No fresh rival • replace without payout");
++                for(int i=1;i<=3;i++)if(W.CanSignContract(H,S,i))
++                    r.Row("quest:"+i,Contracts[i],i==3&&!W.HasPrizeOpponent(S)?"Await rival":"+175 cr");
++            }
+         }
+     }

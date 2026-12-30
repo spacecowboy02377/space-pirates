@@ -1,0 +1,94 @@
+{
+  "tests": {
+    "10": {
+      "moved": {
+        "Curtain_AmberKnife": 0.07394838994203673,
+        "Curtain_SunShred": 0.13197830924148607
+      },
+      "frames": 90,
+      "splits": 28,
+      "checks": 3146
+    },
+    "24": {
+      "moved": {
+        "Curtain_Violet": 0.10845205199832567,
+        "Curtain_Flash": 0.10145868372934964,
+        "Curtain_Cache": 0.09719336460157946,
+        "Curtain_PixelSkull": 0.10115024859935531,
+        "Curtain_StaticCrown": 0.10123357204515228,
+        "Curtain_Afterimage": 0.09239980410689186
+      },
+      "frames": 90,
+      "splits": 28,
+      "checks": 3104
+    },
+    "02": {
+      "moved": {
+        "Curtain_Forescythe": 0.0775937553487099,
+        "Curtain_WingForePort": 0.08886061955418285,
+        "Curtain_WingForeStarboard": 0.0854380080266884,
+        "Curtain_Moonwake": 0.08969459184824471,
+        "Curtain_Topsail": 0.09008924672119281,
+        "Curtain_Royals": 0.09914595609700662,
+        "Curtain_WingAftPort": 0.09696349685434397,
+        "Curtain_WingAftStarboard": 0.09598898181510628
+      },
+      "frames": 90,
+      "splits": 28,
+      "checks": 3042
+    },
+    "05": {
+      "moved": {
+        "Curtain_Jib": 0.07687205643099974,
+        "Curtain_Razor": 0.0873693535811739,
+        "Curtain_Scimitar": 0.12642275234990466,
+        "Curtain_Stiletto": 0.09325692833761286
+      },
+      "frames": 90,
+      "splits": 28,
+      "checks": 3118
+    }
+  },
+  "sources": {
+    "Playtest/src/ships.js": "451b3426e473f4f33df2c11f1c35e8e7bd5a0f082d76365ebe856ce0d6968f37",
+    "Playtest/src/assets.js": "e7b615efa9d8fdc2aa7e70d4366de6d798e10ce1de2b09647e93fdf905d4ff65",
+    "Playtest/src/cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+    "Playtest/src/wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+    "Playtest/src/heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+    "Playtest/src/canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+    "Playtest/src/wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+    "Playtest/src/firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+    "Playtest/src/earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+    "Playtest/src/eclipse.js": "a832639cd2f9509783ad8d82a160440d9fddebb80b50724a44d00c9ed9847873",
+    "Playtest/src/globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+    "Art/Anchors/fleet.json": "a09974a56aafa023091981f2021c80d50a18cbae3fabe15589145d14915984e8",
+    "Tools/Heraldry/catalog.mjs": "0477edc2a07477447485f05ffd5a75ac419132b0756474a6243348b89e375617"
+  },
+  "receipts": {
+    "hits.json": "c210f0eec3dd83f3cf9d594ac3349f8aa2d64bb495fd615026d8bdc657716bcc",
+    "handoff.json": "672b0b9dfaa8472057fdea86bc0bec640a789c62c8edad47934c6ad51ce93dee",
+    "10-near-glb.json": "cb0c92d39afb74dc5c32732e1e1efc97051eba1d19c0bc8b9bb75cfafb0e220b",
+    "10-far-glb.json": "456d9947173bcbf355fa72ff9c968f73160f237987195b06e62c9c72eebcd786",
+    "24-near-glb.json": "a4c2176525cf9fa74ce988ed70920d60678886a86b033e844a02947f8e8a8f44",
+    "24-far-glb.json": "3cb5ddcda60226e558a0d1a66759ffc52037310818113dd7c5e40c623c2762fa",
+    "02-near-glb.json": "aa6943ccda56e98556b67564b9c6dd383ef1c47332b815c142ea357cadc7b502",
+    "02-far-glb.json": "831f6887bcb7fab1ecb33f750457e3b8d4d7bf853ea2ae6b5bc177fa7aa0303d",
+    "05-near-glb.json": "02e6d7c123e9cf609def729fc17d0df4556c417f97b882aeba6e410495461494",
+    "05-far-glb.json": "6374e1555093dabb696ee5e25ebc48326147029bbe9489a73a96c611152e62be"
+  },
+  "handoff": {
+    "ranges": [
+      290,
+      291,
+      226,
+      225
+    ],
+    "tested": {
+      "10": 576,
+      "24": 789,
+      "02": 913,
+      "05": 700
+    }
+  },
+  "hits": 2978
+}

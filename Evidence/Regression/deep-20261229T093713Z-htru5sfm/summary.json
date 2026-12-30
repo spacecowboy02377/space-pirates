@@ -1,0 +1,240 @@
+{
+  "tier": "deep",
+  "started_utc": "20261229T093713Z",
+  "seconds": 202.15,
+  "passed": 23,
+  "failed": 2,
+  "timeout": 300,
+  "results": [
+    {
+      "name": "Simulation",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.78,
+      "log": "Simulation.log"
+    },
+    {
+      "name": "Session",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.25,
+      "log": "Session.log"
+    },
+    {
+      "name": "Trials",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 9.06,
+      "log": "Trials.log"
+    },
+    {
+      "name": "BridgeDeck",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.39,
+      "log": "BridgeDeck.log"
+    },
+    {
+      "name": "NativeLedger",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 4.0,
+      "log": "NativeLedger.log"
+    },
+    {
+      "name": "FirstWatch",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.37,
+      "log": "FirstWatch.log"
+    },
+    {
+      "name": "Triage",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.16,
+      "log": "Triage.log"
+    },
+    {
+      "name": "ShipLog",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.97,
+      "log": "ShipLog.log"
+    },
+    {
+      "name": "PilotBook",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 4.19,
+      "log": "PilotBook.log"
+    },
+    {
+      "name": "BowClearance",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 6.8,
+      "log": "BowClearance.log"
+    },
+    {
+      "name": "NavFix",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.85,
+      "log": "NavFix.log"
+    },
+    {
+      "name": "RoutePlan",
+      "args": [],
+      "status": "FAIL",
+      "phase": "run",
+      "exit_code": 1,
+      "seconds": 4.19,
+      "log": "RoutePlan.log"
+    },
+    {
+      "name": "RouteAdvice",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.99,
+      "log": "RouteAdvice.log"
+    },
+    {
+      "name": "Geometry",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.98,
+      "log": "Geometry.log"
+    },
+    {
+      "name": "Reach",
+      "args": [
+        "--mesh"
+      ],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 93.54,
+      "log": "Reach.log"
+    },
+    {
+      "name": "GunDirector",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.59,
+      "log": "GunDirector.log"
+    },
+    {
+      "name": "ArcSafety",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.44,
+      "log": "ArcSafety.log"
+    },
+    {
+      "name": "RigTrial",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 8.77,
+      "log": "RigTrial.log"
+    },
+    {
+      "name": "PrizeFix",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.3,
+      "log": "PrizeFix.log"
+    },
+    {
+      "name": "PrizeAudit",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.64,
+      "log": "PrizeAudit.log"
+    },
+    {
+      "name": "Succession",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 16.49,
+      "log": "Succession.log"
+    },
+    {
+      "name": "MarketFix",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.94,
+      "log": "MarketFix.log"
+    },
+    {
+      "name": "Receipts",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.92,
+      "log": "Receipts.log"
+    },
+    {
+      "name": "TradeAudit",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 4.0,
+      "log": "TradeAudit.log"
+    },
+    {
+      "name": "OpenWorld",
+      "args": [
+        "all",
+        "orders.tsv"
+      ],
+      "status": "FAIL",
+      "phase": "run",
+      "exit_code": 2,
+      "seconds": 4.52,
+      "log": "OpenWorld.log"
+    }
+  ]
+}

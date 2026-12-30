@@ -1,0 +1,4602 @@
+{
+  "provenance": {
+    "assets": {
+      "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+      "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+      "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+      "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+      "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+      "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+      "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+      "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+      "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+      "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+      "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+      "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+      "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+      "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+      "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+      "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+      "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+      "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+      "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+      "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+      "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+      "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+      "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+      "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+      "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+      "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+      "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+      "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+      "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+      "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+    },
+    "inputs": {
+      "Reembark/stock/views.tsv.gz": "852deb39898892bd0d722c72e38ccf006bdaeaabc3760fab4b1b2b62ff137a35",
+      "StaticSea/Final/lap.csv": "adcd1fe877044f504936bbb5acd8b304baca2d13767972202b3c1da16f7c08c2"
+    },
+    "src": {
+      "stage.js": "faf0ec6baee5f3e34c8e2e2317d9e0c849890cc345b8f02cf1aeee53ae70903f",
+      "hud.js": "81970b2af04071ced59e5f800f1943d508c4d0ebbaa7f323d737a3c3f346db82",
+      "assets.js": "8dcabb02ba740fd49d7a9a6db1e5841f6b0320086bc65d3e2995f0418be5ff0f",
+      "ships.js": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b",
+      "stations.js": "b335c6a094dc484a4333061166f2a3712cc50ad48994afdee7b3c94799aaa127",
+      "berth.js": "b563d35419d65fc7b770285cf02197090eed83e65ea914d95d7a355b0f72677f",
+      "orrery.js": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4",
+      "grapnels.js": "6fc1c840497af520550c828e1dbf379a3b8fb70c0df371bdeb2991c89f4bd805",
+      "stall-signs.js": "7070ea2d950f40bc25fdfb3afa14c0672044cac6dd9659b52aac946a78681a9b",
+      "wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+      "placards.js": "53247fd0e2839ac6c964998f4aff046a9954fe4ea628756e44cf2fc00543ed6e",
+      "breach-fx.js": "c8cb24b1f23b487a9ae0daa7df3c796cc8c2db5bb746b52625298df4189dbb56",
+      "intercept-field.js": "479e332ae9a3be341548449cbd1189a3e5726ebf8d312f3fa7ef073aae8a5c03",
+      "slipstream.js": "e74d1f31c439cd665d9dfaa4b50fd005c4a26f9863417a36ea0d2d2999263bc2",
+      "livery.js": "cfdee4d88208b88aca85997c7e3b87f88ed82bcfc4b7adbcc7d1e88d1f038352",
+      "globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+      "fencing.js": "a18dd46e29b92b2aa47785a3333db2c64203c01dc2cd2c19f4360a62115f6bdb",
+      "cutter.js": "4b68d8496f312b1233d3298c7ceb096a889d0c3a49a8928fdf6ae80cb1643d90",
+      "firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+      "optics.js": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+      "manometer.js": "1037cfc25ae013c76083f76d422099e5ea35b1516ce0817f68912320e002ba79",
+      "salvos.js": "05eff3d4e010d6969a42f2175913bba46e40c11f069b559cd0b6f71215a3ccc0",
+      "lodes.js": "d50cb5b77d59462da13b66e1ce9220abef56c223af0116467dbaf3cf087edc1b",
+      "earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+      "motion.js": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960",
+      "cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+      "wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+      "heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+      "canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+      "PoseRig.js": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64",
+      "crests.js": "956784b8e9bc9bf67bbd800cb88e1ea0c02fd2d87921bd65525529b8c5d1fb3e"
+    },
+    "bundle": "8ea84bc72a909ecbd0c764fe400eb03fd12d5b9e88a6c1a77facf7e91bb8ab4a",
+    "bytes": 1358866,
+    "version": "159.0.8154.113",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "cap": {
+      "w": 1920,
+      "h": 1080,
+      "level": 1,
+      "timer": true,
+      "materials": 132,
+      "geometries": 315,
+      "textureSources": 37,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    }
+  },
+  "windows": [
+    {
+      "sets": {
+        "AA": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 644096
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 637952
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 664576
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 632832
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1216512
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 628736
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 1102848
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 641024
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1238016
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 660480
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 2788352
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 1433600
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1838080
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 1453056
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1908736
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 667648
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1278976
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 644096
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1593344
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 630784
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1738752
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 633856
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 1847296
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 636928
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1467392
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 634880
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1221632
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 632832
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1216512
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 640000
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1905664
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 626688
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1864704
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 632832
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 3317760
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 954368
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1875968
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 964608
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1613824
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 619520
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2044928
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 621568
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1216512
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 612352
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1608704
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 634880
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1264640
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 612352
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 2006016
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 617472
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1715200
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 623616
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 1232896
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 616448
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1124352
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 779264
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1337344
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 623616
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 1210368
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 622592
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 2099200
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 908288
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1567744
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 940032
+            }
+          }
+        ],
+        "AB": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 616448
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 589824
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1149952
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 596992
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1991680
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 603136
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1509376
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 604160
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1154048
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 593920
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1125376
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 586752
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1406976
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 618496
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 2116608
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 600064
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2464768
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 928768
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1477632
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 595968
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1673216
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 593920
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1205248
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 612352
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1568768
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 603136
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1162240
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 604160
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7000000001862645,
+              "ns": 1627136
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 602112
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 1872896
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 603136
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1845248
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 600064
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 632832
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 604160
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1170432
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 599040
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 3236864
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 1053696
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1120256
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 594944
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 2114560
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 906240
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7999999998137355,
+              "ns": 2372608
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 587776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1022976
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 578560
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1090560
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 588800
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1060864
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 574464
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1124352
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 580608
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1348608
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 603136
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.5,
+              "ns": 1703936
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 573440
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1175552
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 578560
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 1318912
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 591872
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1125376
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 574464
+            }
+          }
+        ]
+      },
+      "summary": {
+        "AA": {
+          "before": {
+            "p50": 1.08544,
+            "p95": 2.044928
+          },
+          "after": {
+            "p50": 1.033728,
+            "p95": 2.788352
+          },
+          "delta": {
+            "p50": 0.0128,
+            "p95": 1.354752
+          }
+        },
+        "AB": {
+          "before": {
+            "p50": 0.979968,
+            "p95": 2.372608
+          },
+          "after": {
+            "p50": 0.7807999999999999,
+            "p95": 2.116608
+          },
+          "delta": {
+            "p50": 0.0010240000000000006,
+            "p95": 1.516544
+          }
+        }
+      },
+      "settings": [
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.0432336359153358,
+            0.011645430905844125,
+            0.00440084974745434
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        },
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.15487248593972106,
+            0.04507640702528303,
+            0.012510408995517376
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "sets": {
+        "AA": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 560128
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 562176
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 1310720
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 1049600
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 606208
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 573440
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1080320
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 589824
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1584128
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 587776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1299456
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 583680
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1269760
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 585728
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1509376
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 576512
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1073152
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 575488
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 2052096
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 593920
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1083392
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 581632
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1223680
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 579584
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1116160
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 465920
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1004544
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 465920
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1355776
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 467968
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1174528
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 475136
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 885760
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 461824
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 901120
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 466944
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 785408
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 463872
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1505280
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 471040
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 851968
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 999424
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 460800
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1080320
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 886784
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 475136
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 532480
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 1063936
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1010688
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 462848
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1175552
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 474112
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 897024
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 467968
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1250304
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 718848
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1097728
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 781312
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.599999999627471,
+              "ns": 2425856
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.400000000372529,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.699999999254942,
+              "ns": 1565696
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 460800
+            }
+          }
+        ],
+        "AB": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.400000000372529,
+              "ns": 1191936
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 2692096
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 762880
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 7271424
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 741376
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6318080
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 9326592
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 474112
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7999999998137355,
+              "ns": 1505280
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.1000000005587935,
+              "ns": 1477632
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 2,
+              "ns": 5213184
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 5.099999999627471,
+              "ns": 1785856
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 28.100000000558794,
+              "ns": 2649088
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 762880
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 744448
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 6336512
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 2443264
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5519360
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 2240512
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6453248
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2067456
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6127616
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 2379776
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 5982208
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 873472
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 6465536
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 1041408
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 7047168
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2696192
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5785600
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 1988608
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6423552
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2145280
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6671360
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1603584
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6355968
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.400000000372529,
+              "ns": 5099520
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 6.5,
+              "ns": 5850112
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 1930240
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 794624
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.3999999994412065,
+              "ns": 1045504
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 7235584
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1909760
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6147072
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2383872
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6550528
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.699999999254942,
+              "ns": 976896
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 3631104
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7000000001862645,
+              "ns": 1902592
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 6889472
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.699999999254942,
+              "ns": 2070528
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 3290112
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.400000000372529,
+              "ns": 848896
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 7998464
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2739200
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5164032
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2253824
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 5955584
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 785408
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6152192
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1716224
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6559744
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1103872
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 769024
+            }
+          }
+        ]
+      },
+      "summary": {
+        "AA": {
+          "before": {
+            "p50": 0.6000639999999999,
+            "p95": 1.584128
+          },
+          "after": {
+            "p50": 0.891904,
+            "p95": 1.565696
+          },
+          "delta": {
+            "p50": 0.288768,
+            "p95": 1.104896
+          }
+        },
+        "AB": {
+          "before": {
+            "p50": 2.413568,
+            "p95": 7.047168
+          },
+          "after": {
+            "p50": 2.715648,
+            "p95": 7.998464
+          },
+          "delta": {
+            "p50": 0.9431039999999999,
+            "p95": 7.149568
+          }
+        }
+      },
+      "settings": [
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.0432336359153358,
+            0.011645430905844125,
+            0.00440084974745434
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        },
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.15487248593972106,
+            0.04507640702528303,
+            0.012510408995517376
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "sets": {
+        "AA": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 463872
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 458752
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 478208
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1013760
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 462848
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1820672
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 463872
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1034240
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 461824
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 926720
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 466944
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1033216
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 456704
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 945152
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 460800
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1076224
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 790528
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 891904
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 458752
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 837632
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 465920
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1086464
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 470016
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1250304
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 454656
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 931840
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 753664
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1011712
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1090560
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 476160
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 776192
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 471040
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 844800
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.1000000005587935,
+              "ns": 1167360
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 6735872
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 3.5,
+              "ns": 3130368
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 678912
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 917504
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.3999999994412065,
+              "ns": 1412096
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 937984
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1952768
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 2299904
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 5850112
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 2063360
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2000000001862645,
+              "ns": 932864
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1541120
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 456704
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 1000448
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 6066176
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 1062912
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6431744
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 1069056
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6061056
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 4295680
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 4817920
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1472512
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6469632
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 8216576
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 463872
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 476160
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 457728
+            }
+          }
+        ],
+        "AB": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 468992
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 5595136
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1150976
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 6398976
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 4605952
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 4200448
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 864256
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 1602560
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 2564096
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5081088
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 3891200
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 4422656
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 2328576
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6034432
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 2586624
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 6063104
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1703936
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6159360
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 1760256
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6503424
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2384896
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 6001664
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 2425856
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.30000000074505806,
+              "ns": 5684224
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 3895296
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 4313088
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2126848
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5946368
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 2407424
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 5913600
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 2011136
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6243328
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2187264
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6072320
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 2419712
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6104064
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2142208
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 7671808
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 877568
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 737280
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 2738176
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 6443008
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2353152
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5864448
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2747392
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 5426176
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1984512
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 5988352
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 2451456
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5990400
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 3957760
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 4631552
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1673216
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6553600
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2946048
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 5559296
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2227200
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5683200
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 480256
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 2137088
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 3264512
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6011904
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1239040
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 464896
+            }
+          }
+        ]
+      },
+      "summary": {
+        "AA": {
+          "before": {
+            "p50": 0.972288,
+            "p95": 6.469632
+          },
+          "after": {
+            "p50": 0.92928,
+            "p95": 6.431744
+          },
+          "delta": {
+            "p50": 0.018432,
+            "p95": 5.368832
+          }
+        },
+        "AB": {
+          "before": {
+            "p50": 2.7427840000000003,
+            "p95": 6.398976
+          },
+          "after": {
+            "p50": 4.079104,
+            "p95": 6.5536
+          },
+          "delta": {
+            "p50": 0.27904,
+            "p95": 5.126144
+          }
+        }
+      },
+      "settings": [
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.0432336359153358,
+            0.011645430905844125,
+            0.00440084974745434
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        },
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.15487248593972106,
+            0.04507640702528303,
+            0.012510408995517376
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "sets": {
+        "AA": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 808960
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 451584
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 478208
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 3549184
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 1300480
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1047552
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 477184
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 1379328
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 461824
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1014784
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 460800
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.400000000372529,
+              "ns": 1461248
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 541696
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.5,
+              "ns": 1668096
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 2,
+              "ns": 1909760
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 2.6000000005587935,
+              "ns": 3145728
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 1230848
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.1000000005587935,
+              "ns": 1969152
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 461824
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 1110016
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 461824
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 2059264
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 457728
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.2999999998137355,
+              "ns": 1185792
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 870400
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 880640
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 461824
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1043456
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 779264
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1014784
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 455680
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 992256
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 462848
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 975872
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 457728
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.1000000005587935,
+              "ns": 1143808
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 667648
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1401856
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 457728
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 1134592
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 455680
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 840704
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 465920
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 903168
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 473088
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.400000000372529,
+              "ns": 1518592
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 929792
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 1003520
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 526336
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7000000001862645,
+              "ns": 1358848
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 529408
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.599999999627471,
+              "ns": 1909760
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 463872
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 956416
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 457728
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 1001472
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 459776
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 1381376
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 484352
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.8999999994412065,
+              "ns": 3491840
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 2054144
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.6000000005587935,
+              "ns": 1210368
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 458752
+            }
+          }
+        ],
+        "AB": [
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 476160
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 1356800
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2356224
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 6585344
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1689600
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 6523904
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7000000001862645,
+              "ns": 713728
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8999999994412065,
+              "ns": 6553600
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 1341440
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1,
+              "ns": 6187008
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.7000000001862645,
+              "ns": 1382400
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 6617088
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2826240
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 6061056
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 2223104
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5184512
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 2324480
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6234112
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 3568640
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 4464640
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 2531328
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 5954560
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 2568192
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5669888
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 2656256
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 5861376
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.8000000007450581,
+              "ns": 2561024
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 5877760
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 480256
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 1934336
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 3604480
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 5569536
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 2222080
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5910528
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 3630080
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 5015552
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2288640
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.2999999998137355,
+              "ns": 5658624
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6000000005587935,
+              "ns": 2760704
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.39999999944120646,
+              "ns": 5296128
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 3298304
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 5170176
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 2715648
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 4827136
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.900000000372529,
+              "ns": 501760
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 6261760
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.599999999627471,
+              "ns": 2010112
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 5963776
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.099999999627471,
+              "ns": 1228800
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 8037376
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.1000000005587935,
+              "ns": 2454528
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 4867072
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 1.199999999254942,
+              "ns": 480256
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 6310912
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 3410944
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.599999999627471,
+              "ns": 13925376
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7999999998137355,
+              "ns": 1024000
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 441344
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.6999999992549419,
+              "ns": 3854336
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 2485248
+            }
+          },
+          {
+            "order": "AB",
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 903168
+            },
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.40000000037252903,
+              "ns": 2415616
+            }
+          },
+          {
+            "order": "BA",
+            "B": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.7000000001862645,
+              "ns": 835584
+            },
+            "A": {
+              "calls": 188,
+              "triangles": 695352,
+              "submit": 0.5,
+              "ns": 441344
+            }
+          }
+        ]
+      },
+      "summary": {
+        "AA": {
+          "before": {
+            "p50": 0.91648,
+            "p95": 3.49184
+          },
+          "after": {
+            "p50": 0.918528,
+            "p95": 2.054144
+          },
+          "delta": {
+            "p50": -0.252928,
+            "p95": 1.507328
+          }
+        },
+        "AB": {
+          "before": {
+            "p50": 2.7412479999999997,
+            "p95": 6.617088
+          },
+          "after": {
+            "p50": 3.489792,
+            "p95": 6.523904
+          },
+          "delta": {
+            "p50": 0.63744,
+            "p95": 5.830656
+          }
+        }
+      },
+      "settings": [
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.0432336359153358,
+            0.011645430905844125,
+            0.00440084974745434
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        },
+        {
+          "name": "window",
+          "family": "glass",
+          "tint": [
+            0.03688945040110004,
+            0.016807375752887384,
+            0.03560131487502034
+          ],
+          "e": [
+            0.15487248593972106,
+            0.04507640702528303,
+            0.012510408995517376
+          ],
+          "power": 1,
+          "metal": 0.32,
+          "rough": 0.6439999999999999,
+          "normal": [
+            0.62,
+            -0.62
+          ],
+          "env": 1.07,
+          "ao": 0.45,
+          "side": 0,
+          "vertices": 797,
+          "indices": 2208,
+          "maps": {
+            "map": [
+              1024,
+              1024,
+              false,
+              1,
+              "srgb"
+            ],
+            "normalMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "aoMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "metalnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ],
+            "roughnessMap": [
+              1024,
+              1024,
+              false,
+              1,
+              ""
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

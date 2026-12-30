@@ -1,0 +1,24 @@
+base: 32/84 passed, 52 failed; proposal: 84/84 passed
+unchanged launch traces on pass controls: 32; byte-identical replays per lane: 2
+case	base-pass	proposal-pass	base-launches	proposal-launches
+before-watch	4	4	4	4
+bounty	0	4	8	8
+break-after-watch	4	4	8	8
+break-before-watch	0	4	20	8
+cached-hold	0	4	4	0
+capture	0	4	8	8
+disabled	0	4	0	0
+explicit-after-loss	4	4	4	4
+guest-double-tap	4	4	4	4
+guest-old-hold	0	4	4	4
+horizon-hold	0	4	0	0
+lost-before-key	0	4	4	0
+lost-before-resolve	0	4	4	0
+moving-zone	4	4	12	12
+out-and-back	4	4	4	4
+preserve-switch	4	4	12	12
+reciprocal	0	4	8	8
+switch-live	4	4	8	8
+two-advertised-holds	0	4	4	0
+wreck	0	4	8	0
+wreck-in-flight	0	4	8	8

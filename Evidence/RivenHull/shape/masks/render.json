@@ -1,0 +1,1454 @@
+{
+  "branch": "trial",
+  "env": {
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "hdr": true,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "dimensions": [
+      1440,
+      810
+    ]
+  },
+  "requests": [
+    "/",
+    "/probe.js",
+    "/hull/02.glb",
+    "/hull/05.glb",
+    "/hull/10.glb",
+    "/hull/24.glb",
+    "/hull/Officer.glb",
+    "/hull/Captain.glb",
+    "/hull/Crew.glb",
+    "/hull/Port.glb",
+    "/hull/Market.glb",
+    "/hull/cabin.json",
+    "/hull/deck.json",
+    "/hull/robot.json",
+    "/surface/Sky.hdr",
+    "/surface/Earth.png",
+    "/surface/Clouds.png",
+    "/surface/Night.png",
+    "/surface/Moon.png",
+    "/surface/cloth.png",
+    "/surface/cloth_N.png",
+    "/surface/cloth_M.png",
+    "/surface/metal.png",
+    "/surface/metal_N.png",
+    "/surface/metal_M.png",
+    "/surface/gold.png",
+    "/surface/gold_N.png",
+    "/surface/gold_M.png",
+    "/surface/wood.png",
+    "/surface/wood_N.png",
+    "/surface/wood_M.png",
+    "/surface/glass.png",
+    "/surface/glass_N.png",
+    "/surface/glass_M.png",
+    "/surface/rock.png",
+    "/surface/rock_N.png",
+    "/surface/rock_M.png"
+  ],
+  "errors": [],
+  "rows": {
+    "02-masks": {
+      "drawn": {
+        "triangles": 298658,
+        "calls": 102
+      },
+      "coverage": [
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 209748,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 221384,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 137448,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 199764,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 209754,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 249796,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 238744,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 199876,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 244269,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 243132,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 342822,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 131654,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 270975,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 271568,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 315076,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 314316,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 330955,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 336754,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 332438,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 389959,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 264613,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 371655,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 369518,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 379015,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 391074,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 384968,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 356425,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        }
+      ],
+      "velocity": 0,
+      "looseQuads": 0,
+      "geometry": 154216,
+      "submits": 54,
+      "insert": 2864,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "05-masks": {
+      "drawn": {
+        "triangles": 268302,
+        "calls": 97
+      },
+      "coverage": [
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 211039,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 222948,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 133068,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 205294,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 210092,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 250483,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 243380,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 199557,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 237340,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 223676,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 320418,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 125576,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 251331,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 251435,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 297919,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 297864,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 313992,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 317463,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 291344,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 340737,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 227965,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 320290,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 314001,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 335922,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 349835,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 347033,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 275746,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        }
+      ],
+      "velocity": 0,
+      "looseQuads": 0,
+      "geometry": 139118,
+      "submits": 51,
+      "insert": 2832,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "10-masks": {
+      "drawn": {
+        "triangles": 321298,
+        "calls": 97
+      },
+      "coverage": [
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 213211,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 257841,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 164171,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 214966,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 228406,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 264497,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 243444,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 211939,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 272549,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 246473,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 387394,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 152211,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 285111,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 286423,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 332111,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 328710,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 366400,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 379288,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 335895,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 429812,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 290115,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 392421,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 388621,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 387584,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 409720,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 428846,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 371965,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        }
+      ],
+      "velocity": 0,
+      "looseQuads": 0,
+      "geometry": 165992,
+      "submits": 54,
+      "insert": 2960,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    },
+    "24-masks": {
+      "drawn": {
+        "triangles": 332066,
+        "calls": 95
+      },
+      "coverage": [
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 222060,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 251448,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 174573,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 228121,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 242626,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 287586,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 270787,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 238017,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Bow",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 293779,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 251720,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 363710,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 157383,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 304432,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 305520,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 359449,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 358564,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 374590,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Hull",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 379069,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0,
+            0
+          ],
+          "pixels": 332685,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            1,
+            0
+          ],
+          "pixels": 429307,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0,
+            0,
+            1
+          ],
+          "pixels": 300678,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            1
+          ],
+          "pixels": 426274,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            0.1,
+            -1
+          ],
+          "pixels": 421351,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            0.4
+          ],
+          "pixels": 423774,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            1,
+            -0.4,
+            -0.4
+          ],
+          "pixels": 439027,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            1
+          ],
+          "pixels": 435397,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        },
+        {
+          "part": "Stern",
+          "view": [
+            0.3,
+            1,
+            -1
+          ],
+          "pixels": 428231,
+          "gained": 0,
+          "lost": 0,
+          "rows": 0
+        }
+      ],
+      "velocity": 0,
+      "looseQuads": 0,
+      "geometry": 175142,
+      "submits": 53,
+      "insert": 3088,
+      "recorded": false,
+      "eye": [
+        47,
+        9,
+        -31
+      ],
+      "aim": [
+        4,
+        -5,
+        2
+      ],
+      "fov": 39,
+      "managedPose": false
+    }
+  }
+}

@@ -1,0 +1,85 @@
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -19,19 +19,28 @@
+         // Rest the lens on the real post's outward bearing when its target is not a firing solution.
+         void StationSight(Readout r,Ship target){
+-            bool gun=H.room==Room.Gun;
+-            if(!gun&&H.room!=Room.Lookout)return;
+-            var origin=S.At(r.mount.x,r.mount.y,r.mount.z);
++            // A plotted destination is not a visual contact. Keep the chart, rim and pilot.
++            bool visible=World.Sight(S.p,r.point);
++            if(!visible&&target!=null&&!r.friendly)r.details="Beyond horizon";
++            bool helm=H.room==Room.Helm,gun=H.room==Room.Gun;
++            if(helm&&!visible){r.sightNote="Beyond horizon  /  Tab for chart";return;}
++            if(helm&&(target==null||r.friendly))return;
++            if(!helm&&!gun&&H.room!=Room.Lookout)return;
++            var mount=helm?World.Muzzle(S.design,-1):r.mount;
++            var origin=S.At(mount.x,mount.y,mount.z);
+             if(target==null||r.friendly){
+                 r.sightNote=target==null?"No hostile lock  /  T to cycle":"Friendly hull  /  T for next rival";
+-            }else if(!World.Sight(S.p,target.p)||!World.Sight(origin,target.p)){
++            }else if(!visible||!World.Sight(origin,target.p)){
+                 r.sightNote="Beyond the horizon  /  T to cycle";
++            }else if(!World.Sight(origin,r.aimPoint)){
++                r.sightNote="Zone below horizon  /  Z to cycle";
+             }else if(gun&&!World.InBatteryArc(S,r.mount,r.aimPoint-origin)){
+                 var other=World.Muzzle(S.design,H.slot^1);
+                 var otherOrigin=S.At(other.x,other.y,other.z);
+                 r.sightNote=World.InBatteryArc(S,other,r.aimPoint-otherOrigin)
+                     ?(other.x>0?"Starboard":"Port")+" bears  /  I to switch guns"
+                     :"Out of arc  /  Turn broadside";
+             }else return;
++            if(helm)return;
+             r.watchAxis=gun?new V(Math.Sign(r.mount.x),-.08f,0):H.slot==2?new V(1,-.08f,0):new V(0,-.08f,H.slot==1?-1:1);
+         }
+         void Advice(Readout r,Ship t){
+@@ -47,5 +56,5 @@
+             else if(mentorOn&&lesson!="")r.advice=lesson;
+             else if(r.foe==0&&working&&W.holes.Exists(b=>b.ship==S.id))r.advice=r.triage;
+-            else if(r.foe==0&&r.sightNote=="")r.advice=r.solution!=""?r.solution:r.route;
++            else if(r.foe==0&&(H.room==Room.Helm||r.sightNote==""))r.advice=r.solution!=""?r.solution:r.route;
+         }
+         static string LayerHint(Hand h,Hand target,Readout r){
+--- a/Unity/Assets/Scripts/Session/GunDirector.cs
++++ b/Unity/Assets/Scripts/Session/GunDirector.cs
+@@ -118,7 +118,7 @@
+             if(!helm&&(h.room!=Room.Gun||(uint)h.slot>=8||(uint)round>=4))return "";
+             var mount=World.Muzzle(s.design,helm?-1:h.slot);
+             var from=s.At(mount.x,mount.y,mount.z);
+-            if(!World.Sight(s.p,target.p)||!World.Sight(from,target.p))return "Arc blocked by Earth · climb or change course";
+             var aim=World.Aim(target,area);
++            if(!World.Sight(s.p,target.p)||!World.Sight(from,target.p)||!World.Sight(from,aim))return "Arc blocked by Earth · climb or change course";
+             var ray=aim-from;
+             float range=ray.Length();
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -151,6 +151,9 @@
+                 Text(u.sightNote,w*.5f-177,h*.5f-17,354,34,16,gold,2,TextAnchor.MiddleCenter);return;
+             }
+             var aim=f.Stage.Tracked(u,u.room==(int)Room.Gun||u.room==(int)Room.Lookout);
++            // The interpolated chase camera can dip below a clear helm sightline.
++            var eye=f.Lens.transform.position;
++            if(!World.Sight(new V(eye.x,eye.y,eye.z),new V(aim.x,aim.y,aim.z)))return;
+             Vector3 loc=f.Lens.WorldToViewportPoint(aim);float sx=loc.x*w,sy=(1-loc.y)*h;
+             if(loc.z<0){sx=loc.x>.5f?45:w-45;sy=h*.48f;}
+             sx=Clamp(sx,56,w-56);sy=Clamp(sy,185,h-235);var accent=u.friendly?aqua:f.Session.State.Find(u.locked)!=null?danger:gold;
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -1,5 +1,5 @@
+ import * as T from 'three';
+-import {clampEye,clearEye} from './globe-pose.js';
++import {clampEye,clearEye,EARTH_RADIUS} from './globe-pose.js';
+ import {Shipyard,group,point,v} from './assets.js';
+ import {Orrery} from './orrery.js';
+ import {Vessel,Debris} from './ships.js';
+@@ -225,6 +225,10 @@
+    ctx.fillText(note,width/2,height/2+4);ctx.restore();return;
+   }
+   const t=w.ships.find(s=>s.id===u.locked),gun=h.room===3||h.room===4,goal=this.targetPoint(gun);
++  // Match World.Sight for the displayed eye and interpolated target, in reflected space.
++  const ray=goal.clone().sub(c.position);
++  const along=T.MathUtils.clamp(-c.position.dot(ray)/Math.max(.001,ray.lengthSq()),0,1);
++  if(ray.multiplyScalar(along).add(c.position).lengthSq()<=(EARTH_RADIUS+2)**2)return;
+   const a=visible(goal),col=u.friendly?'#8af3ea':t?'#ff947a':'#ffce81';
+   if(a.open){if(!gun)tag(goal,Math.round(u.distance)+' m',col,14);}else{
+    const angle=goal.clone().applyMatrix4(c.matrixWorldInverse).x>=0?1:-1;let x=angle>0?width-34:34,y=height*.46;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-angle*12,y-8);ctx.lineTo(x-angle*12,y+8);ctx.closePath();ctx.fill();

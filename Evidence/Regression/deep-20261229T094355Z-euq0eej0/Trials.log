@@ -1,0 +1,21 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\Trials\\Trials.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-5e6g1t86\\b", "-o", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-5e6g1t86\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.23
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-5e6g1t86\\out\\Trials.dll"]
+Lap Keelwing: 161.3s, altitude 285.0
+Lap Silk Knife: 148.6s, altitude 285.0
+Lap Shearwater: 185.3s, altitude 285.0
+Lap Secondhand Ghost: 171.0s, altitude 285.0
+Drive drill Keelwing vs Silk Knife: Drifting  Drive  Sailing, range 47, fleet 2, hold 160 / 
+Drive drill Silk Knife vs Shearwater: Drifting  Drive  Sailing, range 46, fleet 2, hold 160 / 
+Drive drill Shearwater vs Secondhand Ghost: Drifting  Drive  Sailing, range 50, fleet 2, hold 160 / 
+Drive drill Secondhand Ghost vs Keelwing: Drifting  Drive  Sailing, range 48, fleet 2, hold 160 / 
+Soak: 108000 ticks  60 game minutes  22 max simultaneous breaches  avg snapshot 3921 B / worst 5078 B  wall 4.18s
+
+[run: PASS, exit 0]

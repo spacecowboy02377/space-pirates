@@ -1,0 +1,6479 @@
+{
+  "range": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 45,
+    "room": 1,
+    "aboard": 0,
+    "fov": 51,
+    "eye": [
+      100.45039080724521,
+      219.97387201816844,
+      -1252.440664618396
+    ],
+    "rotation": [
+      -0.5001723293221864,
+      0.5790881202471447,
+      -0.40577943391530896,
+      0.49982761126254155
+    ],
+    "total": {
+      "frame": 30,
+      "calls": 322,
+      "triangles": 762582,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "ships": {
+        "calls": 299,
+        "triangles": 669764,
+        "points": 0,
+        "lines": 0,
+        "transparent": 16,
+        "passed": 278
+      },
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 12
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 648,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "slipstream": {
+        "calls": 1,
+        "triangles": 144,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 244,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 1930,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -0.0014404329276022346,
+          -0.0784243949625674,
+          0.9972963098091461
+        ],
+        "distance": 102.74912314913138,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 151368,
+        "depthPassingDraws": 50,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 5,
+        "range": 76.36379858360495,
+        "loaded": true,
+        "projected": [
+          0.5062379373025176,
+          -0.10962106204223336,
+          0.998105519352465
+        ],
+        "distance": 159.06798257015592,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 136302,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 35,
+        "design": 10,
+        "range": 76.60312437242199,
+        "loaded": true,
+        "projected": [
+          -0.5103025453404342,
+          -0.11005438695755987,
+          0.9981054021157699
+        ],
+        "distance": 159.25863501506095,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 163048,
+        "depthPassingDraws": 53,
+        "unresolved": 0
+      },
+      {
+        "id": 36,
+        "design": 24,
+        "range": 114.25029147276081,
+        "loaded": true,
+        "projected": [
+          0.09646515366387247,
+          -0.5196302925443362,
+          0.998660246732913
+        ],
+        "distance": 212.29990408414292,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 52,
+        "triangles": 172102,
+        "depthPassingDraws": 45,
+        "unresolved": 0
+      },
+      {
+        "id": 37,
+        "design": 2,
+        "range": 407.8997838556098,
+        "loaded": true,
+        "projected": [
+          0.5514765165799744,
+          0.41934343443596633,
+          0.9993897685217232
+        ],
+        "distance": 495.8267896087248,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 21,
+        "unresolved": 0
+      },
+      {
+        "id": 38,
+        "design": 5,
+        "range": 472.9603653411678,
+        "loaded": true,
+        "projected": [
+          -0.5512601082506781,
+          0.41998869534357136,
+          0.9994637896053545
+        ],
+        "distance": 561.408047589795,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 39,
+        "design": 10,
+        "range": 408.6059539813374,
+        "loaded": true,
+        "projected": [
+          0.17775218737679668,
+          0.4401249726252075,
+          0.9994520237484288
+        ],
+        "distance": 506.2097901300001,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10644,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 40,
+        "design": 24,
+        "range": 363.4505211643634,
+        "loaded": true,
+        "projected": [
+          -0.18359644518584886,
+          0.43975755179509385,
+          0.9993953948621784
+        ],
+        "distance": 460.8704822457591,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 18,
+        "triangles": 11952,
+        "depthPassingDraws": 18,
+        "unresolved": 0
+      },
+      {
+        "id": 41,
+        "design": 2,
+        "range": 725.4978972775817,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 42,
+        "design": 5,
+        "range": 725.2996526942354,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 43,
+        "design": 10,
+        "range": 1254.8982649648615,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 44,
+        "design": 24,
+        "range": 1254.7434912675405,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        5
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        5
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        5
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        5
+      ],
+      [
+        34,
+        "Curtain_Jib",
+        5
+      ],
+      [
+        34,
+        "Curtain_Razor",
+        5
+      ],
+      [
+        34,
+        "Curtain_Scimitar",
+        5
+      ],
+      [
+        34,
+        "Curtain_Stiletto",
+        5
+      ],
+      [
+        35,
+        "Curtain_AmberKnife",
+        5
+      ],
+      [
+        35,
+        "Curtain_SunShred",
+        5
+      ],
+      [
+        36,
+        "Curtain_Violet",
+        5
+      ],
+      [
+        36,
+        "Curtain_Flash",
+        5
+      ],
+      [
+        36,
+        "Curtain_Cache",
+        5
+      ],
+      [
+        36,
+        "Curtain_PixelSkull",
+        5
+      ],
+      [
+        36,
+        "Curtain_StaticCrown",
+        5
+      ],
+      [
+        36,
+        "Curtain_Afterimage",
+        5
+      ]
+    ],
+    "crew": 1,
+    "shots": 41,
+    "liveShots": 41,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 15230,
+    "matrix": {
+      "ships": {
+        "compositions": 1052,
+        "hidden": 338
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 63,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "lodes": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    },
+    "verified": {
+      "loaded": 8,
+      "visible": 8,
+      "full": 4,
+      "lod": 4,
+      "near": 3,
+      "far": 4,
+      "issues": []
+    }
+  },
+  "packed": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 45,
+    "room": 1,
+    "aboard": 0,
+    "fov": 51,
+    "eye": [
+      100.45039080724521,
+      219.8805615666126,
+      -1252.4569973392818
+    ],
+    "rotation": [
+      -0.5001880997205599,
+      0.5790753167359255,
+      -0.4057977052019732,
+      0.49981182948979413
+    ],
+    "total": {
+      "frame": 39,
+      "calls": 395,
+      "triangles": 808876,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "ships": {
+        "calls": 372,
+        "triangles": 713404,
+        "points": 0,
+        "lines": 0,
+        "transparent": 24,
+        "passed": 350
+      },
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 12
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 2640,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "slipstream": {
+        "calls": 1,
+        "triangles": 144,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 244,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 2592,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -0.00198276196697534,
+          -0.07842387089600711,
+          0.9972963096881519
+        ],
+        "distance": 102.74918611373316,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 151368,
+        "depthPassingDraws": 50,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 5,
+        "range": 76.36379858360495,
+        "loaded": true,
+        "projected": [
+          0.5059446709691404,
+          -0.10960453098884952,
+          0.9981055154702536
+        ],
+        "distance": 159.05330363703067,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 136302,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 35,
+        "design": 10,
+        "range": 76.60312437242199,
+        "loaded": true,
+        "projected": [
+          -0.5106344176567643,
+          -0.11007242182202055,
+          0.9981054063200442
+        ],
+        "distance": 159.27534587933505,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 163048,
+        "depthPassingDraws": 53,
+        "unresolved": 0
+      },
+      {
+        "id": 36,
+        "design": 24,
+        "range": 114.25029147276081,
+        "loaded": true,
+        "projected": [
+          0.09651475354124181,
+          -0.5196337947027487,
+          0.998660246540426
+        ],
+        "distance": 212.30064036746236,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 52,
+        "triangles": 172102,
+        "depthPassingDraws": 45,
+        "unresolved": 0
+      },
+      {
+        "id": 37,
+        "design": 2,
+        "range": 407.8997838556098,
+        "loaded": true,
+        "projected": [
+          0.5513362398478736,
+          0.4193766735594844,
+          0.9993897644591272
+        ],
+        "distance": 495.8029503959641,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 21,
+        "unresolved": 0
+      },
+      {
+        "id": 38,
+        "design": 5,
+        "range": 472.9603653411678,
+        "loaded": true,
+        "projected": [
+          -0.5513521364563782,
+          0.41996394885564553,
+          0.9994637939235874
+        ],
+        "distance": 561.4275974647392,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 39,
+        "design": 10,
+        "range": 408.6059539813374,
+        "loaded": true,
+        "projected": [
+          0.17770936139963273,
+          0.44012772899164776,
+          0.9994520222393427
+        ],
+        "distance": 506.20598698849693,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10644,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 40,
+        "design": 24,
+        "range": 363.4505211643634,
+        "loaded": true,
+        "projected": [
+          -0.18367436785291127,
+          0.439752397760802,
+          0.9993953964420321
+        ],
+        "distance": 460.87585824350043,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 18,
+        "triangles": 11952,
+        "depthPassingDraws": 18,
+        "unresolved": 0
+      },
+      {
+        "id": 41,
+        "design": 2,
+        "range": 334.4899967219642,
+        "loaded": true,
+        "projected": [
+          0.31010001352091765,
+          0.1399239953487899,
+          0.9993519103327897
+        ],
+        "distance": 432.1032048525063,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 21,
+        "unresolved": 0
+      },
+      {
+        "id": 42,
+        "design": 5,
+        "range": 319.01514872378704,
+        "loaded": true,
+        "projected": [
+          -0.3130841664372132,
+          0.13960496605124287,
+          0.9993264846054025
+        ],
+        "distance": 416.59244196515846,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 43,
+        "design": 10,
+        "range": 343.9109385383417,
+        "loaded": true,
+        "projected": [
+          0.3860496674371334,
+          -0.479103350301849,
+          0.9993352173095814
+        ],
+        "distance": 438.14161474447553,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10644,
+        "depthPassingDraws": 16,
+        "unresolved": 0
+      },
+      {
+        "id": 44,
+        "design": 24,
+        "range": 363.1624966168181,
+        "loaded": true,
+        "projected": [
+          -0.3264564042272367,
+          -0.4812569587688048,
+          0.9993752951207984
+        ],
+        "distance": 459.167548942026,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 18,
+        "triangles": 11952,
+        "depthPassingDraws": 18,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        5
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        5
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        5
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        5
+      ],
+      [
+        34,
+        "Curtain_Jib",
+        5
+      ],
+      [
+        34,
+        "Curtain_Razor",
+        5
+      ],
+      [
+        34,
+        "Curtain_Scimitar",
+        5
+      ],
+      [
+        34,
+        "Curtain_Stiletto",
+        5
+      ],
+      [
+        35,
+        "Curtain_AmberKnife",
+        5
+      ],
+      [
+        35,
+        "Curtain_SunShred",
+        5
+      ],
+      [
+        36,
+        "Curtain_Violet",
+        5
+      ],
+      [
+        36,
+        "Curtain_Flash",
+        5
+      ],
+      [
+        36,
+        "Curtain_Cache",
+        5
+      ],
+      [
+        36,
+        "Curtain_PixelSkull",
+        5
+      ],
+      [
+        36,
+        "Curtain_StaticCrown",
+        5
+      ],
+      [
+        36,
+        "Curtain_Afterimage",
+        5
+      ]
+    ],
+    "crew": 1,
+    "shots": 47,
+    "liveShots": 47,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 15221,
+    "matrix": {
+      "ships": {
+        "compositions": 1486,
+        "hidden": 554
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 229,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "lodes": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    },
+    "verified": {
+      "loaded": 12,
+      "visible": 12,
+      "full": 4,
+      "lod": 8,
+      "near": 3,
+      "far": 8,
+      "issues": []
+    }
+  },
+  "rangeDown": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 45,
+    "room": 1,
+    "aboard": 0,
+    "fov": 51,
+    "eye": [
+      86.50090580795545,
+      226.20195383378666,
+      -1288.242655765018
+    ],
+    "rotation": [
+      -0.5863607915752004,
+      0.6458703217680698,
+      -0.28783941262309726,
+      0.3951974469848005
+    ],
+    "total": {
+      "frame": 48,
+      "calls": 251,
+      "triangles": 816478,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 10
+      },
+      "ships": {
+        "calls": 226,
+        "triangles": 626124,
+        "points": 0,
+        "lines": 0,
+        "transparent": 8,
+        "passed": 162
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 648,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "slipstream": {
+        "calls": 1,
+        "triangles": 144,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 244,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 1930,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -0.0017769050156581708,
+          -0.06663162465925292,
+          0.9973327201263142
+        ],
+        "distance": 104.11936266741246,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 151368,
+        "depthPassingDraws": 49,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 5,
+        "range": 76.36379858360495,
+        "loaded": true,
+        "projected": [
+          0.5072642715613807,
+          0.1353780030859835,
+          0.9981009834934995
+        ],
+        "distance": 158.83855221466982,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 136302,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 35,
+        "design": 10,
+        "range": 76.60312437242199,
+        "loaded": true,
+        "projected": [
+          -0.5116607296705192,
+          0.13492285205436214,
+          0.9981010272373328
+        ],
+        "distance": 159.05527284008875,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 163048,
+        "depthPassingDraws": 53,
+        "unresolved": 0
+      },
+      {
+        "id": 36,
+        "design": 24,
+        "range": 114.25029147276081,
+        "loaded": true,
+        "projected": [
+          0.09136976427108483,
+          -0.08179872184038418,
+          0.9987327610925404
+        ],
+        "distance": 217.7752934968196,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 52,
+        "triangles": 172102,
+        "depthPassingDraws": 12,
+        "unresolved": 0
+      },
+      {
+        "id": 37,
+        "design": 2,
+        "range": 407.8997838556098,
+        "loaded": true,
+        "projected": [
+          0.6344713860124882,
+          1.142542611890936,
+          0.9992943073153029
+        ],
+        "distance": 483.7612430611569,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 38,
+        "design": 5,
+        "range": 472.9603653411678,
+        "loaded": true,
+        "projected": [
+          -0.6358976315709252,
+          1.170370503462659,
+          0.9993779455429271
+        ],
+        "distance": 549.1930891903849,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 39,
+        "design": 10,
+        "range": 408.6059539813374,
+        "loaded": true,
+        "projected": [
+          0.20577794310715283,
+          1.1925516301591823,
+          0.9993618628256167
+        ],
+        "distance": 492.5631376459467,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 40,
+        "design": 24,
+        "range": 363.4505211643634,
+        "loaded": true,
+        "projected": [
+          -0.2122361412990912,
+          1.1712727651886612,
+          0.999297616509295
+        ],
+        "distance": 447.37933072232346,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 41,
+        "design": 2,
+        "range": 725.4978972775817,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 42,
+        "design": 5,
+        "range": 725.2996526942354,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 43,
+        "design": 10,
+        "range": 1254.8982649648615,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 44,
+        "design": 24,
+        "range": 1254.7434912675405,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        5
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        5
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        5
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        5
+      ],
+      [
+        34,
+        "Curtain_Jib",
+        5
+      ],
+      [
+        34,
+        "Curtain_Razor",
+        5
+      ],
+      [
+        34,
+        "Curtain_Scimitar",
+        5
+      ],
+      [
+        34,
+        "Curtain_Stiletto",
+        5
+      ],
+      [
+        35,
+        "Curtain_AmberKnife",
+        5
+      ],
+      [
+        35,
+        "Curtain_SunShred",
+        5
+      ],
+      [
+        36,
+        "Curtain_Violet",
+        5
+      ],
+      [
+        36,
+        "Curtain_Flash",
+        5
+      ],
+      [
+        36,
+        "Curtain_Cache",
+        5
+      ],
+      [
+        36,
+        "Curtain_PixelSkull",
+        5
+      ],
+      [
+        36,
+        "Curtain_StaticCrown",
+        5
+      ],
+      [
+        36,
+        "Curtain_Afterimage",
+        5
+      ]
+    ],
+    "crew": 1,
+    "shots": 41,
+    "liveShots": 41,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 275564,
+    "matrix": {
+      "ships": {
+        "compositions": 1052,
+        "hidden": 338
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 63,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "lodes": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    }
+  },
+  "launch": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 1,
+    "aboard": 0,
+    "defending": false,
+    "fov": 51,
+    "eye": [
+      62.31584480455271,
+      1289.9,
+      -2.176117252103298
+    ],
+    "rotation": [
+      -0.1797908161146708,
+      0.694828891024725,
+      0.1861788402278876,
+      0.6709884604742247
+    ],
+    "total": {
+      "frame": 57,
+      "calls": 85,
+      "triangles": 383364,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 12
+      },
+      "port": {
+        "calls": 13,
+        "triangles": 44624,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 51,
+        "triangles": 151352,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 47
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 0,
+        "triangles": 0,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          3.245013550636476e-16,
+          -0.0957548893321474,
+          0.9962369473079956
+        ],
+        "distance": 74.0270896361596,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 51,
+        "triangles": 151352,
+        "depthPassingDraws": 47,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        1
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        1
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        1
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        1
+      ]
+    ],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 250757,
+    "matrix": {
+      "ships": {
+        "compositions": 124,
+        "hidden": 12
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 9,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "nadir": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 1,
+    "aboard": 0,
+    "defending": false,
+    "fov": 51,
+    "eye": [
+      14.960522637597537,
+      1324.326627252834,
+      -0.522432962503619
+    ],
+    "rotation": [
+      -0.437162677343299,
+      0.5590320207484466,
+      0.45269520444683187,
+      0.5398509471944901
+    ],
+    "total": {
+      "frame": 66,
+      "calls": 81,
+      "triangles": 330648,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 12
+      },
+      "port": {
+        "calls": 13,
+        "triangles": 44624,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 10
+      },
+      "ships": {
+        "calls": 51,
+        "triangles": 151352,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 44
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 0,
+        "triangles": 0,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          1.0723355145185645e-16,
+          -0.022422991974419864,
+          0.9963300790343945
+        ],
+        "distance": 75.81911165776148,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 51,
+        "triangles": 151352,
+        "depthPassingDraws": 44,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        1
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        1
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        1
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        1
+      ]
+    ],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 794254,
+    "matrix": {
+      "ships": {
+        "compositions": 124,
+        "hidden": 12
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 9,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "sky": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 1,
+    "aboard": 0,
+    "defending": false,
+    "fov": 51,
+    "eye": [
+      43.30428578643182,
+      1196.398243276595,
+      -1.5122189819527578
+    ],
+    "rotation": [
+      0.30995504575722815,
+      0.643761904990999,
+      -0.32096784579395277,
+      0.6216736452982257
+    ],
+    "total": {
+      "frame": 75,
+      "calls": 81,
+      "triangles": 208624,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 10
+      },
+      "port": {
+        "calls": 16,
+        "triangles": 45192,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 15
+      },
+      "ships": {
+        "calls": 51,
+        "triangles": 151352,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 47
+      },
+      "sparks": {
+        "calls": 0,
+        "triangles": 0,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          2.7678713701264995e-16,
+          -0.07143397877969293,
+          0.9959585595642438
+        ],
+        "distance": 68.92529504875144,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 51,
+        "triangles": 151352,
+        "depthPassingDraws": 47,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        1
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        1
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        1
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        1
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        1
+      ]
+    ],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 0,
+    "matrix": {
+      "ships": {
+        "compositions": 124,
+        "hidden": 12
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 9,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "cabin": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 0,
+    "aboard": 0,
+    "defending": false,
+    "fov": 56,
+    "eye": [
+      0,
+      1259.5,
+      -6.1
+    ],
+    "rotation": [
+      0,
+      0.9080051228056893,
+      0.4189590635833352,
+      0
+    ],
+    "total": {
+      "frame": 84,
+      "calls": 131,
+      "triangles": 229312,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 102,
+        "triangles": 81060,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 85
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "cabin": {
+        "calls": 22,
+        "triangles": 23188,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 22
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 96,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 10,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          0,
+          -0.2562061858173285,
+          0.9749928642198583
+        ],
+        "distance": 11.289818421923357,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [],
+    "crew": 12,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 56930,
+    "matrix": {
+      "other": {
+        "compositions": 39,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 53,
+        "hidden": 11
+      },
+      "crew": {
+        "compositions": 159,
+        "hidden": 0
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "ships": {
+        "compositions": 58,
+        "hidden": 58
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    }
+  },
+  "market": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 5,
+    "aboard": 0,
+    "defending": false,
+    "fov": 56,
+    "eye": [
+      0,
+      1397.4461166490505,
+      -76.03822080844745
+    ],
+    "rotation": [
+      0,
+      0.9181942715676845,
+      0.3961303821474556,
+      0
+    ],
+    "total": {
+      "frame": 93,
+      "calls": 34,
+      "triangles": 168018,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 11
+      },
+      "market": {
+        "calls": 17,
+        "triangles": 33346,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 17
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "sparks": {
+        "calls": 0,
+        "triangles": 0,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 0
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 0
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          0,
+          -0.5409518016248889,
+          0.998267101271921
+        ],
+        "distance": 165.89806610867896,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 0,
+    "matrix": {
+      "other": {
+        "compositions": 9,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "crew": {
+        "compositions": 14,
+        "hidden": 0
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "ships": {
+        "compositions": 62,
+        "hidden": 62
+      }
+    }
+  },
+  "deck": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 2,
+    "aboard": 0,
+    "defending": false,
+    "fov": 56,
+    "eye": [
+      0,
+      1264.3999999999999,
+      -6.099999999999998
+    ],
+    "rotation": [
+      0,
+      0.8774977134323103,
+      0.47958082000958613,
+      0
+    ],
+    "total": {
+      "frame": 102,
+      "calls": 65,
+      "triangles": 300818,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 11
+      },
+      "port": {
+        "calls": 5,
+        "triangles": 26004,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 34,
+        "triangles": 129870,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 20
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "deck": {
+        "calls": 7,
+        "triangles": 9960,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 7
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 96,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 10,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          0,
+          -0.32235312631778207,
+          0.9818577728506128
+        ],
+        "distance": 15.638733964103233,
+        "onscreen": true,
+        "sections": 4,
+        "calls": 25,
+        "triangles": 129762,
+        "depthPassingDraws": 11,
+        "unresolved": 0
+      }
+    ],
+    "panels": [],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 326008,
+    "matrix": {
+      "ships": {
+        "compositions": 164,
+        "hidden": 60
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 0
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    }
+  },
+  "keel": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 7,
+    "aboard": 0,
+    "defending": false,
+    "fov": 56,
+    "eye": [
+      0,
+      1232.7,
+      -6.1
+    ],
+    "rotation": [
+      0.8774977134323103,
+      0,
+      0,
+      0.47958082000958613
+    ],
+    "total": {
+      "frame": 111,
+      "calls": 59,
+      "triangles": 204260,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 11
+      },
+      "port": {
+        "calls": 9,
+        "triangles": 40760,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 35,
+        "triangles": 151204,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 19
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 10,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          0,
+          -0.4432415228906908,
+          0.9843410777165563
+        ],
+        "distance": 18.343936327844098,
+        "onscreen": true,
+        "sections": 6,
+        "calls": 35,
+        "triangles": 151204,
+        "depthPassingDraws": 19,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_AmberKnife",
+        1
+      ],
+      [
+        1,
+        "Curtain_SunShred",
+        1
+      ]
+    ],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 0,
+    "matrix": {
+      "ships": {
+        "compositions": 162,
+        "hidden": 58
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 27,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "board": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 6,
+    "aboard": 34,
+    "defending": false,
+    "fov": 56,
+    "eye": [
+      -46.36592668748807,
+      1287.942407988117,
+      -23.735174123593907
+    ],
+    "rotation": [
+      -0.01577693036940832,
+      0.8767800243873689,
+      0.48055499521235656,
+      -0.008647189130327582
+    ],
+    "total": {
+      "frame": 120,
+      "calls": 130,
+      "triangles": 445102,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 24,
+        "triangles": 19840,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 22
+      },
+      "port": {
+        "calls": 8,
+        "triangles": 38256,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "ships": {
+        "calls": 84,
+        "triangles": 251510,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 65
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "deck": {
+        "calls": 7,
+        "triangles": 9960,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 7
+      },
+      "grapnels": {
+        "calls": 1,
+        "triangles": 568,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 5,
+        "range": 45.09988913511873,
+        "loaded": true,
+        "projected": [
+          -1.031140285601145,
+          -0.052540381217907973,
+          0.9939545532873061
+        ],
+        "distance": 64.44209782590549,
+        "onscreen": false,
+        "sections": 6,
+        "calls": 39,
+        "triangles": 122478,
+        "depthPassingDraws": 36,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 24,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -3.6911231575106014e-16,
+          0.0855840489953904,
+          0.9939871620858269
+        ],
+        "distance": 46.43556411923097,
+        "onscreen": true,
+        "sections": 5,
+        "calls": 36,
+        "triangles": 128924,
+        "depthPassingDraws": 26,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Jib",
+        1
+      ],
+      [
+        1,
+        "Curtain_Razor",
+        1
+      ],
+      [
+        1,
+        "Curtain_Scimitar",
+        1
+      ],
+      [
+        1,
+        "Curtain_Stiletto",
+        1
+      ]
+    ],
+    "crew": 2,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 528917,
+    "matrix": {
+      "ships": {
+        "compositions": 287,
+        "hidden": 80
+      },
+      "crew": {
+        "compositions": 57,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 5
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 0
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      },
+      "grapnels": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    }
+  },
+  "invasion": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 0,
+    "aboard": 34,
+    "defending": false,
+    "fov": 56,
+    "eye": [
+      -45.34195882075659,
+      1259.498856132311,
+      0.9227912135342754
+    ],
+    "rotation": [
+      -0.016327104631638348,
+      0.9073551611133888,
+      0.4199796735428508,
+      -0.007557186386767768
+    ],
+    "total": {
+      "frame": 129,
+      "calls": 62,
+      "triangles": 183332,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 44,
+        "triangles": 35572,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 44
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "cabin": {
+        "calls": 12,
+        "triangles": 22792,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 12
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 5,
+        "range": 45.09988913511873,
+        "loaded": true,
+        "projected": [
+          -6.034673146686762,
+          -1.8851259485150147,
+          0.9645062404116405
+        ],
+        "distance": 46.335440444106105,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 24,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -4.661268125239437e-16,
+          -0.9998860942359621,
+          0.9674296069946928
+        ],
+        "distance": 9.729337079164486,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Jib",
+        1
+      ],
+      [
+        1,
+        "Curtain_Razor",
+        1
+      ],
+      [
+        1,
+        "Curtain_Scimitar",
+        1
+      ],
+      [
+        1,
+        "Curtain_Stiletto",
+        1
+      ]
+    ],
+    "crew": 4,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 55868,
+    "matrix": {
+      "ships": {
+        "compositions": 179,
+        "hidden": 73
+      },
+      "other": {
+        "compositions": 30,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 20,
+        "hidden": 0
+      },
+      "crew": {
+        "compositions": 55,
+        "hidden": 0
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      }
+    }
+  },
+  "return": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 1,
+    "aboard": 0,
+    "defending": false,
+    "fov": 51,
+    "eye": [
+      62.31584480455271,
+      1292.1,
+      -2.1761172521033174
+    ],
+    "rotation": [
+      -0.1797908161146708,
+      0.694828891024725,
+      0.1861788402278876,
+      0.6709884604742247
+    ],
+    "total": {
+      "frame": 138,
+      "calls": 143,
+      "triangles": 540796,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 12
+      },
+      "port": {
+        "calls": 13,
+        "triangles": 44480,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 108,
+        "triangles": 308712,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 91
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 5,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          1.6191699279687166e-17,
+          -0.14757529784686202,
+          0.9962924439759147
+        ],
+        "distance": 75.23569631498064,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 48,
+        "triangles": 136286,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 24,
+        "range": 45.09988913511873,
+        "loaded": true,
+        "projected": [
+          -0.014757801084191008,
+          0.3171034434865847,
+          0.9975690607308793
+        ],
+        "distance": 115.39450912379826,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 172030,
+        "depthPassingDraws": 43,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Jib",
+        1
+      ],
+      [
+        1,
+        "Curtain_Razor",
+        1
+      ],
+      [
+        1,
+        "Curtain_Scimitar",
+        1
+      ],
+      [
+        1,
+        "Curtain_Stiletto",
+        1
+      ],
+      [
+        34,
+        "Curtain_Violet",
+        1
+      ],
+      [
+        34,
+        "Curtain_Flash",
+        1
+      ],
+      [
+        34,
+        "Curtain_Cache",
+        1
+      ],
+      [
+        34,
+        "Curtain_PixelSkull",
+        1
+      ],
+      [
+        34,
+        "Curtain_StaticCrown",
+        1
+      ],
+      [
+        34,
+        "Curtain_Afterimage",
+        1
+      ]
+    ],
+    "crew": 1,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 254143,
+    "matrix": {
+      "ships": {
+        "compositions": 286,
+        "hidden": 46
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 27,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "defend": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 1,
+    "room": 1,
+    "aboard": 0,
+    "defending": true,
+    "fov": 56,
+    "eye": [
+      -9.505479983136922,
+      1265.5926076572555,
+      -5.384887450966253
+    ],
+    "rotation": [
+      -0.2762592028607972,
+      -0.704461432949774,
+      -0.35413395266997444,
+      0.5495489840654865
+    ],
+    "total": {
+      "frame": 147,
+      "calls": 89,
+      "triangles": 328774,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "crew": {
+        "calls": 24,
+        "triangles": 19840,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 24
+      },
+      "port": {
+        "calls": 6,
+        "triangles": 33380,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 45,
+        "triangles": 140034,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 23
+      },
+      "earth": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "deck": {
+        "calls": 7,
+        "triangles": 9960,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 7
+      },
+      "grapnels": {
+        "calls": 1,
+        "triangles": 592,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "clouds": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 10,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          0.1637748505127762,
+          -0.08507958989974329,
+          0.9851263934935436
+        ],
+        "distance": 19.038922661812904,
+        "onscreen": true,
+        "sections": 5,
+        "calls": 35,
+        "triangles": 139638,
+        "depthPassingDraws": 23,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 2,
+        "range": 40,
+        "loaded": true,
+        "projected": [
+          -3.076222304565936,
+          13.835868322138872,
+          1.0644179757140448
+        ],
+        "distance": 34.670479914064344,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        34,
+        "Curtain_Forescythe",
+        1
+      ],
+      [
+        34,
+        "Curtain_WingForePort",
+        1
+      ],
+      [
+        34,
+        "Curtain_WingForeStarboard",
+        1
+      ],
+      [
+        34,
+        "Curtain_Moonwake",
+        1
+      ],
+      [
+        34,
+        "Curtain_Topsail",
+        1
+      ],
+      [
+        34,
+        "Curtain_Royals",
+        1
+      ],
+      [
+        34,
+        "Curtain_WingAftPort",
+        1
+      ],
+      [
+        34,
+        "Curtain_WingAftStarboard",
+        1
+      ]
+    ],
+    "crew": 2,
+    "shots": 0,
+    "liveShots": 0,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 135280,
+    "matrix": {
+      "ships": {
+        "compositions": 289,
+        "hidden": 70
+      },
+      "crew": {
+        "compositions": 57,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 29,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 0
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      },
+      "grapnels": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    }
+  },
+  "gun": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 6,
+    "room": 3,
+    "aboard": 0,
+    "defending": false,
+    "fov": 34,
+    "eye": [
+      -6.603387572485152,
+      1250.1194553547764,
+      9.465372587631222
+    ],
+    "rotation": [
+      -0.0002653983772738647,
+      0.6863556004872445,
+      0.00025046909776662706,
+      0.7272660149551375
+    ],
+    "total": {
+      "frame": 156,
+      "calls": 64,
+      "triangles": 253304,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "port": {
+        "calls": 8,
+        "triangles": 39072,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 51,
+        "triangles": 163032,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 47
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 56,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 5,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -2.992363231226931,
+          0.06702427186616292,
+          1.046344319342664
+        ],
+        "distance": 11.541762224067723,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 10,
+        "range": 170.00003,
+        "loaded": true,
+        "projected": [
+          3.7939936601845826e-16,
+          0,
+          0.9983125606226694
+        ],
+        "distance": 163.67061527467175,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 51,
+        "triangles": 163032,
+        "depthPassingDraws": 47,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        34,
+        "Curtain_AmberKnife",
+        1
+      ],
+      [
+        34,
+        "Curtain_SunShred",
+        1
+      ]
+    ],
+    "crew": 0,
+    "shots": 1,
+    "liveShots": 1,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 21942,
+    "matrix": {
+      "ships": {
+        "compositions": 175,
+        "hidden": 71
+      },
+      "other": {
+        "compositions": 27,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "watch": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 6,
+    "room": 4,
+    "aboard": 0,
+    "defending": false,
+    "fov": 47,
+    "eye": [
+      -6.3998258282858025,
+      1253.7710864410292,
+      0
+    ],
+    "rotation": [
+      -0.008148002261256546,
+      0.7070598348507364,
+      0.008148002261256546,
+      0.7070598348507364
+    ],
+    "total": {
+      "frame": 165,
+      "calls": 65,
+      "triangles": 253472,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "port": {
+        "calls": 9,
+        "triangles": 39240,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "ships": {
+        "calls": 51,
+        "triangles": 163032,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 46
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 216,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 56,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 5,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          2.872505417573546e-16,
+          1.4275812737717488,
+          1.044389258408034
+        ],
+        "distance": 7.428247678834371,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 10,
+        "range": 170.00003,
+        "loaded": true,
+        "projected": [
+          2.8725054175735425e-16,
+          3.1955020354105354e-15,
+          0.9983122788393329
+        ],
+        "distance": 163.64366134370218,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 51,
+        "triangles": 163032,
+        "depthPassingDraws": 46,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        34,
+        "Curtain_AmberKnife",
+        1
+      ],
+      [
+        34,
+        "Curtain_SunShred",
+        1
+      ]
+    ],
+    "crew": 0,
+    "shots": 1,
+    "liveShots": 1,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 19619,
+    "matrix": {
+      "ships": {
+        "compositions": 175,
+        "hidden": 71
+      },
+      "other": {
+        "compositions": 27,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 0
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "lodes": {
+        "compositions": 20,
+        "hidden": 0
+      }
+    }
+  },
+  "high": {
+    "level": 1,
+    "setting": "Graphics · High",
+    "persisted": "1",
+    "post": 1,
+    "shadows": true,
+    "shadowMap": [
+      1536,
+      1536
+    ],
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 46,
+    "room": 1,
+    "aboard": 0,
+    "fov": 51,
+    "eye": [
+      100.45039080724521,
+      220.02272009295888,
+      -1252.4320610405312
+    ],
+    "rotation": [
+      -0.5001603471070353,
+      0.5790978475909029,
+      -0.4057655516620205,
+      0.4998396014540767
+    ],
+    "total": {
+      "frame": 202,
+      "calls": 791,
+      "triangles": 1835490,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "shadow": {
+        "calls": 117,
+        "triangles": 298686,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "ships": {
+        "calls": 337,
+        "triangles": 690808,
+        "points": 0,
+        "lines": 0,
+        "transparent": 20,
+        "passed": 313
+      },
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 10
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 648,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "slipstream": {
+        "calls": 1,
+        "triangles": 144,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 244,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 1930,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "velocity": {
+        "calls": 311,
+        "triangles": 753172,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "post": {
+        "calls": 3,
+        "triangles": 6,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -0.001737637016766709,
+          -0.07842412130451654,
+          0.9972963097459651
+        ],
+        "distance": 102.7491551098082,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 151368,
+        "depthPassingDraws": 50,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 5,
+        "range": 76.37707138953286,
+        "loaded": true,
+        "projected": [
+          0.5062075232823046,
+          -0.1096258572178074,
+          0.9981055212319497
+        ],
+        "distance": 159.0666709586484,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 136302,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 35,
+        "design": 10,
+        "range": 76.58349802826272,
+        "loaded": true,
+        "projected": [
+          -0.5103002734858353,
+          -0.11004644095905099,
+          0.9981053996464095
+        ],
+        "distance": 159.25829178225206,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 163048,
+        "depthPassingDraws": 53,
+        "unresolved": 0
+      },
+      {
+        "id": 36,
+        "design": 24,
+        "range": 114.2399591356413,
+        "loaded": true,
+        "projected": [
+          0.09619342306810368,
+          -0.5196252324137841,
+          0.9986602466744877
+        ],
+        "distance": 212.2960351747618,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 52,
+        "triangles": 172102,
+        "depthPassingDraws": 44,
+        "unresolved": 0
+      },
+      {
+        "id": 37,
+        "design": 2,
+        "range": 407.92364325646736,
+        "loaded": true,
+        "projected": [
+          0.5515005303226145,
+          0.41932420326848086,
+          0.9993897717527324
+        ],
+        "distance": 495.8323465745493,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 21,
+        "unresolved": 0
+      },
+      {
+        "id": 38,
+        "design": 5,
+        "range": 472.94650241916725,
+        "loaded": true,
+        "projected": [
+          -0.5512699959070683,
+          0.41999946562967755,
+          0.99946378596204
+        ],
+        "distance": 561.4065993292708,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 39,
+        "design": 10,
+        "range": 408.60362174908886,
+        "loaded": true,
+        "projected": [
+          0.17768966994364888,
+          0.4401267196690667,
+          0.9994520250055585
+        ],
+        "distance": 506.2071961292643,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10644,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 40,
+        "design": 24,
+        "range": 363.44885148451925,
+        "loaded": true,
+        "projected": [
+          -0.18363106142642427,
+          0.43975848020633823,
+          0.9993953935359243
+        ],
+        "distance": 460.87152063845315,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 18,
+        "triangles": 11952,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 41,
+        "design": 2,
+        "range": 725.503575422198,
+        "loaded": true,
+        "projected": [
+          0.22900340876451317,
+          0.13979796203430375,
+          0.9996770505515022
+        ],
+        "distance": 825.463389788149,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 20,
+        "unresolved": 0
+      },
+      {
+        "id": 42,
+        "design": 5,
+        "range": 725.299574979936,
+        "loaded": true,
+        "projected": [
+          -0.2316143496223029,
+          0.13987686365855617,
+          0.9996768208688012
+        ],
+        "distance": 825.2603958908817,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 43,
+        "design": 10,
+        "range": 1254.900724378575,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 44,
+        "design": 24,
+        "range": 1254.7407959581626,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        5
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        5
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        5
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        5
+      ],
+      [
+        34,
+        "Curtain_Jib",
+        5
+      ],
+      [
+        34,
+        "Curtain_Razor",
+        5
+      ],
+      [
+        34,
+        "Curtain_Scimitar",
+        5
+      ],
+      [
+        34,
+        "Curtain_Stiletto",
+        5
+      ],
+      [
+        35,
+        "Curtain_AmberKnife",
+        5
+      ],
+      [
+        35,
+        "Curtain_SunShred",
+        5
+      ],
+      [
+        36,
+        "Curtain_Violet",
+        5
+      ],
+      [
+        36,
+        "Curtain_Flash",
+        5
+      ],
+      [
+        36,
+        "Curtain_Cache",
+        5
+      ],
+      [
+        36,
+        "Curtain_PixelSkull",
+        5
+      ],
+      [
+        36,
+        "Curtain_StaticCrown",
+        5
+      ],
+      [
+        36,
+        "Curtain_Afterimage",
+        5
+      ]
+    ],
+    "crew": 1,
+    "shots": 41,
+    "liveShots": 41,
+    "glError": 0,
+    "png": null,
+    "matrix": {
+      "ships": {
+        "compositions": 1180,
+        "hidden": 354
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 77,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "lodes": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    },
+    "verified": {
+      "loaded": 10,
+      "visible": 10,
+      "full": 4,
+      "lod": 6,
+      "near": 3,
+      "far": 6,
+      "issues": []
+    }
+  },
+  "cinema": {
+    "level": 2,
+    "setting": "Graphics · Cinema",
+    "persisted": "2",
+    "post": 2,
+    "shadows": true,
+    "shadowMap": [
+      3072,
+      3072
+    ],
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 46,
+    "room": 1,
+    "aboard": 0,
+    "fov": 51,
+    "eye": [
+      100.45039080724521,
+      219.95173136217318,
+      -1252.444491195217
+    ],
+    "rotation": [
+      -0.5001734830369172,
+      0.5790871836141702,
+      -0.40578077058161394,
+      0.4998264567494589
+    ],
+    "total": {
+      "frame": 237,
+      "calls": 791,
+      "triangles": 1835490,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "shadow": {
+        "calls": 117,
+        "triangles": 298686,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "ships": {
+        "calls": 337,
+        "triangles": 690808,
+        "points": 0,
+        "lines": 0,
+        "transparent": 20,
+        "passed": 312
+      },
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 9
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 648,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "slipstream": {
+        "calls": 1,
+        "triangles": 144,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 244,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 1930,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "velocity": {
+        "calls": 311,
+        "triangles": 753172,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      },
+      "post": {
+        "calls": 3,
+        "triangles": 6,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 0
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -0.0022640270925494417,
+          -0.07842367842290929,
+          0.9972963096437146
+        ],
+        "distance": 102.74922814899604,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 151368,
+        "depthPassingDraws": 50,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 5,
+        "range": 76.37707138953286,
+        "loaded": true,
+        "projected": [
+          0.50593417796743,
+          -0.10960467942775093,
+          0.9981055170198426
+        ],
+        "distance": 159.0529210657671,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 136302,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 35,
+        "design": 10,
+        "range": 76.58349802826272,
+        "loaded": true,
+        "projected": [
+          -0.5105980360594442,
+          -0.11006831713181696,
+          0.9981054040323546
+        ],
+        "distance": 159.27335467190542,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 163048,
+        "depthPassingDraws": 53,
+        "unresolved": 0
+      },
+      {
+        "id": 36,
+        "design": 24,
+        "range": 114.2399591356413,
+        "loaded": true,
+        "projected": [
+          0.09617205970963887,
+          -0.5196255821503467,
+          0.998660246324095
+        ],
+        "distance": 212.29569515587792,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 52,
+        "triangles": 172102,
+        "depthPassingDraws": 43,
+        "unresolved": 0
+      },
+      {
+        "id": 37,
+        "design": 2,
+        "range": 407.92364325646736,
+        "loaded": true,
+        "projected": [
+          0.5513827480187102,
+          0.4193570512071173,
+          0.9993897685090155
+        ],
+        "distance": 495.81264557533825,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 21,
+        "unresolved": 0
+      },
+      {
+        "id": 38,
+        "design": 5,
+        "range": 472.94650241916725,
+        "loaded": true,
+        "projected": [
+          -0.5513527168670441,
+          0.4199723449567744,
+          0.9994637893104137
+        ],
+        "distance": 561.4234292054946,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 39,
+        "design": 10,
+        "range": 408.60362174908886,
+        "loaded": true,
+        "projected": [
+          0.17763829355380553,
+          0.4401320582658017,
+          0.9994520238457352
+        ],
+        "distance": 506.20330778835535,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10644,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 40,
+        "design": 24,
+        "range": 363.44885148451925,
+        "loaded": true,
+        "projected": [
+          -0.1837079427161506,
+          0.43975149176777,
+          0.9993953947638465
+        ],
+        "distance": 460.8765006209997,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 18,
+        "triangles": 11952,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 41,
+        "design": 2,
+        "range": 725.503575422198,
+        "loaded": true,
+        "projected": [
+          0.22896482882329422,
+          0.13980836383005688,
+          0.9996770492620315
+        ],
+        "distance": 825.4555467383984,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 20,
+        "unresolved": 0
+      },
+      {
+        "id": 42,
+        "design": 5,
+        "range": 725.299574979936,
+        "loaded": true,
+        "projected": [
+          -0.23163404809191143,
+          0.13986976407372684,
+          0.9996768224501688
+        ],
+        "distance": 825.2665791074876,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 43,
+        "design": 10,
+        "range": 1254.900724378575,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 44,
+        "design": 24,
+        "range": 1254.7407959581626,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        5
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        5
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        5
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        5
+      ],
+      [
+        34,
+        "Curtain_Jib",
+        5
+      ],
+      [
+        34,
+        "Curtain_Razor",
+        5
+      ],
+      [
+        34,
+        "Curtain_Scimitar",
+        5
+      ],
+      [
+        34,
+        "Curtain_Stiletto",
+        5
+      ],
+      [
+        35,
+        "Curtain_AmberKnife",
+        5
+      ],
+      [
+        35,
+        "Curtain_SunShred",
+        5
+      ],
+      [
+        36,
+        "Curtain_Violet",
+        5
+      ],
+      [
+        36,
+        "Curtain_Flash",
+        5
+      ],
+      [
+        36,
+        "Curtain_Cache",
+        5
+      ],
+      [
+        36,
+        "Curtain_PixelSkull",
+        5
+      ],
+      [
+        36,
+        "Curtain_StaticCrown",
+        5
+      ],
+      [
+        36,
+        "Curtain_Afterimage",
+        5
+      ]
+    ],
+    "crew": 1,
+    "shots": 41,
+    "liveShots": 41,
+    "glError": 0,
+    "png": null,
+    "matrix": {
+      "ships": {
+        "compositions": 1180,
+        "hidden": 354
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 77,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "lodes": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    },
+    "verified": {
+      "loaded": 10,
+      "visible": 10,
+      "full": 4,
+      "lod": 6,
+      "near": 3,
+      "far": 6,
+      "issues": []
+    }
+  },
+  "back": {
+    "level": 0,
+    "setting": "Graphics · Lean",
+    "persisted": "0",
+    "post": 0,
+    "shadows": false,
+    "shadowMap": null,
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "scope": [
+      1280,
+      720
+    ],
+    "tick": 45,
+    "room": 1,
+    "aboard": 0,
+    "fov": 51,
+    "eye": [
+      100.45039080724521,
+      219.88126177637267,
+      -1252.4568741639848
+    ],
+    "rotation": [
+      -0.5001880259737975,
+      0.5790753766109822,
+      -0.4057976197599601,
+      0.4998119032920642
+    ],
+    "total": {
+      "frame": 244,
+      "calls": 322,
+      "triangles": 762582,
+      "points": 7400,
+      "lines": 0
+    },
+    "layers": {
+      "ships": {
+        "calls": 299,
+        "triangles": 669764,
+        "points": 0,
+        "lines": 0,
+        "transparent": 16,
+        "passed": 278
+      },
+      "crew": {
+        "calls": 12,
+        "triangles": 9920,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 11
+      },
+      "moon": {
+        "calls": 1,
+        "triangles": 48768,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "sparks": {
+        "calls": 1,
+        "triangles": 648,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "lodes": {
+        "calls": 3,
+        "triangles": 3948,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 3
+      },
+      "sky": {
+        "calls": 1,
+        "triangles": 2160,
+        "points": 0,
+        "lines": 0,
+        "transparent": 0,
+        "passed": 1
+      },
+      "stars": {
+        "calls": 1,
+        "triangles": 0,
+        "points": 7400,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "haze": {
+        "calls": 1,
+        "triangles": 25056,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "slipstream": {
+        "calls": 1,
+        "triangles": 144,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "breach": {
+        "calls": 1,
+        "triangles": 244,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      },
+      "salvos": {
+        "calls": 1,
+        "triangles": 1930,
+        "points": 0,
+        "lines": 0,
+        "transparent": 1,
+        "passed": 1
+      }
+    },
+    "rows": [
+      {
+        "id": 1,
+        "design": 2,
+        "range": 0,
+        "loaded": true,
+        "projected": [
+          -0.0020064398619854644,
+          -0.07842383577567029,
+          0.9972963096800435
+        ],
+        "distance": 102.74918922823394,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 151368,
+        "depthPassingDraws": 50,
+        "unresolved": 0
+      },
+      {
+        "id": 34,
+        "design": 5,
+        "range": 76.36379858360495,
+        "loaded": true,
+        "projected": [
+          0.5059431559145736,
+          -0.10960414591816424,
+          0.9981055154270512
+        ],
+        "distance": 159.0532249008829,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 50,
+        "triangles": 136302,
+        "depthPassingDraws": 48,
+        "unresolved": 0
+      },
+      {
+        "id": 35,
+        "design": 10,
+        "range": 76.60312437242199,
+        "loaded": true,
+        "projected": [
+          -0.5106340989745876,
+          -0.11007263910469076,
+          0.9981054063389247
+        ],
+        "distance": 159.27533251771004,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 53,
+        "triangles": 163048,
+        "depthPassingDraws": 53,
+        "unresolved": 0
+      },
+      {
+        "id": 36,
+        "design": 24,
+        "range": 114.25029147276081,
+        "loaded": true,
+        "projected": [
+          0.09651362453934041,
+          -0.5196337237440048,
+          0.9986602465369273
+        ],
+        "distance": 212.30062258263078,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 52,
+        "triangles": 172102,
+        "depthPassingDraws": 45,
+        "unresolved": 0
+      },
+      {
+        "id": 37,
+        "design": 2,
+        "range": 407.8997838556098,
+        "loaded": true,
+        "projected": [
+          0.551337954872773,
+          0.41937642372146233,
+          0.9993897644754371
+        ],
+        "distance": 495.8032216017084,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 21,
+        "triangles": 10612,
+        "depthPassingDraws": 21,
+        "unresolved": 0
+      },
+      {
+        "id": 38,
+        "design": 5,
+        "range": 472.9603653411678,
+        "loaded": true,
+        "projected": [
+          -0.5513504078490541,
+          0.41996425751546457,
+          0.9994637939105718
+        ],
+        "distance": 561.4272918960564,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10432,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 39,
+        "design": 10,
+        "range": 408.6059539813374,
+        "loaded": true,
+        "projected": [
+          0.17771106824796534,
+          0.4401276301896479,
+          0.9994520222436931
+        ],
+        "distance": 506.2060896408888,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 17,
+        "triangles": 10644,
+        "depthPassingDraws": 17,
+        "unresolved": 0
+      },
+      {
+        "id": 40,
+        "design": 24,
+        "range": 363.4505211643634,
+        "loaded": true,
+        "projected": [
+          -0.18367232140911335,
+          0.43975250470947597,
+          0.9993953964373267
+        ],
+        "distance": 460.8757428049056,
+        "onscreen": true,
+        "sections": 7,
+        "calls": 18,
+        "triangles": 11952,
+        "depthPassingDraws": 18,
+        "unresolved": 0
+      },
+      {
+        "id": 41,
+        "design": 2,
+        "range": 725.4978972775817,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 42,
+        "design": 5,
+        "range": 725.2996526942354,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 43,
+        "design": 10,
+        "range": 1254.8982649648615,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      },
+      {
+        "id": 44,
+        "design": 24,
+        "range": 1254.7434912675405,
+        "loaded": false,
+        "projected": null,
+        "distance": null,
+        "onscreen": false,
+        "sections": 0,
+        "calls": 0,
+        "triangles": 0,
+        "depthPassingDraws": 0,
+        "unresolved": 0
+      }
+    ],
+    "panels": [
+      [
+        1,
+        "Curtain_Forescythe",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForePort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingForeStarboard",
+        5
+      ],
+      [
+        1,
+        "Curtain_Moonwake",
+        5
+      ],
+      [
+        1,
+        "Curtain_Topsail",
+        5
+      ],
+      [
+        1,
+        "Curtain_Royals",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftPort",
+        5
+      ],
+      [
+        1,
+        "Curtain_WingAftStarboard",
+        5
+      ],
+      [
+        34,
+        "Curtain_Jib",
+        5
+      ],
+      [
+        34,
+        "Curtain_Razor",
+        5
+      ],
+      [
+        34,
+        "Curtain_Scimitar",
+        5
+      ],
+      [
+        34,
+        "Curtain_Stiletto",
+        5
+      ],
+      [
+        35,
+        "Curtain_AmberKnife",
+        5
+      ],
+      [
+        35,
+        "Curtain_SunShred",
+        5
+      ],
+      [
+        36,
+        "Curtain_Violet",
+        5
+      ],
+      [
+        36,
+        "Curtain_Flash",
+        5
+      ],
+      [
+        36,
+        "Curtain_Cache",
+        5
+      ],
+      [
+        36,
+        "Curtain_PixelSkull",
+        5
+      ],
+      [
+        36,
+        "Curtain_StaticCrown",
+        5
+      ],
+      [
+        36,
+        "Curtain_Afterimage",
+        5
+      ]
+    ],
+    "crew": 1,
+    "shots": 41,
+    "liveShots": 41,
+    "glError": 0,
+    "png": null,
+    "planetChangedPixels": 15222,
+    "matrix": {
+      "ships": {
+        "compositions": 1052,
+        "hidden": 338
+      },
+      "crew": {
+        "compositions": 28,
+        "hidden": 0
+      },
+      "other": {
+        "compositions": 63,
+        "hidden": 0
+      },
+      "haze": {
+        "compositions": 2,
+        "hidden": 0
+      },
+      "earth": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "clouds": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "moon": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sky": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "port": {
+        "compositions": 19,
+        "hidden": 19
+      },
+      "stars": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "sparks": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "cabin": {
+        "compositions": 17,
+        "hidden": 17
+      },
+      "deck": {
+        "compositions": 8,
+        "hidden": 8
+      },
+      "market": {
+        "compositions": 18,
+        "hidden": 18
+      },
+      "salvos": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "wreckage": {
+        "compositions": 1,
+        "hidden": 1
+      },
+      "slipstream": {
+        "compositions": 1,
+        "hidden": 0
+      },
+      "lodes": {
+        "compositions": 18,
+        "hidden": 0
+      },
+      "breach": {
+        "compositions": 1,
+        "hidden": 0
+      }
+    },
+    "verified": {
+      "loaded": 8,
+      "visible": 8,
+      "full": 4,
+      "lod": 4,
+      "near": 3,
+      "far": 4,
+      "issues": []
+    }
+  }
+}

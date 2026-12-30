@@ -1,0 +1,462 @@
+--- a/Unity/Assets/Scripts/Art/FleetMesh.cs
++++ b/Unity/Assets/Scripts/Art/FleetMesh.cs
+@@ -4,4 +4,5 @@
+ using UnityEngine;
+ using UnityEngine.Rendering;
++using Object = UnityEngine.Object;
+ 
+ namespace Solar
+@@ -12,11 +13,44 @@
+         static readonly string[] Groups = { "Bow", "Hull", "Stern", "Keel", "Drive", "ForeSail", "AftSail" };
+         static readonly string[] Maps = { "_BaseColorMap", "_BaseMap", "_MainTex" };
+-        static readonly Dictionary<(int design, bool distant), Batch[]> Cache = new();
+-
+-        sealed class Batch
++        static readonly Dictionary<(int design, bool distant), Tier> Cache = new();
++
++        struct Batch
+         {
+             public int Group;
+             public Mesh Mesh;
+             public Material Material;
++        }
++
++        // One mesh per batch and at most one private paint/map pair per slot.
++        // A Finish can be shared by many tiers and is never ours to release.
++        sealed class Tier : IDisposable
++        {
++            public readonly Batch[] Batches;
++            readonly Object[] owned;
++            int count;
++
++            public Tier(int batches, int materials)
++            {
++                Batches = new Batch[batches];
++                owned = new Object[batches + 2 * materials];
++            }
++
++            public T Own<T>(T item) where T : Object { owned[count++] = item; return item; }
++
++            public void Dispose()
++            {
++                while (count > 0)
++                {
++                    var item = owned[--count];
++                    if (item != null) Object.Destroy(item);
++                }
++            }
++        }
++
++        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
++        static void Reset()
++        {
++            foreach (var tier in Cache.Values) tier.Dispose();
++            Cache.Clear();
+         }
+ 
+@@ -38,8 +72,9 @@
+ 
+             var key = (design, distant);
+-            if (!Cache.TryGetValue(key, out var batches) || batches[0].Mesh == null || batches[0].Material == null)
+-            {
+-                batches = Load(design, distant);
+-                Cache[key] = batches;
++            if (!Cache.TryGetValue(key, out var tier) || tier.Batches[0].Mesh == null || tier.Batches[0].Material == null)
++            {
++                var next = Load(design, distant);
++                tier?.Dispose();
++                Cache[key] = tier = next;
+             }
+             var ship = new GameObject(name);
+@@ -50,5 +85,5 @@
+                 roots[i].SetParent(ship.transform, false);
+             }
+-            foreach (var b in batches)
++            foreach (var b in tier.Batches)
+             {
+                 var part = new GameObject(b.Mesh.name);
+@@ -60,5 +95,5 @@
+         }
+ 
+-        static Batch[] Load(int design, bool distant)
++        static Tier Load(int design, bool distant)
+         {
+             string path = (distant ? "FleetLOD/" : "Fleet/") + design.ToString("00", System.Globalization.CultureInfo.InvariantCulture);
+@@ -72,15 +107,19 @@
+                 int materialCount = Count(reader, 255);
+                 int batchCount = Count(reader, 256);
+-                var materials = new Material[materialCount];
+-                for (int i = 0; i < materialCount; ++i) materials[i] = ReadMaterial(reader, path, i);
+-                var result = new Batch[batchCount];
+-                for (int i = 0; i < batchCount; ++i)
++                var tier = new Tier(batchCount, materialCount);
++                try
+                 {
+-                    int group = reader.ReadByte(), material = reader.ReadByte();
+-                    if (group >= Groups.Length || material >= materialCount) throw new InvalidDataException("Invalid fleet batch.");
+-                    result[i] = new Batch { Group = group, Material = materials[material], Mesh = ReadMesh(reader) };
++                    var materials = new Material[materialCount];
++                    for (int i = 0; i < materialCount; ++i) materials[i] = ReadMaterial(reader, path, i, tier);
++                    for (int i = 0; i < batchCount; ++i)
++                    {
++                        int group = reader.ReadByte(), material = reader.ReadByte();
++                        if (group >= Groups.Length || material >= materialCount) throw new InvalidDataException("Invalid fleet batch.");
++                        tier.Batches[i] = new Batch { Group = group, Material = materials[material], Mesh = ReadMesh(reader, tier) };
++                    }
++                    if (reader.BaseStream.Position != reader.BaseStream.Length) throw new InvalidDataException("Unexpected trailing fleet data.");
++                    return tier;
+                 }
+-                if (reader.BaseStream.Position != reader.BaseStream.Length) throw new InvalidDataException("Unexpected trailing fleet data.");
+-                return result;
++                catch { tier.Dispose(); throw; }
+             }
+         }
+@@ -98,5 +137,5 @@
+         }
+ 
+-        static Material ReadMaterial(BinaryReader reader, string path, int slot)
++        static Material ReadMaterial(BinaryReader reader, string path, int slot, Tier tier)
+         {
+             string key = reader.ReadString();
+@@ -108,5 +147,5 @@
+             if (size == 0) return finish;
+             if (size < 0 || size > 16777216) throw new InvalidDataException("Invalid canvas bitmap size.");
+-            var map = new Texture2D(2, 2, TextureFormat.RGBA32, true, false);
++            var map = tier.Own(new Texture2D(2, 2, TextureFormat.RGBA32, true, false));
+             if (!map.LoadImage(reader.ReadBytes(size), true)) throw new InvalidDataException("Invalid canvas PNG: " + path);
+             map.name = path + "_Canvas_" + slot;
+@@ -114,5 +153,6 @@
+             map.filterMode = FilterMode.Trilinear;
+             map.anisoLevel = 4;
+-            var painted = new Material(finish) { name = map.name };
++            var painted = tier.Own(new Material(finish));
++            painted.name = map.name;
+             foreach (string property in Maps)
+                 if (painted.HasProperty(property)) painted.SetTexture(property, map);
+@@ -120,5 +160,5 @@
+         }
+ 
+-        static Mesh ReadMesh(BinaryReader reader)
++        static Mesh ReadMesh(BinaryReader reader, Tier tier)
+         {
+             string name = reader.ReadString();
+@@ -148,5 +188,7 @@
+                 triangles[i] = index;
+             }
+-            var mesh = new Mesh { name = name, indexFormat = wide ? IndexFormat.UInt32 : IndexFormat.UInt16 };
++            var mesh = tier.Own(new Mesh());
++            mesh.name = name;
++            mesh.indexFormat = wide ? IndexFormat.UInt32 : IndexFormat.UInt16;
+             mesh.vertices = vertices;
+             mesh.normals = normals;
+--- a/Unity/Assets/Scripts/Art/Harbor.cs
++++ b/Unity/Assets/Scripts/Art/Harbor.cs
+@@ -20,5 +20,9 @@
+ 
+         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+-        private static void Reset() { Cache.Clear(); }
++        private static void Reset()
++        {
++            foreach (var model in Cache.Values) if (model.Mesh) UnityEngine.Object.Destroy(model.Mesh);
++            Cache.Clear();
++        }
+ 
+         /// <summary>Returns an unparented instance of Captain, Officer, Crew, Port or Market. No scripts or colliders.</summary>
+--- a/Unity/Assets/Scripts/Art/Livery.cs
++++ b/Unity/Assets/Scripts/Art/Livery.cs
+@@ -88,20 +88,26 @@
+         }
+ 
+-        static Texture2D Row(int house,bool glow) {
+-            var map = new Texture2D(32,1,TextureFormat.RGBA32,false,false) {
+-                name="Signal enamel", filterMode=FilterMode.Point, wrapMode=TextureWrapMode.Clamp
+-            };
++        static void Row(int house,bool glow,out Texture2D map) {
++            map = new Texture2D(32,1,TextureFormat.RGBA32,false,false);
++            map.name="Signal enamel"; map.filterMode=FilterMode.Point; map.wrapMode=TextureWrapMode.Clamp;
+             map.SetPixels32(Palette(house,glow)); map.Apply(false,true);
+-            return map;
+         }
+ 
+         static Material Enamel(int house) {
+             // LitEmissive is retained by RenderAssets. Never assign maps to a shared Finish.
+-            var mat = new Material(Finish.Get("",Color.white,.37f,.59f,Color.white)) { name="Signal enamel" };
+-            mat.SetTexture("_BaseColorMap",Row(house,false));
+-            mat.SetTexture("_EmissiveColorMap",Row(house,true));
+-            HDMaterial.SetEmissiveColor(mat,Color.white*1.45f);
+-            HDMaterial.ValidateMaterial(mat);
+-            return mat;
++            var mat = new Material(Finish.Get("",Color.white,.37f,.59f,Color.white));
++            Texture2D paint = null, glow = null;
++            try {
++                mat.name="Signal enamel";
++                Row(house,false,out paint); Row(house,true,out glow);
++                mat.SetTexture("_BaseColorMap",paint);
++                mat.SetTexture("_EmissiveColorMap",glow);
++                HDMaterial.SetEmissiveColor(mat,Color.white*1.45f);
++                HDMaterial.ValidateMaterial(mat);
++                return mat;
++            } catch {
++                Object.Destroy(mat); Object.Destroy(paint); Object.Destroy(glow);
++                throw;
++            }
+         }
+ 
+--- a/Unity/Assets/Scripts/Art/Lodes.cs
++++ b/Unity/Assets/Scripts/Art/Lodes.cs
+@@ -61,7 +61,9 @@
+             // Keep the project's metal normal and mask maps, never mutate the shared template.
+             var mat=new Material(Finish.Get(gold ? "gold" : "metal",tint,.72f,.76f,(tint.linear*.29f).gamma));
+-            mat.SetTexture("_BaseColorMap",crystalMap);
+-            mat.SetTexture("_EmissiveColorMap",crystalMap);
+-            UnityEngine.Rendering.HighDefinition.HDMaterial.ValidateMaterial(mat);
++            try {
++                mat.SetTexture("_BaseColorMap",crystalMap);
++                mat.SetTexture("_EmissiveColorMap",crystalMap);
++                UnityEngine.Rendering.HighDefinition.HDMaterial.ValidateMaterial(mat);
++            } catch { UnityEngine.Object.Destroy(mat); throw; }
+             Crystals[key]=mat;
+             return mat;
+@@ -71,15 +73,16 @@
+             int key = (seed & 7) + (gold ? 8 : 0);
+             if (!Meshes[key]) Meshes[key] = Build(gold,seed).Upload();
+-            var rock = new GameObject(gold ? "Gold lode" : "Iron lode");
+-            rock.AddComponent<MeshFilter>().sharedMesh = Meshes[key];
+             // Finish owns the stone, seam and original metal templates.
+             var host = gold ? new Color(.62f,.45f,.36f) : new Color(.46f,.53f,.63f);
+             var tint = gold ? new Color(1,.71f,.196f) : new Color(.467f,.839f,.929f);
+             var seam = gold ? new Color(2.1f,.46f,.018f) : new Color(.018f,.78f,1.56f);
+-            rock.AddComponent<MeshRenderer>().sharedMaterials = new[] {
++            var appearance = new[] {
+                 Finish.Get("rock",host,.08f,.12f,Color.black),
+                 Crystal(gold,tint),
+                 Finish.Get("",tint,.32f,.54f,seam.gamma)
+             };
++            var rock = new GameObject(gold ? "Gold lode" : "Iron lode");
++            rock.AddComponent<MeshFilter>().sharedMesh = Meshes[key];
++            rock.AddComponent<MeshRenderer>().sharedMaterials = appearance;
+             return rock;
+         }
+--- a/Unity/Assets/Scripts/Art/StallSigns.cs
++++ b/Unity/Assets/Scripts/Art/StallSigns.cs
+@@ -15,5 +15,10 @@
+ 
+         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+-        static void Reset() { mesh = null; finishes = null; }
++        static void Reset()
++        {
++            if (mesh) UnityEngine.Object.Destroy(mesh);
++            mesh = null;
++            finishes = null;
++        }
+ 
+         public static void Attach(GameObject market)
+--- a/Unity/Assets/Scripts/Client/Berth.cs
++++ b/Unity/Assets/Scripts/Client/Berth.cs
+@@ -37,6 +37,6 @@
+                 for(int i=k;i<pos.Count;i++)uv.Add(new Vector2(phase,row));
+             }
+-            internal Mesh Bake(bool moving=false) {
+-                var mesh=new Mesh{name="Moonside / berth"};
++            internal Mesh Bake(List<Mesh> owned,bool moving=false) {
++                var mesh=new Mesh();owned.Add(mesh);mesh.name="Moonside / berth";
+                 if(moving)mesh.MarkDynamic();
+                 mesh.SetVertices(pos);mesh.SetUVs(0,uv);mesh.SetTriangles(indices,0);
+@@ -125,6 +125,6 @@
+             readonly Vector3[] rest,points;
+             float opening;
+-            internal Channel(bool barred) {
+-                var shape=Gate(barred);mesh=shape.Bake(true);
++            internal Channel(bool barred,List<Mesh> owned) {
++                var shape=Gate(barred);mesh=shape.Bake(owned,true);
+                 rest=shape.pos.ToArray();points=new Vector3[rest.Length];
+             }
+@@ -155,27 +155,31 @@
+ 
+         readonly GameObject root;
+-        readonly List<Mesh> meshes=new List<Mesh>();
++        readonly List<Mesh> meshes=new List<Mesh>(5);
+         readonly Material glow;
+         readonly Texture2D ramp;
+         readonly MeshFilter gate;
+-        readonly Channel run=new Channel(false),stop=new Channel(true);
++        readonly Channel run,stop;
+         float time;
+         internal Berth(Transform port) {
+-            root=new GameObject("Moonside / berth lights");root.transform.SetParent(port,false);
+-            ramp=new Texture2D(64,2,TextureFormat.RGBA32,false,true){name="Moonside / signal",filterMode=FilterMode.Bilinear,wrapMode=TextureWrapMode.Repeat};
+-            ramp.SetPixels32(Ramp());ramp.Apply(false,true);
+-            // RenderAssets retains the opaque emissive variant; replace its template map.
+-            glow=new Material(Resources.Load<Material>("SolarRendering/UnlitEmissive"));
+-            glow.SetTexture("_EmissiveColorMap",ramp);glow.SetColor("_UnlitColor",Color.black);glow.SetFloat("_EmissiveExposureWeight",0);
+-            HDMaterial.SetEmissiveColor(glow,Color.white);HDMaterial.ValidateMaterial(glow);
+-            var parts=Furniture();
+-            Part("Enamel",parts[0].Bake(),Finish.Get("",new Color32(39,57,85,255),.62f,.59f,Color.black));
+-            Part("Brass",parts[1].Bake(),Finish.Get("",new Color32(229,150,67,255),.72f,.67f,Color.black));
+-            Part("Lanterns",parts[2].Bake(),glow);
+-            gate=Part("Leading lights",run.mesh,glow);meshes.Add(stop.mesh);Reset();
++            try {
++                run=new Channel(false,meshes);stop=new Channel(true,meshes);
++                root=new GameObject("Moonside / berth lights");root.transform.SetParent(port,false);
++                ramp=new Texture2D(64,2,TextureFormat.RGBA32,false,true);
++                ramp.name="Moonside / signal";ramp.filterMode=FilterMode.Bilinear;ramp.wrapMode=TextureWrapMode.Repeat;
++                ramp.SetPixels32(Ramp());ramp.Apply(false,true);
++                // RenderAssets retains the opaque emissive variant; replace its template map.
++                glow=new Material(Resources.Load<Material>("SolarRendering/UnlitEmissive"));
++                glow.SetTexture("_EmissiveColorMap",ramp);glow.SetColor("_UnlitColor",Color.black);glow.SetFloat("_EmissiveExposureWeight",0);
++                HDMaterial.SetEmissiveColor(glow,Color.white);HDMaterial.ValidateMaterial(glow);
++                var parts=Furniture();
++                Part("Enamel",parts[0].Bake(meshes),Finish.Get("",new Color32(39,57,85,255),.62f,.59f,Color.black));
++                Part("Brass",parts[1].Bake(meshes),Finish.Get("",new Color32(229,150,67,255),.72f,.67f,Color.black));
++                Part("Lanterns",parts[2].Bake(meshes),glow);
++                gate=Part("Leading lights",run.mesh,glow);Reset();
++            } catch { Dispose();throw; }
+         }
+         MeshFilter Part(string name,Mesh mesh,Material material) {
+             var obj=new GameObject(name);obj.transform.SetParent(root.transform,false);
+-            var part=obj.AddComponent<MeshFilter>();meshes.Add(mesh);part.sharedMesh=mesh;
++            var part=obj.AddComponent<MeshFilter>();part.sharedMesh=mesh;
+             var r=obj.AddComponent<MeshRenderer>();r.sharedMaterial=material;
+             r.shadowCastingMode=ShadowCastingMode.Off;r.receiveShadows=false;return part;
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -25,10 +25,12 @@
+             public Craft(StageKit kit,Ship s,bool far){
+                 root=kit.Group(s.name+" / "+s.id).transform;design=s.design;
+-                Rig(far);wake=new IonWake(kit,model,s);
++                try { Rig(far);wake=new IonWake(kit,model,s); }
++                catch { Obj.Destroy(root.gameObject);throw; }
+             }
+             // Preserve the pose, repair sockets and actors when only the hull mesh changes.
+             void Rig(bool far){
+                 var vessel=FleetMesh.Create(design,far);
+-                if(!far)Heraldry.Attach(vessel,design);
++                try { if(!far)Heraldry.Attach(vessel,design); }
++                catch { Obj.Destroy(vessel);throw; }
+                 vessel.transform.SetParent(root,false);
+                 if(model!=null){
+@@ -61,5 +63,5 @@
+                 wake.Draw(s,dt);
+             }
+-            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}
++            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();if(root!=null){root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}}
+         }
+         GameObject droneTemplate;
+--- a/Unity/Assets/Scripts/Client/IonWake.cs
++++ b/Unity/Assets/Scripts/Client/IonWake.cs
+@@ -154,22 +154,23 @@
+         public IonWake(StageKit kit,Transform root,Ship ship) {
+             mounts=Layout(ship.design);meshes=new Mesh[mounts.Length];jets=new Renderer[mounts.Length];
+-            int palette=ship.design==24?1:0;
+-            map=new Texture2D(Size,Size*3,TextureFormat.RGBA32,false,true) {
+-                name="Ion / falloff",filterMode=FilterMode.Bilinear,wrapMode=TextureWrapMode.Clamp
+-            };
+-            map.SetPixels32(palettes[palette]??=Atlas(palette==1));map.Apply(false,true);
+-            // This transparent/emissive shader variant is retained by RenderAssets.
+-            material=new Material(Resources.Load<Material>("SolarRendering/UnlitAlphaEmissive"));
+-            material.SetTexture("_UnlitColorMap",map);material.SetColor("_UnlitColor",Color.black);
+-            material.SetTexture("_EmissiveColorMap",map);HDMaterial.SetEmissiveColor(material,Color.white);
+-            material.SetFloat("_EmissiveExposureWeight",0);material.SetFloat("_DoubleSidedEnable",1);
+-            HDMaterial.ValidateMaterial(material);
+-            for(int i=0;i<mounts.Length;i++) {
+-                var a=mounts[i];meshes[i]=Plume(a);
+-                var part=kit.Part(a.area==Area.Drive?"Ion wake":"Trim pulse",root.Find(a.area.ToString()),meshes[i],material,a.at,Vector3.one);
+-                part.transform.localRotation=Quaternion.LookRotation(a.axis,Vector3.up);
+-                var jet=jets[i]=part.GetComponent<MeshRenderer>();
+-                jet.shadowCastingMode=ShadowCastingMode.Off;jet.receiveShadows=false;jet.enabled=false;
+-            }
++            try {
++                int palette=ship.design==24?1:0;
++                map=new Texture2D(Size,Size*3,TextureFormat.RGBA32,false,true);
++                map.name="Ion / falloff";map.filterMode=FilterMode.Bilinear;map.wrapMode=TextureWrapMode.Clamp;
++                map.SetPixels32(palettes[palette]??=Atlas(palette==1));map.Apply(false,true);
++                // This transparent/emissive shader variant is retained by RenderAssets.
++                material=new Material(Resources.Load<Material>("SolarRendering/UnlitAlphaEmissive"));
++                material.SetTexture("_UnlitColorMap",map);material.SetColor("_UnlitColor",Color.black);
++                material.SetTexture("_EmissiveColorMap",map);HDMaterial.SetEmissiveColor(material,Color.white);
++                material.SetFloat("_EmissiveExposureWeight",0);material.SetFloat("_DoubleSidedEnable",1);
++                HDMaterial.ValidateMaterial(material);
++                for(int i=0;i<mounts.Length;i++) {
++                    var a=mounts[i];meshes[i]=Plume(a);
++                    var part=kit.Part(a.area==Area.Drive?"Ion wake":"Trim pulse",root.Find(a.area.ToString()),meshes[i],material,a.at,Vector3.one);
++                    part.transform.localRotation=Quaternion.LookRotation(a.axis,Vector3.up);
++                    var jet=jets[i]=part.GetComponent<MeshRenderer>();
++                    jet.shadowCastingMode=ShadowCastingMode.Off;jet.receiveShadows=false;jet.enabled=false;
++                }
++            } catch { Dispose();throw; }
+         }
+ 
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -32,4 +32,5 @@
+         int lastRoom=-1,lastHolder,lastSlot=-1;bool lastFocus,wasParked,wasDefending,wasInTray;
+         public OrbitalStage(Camera camera){
++            try {
+             this.camera=camera;fencing=new Fencing(kit);var sphere=kit.Globe(224);
+             planet=Body(sphere,"Earth",Orbit.Earth,.36f);cloud=Body(sphere,"Clouds",GlobePose.CloudRadius,.09f);
+@@ -47,4 +48,5 @@
+             cabin=kit.Fittings();weather=kit.Fittings(true);stations=new Stations(kit,cabin,weather);
+             market=Harbor.Create("Market");market.transform.SetParent(kit.root.transform,false);StallSigns.Attach(market);market.SetActive(false);
++            } catch { berth?.Dispose();kit.Dispose();throw; }
+         }
+         Transform FleetRoot(int id)=>fleet.TryGetValue(id,out var craft)?craft.root:null;
+@@ -83,5 +85,5 @@
+                 float eye=a==s?0:lastHolder==s.id&&lastRoom==(int)self.room?Vector3.Distance(camera.transform.position,P(a.p)):metres;
+                 if(!fleet.TryGetValue(a.id,out var craft)||craft.design!=a.design){
+-                    craft?.Dispose();fleet[a.id]=craft=new Craft(kit,a,eye>290);
++                    var next=new Craft(kit,a,eye>290);craft?.Dispose();fleet[a.id]=craft=next;
+                 }
+                 bool deck=a==s&&(ui.defending||self.room==Room.Deck||self.room==Room.Boarding);
+@@ -115,9 +117,9 @@
+                     if(item!=null)Obj.Destroy(item);people[p.id]=item=Harbor.Create(name);item.name=name;
+                 }
+-                Livery.Fit(item,p,w.Find(p.ship));
+                 var parent=port?market.transform:inside?cabin.transform:fleet[s.id].root;
+                 var local=new Vector3(p.x,inside||port?0:p.room==Room.Underbelly?-5:2.1f,p.z);
+                 var actor=item.transform;bool changed=actor.parent!=parent;
+                 if(changed)actor.SetParent(parent,false);
++                Livery.Fit(item,p,w.Find(p.ship));
+                 // Keep footsteps and weapon sockets in deck space, not in the orbiting world.
+                 actor.localPosition=changed||(actor.localPosition-local).sqrMagnitude>25?local:Vector3.Lerp(actor.localPosition,local,1-Exp(-dt*25));
+@@ -191,6 +193,9 @@
+         }
+         public void Dispose(){
+-            stations.Dispose();berth.Dispose();field.Reset();breach.Reset();cutter.Reset();fencing.Reset();
+-            grapnels.Reset();salvos.Reset();wreckage.Reset();slipstream.Dispose();
++            berth.Dispose();fencing.Reset();
++            if(kit.root!=null){
++                stations.Dispose();field.Reset();breach.Reset();cutter.Reset();
++                grapnels.Reset();salvos.Reset();wreckage.Reset();slipstream.Dispose();
++            }
+             foreach(var c in fleet.Values)c.Dispose();kit.Dispose();Livery.ClearCache();
+         }
+--- a/Unity/Assets/Scripts/Client/SailDamage.cs
++++ b/Unity/Assets/Scripts/Client/SailDamage.cs
+@@ -20,5 +20,9 @@
+             }
+         }
+-        static void Clear(Piece a){if(a.torn!=null){a.filter.sharedMesh=a.clean;Obj.Destroy(a.torn);a.torn=null;}}
++        static void Clear(Piece a){
++            if(a.torn==null)return;
++            if(a.filter!=null)a.filter.sharedMesh=a.clean;
++            Obj.Destroy(a.torn);a.torn=null;
++        }
+         // Rank vertex, edge and face candidates relative to the impact. Rounding
+         // back to ship coordinates before scoring can pick the wrong seam edge.
+--- a/Unity/Assets/Scripts/Rendering/Finish.cs
++++ b/Unity/Assets/Scripts/Rendering/Finish.cs
+@@ -21,4 +21,6 @@
+         static void Reset()
+         {
++            // Only generated finishes are ours. Resources owns the maps, shaders and templates.
++            foreach (var material in Cache.Values) if (material) UnityEngine.Object.Destroy(material);
+             Cache.Clear();
+             Maps.Clear();
+@@ -84,5 +86,6 @@
+ 
+             // HDRP also sets the GBuffer stencil, render passes, backface culling and normal flip.
+-            HDMaterial.ValidateMaterial(material);
++            try { HDMaterial.ValidateMaterial(material); }
++            catch { UnityEngine.Object.Destroy(material); throw; }
+             Cache[id] = material;
+             return material;

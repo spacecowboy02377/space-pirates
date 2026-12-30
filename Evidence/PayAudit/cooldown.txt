@@ -1,0 +1,13 @@
+  FINDING one muzzle at frame 186: 12 cannons, 58 ammo; same hand switching guns denied
+FAIL rotation: System.InvalidOperationException: one mount accepted 12 rounds within one reload
+   at Pay.Check(Boolean ok, String why) in D:\space pirates\Tests\PayAudit\Session.cs:line 7
+   at Pay.Rotation(Boolean strict) in D:\space pirates\Tests\PayAudit\Program.cs:line 49
+   at Pay.<>c__DisplayClass9_0.<Main>b__1() in D:\space pirates\Tests\PayAudit\Program.cs:line 11
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+  FINDING via Instruments only: 12 cannons on Port 1 over 33t before first reload; screened, no salvage
+FAIL relay: System.InvalidOperationException: fresh hands reused a cooling battery via the normal station panel
+   at Pay.Check(Boolean ok, String why) in D:\space pirates\Tests\PayAudit\Session.cs:line 7
+   at Pay.PanelRelay(Boolean strict) in D:\space pirates\Tests\PayAudit\OrderEffects.cs:line 38
+   at Pay.<>c__DisplayClass9_0.<Main>b__3() in D:\space pirates\Tests\PayAudit\Program.cs:line 12
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+2 cases: 0 passed, 2 failed

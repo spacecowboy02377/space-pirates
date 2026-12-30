@@ -1,0 +1,22 @@
+net 8.0.21; protocol 4; age limit 9; unit 1/3 ms
+PASS 60ms last-tick refusal and same-post next-tick launch, early Ready=False
+PASS 60ms genuine wrong arc rearmed=True, double tap single debit, first open tick rearmed=True
+PASS 60ms older denial / new station did not advertise an early shot=True
+FAIL 120ms last-tick refusal and same-post next-tick launch, early Ready=True
+PASS 120ms genuine wrong arc rearmed=True, double tap single debit, first open tick rearmed=True
+FAIL 120ms older denial / new station did not advertise an early shot=False
+FAIL 200ms last-tick refusal and same-post next-tick launch, early Ready=True
+PASS 200ms genuine wrong arc rearmed=True, double tap single debit, first open tick rearmed=True
+FAIL 200ms older denial / new station did not advertise an early shot=False
+FAIL 200ms stale-frame witness, Space 355ms, launch 455ms, log 600ms: early Ready=True
+Completed 60ms +/-0ms one-way jitter; cumulative 20 voyages, 24 early ready indications
+Completed 60ms +/-8ms one-way jitter; cumulative 40 voyages, 45 early ready indications
+Completed 120ms +/-0ms one-way jitter; cumulative 60 voyages, 85 early ready indications
+Completed 120ms +/-15ms one-way jitter; cumulative 80 voyages, 125 early ready indications
+Completed 200ms +/-0ms one-way jitter; cumulative 100 voyages, 165 early ready indications
+Completed 200ms +/-25ms one-way jitter; cumulative 120 voyages, 205 early ready indications
+FAIL 205/240 settled-seat shots showed Ready before the matching snapshot
+FAIL 441/700 accepted 4 -> Space actions flashed Ready; 140 correctly refused by age
+FAIL expiry not explained on 140/140 denials; warning persisted after 140/140 successful retries
+FAIL first Starboard 1 + Ready cue: 120/120 accepted, 80 early Ready indications after Space
+FAIL 138/140 expired presses advertised Ready before the refusal arrived

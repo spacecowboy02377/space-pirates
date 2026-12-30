@@ -1,0 +1,12 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 2995a33ae90913a52845e0802339792d84fdd7d26aa41536e51cba804544be7f
+
+NativeFocus build exit=0
+FAIL controller first, menu and fresh V: partial speech crossed Esc; received=2
+FAIL radio first, menu and fresh V: partial speech crossed Esc; received=2
+FAIL immediate pause/resume: did not close the device synchronously
+FAIL immediate mute/unmute: did not close the device synchronously
+FAIL join and key-down during the same poll: admission frame inherited title controls
+FAIL missing vessel after valid admission: invalid replacement frame kept helm, stale UI or speech
+0 passed; 6 failed
+NativeFocus exit=1

@@ -1,0 +1,1001 @@
+{
+  "provenance": {
+    "hashes": {
+      "bundle": "c4110c0475435ddf5c36b20830a3757d8b1eae8662d63dc7ffc6090a4862a5ea",
+      "original": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+      "variant": "5378f64a4cc6721b9e5a13082479f68029a6ee2975d3c0ce9cd8807920048915",
+      "diff": "b501a37bad3a8831b35849668e21b0c469d860e78bfe8a5742cd66601225618c",
+      "shade": "2024191cf923e5e5c0cc9624d9f027fe571613c0af6e002b6669381547d7940e"
+    },
+    "files": {
+      "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+      "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+      "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+      "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+      "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+      "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+      "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+      "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+      "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+      "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+      "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+      "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+      "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+      "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+      "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+      "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+      "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+      "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+      "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+      "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+      "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+      "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+      "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+      "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+      "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+      "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+      "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+      "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+      "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+      "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+    },
+    "browser": "159.0.8154.113",
+    "width": 1280,
+    "height": 720
+  },
+  "capabilities": {
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timer": true,
+    "size": [
+      1280,
+      720
+    ],
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "level": 1,
+    "lods": 4
+  },
+  "sources": {
+    "Reembark/stock/views.tsv.gz": "852deb39898892bd0d722c72e38ccf006bdaeaabc3760fab4b1b2b62ff137a35",
+    "FleetPerf/I-match-fleet/replay.tsv.gz": "97f59fac64f1d2a500cc4c14b1ca61ead2455c725b71dbfb1644e624818e3fcd"
+  },
+  "views": {
+    "cabin": {
+      "name": "cabin",
+      "tick": 15,
+      "room": 0,
+      "fleet": 1,
+      "shots": 0,
+      "crew": 4,
+      "eye": [
+        0,
+        1259.504977291066,
+        -4.968279757426761
+      ],
+      "fov": 56,
+      "anchor": [
+        640,
+        451
+      ],
+      "scene": {
+        "cabin": true,
+        "market": false,
+        "deck": false
+      },
+      "draws": [
+        117,
+        117
+      ],
+      "triangles": [
+        241089,
+        241089
+      ],
+      "mismatch": {
+        "hdr": 0,
+        "halo": 0,
+        "scope": 0,
+        "flow": 0
+      },
+      "scopeAA": 0,
+      "scopeAB": 0,
+      "scopeBB": 0,
+      "scopeNonZero": 19395,
+      "haloNonZero": 62289,
+      "hold": 1,
+      "shutter": 0.3,
+      "all": {
+        "changed": 123150,
+        "brightened": 0,
+        "channelRise": 0,
+        "lumaRise": 0,
+        "bright": 46524,
+        "brightChanged": 0,
+        "sky": 239294,
+        "skyChanged": 0,
+        "far": 280841,
+        "farChanged": 0,
+        "maxDN": 17,
+        "meanDrop": 0.38237607356771797,
+        "changedP95": 9.633800000000008
+      },
+      "soleBounds": [
+        [
+          [
+            -0.28143236041069025,
+            2.2737360895729e-13,
+            -0.19327904284000305
+          ],
+          [
+            -0.07696001976728438,
+            2.273738923666763e-13,
+            0.1169757544994363
+          ]
+        ],
+        [
+          [
+            0.07696001976728438,
+            2.2737336597453583e-13,
+            -0.009279045276342933
+          ],
+          [
+            0.28143236041069025,
+            2.273736476504099e-13,
+            0.30097573995590293
+          ]
+        ]
+      ],
+      "jitterP95": 2.575485727853099,
+      "stats": {
+        "sole": {
+          "n": 374,
+          "changed": 354,
+          "before": 70.21464171122994,
+          "after": 65.16782620320859,
+          "p95": 11.85560000000001,
+          "max": 13.855599999999981
+        },
+        "tight": {
+          "n": 180,
+          "changed": 173,
+          "before": 71.42563666666668,
+          "after": 66.07990222222224,
+          "p95": 11.92779999999999,
+          "max": 13.855599999999981
+        },
+        "control": {
+          "n": 378,
+          "changed": 376,
+          "before": 58.615208465608454,
+          "after": 52.7258671957672,
+          "p95": 10.855599999999995,
+          "max": 14.140400000000014
+        },
+        "fittings": {
+          "n": 4937,
+          "changed": 1309,
+          "before": 108.8309238403886,
+          "after": 107.51425468908232,
+          "p95": 9.208599999999997,
+          "max": 14.643
+        }
+      },
+      "maskBounds": [
+        [
+          616,
+          664
+        ],
+        [
+          430,
+          467
+        ]
+      ],
+      "images": {
+        "cabin-before.png": "a964d06341e666bf967b2af4307eadd5148c5ee5d7df8e873e609e8606cef35f",
+        "cabin-after.png": "6af5db5eeb10fd5bcc9aaf9d5aa8a6d3be6d8f074e58384a081a467d85787e6e",
+        "cabin-delta.png": "d01290aebcc773d30b286568c6defd907cc1b544f484cb97ba05b49423c8669f",
+        "cabin-scope.png": "14fc78f21974ed9a988aa079d7e436687a7d974e5ba1b6aba20dfccba4aff041"
+      }
+    },
+    "boards": {
+      "name": "boards",
+      "tick": 33,
+      "room": 0,
+      "fleet": 1,
+      "shots": 0,
+      "crew": 4,
+      "eye": [
+        0,
+        1259.5,
+        -3.6999997000000002
+      ],
+      "fov": 56,
+      "anchor": [
+        640,
+        451
+      ],
+      "scene": {
+        "cabin": true,
+        "market": false,
+        "deck": false
+      },
+      "draws": [
+        117,
+        117
+      ],
+      "triangles": [
+        241041,
+        241041
+      ],
+      "mismatch": {
+        "hdr": 0,
+        "halo": 0,
+        "scope": 0,
+        "flow": 0
+      },
+      "scopeAA": 0,
+      "scopeAB": 0,
+      "scopeBB": 0,
+      "scopeNonZero": 29269,
+      "haloNonZero": 62207,
+      "hold": 1,
+      "shutter": 0.3,
+      "all": {
+        "changed": 121151,
+        "brightened": 0,
+        "channelRise": 0,
+        "lumaRise": 0,
+        "bright": 44921,
+        "brightChanged": 0,
+        "sky": 239753,
+        "skyChanged": 0,
+        "far": 280838,
+        "farChanged": 0,
+        "maxDN": 18,
+        "meanDrop": 0.35881065711805327,
+        "changedP95": 8.918599999999998
+      },
+      "seam": {
+        "n": 8100,
+        "over4": 21,
+        "max": 12.34899999999999
+      },
+      "soleBounds": [
+        [
+          [
+            -0.28143236041069025,
+            -1.8669040810251008e-19,
+            -0.19327904284000397
+          ],
+          [
+            -0.07696001976728438,
+            1.1041318249547664e-19,
+            0.11697575449943542
+          ]
+        ],
+        [
+          [
+            0.07696001976728438,
+            -2.0191957783313163e-19,
+            -0.009279045276343822
+          ],
+          [
+            0.28143236041069025,
+            9.137281008989862e-20,
+            0.3009757399559021
+          ]
+        ]
+      ],
+      "jitterP95": 1.695118379346998,
+      "stats": {
+        "sole": {
+          "n": 777,
+          "changed": 363,
+          "before": 94.7138712998714,
+          "after": 93.20947516087509,
+          "p95": 6.8555999999999955,
+          "max": 11.774199999999993
+        },
+        "tight": {
+          "n": 391,
+          "changed": 238,
+          "before": 90.38089872122761,
+          "after": 88.09305473145777,
+          "p95": 8.918600000000005,
+          "max": 11.774199999999993
+        },
+        "control": {
+          "n": 927,
+          "changed": 2,
+          "before": 96.69492189859768,
+          "after": 96.69230571736792,
+          "p95": 0,
+          "max": 1.212600000000009
+        },
+        "fittings": {
+          "n": 19468,
+          "changed": 3550,
+          "before": 93.84836350934859,
+          "after": 93.20533911033452,
+          "p95": 4.637800000000013,
+          "max": 14.362200000000001
+        }
+      },
+      "maskBounds": [
+        [
+          616,
+          664
+        ],
+        [
+          432,
+          468
+        ]
+      ],
+      "images": {
+        "boards-before.png": "2a9d7451254a29385fad74e2f25b521fef4e3e9b7b8832da23277a8dfba09b4b",
+        "boards-after.png": "1c5109624fbb4232ebdd1f8567989f9c4481ded80b449aba5384f01661af9bfb",
+        "boards-delta.png": "f30f98b822cce8b08c5fc860751de11cbc972305492dad554c426959732a50c1",
+        "boards-scope.png": "fae97838c4f8284d870f0dea355a1376f481122c9ea871890e9a688291f2f631"
+      }
+    },
+    "port": {
+      "name": "port",
+      "tick": 36,
+      "room": 5,
+      "fleet": 1,
+      "shots": 0,
+      "crew": 1,
+      "eye": [
+        0,
+        1397.4461166490505,
+        -76.03822080844745
+      ],
+      "fov": 56,
+      "anchor": [
+        640,
+        451
+      ],
+      "scene": {
+        "cabin": false,
+        "market": true,
+        "deck": false
+      },
+      "draws": [
+        62,
+        62
+      ],
+      "triangles": [
+        208144,
+        208144
+      ],
+      "mismatch": {
+        "hdr": 0,
+        "halo": 0,
+        "scope": 0,
+        "flow": 0
+      },
+      "scopeAA": 0,
+      "scopeAB": 0,
+      "scopeBB": 0,
+      "scopeNonZero": 0,
+      "haloNonZero": 64979,
+      "hold": 1,
+      "shutter": 0.3,
+      "all": {
+        "changed": 63298,
+        "brightened": 1,
+        "channelRise": 1,
+        "lumaRise": 0,
+        "bright": 56293,
+        "brightChanged": 0,
+        "sky": 11929,
+        "skyChanged": 0,
+        "far": 11929,
+        "farChanged": 0,
+        "maxDN": 17,
+        "meanDrop": 0.08914010438367362,
+        "changedP95": 4.3530000000000015
+      },
+      "soleBounds": [
+        [
+          [
+            -0.28143236041069075,
+            -2.2737509311339297e-13,
+            -0.1932790428400004
+          ],
+          [
+            -0.07696001976728484,
+            -2.2737291807223266e-13,
+            0.11697575449943895
+          ]
+        ],
+        [
+          [
+            0.07696001976728395,
+            -2.2737367626054154e-13,
+            -0.009279045276340268
+          ],
+          [
+            0.28143236041068986,
+            -2.2737151973463138e-13,
+            0.3009757399559056
+          ]
+        ]
+      ],
+      "jitterP95": 0.7156626680042764,
+      "stats": {
+        "sole": {
+          "n": 811,
+          "changed": 246,
+          "before": 77.33242638717633,
+          "after": 76.77520887792848,
+          "p95": 3.1403999999999996,
+          "max": 9.992000000000012
+        },
+        "tight": {
+          "n": 380,
+          "changed": 154,
+          "before": 80.50387105263164,
+          "after": 79.6246394736843,
+          "p95": 4.996000000000009,
+          "max": 9.992000000000012
+        },
+        "control": {
+          "n": 965,
+          "changed": 0,
+          "before": 64.81956041450773,
+          "after": 64.81956041450773,
+          "p95": 0,
+          "max": 0
+        },
+        "fittings": {
+          "n": 20792,
+          "changed": 2,
+          "before": 60.512552183531525,
+          "after": 60.51253848595554,
+          "p95": 0,
+          "max": 0.2126000000000019
+        }
+      },
+      "maskBounds": [
+        [
+          616,
+          664
+        ],
+        [
+          431,
+          467
+        ]
+      ],
+      "images": {
+        "port-before.png": "1ee613a019c89344daee20089faf7306c417bb431e2854ba1e6d34449569e72a",
+        "port-after.png": "dce1a2476f5129eec268a66e331f8c1824590c48537353b68ac0d2df70d093bf",
+        "port-delta.png": "afe328650c158cf1b2c1c2edbc50942e628fe2c78f2e8fdf83a5060b2a738502"
+      }
+    },
+    "deck": {
+      "name": "deck",
+      "tick": 27,
+      "room": 2,
+      "fleet": 1,
+      "shots": 0,
+      "crew": 1,
+      "eye": [
+        0,
+        1264.4068231338033,
+        -4.434380355628008
+      ],
+      "fov": 56,
+      "anchor": [
+        640,
+        434
+      ],
+      "scene": {
+        "cabin": false,
+        "market": false,
+        "deck": true
+      },
+      "draws": [
+        125,
+        125
+      ],
+      "triangles": [
+        461569,
+        461569
+      ],
+      "mismatch": {
+        "hdr": 0,
+        "halo": 0,
+        "scope": 0,
+        "flow": 0
+      },
+      "scopeAA": 0,
+      "scopeAB": 0,
+      "scopeBB": 0,
+      "scopeNonZero": 0,
+      "haloNonZero": 63220,
+      "hold": 1,
+      "shutter": 0.3,
+      "all": {
+        "changed": 59830,
+        "brightened": 0,
+        "channelRise": 0,
+        "lumaRise": 0,
+        "bright": 64459,
+        "brightChanged": 0,
+        "sky": 260082,
+        "skyChanged": 0,
+        "far": 604673,
+        "farChanged": 0,
+        "maxDN": 16,
+        "meanDrop": 0.23136480121530315,
+        "changedP95": 11.493399999999994
+      },
+      "soleBounds": [
+        [
+          [
+            -0.2814323604106903,
+            -1.917130185322718e-19,
+            -0.1932790428400048
+          ],
+          [
+            -0.0769600197672844,
+            8.437773587827949e-20,
+            0.11697575449943451
+          ]
+        ],
+        [
+          [
+            0.0769600197672844,
+            1.0085400826298836e-20,
+            -0.009279045276344709
+          ],
+          [
+            0.2814323604106903,
+            2.8407389806478692e-19,
+            0.30097573995590116
+          ]
+        ]
+      ],
+      "jitterP95": 1.1568433750404588,
+      "stats": {
+        "sole": {
+          "n": 512,
+          "changed": 147,
+          "before": 104.46008398437488,
+          "after": 103.7877085937499,
+          "p95": 4.068200000000019,
+          "max": 10.276800000000009
+        },
+        "tight": {
+          "n": 235,
+          "changed": 93,
+          "before": 115.90873531914895,
+          "after": 114.73082382978723,
+          "p95": 6.208600000000004,
+          "max": 10.276800000000009
+        },
+        "control": {
+          "n": 594,
+          "changed": 0,
+          "before": 55.73463569023565,
+          "after": 55.73463569023565,
+          "p95": 0,
+          "max": 0
+        },
+        "fittings": {
+          "n": 5124,
+          "changed": 467,
+          "before": 86.73642060889934,
+          "after": 86.26727310694773,
+          "p95": 4,
+          "max": 11.637800000000013
+        }
+      },
+      "maskBounds": [
+        [
+          621,
+          660
+        ],
+        [
+          417,
+          448
+        ]
+      ],
+      "images": {
+        "deck-before.png": "ed6558e7d18b4312f741c81aae6641ca4d3c0f879b75b7a5596233d33e967fcb",
+        "deck-after.png": "a57ae9240ce2d4c185ea91f5d4c4851a73166396a5e2f46928a0a9a33f5bcbfd",
+        "deck-delta.png": "30585a998a400ba98f85b4c976d40dfaa67bd5d653dd9e41c4853c98cb407fba"
+      }
+    },
+    "battle": {
+      "name": "battle",
+      "tick": 45,
+      "room": 1,
+      "fleet": 12,
+      "shots": 47,
+      "crew": 1,
+      "eye": [
+        100.45039080724521,
+        220.21119564802507,
+        -1252.3988785877948
+      ],
+      "fov": 51,
+      "anchor": null,
+      "scene": {
+        "cabin": false,
+        "market": false,
+        "deck": false
+      },
+      "draws": [
+        515,
+        515
+      ],
+      "triangles": [
+        1105216,
+        1105216
+      ],
+      "mismatch": {
+        "hdr": 0,
+        "halo": 0,
+        "scope": 0,
+        "flow": 0
+      },
+      "scopeAA": 0,
+      "scopeAB": 0,
+      "scopeBB": 0,
+      "scopeNonZero": 5267,
+      "haloNonZero": 58541,
+      "hold": 1,
+      "shutter": 0.3,
+      "all": {
+        "changed": 0,
+        "brightened": 0,
+        "channelRise": 0,
+        "lumaRise": 0,
+        "bright": 6149,
+        "brightChanged": 0,
+        "sky": 801666,
+        "skyChanged": 0,
+        "far": 921600,
+        "farChanged": 0,
+        "maxDN": 0,
+        "meanDrop": 0,
+        "changedP95": 0
+      },
+      "images": {
+        "battle-before.png": "13bc8105a539df13fa2b9918470ffc7ca151a34f2876faabc6aec68974ec8417",
+        "battle-after.png": "13bc8105a539df13fa2b9918470ffc7ca151a34f2876faabc6aec68974ec8417",
+        "battle-delta.png": "2d4e99510ae460197d112bb1a33a11a21233e195389bd6e92fb876ba335d46f7",
+        "battle-scope.png": "f6f3f0500d6f5b6d3f0a8a205280ae473be3b52fed13f6130e9c375e9cb18fa1"
+      }
+    }
+  },
+  "timings": {
+    "cabin": {
+      "control": {
+        "before": {
+          "p50": 0.861184,
+          "p95": 1.42848
+        },
+        "after": {
+          "p50": 0.7807999999999999,
+          "p95": 1.46944
+        },
+        "diff": {
+          "p50": -0.009216,
+          "p95": 0.9984
+        }
+      },
+      "frame": {
+        "before": {
+          "p50": 0.9994240000000001,
+          "p95": 2.113536
+        },
+        "after": {
+          "p50": 0.86784,
+          "p95": 2.190336
+        },
+        "diff": {
+          "p50": -0.374784,
+          "p95": 1.739776
+        }
+      },
+      "resolve": {
+        "before": {
+          "p50": 0.029567999999999997,
+          "p95": 0.11912533333333335
+        },
+        "after": {
+          "p50": 0.10466133333333334,
+          "p95": 0.11170133333333333
+        },
+        "diff": {
+          "p50": 0.07522133333333333,
+          "p95": 0.08251733333333333
+        }
+      }
+    },
+    "port": {
+      "control": {
+        "before": {
+          "p50": 0.505856,
+          "p95": 1.681408
+        },
+        "after": {
+          "p50": 0.5073920000000001,
+          "p95": 2.571264
+        },
+        "diff": {
+          "p50": 0.019456,
+          "p95": 1.363968
+        }
+      },
+      "frame": {
+        "before": {
+          "p50": 0.5130239999999999,
+          "p95": 1.019904
+        },
+        "after": {
+          "p50": 0.5360640000000001,
+          "p95": 1.01888
+        },
+        "diff": {
+          "p50": 0.030208,
+          "p95": 0.51712
+        }
+      },
+      "resolve": {
+        "before": {
+          "p50": 0.03771733333333333,
+          "p95": 0.07458133333333333
+        },
+        "after": {
+          "p50": 0.057770666666666665,
+          "p95": 0.11451733333333335
+        },
+        "diff": {
+          "p50": 0.020224,
+          "p95": 0.076032
+        }
+      }
+    },
+    "deck": {
+      "control": {
+        "before": {
+          "p50": 1.887744,
+          "p95": 3.561472
+        },
+        "after": {
+          "p50": 1.97888,
+          "p95": 3.95264
+        },
+        "diff": {
+          "p50": 0.10752,
+          "p95": 1.997824
+        }
+      },
+      "frame": {
+        "before": {
+          "p50": 1.882112,
+          "p95": 3.551232
+        },
+        "after": {
+          "p50": 1.883136,
+          "p95": 4.026368
+        },
+        "diff": {
+          "p50": -0.07168,
+          "p95": 2.1504
+        }
+      },
+      "resolve": {
+        "before": {
+          "p50": 0.023210666666666668,
+          "p95": 0.04625066666666666
+        },
+        "after": {
+          "p50": 0.027903999999999998,
+          "p95": 0.07816533333333334
+        },
+        "diff": {
+          "p50": 0.004736000000000001,
+          "p95": 0.055296000000000005
+        }
+      }
+    },
+    "battle": {
+      "control": {
+        "before": {
+          "p50": 1.408512,
+          "p95": 6.290432
+        },
+        "after": {
+          "p50": 1.599488,
+          "p95": 4.77696
+        },
+        "diff": {
+          "p50": 0.356352,
+          "p95": 2.937856
+        }
+      },
+      "frame": {
+        "before": {
+          "p50": 1.418752,
+          "p95": 3.831808
+        },
+        "after": {
+          "p50": 1.420288,
+          "p95": 4.892672
+        },
+        "diff": {
+          "p50": -0.059392,
+          "p95": 3.454976
+        }
+      },
+      "resolve": {
+        "before": {
+          "p50": 0.023808,
+          "p95": 0.050936
+        },
+        "after": {
+          "p50": 0.023289333333333332,
+          "p95": 0.04898133333333333
+        },
+        "diff": {
+          "p50": -0.00034133333333333335,
+          "p95": 0.025770666666666667
+        }
+      }
+    }
+  },
+  "walk": [
+    {
+      "metres": 0.3683513172881462,
+      "changed": 122496,
+      "farChanged": 0,
+      "far": 280656,
+      "haloDiff": 0,
+      "hold": 1,
+      "shutter": 0.3
+    },
+    {
+      "metres": 0.6236337426311807,
+      "changed": 124763,
+      "farChanged": 0,
+      "far": 280215,
+      "haloDiff": 0,
+      "hold": 1,
+      "shutter": 0.3
+    },
+    {
+      "metres": 0.8005548329880879,
+      "changed": 125944,
+      "farChanged": 0,
+      "far": 280477,
+      "haloDiff": 0,
+      "hold": 1,
+      "shutter": 0.3
+    },
+    {
+      "metres": 0.9231683351554083,
+      "changed": 126624,
+      "farChanged": 0,
+      "far": 280738,
+      "haloDiff": 0,
+      "hold": 1,
+      "shutter": 0.3
+    },
+    {
+      "metres": 1.0081444727284183,
+      "changed": 127301,
+      "farChanged": 0,
+      "far": 280300,
+      "haloDiff": 0,
+      "hold": 1,
+      "shutter": 0.3
+    },
+    {
+      "metres": 1.0670363878045679,
+      "changed": 127740,
+      "farChanged": 0,
+      "far": 280570,
+      "haloDiff": 0,
+      "hold": 1,
+      "shutter": 0.3
+    }
+  ],
+  "guards": {
+    "motion": {
+      "cold": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "valid": 0
+      },
+      "east": {
+        "x": 17.138671875,
+        "y": 0.0009870529174804688,
+        "z": 10,
+        "valid": 1
+      },
+      "west": {
+        "x": -17.138671875,
+        "y": 0.0009870529174804688,
+        "z": 10,
+        "valid": 1
+      },
+      "hidden": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "valid": 0
+      },
+      "follow": {
+        "x": 0.00019073486328125,
+        "y": -0.00031113624572753906,
+        "z": 10,
+        "valid": 1
+      },
+      "vertical": {
+        "x": 0.000209808349609375,
+        "y": 6.2347412109375,
+        "z": 10,
+        "valid": 1
+      },
+      "hold": 1,
+      "shutter": 0.3,
+      "stall": 0,
+      "maxError": 0,
+      "blurChannels": 2811
+    },
+    "lean": {
+      "before": {
+        "direct": 1,
+        "passes": 0,
+        "calls": 62,
+        "triangles": 183519,
+        "targets": 0
+      },
+      "after": {
+        "direct": 1,
+        "passes": 0,
+        "calls": 62,
+        "triangles": 183519,
+        "targets": 0
+      },
+      "aa": {
+        "all": 69,
+        "centre": 0
+      },
+      "ab": {
+        "all": 58,
+        "centre": 0
+      }
+    },
+    "recovery": {
+      "loss": {
+        "trusted": true,
+        "prevented": true
+      },
+      "restored": {
+        "trusted": true,
+        "prevented": false
+      },
+      "probe": true,
+      "active": 1,
+      "shutter": 0.3,
+      "history": true,
+      "nonzero": 62371,
+      "changed": 305939,
+      "gl": 0
+    }
+  }
+}

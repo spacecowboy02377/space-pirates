@@ -1,0 +1,37 @@
+--- a/Playtest/src/assets.js
++++ b/Playtest/src/assets.js
+@@ -44,7 +44,10 @@
+    ...['cabin','deck','robot'].map(async name=>{const r=await fetch(`hull/${name}.json`);if(!r.ok)throw new Error(name+' data unavailable');this[name]=await r.json();advance('Fittings • '+name);}),
+    (async()=>{const sky=await new RGBELoader().loadAsync('surface/Sky.hdr');sky.mapping=T.EquirectangularReflectionMapping;this.sky=sky;this.ibl=illuminate(this.r,sky);advance('Light probe');})()
+   ]);
++  // Shipyard exports V'=1-V. Harbor keeps bottom-origin UVs like the procedural fittings.
++  const ships=new Set([...designs.map(id=>this.models[id]),...lods.values()]);
+   for(const m of [...Object.values(this.models),...lods.values()]){
++   const ship=ships.has(m);
+    m.traverse(o=>{if(!o.isMesh)return;o.castShadow=o.receiveShadow=true;
+     const shade=mat=>{
+      if(!mat?.isMeshStandardMaterial)return mat;
+@@ -52,7 +55,13 @@
+       const test=`${mat.name} ${o.name}`.toLowerCase();
+       let family=finishes.includes(mat.userData.finish)?mat.userData.finish:finishes.find(a=>test.includes(a));
+       if(!family)family=/sail|flag|canvas|curtain|coat|cape/.test(test)?'cloth':/brass|filigree|trim/.test(test)?'gold':/window|light|plasma|glow/.test(test)?'glass':/oak|plank|deck/.test(test)?'wood':'metal';
+-      if(o.geometry.attributes.uv)this.finish(mat,family,true);mat.userData.finished=family;
++      if(o.geometry.attributes.uv){
++       // Shipyard's explicit bitangent follows increasing file row; shared +Y normals point up.
++       const addNormal=ship&&!mat.normalMap;
++       this.finish(mat,family,ship);
++       if(addNormal&&mat.normalMap)mat.normalScale.y*=-1;
++      }
++      mat.userData.finished=family;
+       if(family==='cloth')mat.side=T.FrontSide;
+      }return mat;
+     };
+@@ -65,7 +74,7 @@
+   const data=this.parts[family];if(!data)return;
+   const get=name=>{
+    const key=name+'_glb',t=data[name];
+-   // One upload per Source: GLBs keep native V; repeat-wrapped fittings sample -V.
++   // One upload per Source: Shipyard keeps exported V; Harbor and fittings repeat at -V.
+    if(!data[key]){
+     t.flipY=false;data[key]=t.clone();t.repeat.y=-1;
+     for(const map of [t,data[key]]){map.updateMatrix();map.matrixAutoUpdate=false;}

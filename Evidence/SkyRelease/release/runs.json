@@ -1,0 +1,95 @@
+{
+  "timestamp": "2026-12-30T00:52:38+11:00",
+  "runs": {
+    "SunMatch": {
+      "command": "python -B Tests/SunMatch/check.py",
+      "exitCode": 0,
+      "started": "2026-12-30T00:51:54+11:00",
+      "ended": "2026-12-30T00:52:02+11:00",
+      "outputs": {
+        "SunMatch/report.json": "6ed2e16c3a9dd4094db05730623eded8c945e98ffa0a02ed9f8ec56422c88f78",
+        "SunMatch/projection.png": "d6871abdc5179f59e95b41f39a61dfa6555efdabb31c072095e8a1e293eb0b1f"
+      }
+    },
+    "Rendering": {
+      "command": "python -B -m unittest discover -s Tests/Rendering -v",
+      "exitCode": 0,
+      "started": "2026-12-30T00:51:54+11:00",
+      "ended": "2026-12-30T00:52:04+11:00",
+      "outputs": {}
+    },
+    "SkyGate": {
+      "command": "python -B Tests/SkyGate/check.py",
+      "exitCode": 0,
+      "started": "2026-12-30T00:52:02+11:00",
+      "ended": "2026-12-30T00:52:10+11:00",
+      "outputs": {
+        "SkyGate/report.json": "e4d5a8adb240c201c998836f31f67849124f7407b535f7107c4f38ca8a304783"
+      }
+    },
+    "Shaders": {
+      "command": "python -B Tools/Rendering/check_shaders.py",
+      "exitCode": 0,
+      "started": "2026-12-30T00:52:04+11:00",
+      "ended": "2026-12-30T00:52:12+11:00",
+      "outputs": {}
+    },
+    "Surfaces": {
+      "command": "python -B Tools/Rendering/check_surfaces.py",
+      "exitCode": 0,
+      "started": "2026-12-30T00:52:12+11:00",
+      "ended": "2026-12-30T00:52:14+11:00",
+      "outputs": {}
+    },
+    "SkyImport": {
+      "command": "SkyImport.assets, flight_axis and luminance using SkyGate staged callback results",
+      "exitCode": 0,
+      "started": "2026-12-30T00:52:10+11:00",
+      "ended": "2026-12-30T00:52:14+11:00",
+      "outputs": {
+        "SkyGate/luminance.json": "89e143c6a4f9c014965a52bb40fff76287bd10045564dc887a8c85cb0afd291f"
+      }
+    },
+    "Standard": {
+      "command": "python -B Tests/StaticSea/check.py --strict",
+      "exitCode": 0,
+      "started": "2026-12-30T00:51:54+11:00",
+      "ended": "2026-12-30T00:52:15+11:00",
+      "outputs": {
+        "StaticSea/Final/report.json": "5db3a5a4f97ef01ebc80858cc5274240b80db5556f383c6ea410f24fdcc0ca8a",
+        "StaticSea/Final/lap.csv": "adcd1fe877044f504936bbb5acd8b304baca2d13767972202b3c1da16f7c08c2"
+      }
+    },
+    "SurfaceMatch": {
+      "command": "python -B Tests/SurfaceMatch/check.py --live via runpy with failure-frame metrics, re-raising original exception",
+      "exitCode": 1,
+      "started": "2026-12-30T00:52:14+11:00",
+      "ended": "2026-12-30T00:52:30+11:00",
+      "outputs": {
+        "SurfaceMatch/diagnostic.json": "3f311cd1943cc3af2db13891e76a5137a0449a9df96ccc4350da8a34bf9cb140"
+      }
+    },
+    "StaticSea": {
+      "command": "python -B Tests/StaticSea/check.py --strict --pole-sweep",
+      "exitCode": 1,
+      "started": "2026-12-30T00:52:15+11:00",
+      "ended": "2026-12-30T00:52:33+11:00",
+      "outputs": {
+        "StaticSea/Final/pole-report.json": "3a92d5791154e946d35e815dd39126c89b34778a8996b77c81f27ac9e8103912",
+        "StaticSea/Final/pole-lap.csv": "adcd1fe877044f504936bbb5acd8b304baca2d13767972202b3c1da16f7c08c2"
+      }
+    },
+    "GlobeFit": {
+      "command": "python -B Tests/GlobeFit/check.py",
+      "exitCode": 0,
+      "started": "2026-12-30T00:52:33+11:00",
+      "ended": "2026-12-30T00:52:37+11:00",
+      "outputs": {
+        "GlobeFit/report.json": "689c06ca505a5f3550ddc1e8fb73735863d1cf96ab9aac242973f281cd19acc3"
+      }
+    }
+  },
+  "protectedIdentical": true,
+  "changedOnDiskDuringRun": [],
+  "changedInCopyDuringRun": []
+}

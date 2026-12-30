@@ -1,0 +1,35 @@
+$ node --test --test-reporter=spec Tests/Fencing/motion.test.mjs
+✔ local, boot-pivot gait faces actual displacement; idle breath is restrained and reset is reversible (6.0073ms)
+✔ idle boarders face a real opponent, while keel up is inverted and market strangers are neutral (1.9801ms)
+✔ signed personal hits kick the gunner, stagger the actual victim and resolve once per signal (3.2523ms)
+✔ cutlass: stroke grows to the live chest from the posed weapon, then clears (1.6036ms)
+✔ bullet: stroke grows to the live chest from the posed weapon, then clears (0.9191ms)
+✔ ignore cannon, bounty, stale, future, self, absent, cross-layer, wrong-ship and detached hits (0.7689ms)
+✔ no leakage or snapshot replay across camera switches, reparent, respawn, rewind or reset (1.2549ms)
+✔ a side hit knocks the shooter away from its source, even mid-shot and inverted (1.049ms)
+✔ 24 concurrent signed strokes share a buffer, handle overlap and release in repeated view cycles (16.1664ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 111.557
+exit: 0
+
+$ python -B Tests/Fencing/compile.py
+PASS: C# 9, Unity managed + HDRP references, 13 source files, 91136 bytes (temporary DLL).
+exit: 0
+
+$ python -B Tests/Fencing/compile.py --cached
+PASS: C# 9, Unity managed + HDRP references, 2 source files, 18944 bytes (temporary DLL).
+exit: 0
+
+$ node Tests/Fencing/webgl.mjs
+PASS cutlass close view { extraDraws: 1, changed: 7212 }
+PASS cutlass walking camera { extraDraws: 1, changed: 1544 }
+PASS bullet close view { extraDraws: 1, changed: 4359 }
+PASS bullet walking camera { extraDraws: 1, changed: 783 }
+PASS: WebGL frame samples: 60 (640, 360) contact sheet: (1928, 1088)
+exit: 0

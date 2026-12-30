@@ -1,0 +1,17 @@
+Command (Tests/MarketFix): export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1; dotnet build ../Trials/Trials.csproj -c Release --artifacts-path 'D:/space pirates/Evidence/MarketFix/final/Trials' --disable-build-servers -v:q -p:NuGetAudit=false -p:RestoreConfigFile='D:/space pirates/Tests/TradeAudit/NuGet.Config' && dotnet 'D:/space pirates/Evidence/MarketFix/final/Trials/bin/Trials/release/Trials.dll' 
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.12
+Lap Keelwing: 161.3s, altitude 285.0
+Lap Silk Knife: 148.6s, altitude 285.0
+Lap Shearwater: 185.3s, altitude 285.0
+Lap Secondhand Ghost: 171.0s, altitude 285.0
+Drive drill Keelwing vs Silk Knife: Drifting  Drive  Sailing, range 47, fleet 2, hold 160 / 
+Drive drill Silk Knife vs Shearwater: Drifting  Drive  Sailing, range 46, fleet 2, hold 160 / 
+Drive drill Shearwater vs Secondhand Ghost: Drifting  Drive  Sailing, range 50, fleet 2, hold 160 / 
+Drive drill Secondhand Ghost vs Keelwing: Drifting  Drive  Sailing, range 48, fleet 2, hold 160 / 
+Soak: 108000 ticks  60 game minutes  19 max simultaneous breaches  avg snapshot 3921 B / worst 5042 B  wall 2.72s
+Exit: 0

@@ -1,0 +1,90 @@
+{
+  "run": "20261229T075942.576497Z",
+  "sourceSha256": "cac1929bfcf85fca768e40402e84a8c6191c5c104d80b2a2a9be7402b8ff025c",
+  "cases": [
+    {
+      "label": "blur",
+      "emitted": [
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "trim": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "pause/resume",
+      "emitted": [
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "pause"
+        },
+        {
+          "op": "pause"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "trim": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "leave/relaunch",
+      "emitted": [
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "stop"
+        },
+        {
+          "op": "start",
+          "mode": "solo",
+          "design": 2,
+          "crew": 4,
+          "raid": false,
+          "address": "",
+          "code": "",
+          "port": 0,
+          "name": "Kit",
+          "join": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "trim": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "abnormal close",
+      "menu": true,
+      "launchDisabled": true,
+      "note": "Local flight deck disconnected."
+    }
+  ]
+}

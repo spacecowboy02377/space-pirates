@@ -1,0 +1,37 @@
+Unmodified Flight draw with new station sequence
+PASS: Unity 2022.3 + HDRP API compile (isolated, netstandard2.1)
+PASS: 46 managed signals / real World.Act & Step
+node:internal/process/esm_loader:34
+      internalBinding('errors').triggerUncaughtException(
+                                ^
+
+AssertionError [ERR_ASSERTION]: locked Gun: mounted fittings stay visible
+    at check (file:///D:/space%20pirates/Tests/Berth/test.mjs:27:10)
+    at file:///D:/space%20pirates/Tests/Berth/test.mjs:48:45
+    at ModuleJob.run (node:internal/modules/esm/module_job:218:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:329:24)
+    at async loadESM (node:internal/process/esm_loader:28:7)
+    at async handleMainPromise (node:internal/modules/run_main:113:12) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 4,
+  expected: 3,
+  operator: 'strictEqual'
+}
+
+Node.js v20.11.0
+Factored original pilot predicate, before fix
+PASS: Unity 2022.3 + HDRP API compile (isolated, netstandard2.1)
+Unhandled exception. System.Exception: locked Gun: gate visibility
+   at Trial.Need(Boolean ok, String message)
+   at Trial.<Main>g__Sample|1_1(String label, Signal expected, <>c__DisplayClass1_0&)
+   at Trial.Main(String[] args)
+After both changes
+PASS: Unity 2022.3 + HDRP API compile (isolated, netstandard2.1)
+PASS: 46 managed signals / real World.Act & Step
+PASS: 46 Three signal checks on managed snapshots
+PASS: geometry, light map and 600 frame shader input comparisons
+PASS: 296 yaw / signal / hull checks, min lateral margin 3.71 m
+PASS: broadside Keelwing, no marker / hull intersections
+PASS: 12 cap contacts, max error 0.000000 m; all-hull side margin 4.13 m; bow margin 5.17 m
+PASS: 7 depth-tested CPU projections, 40512 port + 145854 Keelwing triangles

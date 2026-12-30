@@ -1,0 +1,42 @@
+Solar Cutthroats - UnityReady verification
+
+Real workspace: project-only check, matching just the known license error in Evidence/Builds/Unity.log.
+Editor and module: fixtures only. No Editor, live license check, actual native build or player launch.
+Tests use isolated project copies with a stub build command and non-runnable header fixtures.
+
+> cmd.exe /d /v:off /c '.\Tools\UnityReady\READY.cmd --project-only'
+Solar Cutthroats | Unity Windows developer check
+Read-only. This is not a live license check. No compile, build or launch test.
+Editor and module NOT checked. Double-click READY.cmd for the full local check.
+Previous build:
+Unity could not find a valid Editor license to make the Windows game.
+Sign in to Unity Hub yourself. In Settings > Licenses, activate an eligible
+license or ask your team for a seat. You do not need Unity to play Flight Test.
+No existing Builds\Windows output.
+Project: Unity 2022.3.57f1, HDRP 14.0.11, builder, rendering scripts, haze shader and 23 surface inputs.
+After activation, let the project finish importing in Unity and close the Editor.
+Then, from the project root: Tools\UnityReady\READY.cmd --build
+[exit 0]
+
+> python -I -B -S -m unittest discover -s Tests/UnityReady -v
+test_builder_cannot_replace_the_reserved_directory_with_an_old_player (test_ready.UnityReady.test_builder_cannot_replace_the_reserved_directory_with_an_old_player) ... ok
+test_double_click_explains_past_failure_without_running_or_writing (test_ready.UnityReady.test_double_click_explains_past_failure_without_running_or_writing) ... ok
+test_failed_command_cannot_publish_even_a_complete_looking_player (test_ready.UnityReady.test_failed_command_cannot_publish_even_a_complete_looking_player) ... ok
+test_linked_log_is_not_read_or_overwritten (test_ready.UnityReady.test_linked_log_is_not_read_or_overwritten) ... ok
+test_missing_editor_and_incomplete_module_have_distinct_recovery (test_ready.UnityReady.test_missing_editor_and_incomplete_module_have_distinct_recovery) ... ok
+test_missing_shader_bad_manifest_or_project_mismatch_stops_preflight (test_ready.UnityReady.test_missing_shader_bad_manifest_or_project_mismatch_stops_preflight) ... ok
+test_new_native_output_and_changed_log_required_even_after_previous_license_failure (test_ready.UnityReady.test_new_native_output_and_changed_log_required_even_after_previous_license_failure) ... ok
+test_only_exact_opt_in_with_all_prerequisites_can_call_builder (test_ready.UnityReady.test_only_exact_opt_in_with_all_prerequisites_can_call_builder) ... ok
+test_opt_in_invokes_builder_and_reports_fresh_license_error_not_raw_output (test_ready.UnityReady.test_opt_in_invokes_builder_and_reports_fresh_license_error_not_raw_output) ... ok
+test_previous_or_partial_folder_blocks_check_and_build_without_moving_it (test_ready.UnityReady.test_previous_or_partial_folder_blocks_check_and_build_without_moving_it) ... ok
+test_project_only_works_without_an_editor_and_cannot_be_combined_with_build (test_ready.UnityReady.test_project_only_works_without_an_editor_and_cannot_be_combined_with_build) ... ok
+test_sources_and_module_are_not_a_build_or_live_license_check (test_ready.UnityReady.test_sources_and_module_are_not_a_build_or_live_license_check) ... ok
+test_unchanged_log_does_not_blame_historical_license_or_certify_output (test_ready.UnityReady.test_unchanged_log_does_not_blame_historical_license_or_certify_output) ... ok
+test_zero_exit_with_missing_empty_or_invalid_player_is_not_a_pass (test_ready.UnityReady.test_zero_exit_with_missing_empty_or_invalid_player_is_not_a_pass) ... ok
+test_zero_exit_without_any_output_is_not_a_build (test_ready.UnityReady.test_zero_exit_without_any_output_is_not_a_build) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.095s
+
+OK
+[exit 0]

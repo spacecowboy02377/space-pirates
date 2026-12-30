@@ -1,0 +1,88 @@
+baseline | shared sources SHA-256 aa3ad3b3a13916bb2a96906ec71ab0556dd058dc4cda16cf8a141b65387cc1eb
+Live terms during robot route and placement
+  routing @3254 air=9.97 tank=30.00 hp=240.00 lock=34 | Routing to breach • move to cancel |  | Review terms/terms |  | Watch: 
+  FAIL routing lost surrender deadline
+  FAIL routing lost fatal reserve clock
+  placing @3267 air=9.61 tank=30.00 hp=240.00 lock=34 | Deploying · 3.0 s • hold still |  | Review terms/terms | Deploying tool | Watch: 
+  FAIL placing lost surrender deadline
+  FAIL placing lost fatal reserve clock
+  review @3267 air=9.61 tank=30.00 hp=240.00 lock=34 | Deploying · 3.0 s • hold still |  | Review terms/terms | Deploying tool | Crew: DECIDE THEIR FATE   /   30 s,accept,execute
+  autonomous, seal too late @3357 air=7.12 tank=30.00 hp=240.00 lock=34 | Enemy surrendered • 27 s |  | Review terms/terms | Nanites · hands free | Gunnery: primary,terms,next,look,LOOKOUT   /   Mark targets and intercept fire
+  FAIL autonomous robot cannot beat the deadline
+  autonomous, seal too late @3614 air=0.01 tank=30.00 hp=240.00 lock=34 | Enemy surrendered • 18 s |  | Review terms/terms | Nanites · hands free | Gunnery: primary,terms,next,look,LOOKOUT   /   Mark targets and intercept fire
+  FAIL autonomous robot cannot beat the deadline
+  FAIL both clocks must survive placement and autonomous work to the exact loss tick
+  party recalled by loss @3615 air=0.00 tank=30.00 hp=240.00 lock=34 | Air depleted • ship lost |  | Relaunch/volley |  | Crew: tab:8,YOUR CREW,pick:1,pick:-2,pick:15
+Empty suit, fatal leak, hurt miner, inbound lance and off-lock offer
+  mining @3298 air=8.76 tank=0.00 hp=41.53 lock=2 | EVA · 0 s • 2 to refill | Reserve 10s · 2 refill before Hull −9 | Repair/cabin | Extract iron | Trade: 250 CR   /   0 IN HOLD,No contract,dock,ore,course
+  FAIL off-target surrender deadline / Crew shortcut missing
+  FAIL hurt and inbound shot are not represented
+  mining @3299 air=8.73 tank=0.00 hp=40.67 lock=2 | EVA · 0 s • 2 to refill | Reserve 10s · 2 refill before Hull −9 | Repair/cabin | Extract iron | Gunnery: primary,cabin,next,look,LOOKOUT   /   Mark targets and intercept fire
+  FAIL off-target surrender deadline / Crew shortcut missing
+  FAIL hurt and inbound shot are not represented
+  mining @3300 air=8.70 tank=0.00 hp=39.80 lock=2 | EVA · 0 s • 2 to refill | Reserve 10s · 2 refill before Hull −9 | Repair/cabin | Extract iron | Voyage log: Deliveries 0 · Pay 0 cr,Captain · Contracts 0,You: Shots 0 · Robots 0,Boardings 0 · Takedowns 0,Crew claims 0 · Salvage 0
+  FAIL off-target surrender deadline / Crew shortcut missing
+  FAIL hurt and inbound shot are not represented
+  mining @3301 air=8.67 tank=0.00 hp=38.93 lock=2 | EVA · 0 s • 2 to refill | Reserve 10s · 2 refill before Hull −9 | Repair/cabin | Extract iron | Repairs: Reserve 10s · 2 refill before Hull −9,repair,assist,cabin,deck
+  FAIL off-target surrender deadline / Crew shortcut missing
+  FAIL hurt and inbound shot are not represented
+  mining @3302 air=8.65 tank=0.00 hp=38.07 lock=2 | EVA · 0 s • 2 to refill | Reserve 10s · 2 refill before Hull −9 | Repair/cabin | Extract iron | Crew: tab:8,YOUR CREW,pick:1,pick:-2,pick:17
+  FAIL off-target surrender deadline / Crew shortcut missing
+  FAIL hurt and inbound shot are not represented
+  FAIL Crew must lead with explicit review, not pay
+  selected @3302 air=8.65 tank=0.00 hp=38.07 lock=34 | Enemy surrendered • 30 s |  | Review terms/terms | Extract iron | Crew: DECIDE THEIR FATE   /   30 s,accept,execute
+  FAIL terms hid a simultaneous fatal alarm
+  shot resolved @3313 air=8.31 tank=3.33 hp=37.20 lock=34 | Prize secured |  | Assign captain/terms |  | Crew: tab:8,appoint,target:34,ELIGIBLE FOR COMMAND,pick:-2
+  FAIL expired attack cue or missing reserve after capture
+Battery solution versus real incoming and outgoing fire
+  clear shot @0 air=100.00 tank=30.00 hp=240.00 lock=34 |  | 131m ~0.9s · Wind L4m U1m · Lead 0m | Cannon/round |  | Gunnery: 131m ~0.9s · Wind L4m U1m · Lead 0m,primary,round,next,look
+  incoming @2 air=100.00 tank=30.00 hp=240.00 lock=34 | Extracting • stay within 54 m | 133m ~1.1s · Wind L3m U1m · Lead 0m | Missile/round | Extract iron | Gunnery: 133m ~1.1s · Wind L3m U1m · Lead 0m,primary,round,next,look
+  FAIL gun solution or mining masks threat
+  impact @18 air=99.97 tank=30.00 hp=240.00 lock=34 | 1 air leak • R to repair | Reserve 120s · Seal Bow −42 · 2 cabin | Missile/round | Extract iron | Gunnery: 133m ~1.1s · Wind L3m U1m · Lead 0m,primary,round,next,look
+Wounded defender: yield, struck colours, bounty, rescue
+  FAIL no surrender to an absent boarding party
+  under attack @869 air=98.92 tank=1.03 hp=190.40 lock=34 | Deploying · 3.0 s • hold still | Reserve 119s · 2 refill now · cancels Ion drive job | Cutlass/sidearm | Deploying tool | Crew: sword,sidearm,tab:8,yield,HOSTILES • SAME DECK FIRST
+  FAIL deployment hides boarder / surrender cue
+  FAIL do not order a dying worker to hold still
+  FAIL valid surrender precedes combat and log rows
+  colours struck @872 air=98.84 tank=0.93 hp=190.40 lock=34 | Colours struck • 30 s |  | Review crew/terms | Deploying tool | Voyage log: Deliveries 0 · Pay 0 cr,Captain · Contracts 0,You: Shots 0 · Robots 0,Boardings 0 · Takedowns 0,Crew claims 0 · Salvage 0
+  FAIL defenders still consume air under terms
+  rescue pending @1082 air=98.84 tank=0.93 hp=0.00 lock=34 | Rescue skiff • 2 s |  | Rescue pending/terms |  | Voyage log: Deliveries 0 · Pay 0 cr,Awaiting rescue · Contracts 0,You: Shots 0 · Robots 0,Boardings 0 · Takedowns 0,Crew claims 0 · Salvage 0
+  recovered @1113 air=100.00 tank=30.00 hp=240.00 lock=34 |  | 158m ~0.7s · Wind R1m D1m · Lead 0m · Guns: starboard | Storm lance/volley |  | Voyage log: Deliveries 0 · Pay 0 cr,Captain · Contracts 0,You: Shots 0 · Robots 0,Boardings 0 · Takedowns 0,Crew claims 0 · Salvage 0
+Paid receipt, active cutter and suit death through medbay
+  paid @300 air=100.00 tank=30.00 hp=240.00 lock=2 | Anchorage • serviced |  | Market/dock |  | Voyage log: Deliveries 1 · Pay 84 cr,Captain · Contracts 0,Mined: Iron 84 · Gold 0 cr,Last sale 84 cr · 1 crew,Crew: 1 × 84 cr
+  fatal EVA @1469 air=100.00 tank=0.00 hp=6.87 lock=3 | EVA · 0 s • 2 to refill | Suit low · 2 refill | Repairs/cabin | Extract gold | Voyage log: Deliveries 1 · Pay 84 cr,Captain · Contracts 0,Mined: Iron 84 · Gold 0 cr,Last sale 84 cr · 1 crew,Crew: 1 × 84 cr
+  down @1477 air=100.00 tank=0.00 hp=0.00 lock=3 | Medbay · 11 s |  | Storm lance/volley |  | Voyage log: Deliveries 1 · Pay 84 cr,Captain · Contracts 0,Mined: Iron 84 · Gold 0 cr,Last sale 84 cr · 1 crew,Crew: 1 × 84 cr
+  FAIL medbay cannot advertise weapons or steering
+  revived @1807 air=100.00 tank=30.00 hp=240.00 lock=3 |  |  | Mine/course |  | Voyage log: Deliveries 1 · Pay 84 cr,Captain · Contracts 0,Mined: Iron 84 · Gold 0 cr,Last sale 84 cr · 1 crew,Crew: 1 × 84 cr
+Mine to last breath, air loss and relaunch
+  final reserve @3609 air=0.15 tank=30.00 hp=240.00 lock=2 | 1 air leak • R to repair | Reserve <1s · Hull seal 19s · too late · try docking | Stop mining/course | Extract iron | Watch: 
+  lost @3615 air=0.00 tank=30.00 hp=240.00 lock=2 | Air depleted • ship lost |  | Relaunch/volley |  | Gunnery: primary,volley,next,FOCUS   /   Z,area:0
+  FAIL wreck cannot order a volley
+  relaunched @3765 air=100.00 tank=30.00 hp=240.00 lock=2 |  |  | Mine/course |  | Voyage log: Deliveries 0 · Pay 0 cr,Captain · Contracts 0,You: Shots 0 · Robots 0,Boardings 0 · Takedowns 0,Crew claims 0 · Salvage 0
+Active cutter, hull split and relaunch
+  lost @1 air=100.00 tank=30.00 hp=240.00 lock=2 | Split • ship lost |  | Relaunch/volley |  | Gunnery: primary,volley,next,FOCUS   /   Z,area:0
+  FAIL wreck cannot order a volley
+  relaunched @152 air=100.00 tank=30.00 hp=240.00 lock=2 |  |  | Mine/course |  | Voyage log: Deliveries 0 · Pay 0 cr,Captain · Contracts 0,You: Shots 0 · Robots 0,Boardings 0 · Takedowns 0,Crew claims 0 · Salvage 0
+Solo EVA job: refill beats hold still
+  empty during deployment @902 air=98.84 tank=0.00 hp=238.27 lock=2 | Deploying · 1.6 s • hold still | Reserve 119s · 2 refill now · cancels Keel job | Repairs/cabin | Deploying tool | Watch: 
+  FAIL critical job: escape overrides instruction, not meter
+Medbay, crew-held terms and reserve deadline
+  down while mate holds terms @1177 air=99.89 tank=0.00 hp=0.00 lock=34 | Medbay · 11 s |  | Storm lance/volley |  | Crew: DECIDE THEIR FATE   /   30 s,accept,execute
+  FAIL recovery, terms and reserve clocks must coexist
+  FAIL no unusable authority while down
+  recovered before terms lapse @1507 air=90.76 tank=30.00 hp=240.00 lock=34 | Enemy surrendered • 19 s |  | Review terms/terms |  | Crew: DECIDE THEIR FATE   /   19 s,accept,execute
+Remote full berths and last snapshot before withdrawal
+  remote @1080 | Enemy surrendered • 1 s |  | ,,execute,board
+  FAIL both independent clocks and a refill path under terms
+Two parties, first deadline expires while aiming elsewhere
+  competing deadlines @60 air=100.00 tank=30.00 hp=240.00 lock=36 |  | 136m · Obstructed sightline · change angle | Cannon/round |  | Crew: tab:8,YOUR CREW,pick:1,pick:17,pick:18
+  FAIL earliest first, not ship insertion order
+  FAIL do not hijack a live gun lock
+  one frame left @899 air=100.00 tank=30.00 hp=240.00 lock=36 |  | 136m · Obstructed sightline · change angle | Solar laser/round |  | Crew: tab:8,YOUR CREW,pick:1,pick:17,pick:18
+  FAIL deadline survives every weapon change to the last tick
+  first lapsed @900 air=100.00 tank=30.00 hp=240.00 lock=36 |  | 136m · Obstructed sightline · change angle | Solar laser/round |  | Crew: tab:8,YOUR CREW,pick:1,pick:17,pick:18
+  FAIL next still-live offer replaces expired one without stale actions
+  all lapsed @960 air=100.00 tank=30.00 hp=240.00 lock=34 |  |  | Solar laser/round |  | Crew: board,tab:8,YOUR CREW,pick:1,pick:17
+11 scenarios, 92 checks, 37 failures
+exit 1

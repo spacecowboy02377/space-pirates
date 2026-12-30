@@ -1,0 +1,117 @@
+{
+  "sdk": "8.0.408",
+  "inputs": {
+    "Playtest/qa/prize.mjs": "e80ce8f37eb3d5ef3ef50c27fa761f0f6d71ea8bb70081408259a2918cc33640",
+    "Tests/BoardBalance/Clash.cs": "d5fd010dec413decc74026c90eac7620abce397ded28db997117d54540705e63",
+    "Tests/BoardBalance/Match.cs": "4362c1cb08a4297f1c13ef3b3b8f3bf4de275894f1a246c8efb85ae870d15de0",
+    "Tests/BoardBalance/Pressure.cs": "6af4c4a308c0a12b74aa8c372f88e2fbc3c99ee803620da37cc7aa005a7bfa25",
+    "Tests/BoardBalance/Program.cs": "0444dfc8abea8bc0dffe13d6a6c4d1dfe24fc5a29c56c157c4d4372e57cf232e",
+    "Tests/BoardBalance/Tactics.cs": "d31afe3b071eaab8fbed3920b5be3a6abf9c48c25bf78c8f6c212444e016e728",
+    "Tests/DefendWatch/check.py": "e2668c69cbd474db57c096b072ca9db9ec596808a60618b55f816c4d3ef6f9d1",
+    "Tests/DefendWatch/DefendWatch.csproj": "ae04fafac58806bc20f82f799136d4a680ca5ecc4a289cbed2c5125d0f599725",
+    "Tests/DefendWatch/global.json": "c92a4addb2f19b4c3ebc4d71dadd40746ac9394891851ee2a2fc85ba556be349",
+    "Tests/DefendWatch/Prize.cs": "d4674a6fb517bee148aa5b915a4e7838765aa0830dfbc9e145c09a4211423f4f",
+    "Tests/DefendWatch/Program.cs": "7704da76d07fd599cde9cf44c8c7711e347b114ef4ddb42d32e73f53db1ac7f9",
+    "Tests/FirstWatch/Program.cs": "ae61d903fc5c2571168ba9f2e66569da97b21c25fd8db8e78a3050f68337bd32",
+    "Tests/Repel/ConsoleOutput.cs": "252adcb8dc1ab11aea349296d8f42a0892cebb6ff18193f6c3ce409e3fe42ac6",
+    "Tests/Repel/Program.cs": "8d2315d8c48fb3502ddbd29e445ccb8c40c9f4c3db5a812dc39e79e21cfa0778",
+    "Tests/Repel/repel.patch": "56704ced5f4231f653c47b49991451dfd8ee84b823f7b957ca23306e9255ffcd",
+    "Tests/Repel/Solo.cs": "edb7049646ed779d4bd60291d13c3b9b3d16178a825a8c09ddd07d73b826040b",
+    "Tests/Repel/Supply.cs": "f0afdf60a11f10f21e84225b4586d368692681f082f8ff707edae89e010964be",
+    "Tests/Repel/Tactics.cs": "d296e9b002ff27851cf6c8af23b371225eb13387c96f2cc4e9974fe8a808825c",
+    "Tests/Session/DeckChecks.cs": "090f51262d1ce72aaf9b394a02a06bf868ebd73895648d1b626c80fe7e163175",
+    "Tests/Session/LobbyChecks.cs": "d19d246460c7c88a5bba9511bbb9fff24678216cb78eef6dd30f488eab3bca94",
+    "Tests/Simulation/AwayTeam.cs": "c04fe251761f0fb81e6b604284cef3d244da14ca67c89feba62d6fa47e110580",
+    "Tests/Simulation/Boarding.cs": "73cd737d1a04991bac0d9e12e14354f60643383a5a4d929be466014e264f1c63",
+    "Tests/Simulation/Checks.cs": "e35f4c4dddf39b7ac391e9762d2e3e8a2cedc695d522faa782a7cc3be6482fe4",
+    "Tests/Simulation/Damage.cs": "67f8da6481539c07b51838ac4d7d1d66fca1406cab09e3929e6d3e66aa5b55d3",
+    "Tests/Simulation/FleetLife.cs": "921a6da7e3ed174f4d3db821f4cbc50b4d174c0c607e5a0258d492dc92f4fa53",
+    "Tests/Simulation/Flight.cs": "173248b064cf9d1e18f6eb85fad9758de2c3a66418e7394fb0a8f16c00c775f3",
+    "Tests/Simulation/Gunnery.cs": "08d41b5a57ecf45d026aecca2e724b5c17ea9baf0fc41f0eb9eecd135132b842",
+    "Tests/Simulation/LaunchClearance.cs": "5a38e2def45e476f017f4d5671662461e0193920671fb514c28dedb4e46ac4cd",
+    "Tests/Simulation/Salvage.cs": "a9bb4e929a624490698aa3dab9702c69f65a977f2e94464c67cfd9c907bcc32c",
+    "Tests/Simulation/Squadron.cs": "35d15c45473a2256b7f93faf5cba2de2cf07555eddc24e408f65357c08d5b8fa",
+    "Tests/Simulation/WeatherDeck.cs": "790bb5b0d8c48a25afd68618d73b1da2fd9281f97084392dd1075790378533c5",
+    "Tests/Trials/Program.cs": "d04ce03686072d24680be44e35c12b41e5a3778dc572c6c0b8062c56053d2753",
+    "Tests/WatchAudit/Battle.cs": "813596f5c9adf89c95e7ef94db4612ce2e7c4c7c3ee12b405cd573e543b80d7b",
+    "Tests/WatchAudit/FleetOrders.cs": "b2d1cab2b603b2c8b12bcbf4c6c09b8a68a55e8115513b8237a71fa7a0ea6a78",
+    "Tests/WatchAudit/NuGet.Config": "9508cae5f76364f56e80eb97cb16493977243cf38e5cca6284e3d74f83b20a2c",
+    "Tests/WatchAudit/Pressure.cs": "bd70ffa7439c61e5cf357bf4a677db8f7e38f58eeb258875d16801a2eb463d59",
+    "Tests/WatchAudit/Program.cs": "55f0477a282c23318b4a11f4663f964abc2e716431e0b6bb2e1f8aa740109061",
+    "Tests/WatchAudit/run.py": "96a551d77ef87a6fe97eca89f4d057c230962da16d4b84b6f957b02c546f5da5",
+    "Tests/WatchAudit/Takeover.cs": "c142833e250b42c58a3b9a2f43c70ecf84b25721daaad77e0f15482c5257ecd8",
+    "Tests/WatchFix/check.py": "21fef328c27787d205352c1ba74a6b2e58078768c324fd3933b3046e2e939b02",
+    "Tests/WatchFix/FireOrders.cs": "880436a68c04be0b0f566f29d68f2bc822ac9575ecf50903104baefa5be50ab6",
+    "Tests/WatchFix/Orders.cs": "cf837da2da57410f9f775b50f411530774b9a545e531edfd02d5e1e9cc031f4a",
+    "Unity/Assets/Scripts/Session/Callsigns.cs": "97498e88855bd4531c285063fa30e7706607d066334ac1f0946e38f89614071d",
+    "Unity/Assets/Scripts/Session/Codec.cs": "0b7b0a4d137ae0a18b37ea8d0fe8876eb86577cb74ca5dbbc7031b4b18558f66",
+    "Unity/Assets/Scripts/Session/Explain.cs": "fe721f84abacff34aeb25d2d3d0dc5658ddd643787c71b645e30d10e426f1ca3",
+    "Unity/Assets/Scripts/Session/FirstWatch.cs": "fb804e49adfb274cd7bdba6b88e9d2f056ecc873c664e55dd8b2aee58627b596",
+    "Unity/Assets/Scripts/Session/GameSession.cs": "703a37eeb5a5e71986b8205dcd24bbb186b0065ab3091cdf4424cc07846188d0",
+    "Unity/Assets/Scripts/Session/GunDirector.cs": "589ea6779b4519b841a1c107ac180bcb9b6202d8b06bc6a863363963e2d67505",
+    "Unity/Assets/Scripts/Session/Instruments.cs": "ccdec7dd7fdfdc732ea281f0681cd0ae3f727a36c6702a1f9a86d64661b70b63",
+    "Unity/Assets/Scripts/Session/Panels.cs": "180ec00a03e9b10b31cdb026d3bba8631e46d101bb973d3aabaa39c86e4fbd27",
+    "Unity/Assets/Scripts/Session/ShipLog.cs": "700cedf82f872037917d31d86ea25d86484a1c4aa9306227586633e00d71082d",
+    "Unity/Assets/Scripts/Session/SoloSlot.cs": "6bb9d4fcf5c9e1b0efb398915bde2fb7333102a0a1d76d995c2384b8b446dee1",
+    "Unity/Assets/Scripts/Session/Telemetry.cs": "6f740dc156cfaa5e8e4b7f8ddbae2c43709a74c238cdd8cc3321fd7d878cb667",
+    "Unity/Assets/Scripts/Session/Triage.cs": "fd39295babe367cac51d1ed8de7e930188da2c4a279b386ec2a664d2edcef046",
+    "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+    "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+    "Unity/Assets/Scripts/Simulation/Damage.cs": "667c3f89e39ef7238e00fb796c0a54e9c7b28d24844fe962a0719c90badae8f0",
+    "Unity/Assets/Scripts/Simulation/Exchange.cs": "84b08c7d3691551554b090314b78585cf62215a6bafcb167417dd23ed0d956e8",
+    "Unity/Assets/Scripts/Simulation/Fleet.cs": "fd6f0c29e39bb34c918ad0fd9db8c5d0256857bb303ff82b9dd997f6610567d7",
+    "Unity/Assets/Scripts/Simulation/Guns.cs": "49725059469e50eab75fbca83d8b7c6f5f895471de0bc8ad3b1a594d2a005a1f",
+    "Unity/Assets/Scripts/Simulation/Navigation.cs": "3e67bc5a67e181b4d67067f31f7a377bbb36de0116a0f2ebe1cc6981814e1d73",
+    "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+    "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+    "Unity/Assets/Scripts/Simulation/Prize.cs": "67412a686e679d2333579ea585acd7350ea27b8c8b6e0051d4a19a223f61a1a2",
+    "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+    "Unity/Assets/Scripts/Simulation/WalkUp.cs": "0730225f0016ef487669f528d1aeda748d71fc9b9372c8b17233ed065bd666bc",
+    "Unity/Assets/Scripts/Simulation/Watch.cs": "dc041572ccd1824caf03c74710c2c19e853c7e54d0f12537519aaf2dae719cf1",
+    "BoundFleet.cs": "30047cff38c72ddabeca972069b9ac69396c0f68f3bbb68c936269162252ca23"
+  },
+  "results": {
+    "DefendWatch": {
+      "exit": 0,
+      "sha256": "7ee5701d0da2f648710c7241978f0d1397dd6577071382ad1ae06b02511c68fc"
+    },
+    "Repel": {
+      "exit": 0,
+      "sha256": "bbbf7503070cb5bc17c2ab013062ba477474ae93f96eed976f2ddd4973b1975c"
+    },
+    "BoardBalance": {
+      "exit": 0,
+      "sha256": "0df9d965a810d5617d7335374d804e7c45161ece1683e09193a329a1f144c28b"
+    },
+    "FirstWatch": {
+      "exit": 0,
+      "sha256": "85239c0420373ca64c71459749eeeb7280f2def4c018b0eb169c2cd78ac4abe2"
+    },
+    "Simulation": {
+      "exit": 0,
+      "sha256": "e9e0230cc999a1b3e40f9fc565f95bd29cf4f0f1225fba2144e924a9478b082e"
+    },
+    "Session": {
+      "exit": 0,
+      "sha256": "9d5a433746a152716ba7b94027575b069bb568bae46139a7f412b02685529232"
+    },
+    "Trials": {
+      "exit": 0,
+      "sha256": "68ff23d47bd45e7a6dad8216ab41f1d56cb1ac5c538b60afa9206af27d7c207b"
+    },
+    "WatchAudit": {
+      "exit": 0,
+      "sha256": "c45c36a00a94e592262b750ac8f0338a3802b2159cbf7150bcff3fcdadb10f6a",
+      "counts": {
+        "pass": 648
+      }
+    },
+    "WatchFix": {
+      "exit": 0,
+      "sha256": "5485048592c29543bf033292ea899fb8b7bb1d8e83ee3179480b98d70d0833a4",
+      "counts": {
+        "pass": 72
+      }
+    }
+  }
+}

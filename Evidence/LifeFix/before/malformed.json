@@ -1,0 +1,458 @@
+{
+  "scenario": "malformed",
+  "clean": false,
+  "unowned": 844,
+  "errors": [
+    "Fleet/02 extra byte: 52 unowned",
+    "Fleet/02 short last index: 51 unowned",
+    "Fleet/02 bad last index: 51 unowned",
+    "Fleet/02 PNG: 1 unowned",
+    "FleetLOD/02 extra byte: 27 unowned",
+    "FleetLOD/02 short last index: 26 unowned",
+    "FleetLOD/02 bad last index: 26 unowned",
+    "FleetLOD/02 PNG: 1 unowned",
+    "Fleet/05 extra byte: 47 unowned",
+    "Fleet/05 short last index: 46 unowned",
+    "Fleet/05 bad last index: 46 unowned",
+    "Fleet/05 PNG: 1 unowned",
+    "FleetLOD/05 extra byte: 21 unowned",
+    "FleetLOD/05 short last index: 20 unowned",
+    "FleetLOD/05 bad last index: 20 unowned",
+    "FleetLOD/05 PNG: 1 unowned",
+    "Fleet/10 extra byte: 45 unowned",
+    "Fleet/10 short last index: 44 unowned",
+    "Fleet/10 bad last index: 44 unowned",
+    "Fleet/10 PNG: 1 unowned",
+    "FleetLOD/10 extra byte: 21 unowned",
+    "FleetLOD/10 short last index: 20 unowned",
+    "FleetLOD/10 bad last index: 20 unowned",
+    "FleetLOD/10 PNG: 1 unowned",
+    "Fleet/24 extra byte: 49 unowned",
+    "Fleet/24 short last index: 48 unowned",
+    "Fleet/24 bad last index: 48 unowned",
+    "Fleet/24 PNG: 1 unowned",
+    "FleetLOD/24 extra byte: 22 unowned",
+    "FleetLOD/24 short last index: 21 unowned",
+    "FleetLOD/24 bad last index: 21 unowned",
+    "FleetLOD/24 PNG: 1 unowned"
+  ],
+  "rejections": 34,
+  "details": [
+    {
+      "label": "Fleet/02 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 46,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "Fleet/02 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 45,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "Fleet/02 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 45,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "Fleet/02 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/02",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "FleetLOD/02 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 4,
+        "Mesh FleetMesh.cs:150": 19,
+        "Texture2D FleetMesh.cs:110": 4
+      }
+    },
+    {
+      "label": "FleetLOD/02 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 4,
+        "Mesh FleetMesh.cs:150": 18,
+        "Texture2D FleetMesh.cs:110": 4
+      }
+    },
+    {
+      "label": "FleetLOD/02 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 4,
+        "Mesh FleetMesh.cs:150": 18,
+        "Texture2D FleetMesh.cs:110": 4
+      }
+    },
+    {
+      "label": "FleetLOD/02 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/02",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "Fleet/05 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 43,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/05 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 42,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/05 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 42,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/05 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/05",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "FleetLOD/05 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 15,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/05 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 14,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/05 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 14,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/05 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/05",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "Fleet/10 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 41,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/10 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 40,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/10 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 40,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/10 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/10",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "FleetLOD/10 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 15,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/10 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 14,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/10 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 14,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/10 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/10",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "Fleet/24 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 45,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/24 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 44,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/24 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 2,
+        "Mesh FleetMesh.cs:150": 44,
+        "Texture2D FleetMesh.cs:110": 2
+      }
+    },
+    {
+      "label": "Fleet/24 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/24",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "FleetLOD/24 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 16,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/24 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 15,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/24 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {
+        "Material FleetMesh.cs:116": 3,
+        "Mesh FleetMesh.cs:150": 15,
+        "Texture2D FleetMesh.cs:110": 3
+      }
+    },
+    {
+      "label": "FleetLOD/24 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/24",
+      "left": {
+        "Texture2D FleetMesh.cs:110": 1
+      }
+    },
+    {
+      "label": "HBR1 tail",
+      "exception": "InvalidDataException",
+      "Message": "Trailing harbor data",
+      "left": {}
+    },
+    {
+      "label": "HCR1 tail",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected HCR1 length",
+      "left": {}
+    }
+  ],
+  "allocated": {},
+  "cache": {
+    "Material Finish.cs:52": 60,
+    "Material FleetMesh.cs:116": 22,
+    "Mesh FleetMesh.cs:150": 240,
+    "Mesh Harbor.cs:95": 1,
+    "Mesh Heraldry.cs:145": 1,
+    "Mesh StallSigns.cs:52": 1,
+    "Texture2D FleetMesh.cs:110": 22
+  },
+  "calls": {
+    "frames": 52,
+    "highIncludingBorrowed": 1505,
+    "direct": 19,
+    "cascaded": 2370,
+    "duplicateRoots": 0,
+    "duplicateAssets": 0,
+    "created": 3580,
+    "retired": 2389,
+    "borrowed": 40,
+    "sites": [
+      {
+        "site": "GameObject",
+        "created": 665,
+        "retired": 665,
+        "live": 0,
+        "peak": 108
+      },
+      {
+        "site": "Material Finish.cs:52",
+        "created": 60,
+        "retired": 0,
+        "live": 60,
+        "peak": 60
+      },
+      {
+        "site": "Material FleetMesh.cs:116",
+        "created": 88,
+        "retired": 0,
+        "live": 88,
+        "peak": 88
+      },
+      {
+        "site": "Mesh FleetMesh.cs:150",
+        "created": 944,
+        "retired": 0,
+        "live": 944,
+        "peak": 944
+      },
+      {
+        "site": "Mesh Harbor.cs:95",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Heraldry.cs:145",
+        "created": 2,
+        "retired": 1,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh StallSigns.cs:52",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "MeshFilter",
+        "created": 529,
+        "retired": 529,
+        "live": 0,
+        "peak": 92
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 529,
+        "retired": 529,
+        "live": 0,
+        "peak": 92
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:110",
+        "created": 96,
+        "retired": 0,
+        "live": 96,
+        "peak": 96
+      },
+      {
+        "site": "Transform",
+        "created": 665,
+        "retired": 665,
+        "live": 0,
+        "peak": 108
+      }
+    ]
+  }
+}

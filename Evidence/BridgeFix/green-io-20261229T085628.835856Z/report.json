@@ -1,0 +1,61 @@
+{
+  "run": "20261229T085628.835856Z",
+  "completed": true,
+  "failures": [
+    "unrecoverable mid-run damage is not overwritten",
+    "a different externally restored ledger is not clobbered",
+    "restoring the original copies allows retry without duplicate charges"
+  ],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-io-20261229T085628.835856Z/Saves",
+      "dll_sha256": "0187e14cdcd5cf1fb2916eb4f3396f37369445245f265ceca3943aa6b923a648"
+    },
+    {
+      "event": "boot",
+      "pid": 32020,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:65288"
+    },
+    {
+      "event": "PASS blocked replace reports failure without damaging either copy",
+      "status": "Unable to save loadout at port"
+    },
+    {
+      "event": "PASS failed write does not suppress a retry",
+      "status": "Loadout saved at port"
+    },
+    {
+      "event": "FAIL unrecoverable mid-run damage is not overwritten",
+      "status": "Loadout saved at port",
+      "primary": "b'{\"credits\":65,\"kit\":1,\"blade\":1,\"gun\":0,\"design\":2,\"plates\":0,\"rig\":0,\"level\":0,\"contract\":0,\"crawl\":false}'",
+      "backup": "b'{\"credits\":65,\"kit\":1,\"blade\":1,\"gun\":0,\"design\":2,\"plates\":0,\"rig\":0,\"level\":0,\"contract\":0,\"crawl\":false}'"
+    },
+    {
+      "event": "FAIL a different externally restored ledger is not clobbered",
+      "status": "Loadout saved at port"
+    },
+    {
+      "event": "FAIL restoring the original copies allows retry without duplicate charges",
+      "saved": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "child exited",
+      "pid": 32020,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

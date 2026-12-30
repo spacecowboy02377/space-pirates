@@ -1,0 +1,784 @@
+{
+  "reference": "before",
+  "candidate": "after",
+  "repeat": "repeat",
+  "build": "tryD",
+  "identical_AA": 13,
+  "driver": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "size": [
+      1600,
+      900
+    ],
+    "quality": 1,
+    "post": 1,
+    "lods": 4
+  },
+  "browser": "159.0.8154.113",
+  "notes": "Each pair is [before,after]. main, bow and shadow fields are [submissions, triangles] for that model; Bow is included in main. scene includes other ships and post passes. extra_tri = main, shadow, scene. Pixel threshold: max absolute RGB channel >10 out of 255. Distances are from camera to ship root, not lens to figurehead.",
+  "views": {
+    "helm": {
+      "type": "Orbit",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 32.16,
+      "visible_delta_pixels_gt10": 18348,
+      "bbox_gt10": [
+        685,
+        632,
+        906,
+        838
+      ],
+      "main_ghost": [
+        [
+          54,
+          172142
+        ],
+        [
+          54,
+          174646
+        ]
+      ],
+      "main_bow": [
+        [
+          10,
+          26432
+        ],
+        [
+          10,
+          28936
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 277,
+          "triangles": 667296
+        },
+        {
+          "calls": 277,
+          "triangles": 672304
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "quarter": {
+      "type": "Orbit",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 34.89,
+      "visible_delta_pixels_gt10": 8708,
+      "bbox_gt10": [
+        320,
+        539,
+        465,
+        693
+      ],
+      "main_ghost": [
+        [
+          54,
+          172142
+        ],
+        [
+          54,
+          174646
+        ]
+      ],
+      "main_bow": [
+        [
+          10,
+          26432
+        ],
+        [
+          10,
+          28936
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 281,
+          "triangles": 690856
+        },
+        {
+          "calls": 281,
+          "triangles": 695864
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "face": {
+      "type": "inspection",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 25.99,
+      "visible_delta_pixels_gt10": 88701,
+      "bbox_gt10": [
+        562,
+        298,
+        1037,
+        755
+      ],
+      "main_ghost": [
+        [
+          53,
+          168362
+        ],
+        [
+          53,
+          170866
+        ]
+      ],
+      "main_bow": [
+        [
+          10,
+          26432
+        ],
+        [
+          10,
+          28936
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 273,
+          "triangles": 657518
+        },
+        {
+          "calls": 273,
+          "triangles": 662526
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "oblique": {
+      "type": "inspection",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 24.66,
+      "visible_delta_pixels_gt10": 79212,
+      "bbox_gt10": [
+        478,
+        312,
+        901,
+        772
+      ],
+      "main_ghost": [
+        [
+          51,
+          162782
+        ],
+        [
+          51,
+          165286
+        ]
+      ],
+      "main_bow": [
+        [
+          10,
+          26432
+        ],
+        [
+          10,
+          28936
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 284,
+          "triangles": 738950
+        },
+        {
+          "calls": 284,
+          "triangles": 743958
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "broad": {
+      "type": "inspection",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 24.06,
+      "visible_delta_pixels_gt10": 37203,
+      "bbox_gt10": [
+        358,
+        328,
+        613,
+        666
+      ],
+      "main_ghost": [
+        [
+          40,
+          158558
+        ],
+        [
+          40,
+          161062
+        ]
+      ],
+      "main_bow": [
+        [
+          9,
+          26424
+        ],
+        [
+          9,
+          28928
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 261,
+          "triangles": 724806
+        },
+        {
+          "calls": 261,
+          "triangles": 729814
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "hull": {
+      "type": "Orbit",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 62.14,
+      "visible_delta_pixels_gt10": 795,
+      "bbox_gt10": [
+        520,
+        579,
+        560,
+        623
+      ],
+      "main_ghost": [
+        [
+          54,
+          172142
+        ],
+        [
+          54,
+          174646
+        ]
+      ],
+      "main_bow": [
+        [
+          10,
+          26432
+        ],
+        [
+          10,
+          28936
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 292,
+          "triangles": 752478
+        },
+        {
+          "calls": 292,
+          "triangles": 757486
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "belly": {
+      "type": "Orbit",
+      "tier": "near",
+      "state": 0,
+      "frame": 233,
+      "metres_to_root": 42.09,
+      "visible_delta_pixels_gt10": 3314,
+      "bbox_gt10": [
+        440,
+        170,
+        545,
+        260
+      ],
+      "main_ghost": [
+        [
+          54,
+          172142
+        ],
+        [
+          54,
+          174646
+        ]
+      ],
+      "main_bow": [
+        [
+          10,
+          26432
+        ],
+        [
+          10,
+          28936
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 283,
+          "triangles": 692214
+        },
+        {
+          "calls": 283,
+          "triangles": 697222
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "sun": {
+      "type": "inspection",
+      "tier": "near",
+      "state": 0,
+      "frame": 13,
+      "metres_to_root": 26.3,
+      "visible_delta_pixels_gt10": 80724,
+      "bbox_gt10": [
+        562,
+        290,
+        1011,
+        718
+      ],
+      "main_ghost": [
+        [
+          51,
+          168346
+        ],
+        [
+          51,
+          170850
+        ]
+      ],
+      "main_bow": [
+        [
+          8,
+          26416
+        ],
+        [
+          8,
+          28920
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 192,
+          "triangles": 536458
+        },
+        {
+          "calls": 192,
+          "triangles": 538962
+        }
+      ],
+      "extra_tri": [
+        2504,
+        0,
+        2504
+      ]
+    },
+    "flash": {
+      "type": "inspection",
+      "tier": "near",
+      "state": 0,
+      "frame": 1,
+      "metres_to_root": 26.3,
+      "visible_delta_pixels_gt10": 78173,
+      "bbox_gt10": [
+        562,
+        290,
+        1000,
+        718
+      ],
+      "main_ghost": [
+        [
+          51,
+          168346
+        ],
+        [
+          51,
+          170850
+        ]
+      ],
+      "main_bow": [
+        [
+          8,
+          26416
+        ],
+        [
+          8,
+          28920
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 191,
+          "triangles": 534126
+        },
+        {
+          "calls": 191,
+          "triangles": 536630
+        }
+      ],
+      "extra_tri": [
+        2504,
+        0,
+        2504
+      ]
+    },
+    "split": {
+      "type": "Orbit",
+      "tier": "near",
+      "state": 3,
+      "frame": 285,
+      "metres_to_root": 124.55,
+      "visible_delta_pixels_gt10": 70,
+      "bbox_gt10": [
+        253,
+        473,
+        260,
+        491
+      ],
+      "main_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "main_bow": [
+        [
+          8,
+          26416
+        ],
+        [
+          8,
+          28920
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 190,
+          "triangles": 654696
+        },
+        {
+          "calls": 190,
+          "triangles": 659704
+        }
+      ],
+      "extra_tri": [
+        2504,
+        2504,
+        5008
+      ]
+    },
+    "fracture": {
+      "type": "inspection",
+      "tier": "near",
+      "state": 3,
+      "frame": 321,
+      "metres_to_root": 110.01,
+      "visible_delta_pixels_gt10": 64331,
+      "bbox_gt10": [
+        638,
+        323,
+        1019,
+        702
+      ],
+      "main_ghost": [
+        [
+          47,
+          162694
+        ],
+        [
+          47,
+          165198
+        ]
+      ],
+      "main_bow": [
+        [
+          8,
+          26416
+        ],
+        [
+          8,
+          28920
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          26,
+          100064
+        ],
+        [
+          26,
+          100064
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 169,
+          "triangles": 628572
+        },
+        {
+          "calls": 169,
+          "triangles": 631076
+        }
+      ],
+      "extra_tri": [
+        2504,
+        0,
+        2504
+      ]
+    },
+    "far": {
+      "type": "Orbit",
+      "tier": "far",
+      "state": 0,
+      "frame": 197,
+      "metres_to_root": 295.36,
+      "visible_delta_pixels_gt10": 0,
+      "bbox_gt10": null,
+      "main_ghost": [
+        [
+          16,
+          11880
+        ],
+        [
+          16,
+          11880
+        ]
+      ],
+      "main_bow": [
+        [
+          2,
+          1930
+        ],
+        [
+          2,
+          1930
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 228,
+          "triangles": 636056
+        },
+        {
+          "calls": 228,
+          "triangles": 636056
+        }
+      ],
+      "extra_tri": [
+        0,
+        0,
+        0
+      ]
+    },
+    "reenter": {
+      "type": "Orbit",
+      "tier": "near",
+      "state": 0,
+      "frame": 197,
+      "metres_to_root": 194.87,
+      "visible_delta_pixels_gt10": 60,
+      "bbox_gt10": [
+        1292,
+        243,
+        1298,
+        258
+      ],
+      "main_ghost": [
+        [
+          50,
+          172054
+        ],
+        [
+          50,
+          174558
+        ]
+      ],
+      "main_bow": [
+        [
+          8,
+          26416
+        ],
+        [
+          8,
+          28920
+        ]
+      ],
+      "shadow_ghost": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scene": [
+        {
+          "calls": 238,
+          "triangles": 684064
+        },
+        {
+          "calls": 238,
+          "triangles": 686568
+        }
+      ],
+      "extra_tri": [
+        2504,
+        0,
+        2504
+      ]
+    }
+  }
+}

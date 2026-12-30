@@ -1,0 +1,7091 @@
+{
+  "full": true,
+  "crest_sha256": "da0b547688205d902254a763146b39a58485f07eafe400257b972d44380a9df9",
+  "hull_sha256": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+  "original_segments": {
+    "incoming_crossings": {
+      "total": 31,
+      "hit_indices": [],
+      "min_gap_m": 0.755295
+    },
+    "station_crossings": {
+      "total": 5,
+      "hit_indices": [
+        3,
+        4
+      ],
+      "min_gap_m": 0.0
+    },
+    "raking": {
+      "total": 2,
+      "hit_indices": [],
+      "min_gap_m": 0.088199
+    }
+  },
+  "original_scorches": {
+    "confirmed_Flight": {
+      "total": 141,
+      "envelope_indices": []
+    },
+    "other_envelopes": {
+      "total": 142,
+      "envelope_indices": []
+    },
+    "grid": {
+      "total": 26,
+      "envelope_indices": [
+        2,
+        3,
+        8,
+        9,
+        14,
+        15,
+        20,
+        21,
+        24,
+        25
+      ]
+    }
+  },
+  "replay": {
+    "geometry_errors": [],
+    "deck_contacts": [],
+    "station_crossings": [
+      {
+        "case": "lock",
+        "room": "Lookout",
+        "slot": 1,
+        "kind": 2,
+        "target": [
+          0,
+          0,
+          65
+        ],
+        "dial": "Drive",
+        "trim": [
+          0,
+          0
+        ],
+        "result": "Drive",
+        "entry": {
+          "tick": 3,
+          "metre": 32.489158,
+          "part": "Bow_KeelwingMeridian/Blue black champleve",
+          "point": [
+            1.253638,
+            -0.475358,
+            18.370439
+          ],
+          "segment": [
+            [
+              1.1395339,
+              -0.25305176,
+              15.391773
+            ],
+            [
+              1.5149032,
+              -0.984375,
+              25.190708
+            ]
+          ],
+          "original": {
+            "tick": 0,
+            "metre": 0.555639,
+            "part": "Stern_iron",
+            "point": [
+              0.02162,
+              1.957,
+              -13.44645
+            ]
+          },
+          "crest_first": false
+        }
+      },
+      {
+        "case": "lock",
+        "room": "Lookout",
+        "slot": 3,
+        "kind": 2,
+        "target": [
+          0,
+          0,
+          65
+        ],
+        "dial": "Drive",
+        "trim": [
+          0,
+          0
+        ],
+        "result": "Drive",
+        "entry": {
+          "tick": 2,
+          "metre": 25.734659,
+          "part": "Bow_KeelwingMeridian/Blue black champleve",
+          "point": [
+            1.133606,
+            -0.24271,
+            18.611666
+          ],
+          "segment": [
+            [
+              0.86800975,
+              0.27893066,
+              12.571997
+            ],
+            [
+              1.2984179,
+              -0.56640625,
+              22.359486
+            ]
+          ],
+          "original": {
+            "tick": 0,
+            "metre": 0.488486,
+            "part": "Hull_iron",
+            "point": [
+              0.021628,
+              1.957,
+              -6.513892
+            ]
+          },
+          "crest_first": false
+        }
+      }
+    ],
+    "lance_crossings": [],
+    "packet_contacts": [
+      {
+        "case": "lock",
+        "room": "Lookout",
+        "slot": 1,
+        "kind": 2,
+        "target": [
+          0,
+          0,
+          65
+        ],
+        "dial": "Drive",
+        "trim": [
+          0,
+          0
+        ],
+        "result": "Drive",
+        "launch": false,
+        "sweep_tick": 3,
+        "centre_crossed": true,
+        "origin": [
+          0.0,
+          2.0,
+          -14.0
+        ],
+        "velocity": [
+          11.582101,
+          -23.132935,
+          293.86343
+        ]
+      },
+      {
+        "case": "lock",
+        "room": "Lookout",
+        "slot": 3,
+        "kind": 2,
+        "target": [
+          0,
+          0,
+          65
+        ],
+        "dial": "Drive",
+        "trim": [
+          0,
+          0
+        ],
+        "result": "Drive",
+        "launch": false,
+        "sweep_tick": 2,
+        "centre_crossed": true,
+        "origin": [
+          0.0,
+          2.0,
+          -7.0
+        ],
+        "velocity": [
+          13.159517,
+          -26.277466,
+          293.5325
+        ]
+      }
+    ],
+    "incoming_crossings": [],
+    "sight_errors": [],
+    "repair_errors": [],
+    "cloth_errors": [],
+    "tear_misses": [
+      "Curtain_WingForePort",
+      "Curtain_WingForeStarboard",
+      "Curtain_WingAftPort",
+      "Curtain_WingAftStarboard"
+    ],
+    "scanner_contacts": [],
+    "scar_contacts": [],
+    "gun_crossings": [],
+    "flight_walk_contacts": [],
+    "sights_behind_base": [
+      {
+        "label": "scope cross_Bow Gun 0 [-65, 0, 10.185935] Stern",
+        "point": [
+          -0.001755,
+          -1.558982,
+          18.953452
+        ],
+        "crest": "Bow_KeelwingMeridian/Burnished gold",
+        "original": "Keel_iron",
+        "original_m": 39.24961,
+        "crest_m": 39.25943
+      },
+      {
+        "label": "scope cross_Bow Gun 1 [65, 0, 10.185935] Stern",
+        "point": [
+          0.001755,
+          -1.558982,
+          18.953452
+        ],
+        "crest": "Bow_KeelwingMeridian/Burnished gold",
+        "original": "Keel_iron",
+        "original_m": 39.24961,
+        "crest_m": 39.25943
+      },
+      {
+        "label": "scope cross_Bow Gun 4 [-65, 0, 0] Hull",
+        "point": [
+          0.474797,
+          -0.702539,
+          18.945261
+        ],
+        "crest": "Bow_KeelwingMeridian/Burnished gold",
+        "original": "Bow_iron",
+        "original_m": 38.49877,
+        "crest_m": 38.60307
+      },
+      {
+        "label": "scope cross_Bow Gun 5 [65, 0, 0] Hull",
+        "point": [
+          -0.474797,
+          -0.702539,
+          18.945261
+        ],
+        "crest": "Bow_KeelwingMeridian/Burnished gold",
+        "original": "Bow_iron",
+        "original_m": 38.49877,
+        "crest_m": 38.60307
+      }
+    ],
+    "scope_overlays": [
+      {
+        "label": "scope lock Lookout 2 [0, 0, -65] Hull",
+        "point": [
+          1.165547,
+          0.142249,
+          18.97313
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_brass",
+        "original_m": 43.99816,
+        "crest_m": 43.82526
+      },
+      {
+        "label": "scope lock Lookout 2 [0, 0, -65] Stern",
+        "point": [
+          1.580812,
+          0.188569,
+          18.475144
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_shell",
+        "original_m": 44.61272,
+        "crest_m": 44.29843
+      },
+      {
+        "label": "scope lock Lookout 1 [0, 0, -65] Keel",
+        "point": [
+          0.0,
+          -1.878635,
+          18.872177
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Keel_iron",
+        "original_m": 30.26433,
+        "crest_m": 29.99937
+      },
+      {
+        "label": "scope lock Lookout 3 [0, 0, -65] Keel",
+        "point": [
+          0.0,
+          -2.233146,
+          18.695787
+        ],
+        "crest": "Bow_KeelwingMeridian/Lagoon spinel",
+        "original": "Keel_iron",
+        "original_m": 37.60586,
+        "crest_m": 37.13965
+      },
+      {
+        "label": "scope lock Lookout 1 [0, 0, -65] Drive",
+        "point": [
+          0.992987,
+          -0.919106,
+          18.872177
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_shell",
+        "original_m": 30.50234,
+        "crest_m": 29.93838
+      },
+      {
+        "label": "scope lock Lookout 3 [0, 0, -65] Drive",
+        "point": [
+          1.12561,
+          -1.386762,
+          18.04124
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_iron",
+        "original_m": 37.97398,
+        "crest_m": 37.75291
+      },
+      {
+        "label": "scope cross_Bow Gun 0 [-65, 0, 0] Bow",
+        "point": [
+          -1.204912,
+          -0.43234,
+          18.625971
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_shell",
+        "original_m": 40.78769,
+        "crest_m": 40.60601
+      },
+      {
+        "label": "scope cross_Bow Gun 1 [65, 0, 0] Bow",
+        "point": [
+          1.204912,
+          -0.43234,
+          18.625971
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_shell",
+        "original_m": 40.78769,
+        "crest_m": 40.60601
+      },
+      {
+        "label": "scope cross_Bow Gun 2 [-65, 0, 0] Hull",
+        "point": [
+          -1.377186,
+          -0.671156,
+          18.297349
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_shell",
+        "original_m": 39.6941,
+        "crest_m": 39.48313
+      },
+      {
+        "label": "scope cross_Bow Gun 2 [-65, 0, 0] Stern",
+        "point": [
+          -1.842477,
+          -0.897916,
+          17.372255
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_shell",
+        "original_m": 40.63049,
+        "crest_m": 40.36592
+      },
+      {
+        "label": "scope cross_Bow Gun 3 [65, 0, 0] Hull",
+        "point": [
+          1.377186,
+          -0.671156,
+          18.297349
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_shell",
+        "original_m": 39.6941,
+        "crest_m": 39.48313
+      },
+      {
+        "label": "scope cross_Bow Gun 3 [65, 0, 0] Stern",
+        "point": [
+          1.842477,
+          -0.897916,
+          17.372255
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_shell",
+        "original_m": 40.63049,
+        "crest_m": 40.36592
+      },
+      {
+        "label": "scope cross_Bow Gun 4 [-65, 0, 0] Stern",
+        "point": [
+          0.64668,
+          -0.956874,
+          18.972424
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_iron",
+        "original_m": 38.85317,
+        "crest_m": 38.56335
+      },
+      {
+        "label": "scope cross_Bow Gun 5 [65, 0, 0] Stern",
+        "point": [
+          -0.64668,
+          -0.956874,
+          18.972424
+        ],
+        "crest": "Bow_KeelwingMeridian/Cobalt enamel",
+        "original": "Bow_iron",
+        "original_m": 38.85317,
+        "crest_m": 38.56335
+      },
+      {
+        "label": "scope cross_Bow Gun 6 [-65, 0, 0] Bow",
+        "point": [
+          1.010092,
+          -0.480448,
+          18.919395
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_shell",
+        "original_m": 39.51162,
+        "crest_m": 39.23886
+      },
+      {
+        "label": "scope cross_Bow Gun 6 [-65, 0, -7.991839] Stern",
+        "point": [
+          0.001901,
+          -1.640992,
+          19.01272
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Keel_iron",
+        "original_m": 38.60558,
+        "crest_m": 38.47862
+      },
+      {
+        "label": "scope cross_Bow Gun 7 [65, 0, 0] Bow",
+        "point": [
+          -1.010092,
+          -0.480448,
+          18.919395
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Bow_shell",
+        "original_m": 39.51162,
+        "crest_m": 39.23886
+      },
+      {
+        "label": "scope cross_Bow Gun 7 [65, 0, -7.991839] Stern",
+        "point": [
+          -0.001901,
+          -1.640992,
+          19.01272
+        ],
+        "crest": "Bow_KeelwingMeridian/Pale gilt",
+        "original": "Keel_iron",
+        "original_m": 38.60558,
+        "crest_m": 38.47862
+      }
+    ],
+    "repair_envelopes": [],
+    "panels": [
+      {
+        "panel": "Curtain_Forescythe",
+        "area": "ForeSail",
+        "loss": 42,
+        "actual": [
+          -4.801172,
+          10.180506,
+          13.339203
+        ],
+        "selected": "Curtain_Forescythe",
+        "tear": [
+          -4.567139,
+          9.312913,
+          12.799759
+        ],
+        "aim_error_m": 0.41659,
+        "panel_error_m": 0.12369,
+        "tear_offset_m": 1.04809,
+        "flight_cut": true,
+        "unity_cut_sides": 2
+      },
+      {
+        "panel": "Curtain_WingForePort",
+        "area": "ForeSail",
+        "loss": 42,
+        "actual": [
+          -6.4904814,
+          -2.0621424,
+          8.360674
+        ],
+        "selected": "Curtain_WingForePort",
+        "tear": [
+          -3.011591,
+          -1.675182,
+          8.13
+        ],
+        "aim_error_m": 0.4317,
+        "panel_error_m": 0.03865,
+        "tear_offset_m": 3.50794,
+        "flight_cut": false,
+        "unity_cut_sides": 0
+      },
+      {
+        "panel": "Curtain_WingForeStarboard",
+        "area": "ForeSail",
+        "loss": 42,
+        "actual": [
+          6.4350133,
+          -2.0374055,
+          8.359434
+        ],
+        "selected": "Curtain_WingForeStarboard",
+        "tear": [
+          3.011591,
+          -1.675182,
+          8.13
+        ],
+        "aim_error_m": 0.41408,
+        "panel_error_m": 0.03683,
+        "tear_offset_m": 3.45017,
+        "flight_cut": false,
+        "unity_cut_sides": 0
+      },
+      {
+        "panel": "Curtain_Moonwake",
+        "area": "AftSail",
+        "loss": 42,
+        "actual": [
+          -2.2519321,
+          9.786743,
+          -0.08635521
+        ],
+        "selected": "Curtain_Moonwake",
+        "tear": [
+          -1.178186,
+          9.496333,
+          0.7408
+        ],
+        "aim_error_m": 0.28227,
+        "panel_error_m": 0.07079,
+        "tear_offset_m": 1.38617,
+        "flight_cut": true,
+        "unity_cut_sides": 2
+      },
+      {
+        "panel": "Curtain_Topsail",
+        "area": "AftSail",
+        "loss": 42,
+        "actual": [
+          -1.5557015,
+          17.136528,
+          -1.0236473
+        ],
+        "selected": "Curtain_Topsail",
+        "tear": [
+          -0.896096,
+          16.536777,
+          -0.90179
+        ],
+        "aim_error_m": 0.32295,
+        "panel_error_m": 0.07113,
+        "tear_offset_m": 0.89979,
+        "flight_cut": true,
+        "unity_cut_sides": 2
+      },
+      {
+        "panel": "Curtain_Royals",
+        "area": "AftSail",
+        "loss": 42,
+        "actual": [
+          -1.3624256,
+          23.371475,
+          -1.3785079
+        ],
+        "selected": "Curtain_Royals",
+        "tear": [
+          -0.633823,
+          23.070852,
+          -0.972156
+        ],
+        "aim_error_m": 0.34022,
+        "panel_error_m": 0.07684,
+        "tear_offset_m": 0.88677,
+        "flight_cut": true,
+        "unity_cut_sides": 2
+      },
+      {
+        "panel": "Curtain_WingAftPort",
+        "area": "AftSail",
+        "loss": 42,
+        "actual": [
+          -7.2257767,
+          -2.3037415,
+          -6.510078
+        ],
+        "selected": "Curtain_WingAftPort",
+        "tear": [
+          -3.313686,
+          -1.905324,
+          -6.707667
+        ],
+        "aim_error_m": 0.4467,
+        "panel_error_m": 0.03383,
+        "tear_offset_m": 3.93729,
+        "flight_cut": false,
+        "unity_cut_sides": 0
+      },
+      {
+        "panel": "Curtain_WingAftStarboard",
+        "area": "AftSail",
+        "loss": 42,
+        "actual": [
+          7.1397576,
+          -2.2692947,
+          -6.5089326
+        ],
+        "selected": "Curtain_WingAftStarboard",
+        "tear": [
+          3.313686,
+          -1.905324,
+          -6.707667
+        ],
+        "aim_error_m": 0.41821,
+        "panel_error_m": 0.03215,
+        "tear_offset_m": 3.84848,
+        "flight_cut": false,
+        "unity_cut_sides": 0
+      }
+    ],
+    "raking": [
+      {
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          0.6173573,
+          -9.6427355,
+          109.5748
+        ],
+        "dial": "Bow",
+        "trim": [
+          -0.03463948,
+          0.029471943
+        ],
+        "result": "Bow",
+        "entry": {
+          "tick": 8,
+          "metre": 63.836111,
+          "part": "Bow_KeelwingMeridian/Pale gilt",
+          "point": [
+            0.518732,
+            1.033427,
+            20.549718
+          ],
+          "segment": [
+            [
+              0.4910862,
+              1.3363037,
+              25.17583
+            ],
+            [
+              0.52201766,
+              0.9974365,
+              20.0
+            ]
+          ],
+          "original": null,
+          "crest_first": true
+        },
+        "impact": [
+          0.52201766,
+          0.9974352,
+          20
+        ]
+      }
+    ],
+    "behind_base": [],
+    "width_only": [],
+    "raking_scars": [
+      {
+        "client": "Flight",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          -1.2346559,
+          -9.6427355,
+          109.56958
+        ],
+        "dial": "Bow",
+        "impact": [
+          -1.0022013,
+          0.9973209,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Unity",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          -1.2346559,
+          -9.6427355,
+          109.56958
+        ],
+        "dial": "Bow",
+        "impact": [
+          -1.0022013,
+          0.9973209,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Flight",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          -0.6173573,
+          -9.6427355,
+          109.5748
+        ],
+        "dial": "Bow",
+        "impact": [
+          -0.49413025,
+          0.9974405,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Unity",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          -0.6173573,
+          -9.6427355,
+          109.5748
+        ],
+        "dial": "Bow",
+        "impact": [
+          -0.49413025,
+          0.9974405,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Flight",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          0,
+          -9.6427355,
+          109.57654
+        ],
+        "dial": "Bow",
+        "impact": [
+          0.013942544,
+          0.9973903,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Unity",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          0,
+          -9.6427355,
+          109.57654
+        ],
+        "dial": "Bow",
+        "impact": [
+          0.013942544,
+          0.9973903,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Flight",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          0.6173573,
+          -9.6427355,
+          109.5748
+        ],
+        "dial": "Bow",
+        "impact": [
+          0.52201766,
+          0.9974352,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Unity",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          0.6173573,
+          -9.6427355,
+          109.5748
+        ],
+        "dial": "Bow",
+        "impact": [
+          0.52201766,
+          0.9974352,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Flight",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          1.2346559,
+          -9.6427355,
+          109.56958
+        ],
+        "dial": "Bow",
+        "impact": [
+          1.0300959,
+          0.99743116,
+          20
+        ],
+        "area": "Bow"
+      },
+      {
+        "client": "Unity",
+        "case": "grid",
+        "room": "Helm",
+        "slot": -1,
+        "kind": 4,
+        "target": [
+          1.2346559,
+          -9.6427355,
+          109.56958
+        ],
+        "dial": "Bow",
+        "impact": [
+          1.0300959,
+          0.99743116,
+          20
+        ],
+        "area": "Bow"
+      }
+    ],
+    "scar_envelopes": [],
+    "edge_refusals": 80,
+    "production": {
+      "seat_mesh": {
+        "Bow": "Bow_brass"
+      }
+    },
+    "locks": {
+      "Helm": 56,
+      "Lookout": 224,
+      "Gun": 672
+    },
+    "crossfire": {
+      "Bow": 448
+    },
+    "grid_shots": 238,
+    "edge_shots": 64,
+    "drive_shots": 2,
+    "shots": 1712,
+    "hits": 1544,
+    "inbound_cores": {
+      "ordinary": 1474,
+      "gap_m_capped_at_half": 0.166936,
+      "contacts": []
+    },
+    "axis_gaps_m": {
+      "battery": {
+        "count": 8,
+        "minimum": 5.665905
+      },
+      "lance": {
+        "count": 1,
+        "minimum": 4.570342
+      },
+      "visual_ports": {
+        "count": 84,
+        "minimum": 0.268606
+      },
+      "trim_hardware": {
+        "count": 4,
+        "minimum": 1.809865
+      },
+      "trim_wake": {
+        "count": 4,
+        "minimum": 2.040616
+      },
+      "drive_bell": {
+        "count": 2,
+        "minimum": 35.762536
+      }
+    },
+    "helmet": {
+      "eye": [
+        -0.004287,
+        3.707,
+        -9.912018
+      ],
+      "gap_m": 1.958069,
+      "base_mesh": "AftSail_inset",
+      "base_hit_m": 6.940042
+    },
+    "walk_stops": [
+      [
+        -1.9976,
+        2.1,
+        15.4
+      ],
+      [
+        1.9976,
+        2.1,
+        15.4
+      ]
+    ],
+    "sight_lines": 889,
+    "scanner_m": {
+      "body_radius": 1.1577888930080238,
+      "scan_radius": 1.4658908554186427,
+      "height": 1.004
+    },
+    "scan_jobs": 54,
+    "repairs": {
+      "Bow": {
+        "area": "Bow",
+        "at": [
+          2.8480434,
+          -0.05680179,
+          17.134375
+        ],
+        "outlet": [
+          1.8241999,
+          2.12,
+          14.8
+        ],
+        "loss": 42,
+        "patch": {
+          "station": [
+            1.7126335,
+            2.1,
+            13.894846
+          ],
+          "walk": 70,
+          "active": 84,
+          "end": 624,
+          "elapsed": 610,
+          "restored": true
+        }
+      },
+      "Hull": {
+        "area": "Hull",
+        "at": [
+          5,
+          -0.13148412,
+          4.6596956
+        ],
+        "outlet": [
+          3.08,
+          2.12,
+          4.6596956
+        ],
+        "loss": 9,
+        "patch": {
+          "station": [
+            2.5365126,
+            2.1,
+            3.83746
+          ],
+          "walk": 23,
+          "active": 31,
+          "end": 571,
+          "elapsed": 563,
+          "restored": true
+        }
+      },
+      "Keel": {
+        "area": "Keel",
+        "at": [
+          2.839293,
+          -3.5576305,
+          4.850012
+        ],
+        "outlet": [
+          2.839293,
+          2.12,
+          4.850012
+        ],
+        "loss": 42,
+        "patch": {
+          "station": [
+            2.3239837,
+            -5,
+            3.9697733
+          ],
+          "walk": 23,
+          "active": 38,
+          "end": 578,
+          "elapsed": 563,
+          "restored": true
+        }
+      },
+      "ForeSail": {
+        "area": "ForeSail",
+        "at": [
+          7.755766,
+          -3.5744557,
+          6.742321
+        ],
+        "outlet": [
+          3.08,
+          2.12,
+          6.742321
+        ],
+        "loss": 9,
+        "patch": {
+          "station": [
+            2.6592884,
+            2.1,
+            5.821355
+          ],
+          "walk": 32,
+          "active": 40,
+          "end": 580,
+          "elapsed": 572,
+          "restored": true
+        }
+      },
+      "AftSail": {
+        "area": "AftSail",
+        "at": [
+          6.338592,
+          -3.4319983,
+          -13.157634
+        ],
+        "outlet": [
+          3.08,
+          2.12,
+          -8.4
+        ],
+        "loss": 42,
+        "patch": {
+          "station": [
+            2.7540371,
+            2.1,
+            -7.511009
+          ],
+          "walk": 40,
+          "active": 57,
+          "end": 597,
+          "elapsed": 580,
+          "restored": true
+        }
+      },
+      "Drive": {
+        "area": "Drive",
+        "at": [
+          3.8976634,
+          -3.2494156,
+          -17.224192
+        ],
+        "outlet": [
+          3.08,
+          2.12,
+          -8.4
+        ],
+        "loss": 9,
+        "patch": {
+          "station": [
+            2.7540371,
+            2.1,
+            -7.511009
+          ],
+          "walk": 40,
+          "active": 52,
+          "end": 592,
+          "elapsed": 580,
+          "restored": true
+        }
+      },
+      "Stern": {
+        "area": "Stern",
+        "at": [
+          5,
+          0.076488435,
+          -8.707567
+        ],
+        "outlet": [
+          3.08,
+          2.12,
+          -8.4
+        ],
+        "loss": 42,
+        "patch": {
+          "station": [
+            2.7540371,
+            2.1,
+            -7.511009
+          ],
+          "walk": 40,
+          "active": 50,
+          "end": 590,
+          "elapsed": 580,
+          "restored": true
+        }
+      }
+    },
+    "deck_outlets": 988
+  },
+  "flight": {
+    "original": {
+      "faces": 5450,
+      "segments": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "burn": [
+        {
+          "area": "Bow",
+          "impact": [
+            -0.022958504,
+            -0.054254994,
+            20
+          ],
+          "grid": false,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.032937627,
+            -0.099310115,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.014510717,
+            -0.082303345,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.49330512,
+            -0.11062679,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.019142196,
+            -0.10355012,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.02247795,
+            -0.2859296,
+            20
+          ],
+          "grid": false,
+          "room": "Helm",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.031780064,
+            -0.42264426,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.013239881,
+            -0.22180639,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.017782485,
+            -0.30083865,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.022035923,
+            -0.44866955,
+            20
+          ],
+          "grid": false,
+          "room": "Helm",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.030716898,
+            -0.6415193,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.012068041,
+            -0.3007536,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.016529229,
+            -0.41940215,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3812581,
+            -0.42274278,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.48065063,
+            -0.39267898,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.22044992,
+            -0.47126102,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19018468,
+            -0.48046708,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.34653103,
+            -1.1022539,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.43523645,
+            -1.0753918,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.20328484,
+            -1.1456223,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17795454,
+            -1.1532211,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.31469274,
+            -1.5167958,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3936364,
+            -1.492938,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18745072,
+            -1.5554773,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.16660167,
+            -1.5615714,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.380951,
+            -0.4203509,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.48027298,
+            -0.3897327,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.22026652,
+            -0.47016722,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19003679,
+            -0.47938824,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3461941,
+            -1.1007407,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.43481055,
+            -1.0731361,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.20309356,
+            -1.1448026,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.1778031,
+            -1.1526304,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.31432667,
+            -1.5155371,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.39316538,
+            -1.4909691,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.18725055,
+            -1.5546732,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16644686,
+            -1.5611714,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.8887521,
+            -0.2635492,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.8597741,
+            -0.27214837,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36930805,
+            -0.21646857,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.4659282,
+            -0.187377,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.21300913,
+            -0.26338127,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18463355,
+            -0.27195677,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3343408,
+            -0.6326105,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.42049837,
+            -0.60672474,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19504634,
+            -0.67440975,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17144328,
+            -0.681478,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.30241174,
+            -0.88666713,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.37897316,
+            -0.8637405,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17875482,
+            -0.9238183,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.15952964,
+            -0.9295701,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.886171,
+            -0.26288983,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.8574988,
+            -0.27177957,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.36903858,
+            -0.21520779,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4656162,
+            -0.18584603,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.21283618,
+            -0.2628528,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.1844906,
+            -0.27146873,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3340324,
+            -0.6314423,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.42012468,
+            -0.6055975,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19486344,
+            -0.674014,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17129517,
+            -0.6813115,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.30206984,
+            -0.8860363,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.37854207,
+            -0.86275476,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17856409,
+            -0.9235504,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.15937659,
+            -0.9295678,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.14360967,
+            -0.22131488,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.23955473,
+            -0.19230711,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.011980448,
+            -0.26803473,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.04001099,
+            -0.27620018,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16785121,
+            -0.6413928,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.08239602,
+            -0.61587876,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.30647355,
+            -0.68309116,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.32972524,
+            -0.6900015,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.36620992,
+            -0.8981097,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.29034504,
+            -0.8752673,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.48924506,
+            -0.93489695,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.5081248,
+            -0.94046044,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36795518,
+            -0.22178283,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.46376294,
+            -0.1929714,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.21234424,
+            -0.2682603,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18436289,
+            -0.2764988,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.33390075,
+            -0.6419914,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.4192773,
+            -0.6164642,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19524167,
+            -0.68337363,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17201877,
+            -0.6902895,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.30255783,
+            -0.8982713,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.37836903,
+            -0.87586874,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17948665,
+            -0.9350178,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.16062796,
+            -0.94060165,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.14481592,
+            -0.22005805,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.24103838,
+            -0.19090734,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.011250857,
+            -0.26726627,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.039352924,
+            -0.27583623,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.16712604,
+            -0.64073485,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.081524365,
+            -0.61501133,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3060122,
+            -0.6828228,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.32929248,
+            -0.6899729,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36578867,
+            -0.89751005,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.28986508,
+            -0.87429994,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.48894852,
+            -0.93463457,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.50782883,
+            -0.94035923,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3677162,
+            -0.22052833,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4635079,
+            -0.19169825,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.21217728,
+            -0.2674932,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.18422161,
+            -0.2760136,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.33361673,
+            -0.64109176,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4189475,
+            -0.6153546,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19506319,
+            -0.68298376,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17187104,
+            -0.6900178,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.30223167,
+            -0.8977963,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3779707,
+            -0.87465876,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17929737,
+            -0.93487763,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16047414,
+            -0.94062424,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.8194648,
+            -0.4547296,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.7209108,
+            -0.42502773,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36736685,
+            -0.4600412,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.46329048,
+            -0.43183687,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.21166712,
+            -0.505666,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18363982,
+            -0.5139996,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.33173603,
+            -1.1723893,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.41699892,
+            -1.1473918,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19318758,
+            -1.2131233,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17002803,
+            -1.2199609,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.29955333,
+            -1.6041763,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.37515372,
+            -1.5820205,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17666727,
+            -1.6404966,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.15792,
+            -1.6458592,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.8107493,
+            -0.4519097,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.7103312,
+            -0.42130652,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.36717284,
+            -0.45700255,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4631148,
+            -0.42806992,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.2115119,
+            -0.50412077,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.18350638,
+            -0.5125463,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.33148566,
+            -1.170337,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.416727,
+            -1.1447084,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19301696,
+            -1.2120959,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16988537,
+            -1.2190742,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.2992499,
+            -1.6028739,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.37479365,
+            -1.5802464,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.1764824,
+            -1.6398494,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.15776767,
+            -1.6454511,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        }
+      ],
+      "ring": [
+        {
+          "area": "Bow",
+          "impact": [
+            -0.022958504,
+            -0.054254994,
+            20
+          ],
+          "grid": false,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.032937627,
+            -0.099310115,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.014510717,
+            -0.082303345,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.49330512,
+            -0.11062679,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.019142196,
+            -0.10355012,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Bow",
+          "case": "lock",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.02247795,
+            -0.2859296,
+            20
+          ],
+          "grid": false,
+          "room": "Helm",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.031780064,
+            -0.42264426,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.013239881,
+            -0.22180639,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.017782485,
+            -0.30083865,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Hull",
+          "case": "lock",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.022035923,
+            -0.44866955,
+            20
+          ],
+          "grid": false,
+          "room": "Helm",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.030716898,
+            -0.6415193,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.012068041,
+            -0.3007536,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.016529229,
+            -0.41940215,
+            20
+          ],
+          "grid": false,
+          "room": "Lookout",
+          "dial": "Stern",
+          "case": "lock",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            0,
+            0,
+            -65
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3812581,
+            -0.42274278,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.48065063,
+            -0.39267898,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.22044992,
+            -0.47126102,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19018468,
+            -0.48046708,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.34653103,
+            -1.1022539,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.43523645,
+            -1.0753918,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.20328484,
+            -1.1456223,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17795454,
+            -1.1532211,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.31469274,
+            -1.5167958,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3936364,
+            -1.492938,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18745072,
+            -1.5554773,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.16660167,
+            -1.5615714,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 0,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.380951,
+            -0.4203509,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.48027298,
+            -0.3897327,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.22026652,
+            -0.47016722,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19003679,
+            -0.47938824,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3461941,
+            -1.1007407,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.43481055,
+            -1.0731361,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.20309356,
+            -1.1448026,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.1778031,
+            -1.1526304,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.31432667,
+            -1.5155371,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.39316538,
+            -1.4909691,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.18725055,
+            -1.5546732,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16644686,
+            -1.5611714,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 1,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            10.185935
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36930805,
+            -0.21646857,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.4659282,
+            -0.187377,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.21300913,
+            -0.26338127,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18463355,
+            -0.27195677,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3343408,
+            -0.6326105,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.42049837,
+            -0.60672474,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19504634,
+            -0.67440975,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17144328,
+            -0.681478,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.30241174,
+            -0.88666713,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.37897316,
+            -0.8637405,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17875482,
+            -0.9238183,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.15952964,
+            -0.9295701,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 2,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.886171,
+            -0.26288983,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.8574988,
+            -0.27177957,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.36903858,
+            -0.21520779,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4656162,
+            -0.18584603,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.21283618,
+            -0.2628528,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.1844906,
+            -0.27146873,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3340324,
+            -0.6314423,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.42012468,
+            -0.6055975,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19486344,
+            -0.674014,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17129517,
+            -0.6813115,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.30206984,
+            -0.8860363,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.37854207,
+            -0.86275476,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17856409,
+            -0.9235504,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.15937659,
+            -0.9295678,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 3,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            4.51861
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.14360967,
+            -0.22131488,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.23955473,
+            -0.19230711,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.011980448,
+            -0.26803473,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.04001099,
+            -0.27620018,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16785121,
+            -0.6413928,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.08239602,
+            -0.61587876,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.30647355,
+            -0.68309116,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.32972524,
+            -0.6900015,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.36620992,
+            -0.8981097,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.29034504,
+            -0.8752673,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36795518,
+            -0.22178283,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.46376294,
+            -0.1929714,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.21234424,
+            -0.2682603,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18436289,
+            -0.2764988,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.33390075,
+            -0.6419914,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.4192773,
+            -0.6164642,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19524167,
+            -0.68337363,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17201877,
+            -0.6902895,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.30255783,
+            -0.8982713,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.37836903,
+            -0.87586874,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17948665,
+            -0.9350178,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.16062796,
+            -0.94060165,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 4,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.14481592,
+            -0.22005805,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.24103838,
+            -0.19090734,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.011250857,
+            -0.26726627,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.039352924,
+            -0.27583623,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.16712604,
+            -0.64073485,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.081524365,
+            -0.61501133,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.3060122,
+            -0.6828228,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.32929248,
+            -0.6899729,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36578867,
+            -0.89751005,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.28986508,
+            -0.87429994,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3677162,
+            -0.22052833,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4635079,
+            -0.19169825,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.21217728,
+            -0.2674932,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.18422161,
+            -0.2760136,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.33361673,
+            -0.64109176,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4189475,
+            -0.6153546,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19506319,
+            -0.68298376,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17187104,
+            -0.6900178,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.30223167,
+            -0.8977963,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.3779707,
+            -0.87465876,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.17929737,
+            -0.93487763,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16047414,
+            -0.94062424,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 5,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -1.501368
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.7209108,
+            -0.42502773,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.36736685,
+            -0.4600412,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.46329048,
+            -0.43183687,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.21166712,
+            -0.505666,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.18363982,
+            -0.5139996,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.33173603,
+            -1.1723893,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.41699892,
+            -1.1473918,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.19318758,
+            -1.2131233,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17002803,
+            -1.2199609,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.29955333,
+            -1.6041763,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 0,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.37515372,
+            -1.5820205,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 1,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.17666727,
+            -1.6404966,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 2,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.15792,
+            -1.6458592,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 6,
+          "kind": 3,
+          "target": [
+            -65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.7103312,
+            -0.42130652,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            0
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.36717284,
+            -0.45700255,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.4631148,
+            -0.42806992,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.2115119,
+            -0.50412077,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.18350638,
+            -0.5125463,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Bow",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.33148566,
+            -1.170337,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.416727,
+            -1.1447084,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.19301696,
+            -1.2120959,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.16988537,
+            -1.2190742,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Hull",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.2992499,
+            -1.6028739,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 0,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.37479365,
+            -1.5802464,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 1,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.1764824,
+            -1.6398494,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 2,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.15776767,
+            -1.6454511,
+            20
+          ],
+          "grid": false,
+          "room": "Gun",
+          "dial": "Stern",
+          "case": "cross_Bow",
+          "slot": 7,
+          "kind": 3,
+          "target": [
+            65,
+            0,
+            -7.991839
+          ]
+        }
+      ],
+      "gridBurn": [
+        {
+          "area": "Bow",
+          "impact": [
+            -1.0021354,
+            -0.024680585,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -1.2358764,
+            -9.6427355,
+            109.56957
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -1.0022013,
+            0.9973209,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49398533,
+            -1.0466714,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6185793,
+            -9.6427355,
+            109.57479
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49406266,
+            -0.02474612,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6179677,
+            -9.6427355,
+            109.57481
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49413025,
+            0.9974405,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.014092036,
+            -1.0470489,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.014011976,
+            -0.024898648,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.013942544,
+            0.9973903,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.52217174,
+            -1.0466812,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6185793,
+            -9.6427355,
+            109.57479
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.5220889,
+            -0.024753183,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6179677,
+            -9.6427355,
+            109.57481
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.52201766,
+            0.9974352,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            1.0301689,
+            -0.024696976,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            1.2358764,
+            -9.6427355,
+            109.56957
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            1.0300959,
+            0.99743116,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        }
+      ],
+      "gridRing": [
+        {
+          "area": "Bow",
+          "impact": [
+            -1.0021354,
+            -0.024680585,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -1.2358764,
+            -9.6427355,
+            109.56957
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -1.0022013,
+            0.9973209,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49398533,
+            -1.0466714,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6185793,
+            -9.6427355,
+            109.57479
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49406266,
+            -0.02474612,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6179677,
+            -9.6427355,
+            109.57481
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49413025,
+            0.9974405,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.014092036,
+            -1.0470489,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.014011976,
+            -0.024898648,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.013942544,
+            0.9973903,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.5220889,
+            -0.024753183,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6179677,
+            -9.6427355,
+            109.57481
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.52201766,
+            0.9974352,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            1.0301689,
+            -0.024696976,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            1.2358764,
+            -9.6427355,
+            109.56957
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            1.0300959,
+            0.99743116,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        }
+      ]
+    },
+    "current": {
+      "faces": 5498,
+      "segments": [],
+      "burn": [],
+      "ring": [],
+      "gridBurn": [
+        {
+          "area": "Bow",
+          "impact": [
+            -1.0022013,
+            0.9973209,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49413025,
+            0.9974405,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.013942544,
+            0.9973903,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.52201766,
+            0.9974352,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            1.0300959,
+            0.99743116,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        }
+      ],
+      "gridRing": [
+        {
+          "area": "Bow",
+          "impact": [
+            -1.0022013,
+            0.9973209,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            -0.49413025,
+            0.9974405,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            0.52201766,
+            0.9974352,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6173573,
+            -9.6427355,
+            109.5748
+          ]
+        },
+        {
+          "area": "Bow",
+          "impact": [
+            1.0300959,
+            0.99743116,
+            20
+          ],
+          "grid": true,
+          "room": "Helm",
+          "dial": "Bow",
+          "case": "grid",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            1.2346559,
+            -9.6427355,
+            109.56958
+          ]
+        }
+      ]
+    },
+    "counts": {
+      "ordinary": 950,
+      "grid": 87
+    }
+  }
+}

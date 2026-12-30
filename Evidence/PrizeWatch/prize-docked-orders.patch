@@ -1,0 +1,24 @@
+--- Evidence/PrizeWatch/frozen/Unity/Assets/Scripts/Simulation/Prize.cs	2026-12-30 15:57:36.676973100 +1100
++++ Tests/PrizeWatch/patch/Prize.cs	2026-12-30 16:14:53.846890400 +1100
+@@ -28,7 +28,10 @@
+                 (other.mode==Mode.Drifting||other.mode==Mode.Surrendered);
+         }
+         partial void PartyOrder(Hand h,Ship s,Order o,ref bool accepted){
+-            if(s.docked||s.Lost())return;
++            if(s.Lost())return;
++            // Fleet management stays available in port; boarding, strikes and settlements do not.
++            bool fleet=o.op=="appoint"||o.op=="command"||o.op=="release"||o.op=="break";
++            if(s.docked&&!fleet)return;
+             var t=Find(o.n);
+             if(o.op=="board"&&h.aboard==0&&CanBoard(s,t)){
+                 StopJob(h);h.axes=default;h.walk=0;h.aboard=t.id;h.room=Room.Boarding;h.x=0;h.z=4;
+@@ -52,7 +55,8 @@
+                 if(t.rescueHull)return;
+                 var pick=Player(o.m);if(pick==null||pick.exiled||pick.ship!=s.id||pick.rank==2||pick.hp<=0||pick.rebel)return;
+                 StopJob(pick);pick.ship=t.id;pick.Promote(2);Return(pick);
+-                t.mode=Mode.Sailing;t.leader=s.Faction();t.grantor=0;t.order=t.nav=s.id;t.ai=pick.bot;t.caretaker=false;t.lastHit=0;
++                // A prize whose captain is named in port cannot follow a docked flagship.
++                t.mode=Mode.Sailing;t.leader=s.Faction();t.grantor=0;t.order=t.nav=s.docked?0:s.id;t.ai=pick.bot;t.caretaker=false;t.lastHit=0;
+                 Refill(s);Refill(t);Say(t,"dock",pick.name+" takes command under "+h.name);accepted=true;
+             }
+             if(o.op=="command"&&t!=null&&t.leader==s.id&&t.mode==Mode.Sailing&&(o.m==0?t.order!=0:Destination(t,o.m,out _,out _))){

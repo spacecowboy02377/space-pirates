@@ -1,0 +1,588 @@
+{
+  "completed": true,
+  "source_delta": {
+    "Unity/Assets/Scripts/Simulation/Guns.cs": "49725059469e50eab75fbca83d8b7c6f5f895471de0bc8ad3b1a594d2a005a1f"
+  },
+  "bridge": "7d1eab023c5b96639a399d9bd47f432f18d493fc8965c59d9829a9f20c466ba3",
+  "cases": [
+    {
+      "mode": "control",
+      "completed": true,
+      "listeners": [
+        [
+          61948,
+          "127.0.0.1",
+          50645
+        ]
+      ],
+      "initial": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "home_frame": 405,
+      "approach": {
+        "frame": 554,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Return",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 1,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 28.635092,
+            "y": 1309.2732,
+            "z": 12.278004
+          },
+          "f": {
+            "x": -0.33159107,
+            "y": 0.016098099,
+            "z": -0.9432859
+          },
+          "pitch": 0.13740318,
+          "yaw": 0.036460362,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 84,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "distance": 82.957085,
+      "expected": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "post_press": [
+        {
+          "ms": 95.21,
+          "frame": 557,
+          "docked": true,
+          "status": "",
+          "notice": ""
+        }
+      ],
+      "ack_ms": 95.23,
+      "within_5s": true,
+      "ledger_changed_ms": 106.39,
+      "after": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "closed": [
+        1001,
+        "receipt"
+      ],
+      "reloaded": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "unreleased_before_kill": [],
+      "events": [
+        {
+          "event": "boot",
+          "pid": 61948,
+          "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:50645"
+        },
+        {
+          "event": "PASS restored ledger",
+          "first_frame": 0,
+          "observed": {
+            "frame": 24,
+            "paused": false,
+            "status": "",
+            "notice": "",
+            "room": 1,
+            "tab": 0,
+            "hand": {
+              "name": "Return",
+              "credits": 165,
+              "kit": 1,
+              "blade": 0,
+              "contract": 1,
+              "progress": 0,
+              "tank": 35,
+              "x": 0,
+              "z": -10
+            },
+            "ship": {
+              "design": 2,
+              "p": {
+                "x": 0,
+                "y": 1250,
+                "z": 0
+              },
+              "f": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "pitch": 0,
+              "yaw": 0,
+              "throttle": 0,
+              "nav": 0,
+              "cargo": 0,
+              "gold": 0,
+              "docked": false,
+              "crawl": false,
+              "flares": 6
+            }
+          },
+          "expected": {
+            "credits": 165,
+            "kit": 1,
+            "blade": 0,
+            "gun": 0,
+            "contract": 1,
+            "design": 2,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "crawl": false
+          }
+        },
+        {
+          "event": "child exited",
+          "pid": 61948,
+          "code": 1,
+          "output": ""
+        }
+      ],
+      "post_listeners": [],
+      "locks_after_kill": []
+    },
+    {
+      "mode": "stalled",
+      "completed": true,
+      "listeners": [
+        [
+          46088,
+          "127.0.0.1",
+          62401
+        ]
+      ],
+      "initial": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "home_frame": 406,
+      "approach": {
+        "frame": 554,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Return",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 1,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 28.635092,
+            "y": 1309.2732,
+            "z": 12.278004
+          },
+          "f": {
+            "x": -0.33159107,
+            "y": 0.016098099,
+            "z": -0.9432859
+          },
+          "pitch": 0.13740318,
+          "yaw": 0.036460362,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 84,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "distance": 82.957085,
+      "expected": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "post_press": [
+        {
+          "ms": 2505.98,
+          "frame": 555,
+          "docked": true,
+          "status": "",
+          "notice": ""
+        }
+      ],
+      "ledger_changed_ms": 30.49,
+      "reader_paused": true,
+      "paid_while_stalled": true,
+      "drain_start_ms": 2505.81,
+      "ack_ms": 2505.99,
+      "within_5s": true,
+      "after": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "max_skip": 51,
+      "closed": [
+        1001,
+        "receipt"
+      ],
+      "reloaded": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "unreleased_before_kill": [],
+      "events": [
+        {
+          "event": "boot",
+          "pid": 46088,
+          "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:62401"
+        },
+        {
+          "event": "PASS restored ledger",
+          "first_frame": 0,
+          "observed": {
+            "frame": 24,
+            "paused": false,
+            "status": "",
+            "notice": "",
+            "room": 1,
+            "tab": 0,
+            "hand": {
+              "name": "Return",
+              "credits": 165,
+              "kit": 1,
+              "blade": 0,
+              "contract": 1,
+              "progress": 0,
+              "tank": 35,
+              "x": 0,
+              "z": -10
+            },
+            "ship": {
+              "design": 2,
+              "p": {
+                "x": 0,
+                "y": 1250,
+                "z": 0
+              },
+              "f": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "pitch": 0,
+              "yaw": 0,
+              "throttle": 0,
+              "nav": 0,
+              "cargo": 0,
+              "gold": 0,
+              "docked": false,
+              "crawl": false,
+              "flares": 6
+            }
+          },
+          "expected": {
+            "credits": 165,
+            "kit": 1,
+            "blade": 0,
+            "gun": 0,
+            "contract": 1,
+            "design": 2,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "crawl": false
+          }
+        },
+        {
+          "event": "child exited",
+          "pid": 46088,
+          "code": 1,
+          "output": ""
+        }
+      ],
+      "post_listeners": [],
+      "locks_after_kill": []
+    },
+    {
+      "mode": "repeat",
+      "completed": true,
+      "listeners": [
+        [
+          8372,
+          "127.0.0.1",
+          63640
+        ]
+      ],
+      "initial": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "home_frame": 406,
+      "approach": {
+        "frame": 554,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Return",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 1,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 28.635092,
+            "y": 1309.2732,
+            "z": 12.278004
+          },
+          "f": {
+            "x": -0.33159107,
+            "y": 0.016098099,
+            "z": -0.9432859
+          },
+          "pitch": 0.13740318,
+          "yaw": 0.036460362,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 84,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "distance": 82.957085,
+      "expected": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "post_press": [
+        {
+          "ms": 30.49,
+          "frame": 555,
+          "docked": true,
+          "status": "",
+          "notice": ""
+        }
+      ],
+      "ledger_changed_ms": 29.97,
+      "ack_ms": 30.51,
+      "within_5s": true,
+      "after": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "closed": [
+        1001,
+        "receipt"
+      ],
+      "reloaded": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "unreleased_before_kill": [],
+      "events": [
+        {
+          "event": "boot",
+          "pid": 8372,
+          "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:63640"
+        },
+        {
+          "event": "PASS restored ledger",
+          "first_frame": 0,
+          "observed": {
+            "frame": 24,
+            "paused": false,
+            "status": "",
+            "notice": "",
+            "room": 1,
+            "tab": 0,
+            "hand": {
+              "name": "Return",
+              "credits": 165,
+              "kit": 1,
+              "blade": 0,
+              "contract": 1,
+              "progress": 0,
+              "tank": 35,
+              "x": 0,
+              "z": -10
+            },
+            "ship": {
+              "design": 2,
+              "p": {
+                "x": 0,
+                "y": 1250,
+                "z": 0
+              },
+              "f": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "pitch": 0,
+              "yaw": 0,
+              "throttle": 0,
+              "nav": 0,
+              "cargo": 0,
+              "gold": 0,
+              "docked": false,
+              "crawl": false,
+              "flares": 6
+            }
+          },
+          "expected": {
+            "credits": 165,
+            "kit": 1,
+            "blade": 0,
+            "gun": 0,
+            "contract": 1,
+            "design": 2,
+            "plates": 0,
+            "rig": 0,
+            "level": 0,
+            "crawl": false
+          }
+        },
+        {
+          "event": "child exited",
+          "pid": 8372,
+          "code": 1,
+          "output": ""
+        }
+      ],
+      "post_listeners": [],
+      "locks_after_kill": []
+    }
+  ],
+  "dll": "eed30c2f46bf3796a950e7fe32ed1700d0bccd4f3fd40d772537d8fe45bf093a",
+  "scratch_removed": true
+}

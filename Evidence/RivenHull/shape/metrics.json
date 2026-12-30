@@ -1,0 +1,1287 @@
+{
+  "patchSha256": "bd70d56ce824951221bbec1471cb88a14acb06cfabdb9d50531f22c89e3bb53b",
+  "audit": "final",
+  "inputsDifferingSincePilot": [
+    "Playtest/src/stage.js",
+    "Unity/Assets/Scripts/Client/OrbitalStage.cs",
+    "Unity/Assets/Scripts/Network/Wire.cs",
+    "Unity/Assets/Scripts/Session/Direct.cs",
+    "Unity/Assets/Scripts/Session/GameSession.cs",
+    "Unity/Assets/Scripts/Session/Instruments.cs"
+  ],
+  "maskCoverage": {
+    "pixels": 31793730,
+    "gained": 0,
+    "lost": 0,
+    "rows": 0
+  },
+  "compositorVsCanvas": {
+    "base-web": {
+      "1": 0,
+      "12": 0,
+      "24": 0,
+      "48": 0,
+      "96": 0
+    },
+    "trial-web": {
+      "1": 0,
+      "12": 0,
+      "24": 0,
+      "48": 0,
+      "96": 0
+    },
+    "base-pose": {
+      "1": 0,
+      "12": 0,
+      "24": 0,
+      "48": 0,
+      "96": 0
+    },
+    "trial-pose": {
+      "1": 0,
+      "12": 0,
+      "24": 0,
+      "48": 0,
+      "96": 0
+    }
+  },
+  "data": {
+    "02": {
+      "live": {
+        "sourceIndex": 681,
+        "at": [
+          -5,
+          0.06284329,
+          2.3148785
+        ],
+        "front": [
+          "Hull_brass",
+          4.835520868508084
+        ],
+        "offsetToFirstSkin": 0.16447913149191606,
+        "openVent": 48,
+        "sealedFault": 9,
+        "openVsIntact": {
+          "1": 244736,
+          "12": 173838,
+          "24": 144656,
+          "48": 109506,
+          "96": 54338
+        },
+        "sealVsIntact": {
+          "1": 17694,
+          "12": 14284,
+          "24": 12743,
+          "48": 10702,
+          "96": 8262
+        }
+      },
+      "deep": [
+        135,
+        135,
+        138,
+        136
+      ],
+      "seamAreaM2": [
+        44.15838784626595,
+        44.15838784626595,
+        48.82735271796243,
+        48.82735271796243
+      ],
+      "triangles": 2864,
+      "webGeometryBytes": 378284,
+      "scfGeometryBytes": 1281320,
+      "web": {
+        "clean": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "open": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "seal": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "quarter": {
+          "pixels": {
+            "1": 22310,
+            "12": 18208,
+            "24": 13526,
+            "48": 5868,
+            "96": 1793
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2864
+        },
+        "bow": {
+          "pixels": {
+            "1": 222343,
+            "12": 178514,
+            "24": 131687,
+            "48": 58397,
+            "96": 15729
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 708
+        },
+        "front": {
+          "pixels": {
+            "1": 234709,
+            "12": 187697,
+            "24": 143409,
+            "48": 65102,
+            "96": 18182
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        },
+        "rear": {
+          "pixels": {
+            "1": 257987,
+            "12": 198542,
+            "24": 144603,
+            "48": 63515,
+            "96": 16588
+          },
+          "metresToAim": 16.020611723651506,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2864
+        },
+        "stern": {
+          "pixels": {
+            "1": 236359,
+            "12": 198520,
+            "24": 148902,
+            "48": 64486,
+            "96": 16797
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 724
+        },
+        "rake": {
+          "pixels": {
+            "1": 116327,
+            "12": 89805,
+            "24": 62227,
+            "48": 27770,
+            "96": 8296
+          },
+          "metresToAim": 16.25546062097288,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 724
+        },
+        "wide": {
+          "pixels": {
+            "1": 8727,
+            "12": 7137,
+            "24": 5339,
+            "48": 2282,
+            "96": 645
+          },
+          "metresToAim": 98.38699100999075,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2864
+        },
+        "broad": {
+          "pixels": {
+            "1": 15905,
+            "12": 12670,
+            "24": 8906,
+            "48": 3809,
+            "96": 1110
+          },
+          "metresToAim": 58.63446085707619,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2864
+        }
+      },
+      "baselineTriangles": 151352,
+      "baselineSubmits": 51,
+      "pose": {
+        "quarter": {
+          "pixels": {
+            "1": 25192,
+            "12": 20407,
+            "24": 15090,
+            "48": 6759,
+            "96": 1979
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2864
+        },
+        "bow": {
+          "pixels": {
+            "1": 220421,
+            "12": 177654,
+            "24": 131992,
+            "48": 58508,
+            "96": 15623
+          },
+          "metresToAim": 16.020611696366487,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 708
+        },
+        "front": {
+          "pixels": {
+            "1": 219910,
+            "12": 183328,
+            "24": 133188,
+            "48": 60428,
+            "96": 16316
+          },
+          "metresToAim": 16.02061185125748,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        },
+        "rear": {
+          "pixels": {
+            "1": 254450,
+            "12": 191401,
+            "24": 135639,
+            "48": 60037,
+            "96": 16078
+          },
+          "metresToAim": 16.02061180218816,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        },
+        "stern": {
+          "pixels": {
+            "1": 227953,
+            "12": 172414,
+            "24": 122511,
+            "48": 53971,
+            "96": 14951
+          },
+          "metresToAim": 16.020612480644335,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        }
+      },
+      "motion": {
+        "break": {
+          "pixels": {
+            "1": 10489,
+            "12": 8604,
+            "24": 6604,
+            "48": 2882,
+            "96": 894
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2864
+        },
+        "drift": {
+          "pixels": {
+            "1": 22298,
+            "12": 18112,
+            "24": 13387,
+            "48": 5952,
+            "96": 1735
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 6,
+          "deltaSubmittedTriangles": 5728
+        }
+      }
+    },
+    "05": {
+      "live": {
+        "sourceIndex": 2529,
+        "at": [
+          -5,
+          0.059581358,
+          1.9358176
+        ],
+        "front": [
+          "Hull_inset",
+          4.567898649397707
+        ],
+        "offsetToFirstSkin": 0.43210135060229327,
+        "openVent": 48,
+        "sealedFault": 9,
+        "openVsIntact": {
+          "1": 248118,
+          "12": 221098,
+          "24": 198071,
+          "48": 169534,
+          "96": 132453
+        },
+        "sealVsIntact": {
+          "1": 17477,
+          "12": 12393,
+          "24": 8039,
+          "48": 4846,
+          "96": 2676
+        }
+      },
+      "deep": [
+        129,
+        128,
+        130,
+        128
+      ],
+      "seamAreaM2": [
+        41.03151017969259,
+        41.03151017969259,
+        45.176969986999694,
+        45.176969986999694
+      ],
+      "triangles": 2832,
+      "webGeometryBytes": 411576,
+      "scfGeometryBytes": 1429152,
+      "web": {
+        "clean": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "open": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "seal": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "quarter": {
+          "pixels": {
+            "1": 18675,
+            "12": 15908,
+            "24": 12330,
+            "48": 5970,
+            "96": 1719
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2832
+        },
+        "bow": {
+          "pixels": {
+            "1": 205279,
+            "12": 167911,
+            "24": 126444,
+            "48": 54316,
+            "96": 14480
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 676
+        },
+        "front": {
+          "pixels": {
+            "1": 192016,
+            "12": 160221,
+            "24": 120392,
+            "48": 52755,
+            "96": 15108
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        },
+        "rear": {
+          "pixels": {
+            "1": 213611,
+            "12": 169821,
+            "24": 131664,
+            "48": 61422,
+            "96": 16934
+          },
+          "metresToAim": 16.020611723651506,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2832
+        },
+        "stern": {
+          "pixels": {
+            "1": 201504,
+            "12": 185333,
+            "24": 143109,
+            "48": 64996,
+            "96": 16875
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 740
+        },
+        "rake": {
+          "pixels": {
+            "1": 105857,
+            "12": 85825,
+            "24": 61018,
+            "48": 28697,
+            "96": 8813
+          },
+          "metresToAim": 16.25546062097288,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 740
+        },
+        "wide": {
+          "pixels": {
+            "1": 7331,
+            "12": 6264,
+            "24": 4842,
+            "48": 2341,
+            "96": 642
+          },
+          "metresToAim": 98.38699100999075,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2832
+        },
+        "broad": {
+          "pixels": {
+            "1": 14752,
+            "12": 12060,
+            "24": 8683,
+            "48": 3842,
+            "96": 1127
+          },
+          "metresToAim": 58.63446085707619,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2832
+        }
+      },
+      "baselineTriangles": 136286,
+      "baselineSubmits": 48,
+      "pose": {
+        "quarter": {
+          "pixels": {
+            "1": 22232,
+            "12": 19256,
+            "24": 14470,
+            "48": 6520,
+            "96": 2020
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2832
+        },
+        "bow": {
+          "pixels": {
+            "1": 190092,
+            "12": 165908,
+            "24": 122081,
+            "48": 53165,
+            "96": 14169
+          },
+          "metresToAim": 16.020611696366487,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 676
+        },
+        "front": {
+          "pixels": {
+            "1": 194198,
+            "12": 168437,
+            "24": 123899,
+            "48": 53777,
+            "96": 14637
+          },
+          "metresToAim": 16.02061185125748,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        },
+        "rear": {
+          "pixels": {
+            "1": 222123,
+            "12": 180170,
+            "24": 131785,
+            "48": 59012,
+            "96": 16305
+          },
+          "metresToAim": 16.02061180218816,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        },
+        "stern": {
+          "pixels": {
+            "1": 160299,
+            "12": 126586,
+            "24": 97592,
+            "48": 43217,
+            "96": 11618
+          },
+          "metresToAim": 16.020612480644335,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2156
+        }
+      },
+      "motion": {
+        "break": {
+          "pixels": {
+            "1": 12549,
+            "12": 10089,
+            "24": 7793,
+            "48": 3482,
+            "96": 1095
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2832
+        },
+        "drift": {
+          "pixels": {
+            "1": 18624,
+            "12": 15842,
+            "24": 12262,
+            "48": 5972,
+            "96": 1667
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 6,
+          "deltaSubmittedTriangles": 5664
+        }
+      }
+    },
+    "10": {
+      "live": {
+        "sourceIndex": 4373,
+        "at": [
+          -5,
+          0.0608892,
+          2.0911582
+        ],
+        "front": [
+          "Hull_iron",
+          5.228900882392157
+        ],
+        "offsetToFirstSkin": -0.228900882392157,
+        "openVent": 48,
+        "sealedFault": 9,
+        "openVsIntact": {
+          "1": 239913,
+          "12": 215679,
+          "24": 194690,
+          "48": 169903,
+          "96": 139230
+        },
+        "sealVsIntact": {
+          "1": 6798,
+          "12": 4583,
+          "24": 2793,
+          "48": 1247,
+          "96": 890
+        }
+      },
+      "deep": [
+        137,
+        138,
+        141,
+        141
+      ],
+      "seamAreaM2": [
+        46.395012619316326,
+        46.395012619316326,
+        57.30193769010296,
+        57.30193769010296
+      ],
+      "triangles": 2960,
+      "webGeometryBytes": 464168,
+      "scfGeometryBytes": 1662008,
+      "web": {
+        "clean": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "open": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "seal": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "quarter": {
+          "pixels": {
+            "1": 23793,
+            "12": 20819,
+            "24": 16039,
+            "48": 7061,
+            "96": 1947
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2960
+        },
+        "bow": {
+          "pixels": {
+            "1": 228688,
+            "12": 192469,
+            "24": 148276,
+            "48": 63760,
+            "96": 17202
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 724
+        },
+        "front": {
+          "pixels": {
+            "1": 220175,
+            "12": 193928,
+            "24": 149869,
+            "48": 63441,
+            "96": 17682
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2236
+        },
+        "rear": {
+          "pixels": {
+            "1": 273116,
+            "12": 240505,
+            "24": 182024,
+            "48": 78886,
+            "96": 21014
+          },
+          "metresToAim": 16.020611723651506,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2960
+        },
+        "stern": {
+          "pixels": {
+            "1": 258567,
+            "12": 236633,
+            "24": 183475,
+            "48": 80175,
+            "96": 20021
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 756
+        },
+        "rake": {
+          "pixels": {
+            "1": 140182,
+            "12": 114721,
+            "24": 84310,
+            "48": 38432,
+            "96": 10767
+          },
+          "metresToAim": 16.25546062097288,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 756
+        },
+        "wide": {
+          "pixels": {
+            "1": 9258,
+            "12": 8073,
+            "24": 6202,
+            "48": 2674,
+            "96": 721
+          },
+          "metresToAim": 98.38699100999075,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2960
+        },
+        "broad": {
+          "pixels": {
+            "1": 17205,
+            "12": 14471,
+            "24": 10955,
+            "48": 4797,
+            "96": 1317
+          },
+          "metresToAim": 58.63446085707619,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2960
+        }
+      },
+      "baselineTriangles": 163032,
+      "baselineSubmits": 51,
+      "pose": {
+        "quarter": {
+          "pixels": {
+            "1": 27868,
+            "12": 23475,
+            "24": 17897,
+            "48": 7919,
+            "96": 2330
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2960
+        },
+        "bow": {
+          "pixels": {
+            "1": 210659,
+            "12": 191253,
+            "24": 146278,
+            "48": 63014,
+            "96": 17040
+          },
+          "metresToAim": 16.020611696366487,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 724
+        },
+        "front": {
+          "pixels": {
+            "1": 229404,
+            "12": 202349,
+            "24": 152769,
+            "48": 63845,
+            "96": 17570
+          },
+          "metresToAim": 16.02061185125748,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2236
+        },
+        "rear": {
+          "pixels": {
+            "1": 292783,
+            "12": 232619,
+            "24": 172748,
+            "48": 74727,
+            "96": 19475
+          },
+          "metresToAim": 16.02061180218816,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2236
+        },
+        "stern": {
+          "pixels": {
+            "1": 255862,
+            "12": 212211,
+            "24": 156608,
+            "48": 70911,
+            "96": 18908
+          },
+          "metresToAim": 16.020612480644335,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2236
+        }
+      },
+      "motion": {
+        "break": {
+          "pixels": {
+            "1": 12503,
+            "12": 10440,
+            "24": 8314,
+            "48": 3680,
+            "96": 1081
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 2960
+        },
+        "drift": {
+          "pixels": {
+            "1": 23773,
+            "12": 20734,
+            "24": 15866,
+            "48": 7031,
+            "96": 1881
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 6,
+          "deltaSubmittedTriangles": 5920
+        }
+      }
+    },
+    "24": {
+      "live": {
+        "sourceIndex": 6901,
+        "at": [
+          -5,
+          0.059621576,
+          1.9656937
+        ],
+        "front": [
+          "Hull_shell",
+          5.035943275896835
+        ],
+        "offsetToFirstSkin": -0.03594327589683477,
+        "openVent": 48,
+        "sealedFault": 9,
+        "openVsIntact": {
+          "1": 247120,
+          "12": 218613,
+          "24": 198835,
+          "48": 170670,
+          "96": 138044
+        },
+        "sealVsIntact": {
+          "1": 14486,
+          "12": 12572,
+          "24": 11399,
+          "48": 9352,
+          "96": 2069
+        }
+      },
+      "deep": [
+        135,
+        137,
+        139,
+        134
+      ],
+      "seamAreaM2": [
+        55.2616567265936,
+        55.2616567265936,
+        59.7849572769465,
+        59.7849572769465
+      ],
+      "triangles": 3088,
+      "webGeometryBytes": 394972,
+      "scfGeometryBytes": 1305604,
+      "web": {
+        "clean": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "open": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "seal": {
+          "pixels": {
+            "1": 0,
+            "12": 0,
+            "24": 0,
+            "48": 0,
+            "96": 0
+          },
+          "metresToAim": 13.595587519485871,
+          "deltaGPUCalls": 0,
+          "deltaSubmittedTriangles": 0
+        },
+        "quarter": {
+          "pixels": {
+            "1": 27034,
+            "12": 22471,
+            "24": 16949,
+            "48": 7215,
+            "96": 2048
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 3088
+        },
+        "bow": {
+          "pixels": {
+            "1": 278041,
+            "12": 223084,
+            "24": 165435,
+            "48": 69801,
+            "96": 18129
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 772
+        },
+        "front": {
+          "pixels": {
+            "1": 273560,
+            "12": 230353,
+            "24": 167836,
+            "48": 72816,
+            "96": 19444
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2316
+        },
+        "rear": {
+          "pixels": {
+            "1": 289172,
+            "12": 238423,
+            "24": 175281,
+            "48": 74385,
+            "96": 19255
+          },
+          "metresToAim": 16.020611723651506,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 3088
+        },
+        "stern": {
+          "pixels": {
+            "1": 265919,
+            "12": 242687,
+            "24": 179847,
+            "48": 75852,
+            "96": 19407
+          },
+          "metresToAim": 16.020611723651502,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 772
+        },
+        "rake": {
+          "pixels": {
+            "1": 144427,
+            "12": 115147,
+            "24": 80161,
+            "48": 35433,
+            "96": 10299
+          },
+          "metresToAim": 16.25546062097288,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 772
+        },
+        "wide": {
+          "pixels": {
+            "1": 10574,
+            "12": 8823,
+            "24": 6678,
+            "48": 2897,
+            "96": 763
+          },
+          "metresToAim": 98.38699100999075,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 3088
+        },
+        "broad": {
+          "pixels": {
+            "1": 18900,
+            "12": 15591,
+            "24": 11180,
+            "48": 4918,
+            "96": 1397
+          },
+          "metresToAim": 58.63446085707619,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 3088
+        }
+      },
+      "baselineTriangles": 172054,
+      "baselineSubmits": 50,
+      "pose": {
+        "quarter": {
+          "pixels": {
+            "1": 29691,
+            "12": 24418,
+            "24": 18031,
+            "48": 7848,
+            "96": 2266
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 3088
+        },
+        "bow": {
+          "pixels": {
+            "1": 255163,
+            "12": 220912,
+            "24": 161691,
+            "48": 68686,
+            "96": 17850
+          },
+          "metresToAim": 16.020611696366487,
+          "deltaGPUCalls": 1,
+          "deltaSubmittedTriangles": 772
+        },
+        "front": {
+          "pixels": {
+            "1": 267028,
+            "12": 221021,
+            "24": 161177,
+            "48": 70119,
+            "96": 18135
+          },
+          "metresToAim": 16.02061185125748,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2316
+        },
+        "rear": {
+          "pixels": {
+            "1": 302223,
+            "12": 230727,
+            "24": 165002,
+            "48": 71526,
+            "96": 18244
+          },
+          "metresToAim": 16.02061180218816,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2316
+        },
+        "stern": {
+          "pixels": {
+            "1": 260269,
+            "12": 191297,
+            "24": 135446,
+            "48": 62978,
+            "96": 18615
+          },
+          "metresToAim": 16.020612480644335,
+          "deltaGPUCalls": 2,
+          "deltaSubmittedTriangles": 2316
+        }
+      },
+      "motion": {
+        "break": {
+          "pixels": {
+            "1": 13852,
+            "12": 11121,
+            "24": 8505,
+            "48": 3787,
+            "96": 1094
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 3,
+          "deltaSubmittedTriangles": 3088
+        },
+        "drift": {
+          "pixels": {
+            "1": 27056,
+            "12": 22405,
+            "24": 16781,
+            "48": 7273,
+            "96": 2011
+          },
+          "metresToAim": 55.98214000911362,
+          "deltaGPUCalls": 6,
+          "deltaSubmittedTriangles": 6176
+        }
+      }
+    }
+  },
+  "sha256": {
+    "base-web/02-bow.png": "4780197a2732fedf058697f0831422437154c0b242dbb950c8433c15c63b7b2e",
+    "base-web/02-broad.png": "5bdad88b30f862b15c2b5299d1d5904e797e8b191b27fa87e42357de39cb45ae",
+    "base-web/02-clean.png": "9f6731a1f3b333ea3a523ef6e38495641888f510f386c9bf76fc3bf0fc03279e",
+    "base-web/02-front.png": "5794958ee153213785df7c9b2efb7c796e048258f4f20fcb050bdee8e737ae11",
+    "base-web/02-open.png": "ffe77e3759ab3f9e89b3730f8adf52a22686c12c488658d6acfd144eff35dd51",
+    "base-web/02-quarter.png": "0811792a56b561191cbfbb53fbe3dfa6e2384ef9e787d0aa5e80f4f941a6fc71",
+    "base-web/02-rake.png": "30f9c552412d82f7aad4fe4bdc2cf3b82a819692310536afbbc67f95d3201d78",
+    "base-web/02-rear.png": "1833698c89e9b8519f2d74d35f2920c39e96c013eb50d3ad7242040dc75353c7",
+    "base-web/02-seal.png": "0c66dcf0f784dcd3b7f7fa949e77d5896bba69208f562e17e8d3ab27ddeaa194",
+    "base-web/02-stern.png": "2221fbef64091502dc839f8abf8ed26600ebfff9c38fdb55afebdf23b6eeb05f",
+    "base-web/02-wide.png": "37eab817d0490300809fba7b5a86e9e4c3997933eb216b70c0aac87f635c08c2",
+    "base-web/05-bow.png": "547404ab048595f7dce36b96c9f94e4ad32ee91ab2bad462ec780df25d5459cb",
+    "base-web/05-broad.png": "dda480f0da379815e1ac343c70956308479b537d1820bd266560540896e49fd7",
+    "base-web/05-clean.png": "18598cf04970db444913358e14036d9ca067b5b11cab4033e13f997e1cc43ee8",
+    "base-web/05-front.png": "e46adebc053b43b3140ff841882db8c765855ace13ec934dab8c033c1667505f",
+    "base-web/05-open.png": "ad554951b957dc98d9553cc407d4596775ff0bb868651d84493b969ca8090015",
+    "base-web/05-quarter.png": "c36134a05e29fd6c00353da6d26336485134a0760f228d77ca8b6cba5c84f947",
+    "base-web/05-rake.png": "8d62f96676664c6cbb39d8b46c7d9ae3cc4fbf19979eaa69c916451c1a8c8c02",
+    "base-web/05-rear.png": "2710fe3178c1ff7de1fec06c66cb9b7d17a951f84d85370a416ce525f2565562",
+    "base-web/05-seal.png": "7f58ab77712c2761d262b04db29e0bea9cc9b28899a97c8162e66ba7e653ef7c",
+    "base-web/05-stern.png": "392897d2ff52b8edd16ceac128f3a8a6072f0776b370777c3d295e455cb0c9af",
+    "base-web/05-wide.png": "de468b7df03aca06b7f46d4d41be8701ff9414831b35a2671b6407c9d4d38af9",
+    "base-web/10-bow.png": "a05694696aa5f73923580c9d937f0e7fd6ea5ed6a91f8ac386d48961432b5a5b",
+    "base-web/10-broad.png": "d6e7bed4a5453198d3ba697c0fcabf6d98062d3c7be224924b796138a984a040",
+    "base-web/10-clean.png": "994d5a80726309e5925016a591156f082679a18ee26034884955aa5e071721f2",
+    "base-web/10-front.png": "637eb3f0217ccab7dcf08095c634a78a21c8cb8cd15b89c33ebe728d909a5b2d",
+    "base-web/10-open.png": "4abf33877e0a462d247ae04b73bdc26452a5b7c9565481d056684bd51007ed36",
+    "base-web/10-quarter.png": "aa5c4b3a6048fb00b31949c85c94f65256fdddf9836960e2915fe3a185553d2b",
+    "base-web/10-rake.png": "e9b4c7babc781e8d62a3ceb9e13efb84d3fab1b1d551c375d84cf28a26ec5c80",
+    "base-web/10-rear.png": "aa593cd2ab72e3ddfce852a1c6e123c2fba80e362225df0b65018dea7722c866",
+    "base-web/10-seal.png": "f7a84c653b9a08fc00709647f7a583f175cdfd7d98573e6d7e5255e86bc44911",
+    "base-web/10-stern.png": "af89445340d923f9220e68aa02207592d76d0e3c33f2a85b62560898d3ac813a",
+    "base-web/10-wide.png": "eb9e99bddbcba5259741f75b67a0e3bc6219cdaacdf4a2d81cbdf86b6a7473f5",
+    "base-web/24-bow.png": "d524f21cb441fda78f831617fa73309b2219b578fd6f8ffd038b2a3f8ed45b34",
+    "base-web/24-broad.png": "e6d8631a807706c5c0180174894e82d398174b33dbf9072532ee48ea532ea70d",
+    "base-web/24-clean.png": "798b1c19ee8b8c66623cd7b0c73ec5ebfa6a34040c1c032614d454d2d2fafd2a",
+    "base-web/24-front.png": "b3337bebae9f672117b34bf1220446927e553ab346f473609c749f416b0d3e6c",
+    "base-web/24-open.png": "37451bd8730889312da2e861bcd0a200bf7d4484f1fe92698c2907cdde2ca65e",
+    "base-web/24-quarter.png": "1ca5f09099196dbe72aaddea2606341f72ab73da2a1f28b1ba3b61f9de88dafa",
+    "base-web/24-rake.png": "266c6a96798b44ff373715f884b5f5f693e1653143b1d0792bdfeee29ac8cfaf",
+    "base-web/24-rear.png": "60bf002526cd21c53c14edd85b1a5142e14eccf22c4737a7456a3148b035c4ed",
+    "base-web/24-seal.png": "f46b6ea6f5768bd84da953a63d54273167232efecce0c66c51e7c247aabf29fc",
+    "base-web/24-stern.png": "e15a43dabba763c6c240713090ae83834ca900d08509916e6252830ccf46af2e",
+    "base-web/24-wide.png": "766c1ba99046321336523ec1ff6278aa5b492fb1d16225a4a75fc4e612ba5580",
+    "base-web/compositor.png": "8f96f72d85c2085308b8e756a6c2c46ec4a34a264dd1d5d1e6c6f5b69b493dfc",
+    "base-web/render.json": "731eab56cdf66977088d775143dea9a1e9f43bbc44d676208ca747d536c7203a",
+    "trial-web/02-bow.png": "cbe5d5a973b7eb413375210cf7897ec86b78799481562e0d0d7952fd6e9933e6",
+    "trial-web/02-broad.png": "d67671fa0869646c2bae05680c7fb8d4aff0b314cfea30f11d2d5d76d0a6159b",
+    "trial-web/02-clean.png": "9f6731a1f3b333ea3a523ef6e38495641888f510f386c9bf76fc3bf0fc03279e",
+    "trial-web/02-front.png": "14168e5180fa3483064fe51fe1fe19be62ccb26b85e1bf792f66de9e2152897c",
+    "trial-web/02-open.png": "ffe77e3759ab3f9e89b3730f8adf52a22686c12c488658d6acfd144eff35dd51",
+    "trial-web/02-quarter.png": "61359087928c418c0e4d94a3f2377314471de223c5f516dcf0d84e61c0f90ac7",
+    "trial-web/02-rake.png": "016ca2a89a47f4820df3e13492df5e8a21f85865a14c342eef273d4721629cf2",
+    "trial-web/02-rear.png": "1256f47d1844a88c28a18ac6c05ce0795cc1f1af4d135852bf2d5ec8ac363a5d",
+    "trial-web/02-seal.png": "0c66dcf0f784dcd3b7f7fa949e77d5896bba69208f562e17e8d3ab27ddeaa194",
+    "trial-web/02-stern.png": "6354b35dd95630ff4b18a54a1ae2879926647040cc6a52fd10be1d517016ae16",
+    "trial-web/02-wide.png": "8b8abd848a58adc3a1989c067a24e50b2a6397a705caa665af2f5e289a9dc86b",
+    "trial-web/05-bow.png": "9abae86e4869274eee0450d3745bd595081a46d33d14caca188e3566a13f1c62",
+    "trial-web/05-broad.png": "30a235effdf0691b31615ad1f8663be6e7a8ff395ab07e2e2dd7f7fbde1082b4",
+    "trial-web/05-clean.png": "18598cf04970db444913358e14036d9ca067b5b11cab4033e13f997e1cc43ee8",
+    "trial-web/05-front.png": "cc72df8cf81664971de67fc28b93d48b492f1592105dd2bca557599bed0263ee",
+    "trial-web/05-open.png": "ad554951b957dc98d9553cc407d4596775ff0bb868651d84493b969ca8090015",
+    "trial-web/05-quarter.png": "fe9791eab155e187eb4f58675794e15caab2af76a742ac3300d1a058357537d0",
+    "trial-web/05-rake.png": "13fed43e3888ab55b7a70b19aee0ddda3368f60df065ccf441cb4420e4231585",
+    "trial-web/05-rear.png": "74e6ea7ceacbd9267776d10fe7d6bf99f0245d47115092ed7e7d7f73fce1e49d",
+    "trial-web/05-seal.png": "7f58ab77712c2761d262b04db29e0bea9cc9b28899a97c8162e66ba7e653ef7c",
+    "trial-web/05-stern.png": "77185c84f1135796b7f619ef1c07ecb9dbf78a100d9f7a6bb7b4e7bd7d00726e",
+    "trial-web/05-wide.png": "579602016f7d2ef9fb968c7039aaa2b3e95cc0158fbaa17c55eaa025f33dd0e1",
+    "trial-web/10-bow.png": "11a45d8092020310f05d2f671ed2c1f314ed4e5ebf2380eeb88b8e7389d6a422",
+    "trial-web/10-broad.png": "a9e0090aa6f0943c785e86eee3e46492713d1de49ce7d08534f32a1914660a7e",
+    "trial-web/10-clean.png": "994d5a80726309e5925016a591156f082679a18ee26034884955aa5e071721f2",
+    "trial-web/10-front.png": "fd5039c8fae1a6857cefb2b4bdf6f26e291b3191323b3b09d9e7b18afdebd18c",
+    "trial-web/10-open.png": "4abf33877e0a462d247ae04b73bdc26452a5b7c9565481d056684bd51007ed36",
+    "trial-web/10-quarter.png": "dcc5ba6c0041a68dfcfa29e66fadae23999cb039e3c772eaa559ef21ee69d7a7",
+    "trial-web/10-rake.png": "697138044028f2915c5d0bdcbccad1ff6b1f2535416894c7b881e96145afe39c",
+    "trial-web/10-rear.png": "c116e532d96d00750b10b27d3297aeb056a5f6e261f17211d8e6dee3c6d897fd",
+    "trial-web/10-seal.png": "f7a84c653b9a08fc00709647f7a583f175cdfd7d98573e6d7e5255e86bc44911",
+    "trial-web/10-stern.png": "ad38d2101177cb208bc9b106d9f8f344b096389535ddd0bcf185e1e89e4d82d4",
+    "trial-web/10-wide.png": "8ae43c6af60c575d1bb2b98c0bcbc8180831dbfca973f6d0f7f729cabde93d50",
+    "trial-web/24-bow.png": "bdf0a942f7566ecb6e36c86816c3282e44bd5a7a1df12a0e5e769c76fdb0c9c5",
+    "trial-web/24-broad.png": "5a70a925f406ce7bb8371f7f5eea4f5fdce2f3060897f99baa26eac35e8c0fd9",
+    "trial-web/24-clean.png": "798b1c19ee8b8c66623cd7b0c73ec5ebfa6a34040c1c032614d454d2d2fafd2a",
+    "trial-web/24-front.png": "80eabea535088bd3333c826a4b4568d139c14973de87cad5b78a86cdbbfb491d",
+    "trial-web/24-open.png": "37451bd8730889312da2e861bcd0a200bf7d4484f1fe92698c2907cdde2ca65e",
+    "trial-web/24-quarter.png": "30f3d94a44c17fe6529e7fe21ee31b02216b79cbfff351098d3b62084e3b1ebb",
+    "trial-web/24-rake.png": "40ad59eb61af86d47fa5efabea883a1b64954fddd8e066d3b5d647190d28da89",
+    "trial-web/24-rear.png": "8a50854bd08b7aeb4ae4e8f8bb2863524908be8c4fb96b742aaca456d3161873",
+    "trial-web/24-seal.png": "f46b6ea6f5768bd84da953a63d54273167232efecce0c66c51e7c247aabf29fc",
+    "trial-web/24-stern.png": "f222ee336da773bcff45e191d0323c6ce59b8e8c1d1f731704d80b28e0a5d688",
+    "trial-web/24-wide.png": "7c6951106b09947835a169faace5de81af0f5fe98d40cc37753f1d3bc55b5d1a",
+    "trial-web/compositor.png": "0cd0013055598310ea71f2a985c74061a611a5bc182845f31e49d9b5fdf493ff",
+    "trial-web/render.json": "947856377264768a2753b02c4c74898b5fcc66db82a2b9bfd2013c2a2418be3e",
+    "base-pose/02-bow.png": "ab59840db775ec340da6131fca572ab4895379a442a82f0e8be518de75f80766",
+    "base-pose/02-front.png": "6b32b1bc6a60ee71fe11f81748d935b30a06cb495cf6b4f5aafedf7c87968a85",
+    "base-pose/02-quarter.png": "73556f91b3a5eb76e9925b53836630e0f274b386ae247222b7bd8507264d387d",
+    "base-pose/02-rear.png": "8c55032e438721180a04c9132c8ea89e67a9c3bee66cb6c236a5d7f5aa144f9c",
+    "base-pose/02-stern.png": "166505f118b72f011c763ea93962b1090c6cf7f48799ba46a1a7389c76c93710",
+    "base-pose/05-bow.png": "99df5fcc4525ce3097f3103c19f136af43111f28335e2b2ddac3d999b1a3ee9b",
+    "base-pose/05-front.png": "c2f600ce1d0560521117daf2d1292b9bcff775b1a46ac279fa8839742d61305d",
+    "base-pose/05-quarter.png": "99d48116dabf106dea2a9986d4ee14f4ea0fca88c3d91eba26ecfc95579f038a",
+    "base-pose/05-rear.png": "49b1f335058bb53f16dba213355026a9be614db3d5949ae69704b9919699ae17",
+    "base-pose/05-stern.png": "8d5b08e772b2fe25d9668cefccb3b3123ae02480e5ab0e0cee24c7d79ebe333d",
+    "base-pose/10-bow.png": "79167bb3279b1d83c586ecf1987fabe947a36aa07054507b84583faefbd46f05",
+    "base-pose/10-front.png": "f5267fe75509cf488b7f81d4588db31fc315288cd0987a58facedc4438835d63",
+    "base-pose/10-quarter.png": "dc585a06fed609683cc9640ee17b2d0e3fea066d0a3d84d9a39aa3aa6d1ef617",
+    "base-pose/10-rear.png": "2ddd2ab163a3cb6f0eac7833bb47a99a6e89924ee07c37e9fbbfa3a6ba19abce",
+    "base-pose/10-stern.png": "8383e4083f3a12a4e1c123cef7191e929d4c353a9d9d1009dab7b18a7032a5d6",
+    "base-pose/24-bow.png": "5caffc9e6a727a9b776563916e5d9393271f6465b3d52008e0435bc2cd05a7f3",
+    "base-pose/24-front.png": "b9fd9383d6dff98197ea19bd54dfd05af78707a0bff9a2b6084c59d8b3a8d9c8",
+    "base-pose/24-quarter.png": "dd48f648cb08263be16453afaf80ae1dbd8dc372b7120f7aae1b66bb1ceec502",
+    "base-pose/24-rear.png": "39f0e7b9453eeddd5b08542c162e694f03063681da0e25bbb8947b4732eaf42b",
+    "base-pose/24-stern.png": "a5a0d928fc029076d6de53a11e0bdc69aea66c0acc57ae6c355eb4f84e4b938e",
+    "base-pose/compositor.png": "27e3eb79cef4f4d2544ef70a0c71cd7b7ad709c0ffbbafbaed68c0f9d89b6ef0",
+    "base-pose/render.json": "25ad0c71bedd734063c3356db3396e4a0c4dac7798382021efb3278a4b519040",
+    "trial-pose/02-bow.png": "c9c0d2c8deeeff854204843b3a58497adc8bf222a69a53a8fadef813d53bf936",
+    "trial-pose/02-front.png": "09e65f67a226c4aea56d7d198eeb6ce576e29249c2d8c30a5d02dff0e63c98c1",
+    "trial-pose/02-quarter.png": "93f89e35d3368214f7802b6fc3cb3a62ed2eefced084f2e448397c711da4e823",
+    "trial-pose/02-rear.png": "dab7c9f99aea39a3460d6fed78290a07099d5f948e1c165412947cb0854ef7a2",
+    "trial-pose/02-stern.png": "e7e75a8e387fa39f615ff7ea76983597ccc5325e3fb2a5a48e8082b55819fad7",
+    "trial-pose/05-bow.png": "4be94a2afdf856556a0b95e24e06a839d74f0baf6f030fb9f15523a37996f753",
+    "trial-pose/05-front.png": "cd3a7e804dcebc5f079eb8172a4cb9bcf566ffd90ed9e380481bfdc6af1ab7e6",
+    "trial-pose/05-quarter.png": "09d746b07ac727b4d6169fb0af7a25262b8fda3bbfb6174d87ad9644c995f1b5",
+    "trial-pose/05-rear.png": "81067c1d54020f3ff1aa1417e39c8cd7ef6ea12a961336af18ac7c672f43d55f",
+    "trial-pose/05-stern.png": "702078cec48f47aa031fedce472533c0bb1c56e665f0b5e10cdb2a152a2c9496",
+    "trial-pose/10-bow.png": "3686c5ba21317ad6b551261c3d7f0c60b892fb24d29b12fe7ebff9821ab2c783",
+    "trial-pose/10-front.png": "9526796b2cdc955b88e9ecea5282de907779b75692afaafb9c16b56315885c65",
+    "trial-pose/10-quarter.png": "fcd9d6f7672d3cc86b310771d1404228fd788ddd9b0a1d58b23fec07c7fbf389",
+    "trial-pose/10-rear.png": "e222a3b73ad41045feacbf7de9848fbf5e3301829b6431e44f6547d4dad9d06f",
+    "trial-pose/10-stern.png": "c7f2559d292d78fce87478c8748ea008b4eb683dc218379b560cd1529f441ca0",
+    "trial-pose/24-bow.png": "e077a92a8b5ef7a00066646ba0361f41a26e53d10bb541953276964e4bd0dc76",
+    "trial-pose/24-front.png": "6535034e69ecd9166427b6ce8426833e75f907ac0ffd0c607431bf7f4c9a5c28",
+    "trial-pose/24-quarter.png": "d441cc12dbb54d96dbfd46b2ec03c6b0aea3da945e0aea1c66e93830c6add3de",
+    "trial-pose/24-rear.png": "e8ee07e3427da68c142807db7c36b6b993e440be5b6a2fc8256efa8dc9658e3a",
+    "trial-pose/24-stern.png": "a651bceb5bb59aed27c1b791691726696069fd515bd3abbdb8a1063f44c3aa59",
+    "trial-pose/compositor.png": "fefe906aa374431eb29996fd4e4029de76d8845a4a709a18bd4a56e5a79a6b84",
+    "trial-pose/render.json": "72c5fbc99fa0e88a61797530687bd7f328205d7355b5a1e68919fe6026b97e4e",
+    "base-motion/02-break.png": "3f0a2e4d013f00753649ce096709ed7a3c95d2a6e73a7e3e8b82967825545fbf",
+    "base-motion/02-drift.png": "c41e198138064b7efe7fbc553a1a8c2a02cee6e18288b18a2564249c6625a98e",
+    "base-motion/05-break.png": "2543bbfdd1b153d0c1e6d1198ab933571235016093d98261531fbfed94049848",
+    "base-motion/05-drift.png": "5f15db016e10761f87cf5fa62d25fd066c5479f9a3a516e49a4941d2124ca9ec",
+    "base-motion/10-break.png": "7d9f200872706aff985063582f364e6f9cfd3cb00dc9943d65f517611dca2ad5",
+    "base-motion/10-drift.png": "bc36babead7f43546dc96737d036ef3052ed17978b4a2512e66c2f3368c97cc5",
+    "base-motion/24-break.png": "53770115d1c1b4d34967e801f97cf93b5e7771d326af254b84e8aef8a6c360d8",
+    "base-motion/24-drift.png": "ad2f82455cdd6b56d3e62a541a465eb8f17c07111bfb4fadeb3e93b9c5c9df33",
+    "base-motion/render.json": "ba9ed07056c3085295c6ffcc4975e20f4aaa95b5e7f2178133434b40d917fd4a",
+    "trial-motion/02-break.png": "dc3ac6d68082558d0d66bd524b4405e9698e60fa57dfcc432547454aa50b6076",
+    "trial-motion/02-drift.png": "d064b9541384dc72150a44e08cc7a442452c534d591960279c216a0ac68fc0d0",
+    "trial-motion/05-break.png": "176d63a7ef94ed838fb11ce2ab4ab17da31456eec9a1a901bf168c244302967c",
+    "trial-motion/05-drift.png": "7c8710ac95d374afb5ee08e2123f39d6704f9853f2d8e45b742dde8ea90cf71d",
+    "trial-motion/10-break.png": "43106fbb76efac50a4c620af65d6a67cd6fb7d5f644ceeb029ee9a523d4bff27",
+    "trial-motion/10-drift.png": "b06474dd9a00ae93aea740ffdb8f11b5e36c945b2f14d0c43a8ef2af558e12f1",
+    "trial-motion/24-break.png": "2f81cf0352691cbb59f0e4b9c98817636b4d52a8ae98c85874d6f429b3c7b4d5",
+    "trial-motion/24-drift.png": "51580a0abc239ef6328d4a03403ea5bb9a003f362f8fe5138f47cf6355e28ea2",
+    "trial-motion/render.json": "a9420e384c5f1163542fea9db0ce11f19486d1f02fcf76ceaa1cd1029683cca9",
+    "masks/render.json": "38c9297e5e8703b8b03e7537edd9e53adfed49aea28de5ff587a05a3cf8997a8"
+  }
+}

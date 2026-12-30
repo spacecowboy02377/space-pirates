@@ -1,0 +1,14 @@
+Instrumented replay of the unmodified Docking sequence with original Do verdict; extra timer readings only.
+f=15 G=32s/89.1m B=32s/104.1m
+f=645 G=11.000177s/89.1m B=11.000177s/80.4m
+f=974 G=0.033476945s/89.1m B=0.033476945s/80.4m
+f=975 G=0.00014360994s/89.1m B=0.00014360994s/80.4m
+f=976 G=0s/89.1m B=0s/80.4m
+f=1035 G=0s/89.1m B=0s/80.4m
+f=1035 #1 hosting=True input=False notice=0->1 'Repel the boarders before docking' docked=False combat=0 here=2 away=0 oldHelper=False
+f=1035 #2 hosting=False input=True notice=0->1 'Recall your away team before docking' docked=False combat=0 here=0 away=1 oldHelper=False
+f=1035 #2 hosting=False input=True notice=1->1 'Recall your away team before docking' docked=True combat=0 here=0 away=0 oldHelper=True
+f=1035 #1 hosting=True input=False notice=1->2 'Repel the boarders before docking' docked=False combat=0 here=1 away=0 oldHelper=False
+f=1035 #1 hosting=True input=True notice=2->3 '' docked=True combat=0 here=0 away=0 oldHelper=False
+FAIL Docking: frame 1035: #1 dock(0,0,0) denied: 
+0/1 passed

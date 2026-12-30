@@ -1,0 +1,13 @@
+python -B Tests/BoardBalance/run.py --strict terms
+Determining projects to restore...
+  All projects are up-to-date for restore.
+  BoardBalance -> D:\space pirates\Tests\BoardBalance\bin\Release\net8.0\BoardBalance.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.67
+FAIL terms: frame 45: officer J offered [sword,sidearm] after surrender; commands rejected at 4m with no cooldown
+0/1 passed
+exit 1

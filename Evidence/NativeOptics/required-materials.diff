@@ -1,0 +1,13 @@
+diff --git a/Unity/Assets/Editor/RenderAssets.cs b/Unity/Assets/Editor/RenderAssets.cs
+--- a/Unity/Assets/Editor/RenderAssets.cs
++++ b/Unity/Assets/Editor/RenderAssets.cs
+@@ -24,6 +24,9 @@ namespace Solar
+             AssetDatabase.LoadAssetAtPath<Material>(Materials + "/LitGlass.mat") &&
+             AssetDatabase.LoadAssetAtPath<Material>(Materials + "/LitEarth.mat") &&
+             AssetDatabase.LoadAssetAtPath<Material>(Materials + "/LitClouds.mat") &&
++            // OrbitalStage clones both by Resources path; the plain Unlit variant cannot replace them.
++            AssetDatabase.LoadAssetAtPath<Material>(Materials + "/UnlitEmissive.mat") &&
++            AssetDatabase.LoadAssetAtPath<Material>(Materials + "/UnlitAlphaEmissive.mat") &&
+             AssetDatabase.LoadAssetAtPath<Material>(Materials + "/Unlit.mat");
+ 
+         internal static bool Exists(string assetPath) => File.Exists(Path.Combine(Application.dataPath, "..", assetPath));

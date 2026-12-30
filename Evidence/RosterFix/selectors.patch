@@ -1,0 +1,191 @@
+--- a/Tests/PanelKeys/run.mjs
++++ b/Tests/PanelKeys/run.mjs
+@@ -141,3 +141,4 @@
+   assert.match(ore,/^target:/);await choose(ore);await p.waitForFunction(()=>parseFloat(document.querySelector('#dist').innerText)>1000);
+-  await helm();await key('j');await see(row(command),/order/i);await choose(command,'Enter','order');await p.waitForSelector(row(release));
++  const outbound=`command:${id}:${ore.split(':')[1]}`;assert.equal(command,`command:${id}:${id}`);
++  await helm();await key('j');await see(row(outbound),/order/i);await choose(outbound,'Enter','order');await p.waitForSelector(row(release));
+   await choose('target:'+id,'Space');await see(row(command),/recall/i);
+--- a/Tests/Session/DeckChecks.cs
++++ b/Tests/Session/DeckChecks.cs
+@@ -87,6 +87,6 @@
+         Need(ui.View().primary=="Fleet orders","friendly prize cannot be offered as a weapon target");ui.Press("primary");
+-        string order="command:"+target.id,release="release:"+target.id;
+-        Need(ui.View().items.Any(row=>row.key==order&&row.text.Contains("Recall")),"order cannot point to the selected vessel itself");
+-        ui.Press("ore");ui.Press(order);Need(target.order==ui.Target&&target.order!=target.id,"escort heads for the selected deposit");
+-        ui.Press("target:"+target.id);ui.Press(order);Need(target.order==g.Vessel.id,"return to flagship");
++        string order="command:"+target.id+":",release="release:"+target.id;
++        Need(ui.View().items.Any(row=>row.key==order+target.id&&row.text.Contains("Recall")),"order cannot point to the selected vessel itself");
++        ui.Press("ore");ui.Press(ui.View().items.Single(row=>row.key==order+ui.Target).key);Need(target.order==ui.Target&&target.order!=target.id,"escort heads for the selected deposit");
++        ui.Press("target:"+target.id);ui.Press(ui.View().items.Single(row=>row.key==order+target.id).key);Need(target.order==g.Vessel.id,"return to flagship");
+         ui.Press(release);Need(target.leader==g.Vessel.id&&target.order==0&&target.nav==0&&!target.deserter,"free helm but keep allegiance");
+--- a/Tests/Convoy/Bank.cs
++++ b/Tests/Convoy/Bank.cs
+@@ -61,3 +61,3 @@
+         A.Lock(n.id); B.Lock(n.id); D.Lock(n.id);
+-        A.Click(5,"command:"+B.S.id); A.Press("course"); C.Press("look"); Tick();
++        A.Click(5,"command:"+B.S.id+":"+n.id); A.Press("course"); C.Press("look"); Tick();
+         Until(()=>D.View.distance<=54 && B.S.v.Length()<5,60,"former guard to free gold");
+@@ -88,3 +88,3 @@
+         Need(!n.gold && n.cool==0 && n.owner==0,"nearest lock was not fresh iron");
+-        A.Click(5,"command:"+B.S.id); A.Press("course"); Tick(); Sync();
++        A.Click(5,"command:"+B.S.id+":"+n.id); A.Press("course"); Tick(); Sync();
+         Need(A.S.nav==n.id && B.S.order==n.id && B.S.nav==n.id && seats.All(x=>x.H.contract==1 && !x.S.docked),"next job or route failed");
+--- a/Tests/Convoy/Escort.cs
++++ b/Tests/Convoy/Escort.cs
+@@ -11,3 +11,3 @@
+         var trade=s.Panel(6);
+-        Need(!trade.canPilot && !trade.items.Any(x=>x.key=="course"),"helm override offered under orders");
++        Need(!trade.canPilot && !trade.items.Any(x=>x.key.Split(':')[0]=="course"),"helm override offered under orders");
+         var text=trade.items.FirstOrDefault(x=>x.text.Contains("Enter to set course"))?.text;
+@@ -29,3 +29,3 @@
+         A.Lock(n.id); B.Lock(n.id); miner.Lock(n.id);
+-        A.Click(5,"command:"+B.S.id); A.Press("course"); Tick();
++        A.Click(5,"command:"+B.S.id+":"+n.id); A.Press("course"); Tick();
+         Need(A.S.nav==n.id && B.S.nav==n.id && B.S.order==n.id && !B.S.deserter,"shared destination missing");
+@@ -42,3 +42,3 @@
+         var friendly=watch.View;
+-        Need(friendly.friendly && friendly.distance<64 && !watch.Panel(5).items.Any(x=>x.key=="board"),"allied hull not identified");
++        Need(friendly.friendly && friendly.distance<64 && !watch.Panel(5).items.Any(x=>x.key.Split(':')[0]=="board"),"allied hull not identified");
+         watch.Denied("primary"); watch.Denied("board");
+--- a/Tests/KeyParity/contexts.mjs
++++ b/Tests/KeyParity/contexts.mjs
+@@ -183,4 +183,4 @@
+     t.expect('release escort helm',await t.click('release:'+t.last.n.rival),a=>a.order==='command'&&!a.rivalOrder);
+-    t.expect('recall escort',await t.click('command:'+t.last.n.rival),a=>a.order==='command'&&a.rivalOrder===a.ship);
+-    await t.tap('N');t.expect('send escort to selected ore',await t.click('command:'+t.last.n.rival),a=>a.order==='command'&&a.rivalOrder===a.firstOre);
++    t.expect('recall escort',await t.click('command:'+t.last.n.rival+':'+t.last.n.lock),a=>a.order==='command'&&a.rivalOrder===a.ship);
++    await t.tap('N');t.expect('send escort to selected ore',await t.click('command:'+t.last.n.rival+':'+t.last.n.lock),a=>a.order==='command'&&a.rivalOrder===a.firstOre);
+   });
+--- a/Tests/Nameplates/Voyage.cs
++++ b/Tests/Nameplates/Voyage.cs
+@@ -61,3 +61,3 @@
+         var disabled=Panel(ui,5);Inspect(acting,disabled,"disabled");
+-        ui.Press(Row(disabled,"board").key);m.Sync();
++        ui.Press(Row(disabled,"board:"+prey).key);m.Sync();
+         Need(acting.Self.aboard==prey&&acting.Self.ship==home,"Did not board");
+@@ -106,5 +106,5 @@
+         Need(fleet.locked==other&&!fleet.friendly,"T still targets ally");
+-        ui.Press(Row(fleet,"command:"+prey).key);m.Sync();
++        var order=Row(fleet,"command:"+prey+":"+other);ui.Press(order.key);m.Sync();
+         Need(former.Vessel.order==other&&former.State.Find(other).name==former.Vessel.name,"Wrong escort destination");
+-        Console.WriteLine($"  captain {oldId} now on #{prey}, {Row(fleet,"command:"+prey).text} -> {Row(fleet,"command:"+prey).sub}");
++        Console.WriteLine($"  captain {oldId} now on #{prey}, {order.text} -> {order.sub}");
+         ui.Press(Row(fleet,"release:"+prey).key);m.Sync();
+--- a/Tests/WatchAudit/FleetOrders.cs
++++ b/Tests/WatchAudit/FleetOrders.cs
+@@ -23,3 +23,3 @@
+         var captain=mate??Crew.First(p=>p.bot && p.hp>0);
+-        ui.View(); Panel("pick:"+captain.id); Panel("appoint");
++        ui.View(); Panel("pick:"+captain.id); Panel("appoint:"+captain.id+":"+rival.id);
+         Need(W.Captain(rival.id)==captain && captain.bot!=human && rival.leader==S.id && rival.order==S.id && rival.ai!=human,"wrong prize appointment");
+@@ -36,3 +36,3 @@
+         float start=V.Distance(node.p,rival.p);
+-        Panel("command:"+rival.id);
++        Panel("command:"+rival.id+":"+node.id);
+         Need(rival.order==node.id && rival.nav==node.id,"escort destination");
+@@ -43,4 +43,4 @@
+         Panel("target:"+rival.id);
+-        Need(ui.View().items.Any(x=>x.key=="command:"+rival.id && x.text.StartsWith("Recall")),"recall not advertised");
+-        Panel("command:"+rival.id);
++        Need(ui.View().items.Any(x=>x.key=="command:"+rival.id+":"+rival.id && x.text.StartsWith("Recall")),"recall not advertised");
++        Panel("command:"+rival.id+":"+rival.id);
+         Need(rival.nav==S.id && rival.order==S.id,"recall did not retask");
+--- a/Tests/Parallax/verify.mjs
++++ b/Tests/Parallax/verify.mjs
+@@ -40,3 +40,4 @@
+  }),info);
+- const course=display.rows.find(r=>r.key==='course');
++ const course=display.rows.find(r=>r.key.split(':')[0]==='course');
++ check('course identifies lock and verb',!course||course.key===`course:${u.locked}${home.nav===u.locked?':stop':''}`,info);
+  const pilot=hand.rank===2&&hand.room===1&&hand.hp>0&&!hand.exiled&&home.mode===0&&!home.docked&&!(home.leader&&home.order)&&!u.spent;
+--- a/Playtest/qa/fleet.mjs
++++ b/Playtest/qa/fleet.mjs
+@@ -175,3 +175,4 @@
+   await key(host, 'j');
+-  const command = button(host, `command:${ship}`);
++  proof.deposit = deposit.split(':')[1];
++  const command = button(host, `command:${ship}:${proof.deposit}`);
+   await command.filter({hasText:new RegExp(`Order #${trophy} Ghost`,'i')}).waitFor();
+--- a/Playtest/qa/prize.mjs
++++ b/Playtest/qa/prize.mjs
+@@ -40,5 +40,6 @@
+  const cmd=await page.locator('[data-key^="command:"]').first().getAttribute('data-key'),escort=cmd.split(':')[1];
+- const shipCommand=`[data-key="${cmd}"]`,release=`[data-key="release:${escort}"]`;
++ const shipCommand=`[data-key^="command:${escort}:"]`,release=`[data-key="release:${escort}"]`;
+  await until(shipCommand,'Recall');await button('release:'+escort);await page.waitForSelector(release,{state:'detached',timeout:3500});
+- await press('n');await until(shipCommand,'Order');const patrol=await text(shipCommand);await button(cmd);
++ await press('n');await until(shipCommand,'Order');const patrol=await text(shipCommand);
++ const outbound=await page.locator(shipCommand).getAttribute('data-key');assert.notEqual(outbound,cmd);await button(outbound);
+  await page.waitForSelector(release,{timeout:3500});await button('target:'+escort);await until(shipCommand,'Recall');
+--- a/Tests/FleetQA/fleet.test.mjs
++++ b/Tests/FleetQA/fleet.test.mjs
+@@ -50,2 +50,4 @@
+ 
++// Earlier captures had no bound destination. Use the chart's actual key in new captures.
++const commandKey=(ship,lock)=>proof.deposit?`command:${ship}:${lock}`:`command:${ship}`;
+ function row(view, key) {
+@@ -120,3 +122,3 @@
+   const number = prize.ownCode.split('#')[1];
+-  assert.equal(row(host, `command:${number}`).text, `Recall ${crewLabel(prize)}`);
++  assert.equal(row(host, commandKey(number,number)).text, `Recall ${crewLabel(prize)}`);
+   assert.equal(row(host, `release:${number}`).text, releaseLabel(number));
+@@ -130,3 +132,3 @@
+   const number = before.ownCode.split('#')[1];
+-  const order = row(planned, `command:${number}`);
++  const order = row(planned, commandKey(number,proof.deposit));
+   assert.equal(order.text, `Order ${crewLabel(before)}`);
+@@ -155,3 +157,3 @@
+   const number = free.ownCode.split('#')[1];
+-  assert.equal(row(host, `command:${number}`).text, `Order ${crewLabel(free)}`);
++  assert.equal(row(host, commandKey(number,proof.deposit)).text, `Order ${crewLabel(free)}`);
+   assert.ok(!host.rows.some(r => r.key.startsWith('release:')));
+@@ -191,3 +193,3 @@
+   assert.match(before.primary, /Fleet orders/i);
+-  assert.equal(row(before, `command:${number}`).text, `Recall ${crewLabel(deserter)}`);
++  assert.equal(row(before, commandKey(number,number)).text, `Recall ${crewLabel(deserter)}`);
+   assert.equal(host.panel, 'Crew');
+--- a/Tests/KeyParity/restrictions.mjs
++++ b/Tests/KeyParity/restrictions.mjs
+@@ -27,4 +27,4 @@
+       const enter=await t.tap('Enter');const home=await t.tap('P');
+-      t.check('Chart and Trade must not advertise unusable pilot commands to crew',['n','w'].every(k=>!chart[k].items.includes('course')&&!u[k].items.includes('course')&&!u[k].items.includes('home')||enter[k].order==='course'&&home[k].order==='course'),
+-        {chart:chart.n.items.includes('course'),trade:u.n.items,enter:enter.n.order,home:home.n.order,lockBefore:u.n.lock,lockAfter:home.n.lock,notice:home.n.notice});
++      t.check('Chart and Trade must not advertise unusable pilot commands to crew',['n','w'].every(k=>!chart[k].items.some(key=>key.split(':')[0]==='course')&&!u[k].items.some(key=>key.split(':')[0]==='course')&&!u[k].items.includes('home')||enter[k].order==='course'&&home[k].order==='course'),
++        {chart:chart.n.items.some(key=>key.split(':')[0]==='course'),trade:u.n.items,enter:enter.n.order,home:home.n.order,lockBefore:u.n.lock,lockAfter:home.n.lock,notice:home.n.notice});
+     });
+--- a/Tests/ClaimRace/Program.cs
++++ b/Tests/ClaimRace/Program.cs
+@@ -25,3 +25,3 @@
+     static int Hold(GameSession g) => g.Vessel.cargo+g.Vessel.gold;
+-    static bool Has(Readout r, string key) => r.items.Any(row=>row.key==key);
++    static bool Has(Readout r, string key) => r.items.Any(row=>row.key==key||key=="course"&&row.key.StartsWith("course:"));
+ 
+--- a/Tests/BridgeDeck/Program.cs
++++ b/Tests/BridgeDeck/Program.cs
+@@ -16,3 +16,3 @@
+     }
+-    static bool Has(Readout u,string key)=>u.items.Any(x=>x.key==key);
++    static bool Has(Readout u,string key)=>u.items.Any(x=>x.key==key||key=="course"&&x.key.StartsWith("course:"));
+     static bool Shows(Readout u,string line)=>line.Length>0&&u.items.Any(x=>x.key==""&&x.text==line);
+--- a/Tests/RoutePlan/Traffic.cs
++++ b/Tests/RoutePlan/Traffic.cs
+@@ -44,3 +44,3 @@
+         Check(!empty.Ore(n) && empty.Mentor == "" && !v.W.Destination(v.S, n.id, out _, out _), "cooldown excluded by both navigator and course");
+-        Check(empty.R.spent && !empty.R.items.Any(row => row.key == "target:" + n.id || row.key == "course"), "spent deposit and stale course disappear from chart");
++        Check(empty.R.spent && !empty.R.items.Any(row => row.key == "target:" + n.id || row.key.Split(':')[0] == "course"), "spent deposit and stale course disappear from chart");
+         v.Leave(rival); v.Tick(3); var solo = b.See("last rival left, caretaker armed");
+--- a/Tests/RouteAdvice/Checks.cs
++++ b/Tests/RouteAdvice/Checks.cs
+@@ -298,3 +298,3 @@
+         var after = v.ui.View();
+-        Check(after.spent && after.locked == v.Near.id && !after.items.Exists(row => row.key == "target:" + v.Near.id || row.key == "course"),
++        Check(after.spent && after.locked == v.Near.id && !after.items.Exists(row => row.key == "target:" + v.Near.id || row.key.Split(':')[0] == "course"),
+               "A lock retained through extraction loses its course action");
+--- a/Tests/WorldSoak/Transitions.cs
++++ b/Tests/WorldSoak/Transitions.cs
+@@ -95,3 +95,3 @@
+         var r=ui.View();
+-        bool offers=r.locked==id && (r.secondary=="Set course" || r.items.Any(x=>x.key=="course" && x.text.StartsWith("Sail to")));
++        bool offers=r.locked==id && (r.secondary=="Set course" || r.items.Any(x=>x.key.Split(':')[0]=="course" && x.text.StartsWith("Sail to")));
+         int notice=game.NoticeId;

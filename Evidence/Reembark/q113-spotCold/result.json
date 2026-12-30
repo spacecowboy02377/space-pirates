@@ -1,0 +1,4032 @@
+{
+  "variant": "source",
+  "rounds": 1,
+  "warmup": 2,
+  "stage": "Release-source snapshot",
+  "target": {
+    "name": "Release-source snapshot",
+    "captured": "2026-12-29T14:16:43.947Z",
+    "inputs": {
+      "Art/Anchors/fleet.json": "a09974a56aafa023091981f2021c80d50a18cbae3fabe15589145d14915984e8",
+      "Tools/Heraldry/catalog.mjs": "0477edc2a07477447485f05ffd5a75ac419132b0756474a6243348b89e375617",
+      "Art/Insignia/SolarCutthroats.ico": "7d1ebcb1291592b70789c4f2698b1a0122aab33ebde6f96ef3e6e511fa0ae761",
+      "Playtest/Host/Cutthroats.csproj": "96369b7a5fe80284444825e2c85c9067e7ee6446927d5de58e18c8e30789f92f",
+      "Playtest/build.mjs": "1d91eb5e1a9d8ca24a5117049c725d6b9377b086428466208cbcda31bf59ca76",
+      "Unity/Assets/Resources/HullPortraits/02.png": "960b185a4e77a91f06b13bd29dd4c73dd7732fd7f839d05b646a9c7b0f911e80",
+      "Unity/Assets/Resources/HullPortraits/05.png": "efe1fccf23a556baf5f7f7ac89087d9e0b0bc866a6dd84e3b5f55f5ae09b8bce",
+      "Unity/Assets/Resources/HullPortraits/10.png": "6a75fb5513328c6d2ad2c3ddca1e4b6d19827ad9c2e573f718d80e2498affd4a",
+      "Unity/Assets/Resources/HullPortraits/24.png": "7381a3d5e516c2aa347803303f25e79c8f67245793e2b3956e4a3f2de8c09a7a",
+      "Playtest/src/PoseRig.js": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64",
+      "Playtest/src/assets.js": "53f1595aad18dc4fc73631727b5ce59d6bbbe9f741c010bb8d6beb1426d68cdd",
+      "Playtest/src/audio.js": "3febd52a9e3b588a995fa9ea773cb7113d6f25515b12ecf39996251950687dd5",
+      "Playtest/src/berth.js": "986b0c3a3399d045203793b9e9363da93ea0b14be02edfd017a1944887cbfa48",
+      "Playtest/src/breach-fx.js": "c8cb24b1f23b487a9ae0daa7df3c796cc8c2db5bb746b52625298df4189dbb56",
+      "Playtest/src/canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+      "Playtest/src/cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+      "Playtest/src/crests.js": "a78bcfd56fdd82c67d8ef43dfa5bb375c86453c1bcf636d404fcbe4430ab52fb",
+      "Playtest/src/cutter.js": "4b68d8496f312b1233d3298c7ceb096a889d0c3a49a8928fdf6ae80cb1643d90",
+      "Playtest/src/deck-shade.js": "2024191cf923e5e5c0cc9624d9f027fe571613c0af6e002b6669381547d7940e",
+      "Playtest/src/earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+      "Playtest/src/fencing.js": "a18dd46e29b92b2aa47785a3333db2c64203c01dc2cd2c19f4360a62115f6bdb",
+      "Playtest/src/firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+      "Playtest/src/flight.js": "c143a6f69a2082f92fa13f5e67d14504a2641612deb6df63d2dcc231937c09f3",
+      "Playtest/src/globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+      "Playtest/src/grapnels.js": "6fc1c840497af520550c828e1dbf379a3b8fb70c0df371bdeb2991c89f4bd805",
+      "Playtest/src/heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+      "Playtest/src/hud.js": "64b22091a82666b554b55020a0f433043a30780d9913d985d5feeb4d8e00ffd3",
+      "Playtest/src/index.html": "f0e26aab9d3b27d8c29f08871c0a22550f7b06523627e909211e39a01b1e5968",
+      "Playtest/src/intercept-field.js": "479e332ae9a3be341548449cbd1189a3e5726ebf8d312f3fa7ef073aae8a5c03",
+      "Playtest/src/livery.js": "cfdee4d88208b88aca85997c7e3b87f88ed82bcfc4b7adbcc7d1e88d1f038352",
+      "Playtest/src/lodes.js": "d50cb5b77d59462da13b66e1ce9220abef56c223af0116467dbaf3cf087edc1b",
+      "Playtest/src/manometer.js": "1037cfc25ae013c76083f76d422099e5ea35b1516ce0817f68912320e002ba79",
+      "Playtest/src/motion.js": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960",
+      "Playtest/src/optics.js": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+      "Playtest/src/orrery.js": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4",
+      "Playtest/src/pcm.js": "5dc3dda5ae207eae03a9cbb6a8f5c854e548774893249d857840833cbbcdfb69",
+      "Playtest/src/placards.js": "53247fd0e2839ac6c964998f4aff046a9954fe4ea628756e44cf2fc00543ed6e",
+      "Playtest/src/salvos.js": "05eff3d4e010d6969a42f2175913bba46e40c11f069b559cd0b6f71215a3ccc0",
+      "Playtest/src/sampler.js": "fda489738c4835a967c5d1089aed0c3375c6e5d4ed16aebdf3b7576f61698afe",
+      "Playtest/src/ships.js": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b",
+      "Playtest/src/slipstream.js": "e74d1f31c439cd665d9dfaa4b50fd005c4a26f9863417a36ea0d2d2999263bc2",
+      "Playtest/src/stage.js": "3d04b5be0637af5a9e30b70fa3d67a71fd15b02102d566e5492b52983898a882",
+      "Playtest/src/stall-signs.js": "7070ea2d950f40bc25fdfb3afa14c0672044cac6dd9659b52aac946a78681a9b",
+      "Playtest/src/stations.js": "b335c6a094dc484a4333061166f2a3712cc50ad48994afdee7b3c94799aaa127",
+      "Playtest/src/style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47",
+      "Playtest/src/wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+      "Playtest/src/wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+      "Playtest/Host/Bridge.cs": "dd9d1caa4cadab0f47ebe5bd3702cf24051297c878c4ccad15f501f57c7488e4",
+      "Playtest/Host/Program.cs": "52cb855b3e4227a72550aa51cc728f20922ed1150276b1585aca3eb641a219e7",
+      "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+      "Unity/Assets/Scripts/Simulation/Damage.cs": "0c5c50765c1e5afb218b588d47a32909eb6631566be7194cdda0548289496cbe",
+      "Unity/Assets/Scripts/Simulation/Exchange.cs": "82b1eba537f50e243af617cc173da7c21a23e2bd46a0eaa5a9afff3a1f55f702",
+      "Unity/Assets/Scripts/Simulation/Fleet.cs": "bca540cfff3f2084e5ec51388ce57b6671f9daf318d5a73d5ad36780f5d83b2a",
+      "Unity/Assets/Scripts/Simulation/Guns.cs": "3d51e5eebc56b8d6e85ef4cb285718a4b290b92c68be9c24a3040e599e68b2ce",
+      "Unity/Assets/Scripts/Simulation/Navigation.cs": "b092412212357c35ce86ada3857efbcb5e67c3afd6837f5a8fb3ced836d85073",
+      "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+      "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+      "Unity/Assets/Scripts/Simulation/Prize.cs": "b797bdc7feb2fb28945f5dc3295e27ce3cc217348e8bddad527f5be6f7ec3296",
+      "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+      "Unity/Assets/Scripts/Simulation/WalkUp.cs": "8c52a26b248d0f81770673584065c6154b79d22ef7467351ebd1b87b45da1bd2",
+      "Unity/Assets/Scripts/Simulation/Watch.cs": "dc041572ccd1824caf03c74710c2c19e853c7e54d0f12537519aaf2dae719cf1",
+      "Unity/Assets/Scripts/Session/Callsigns.cs": "1b755433a8d13f420fce492770b943cdd9f4bdf8f60dc2330551eeddb616812a",
+      "Unity/Assets/Scripts/Session/Codec.cs": "3c06874ce8ab4a026c6d2ae2abdf622e67a8524636280100dc2f1d9f77375365",
+      "Unity/Assets/Scripts/Session/Direct.cs": "633e67ab911ae5a2de75f929c756ff48c9251fde40ab6b6327a91e64c0165f6d",
+      "Unity/Assets/Scripts/Session/Explain.cs": "b6af3b76b2182089dffed9276047adee933979d65208e2774170208c38d6a042",
+      "Unity/Assets/Scripts/Session/FirstWatch.cs": "595c22e0185458073156aa1a62f96b9ee622e92648c16cf25f69f47ff0057284",
+      "Unity/Assets/Scripts/Session/GameSession.cs": "67679622fad56a3bdd5404bf4d0364e16e3df34d6a9245cf9b1a1677b2f992b2",
+      "Unity/Assets/Scripts/Session/GunDirector.cs": "ee5f33b7e2de019c3ee08cf0f2e1e66378b60b729c7d4c6d2360d15301fb80e4",
+      "Unity/Assets/Scripts/Session/Instruments.cs": "0b89209dcc34cb31af2fce7c94141494684a63e72ca3bd620ffa0217630ebc74",
+      "Unity/Assets/Scripts/Session/Panels.cs": "ea34c6cacd4c4447c50311ee3717e48fa592ce5e729eac01659f61d8d3aaadee",
+      "Unity/Assets/Scripts/Session/ShipLog.cs": "fb9131e53b554c0c448904f18e8b8af936074858934df7905491d1e4a5291f20",
+      "Unity/Assets/Scripts/Session/SoloSlot.cs": "71345bc96cb20c9abee8fba4a38197400a7ca26e33bc9faf2d8803f1096badd2",
+      "Unity/Assets/Scripts/Session/Telemetry.cs": "ebfb2bcde1b14d43e7fb38ef80a397d9de4492f1adc84dd9e4bec274db4c4d60",
+      "Unity/Assets/Scripts/Session/Triage.cs": "864d9fda890372e5f305056069eb51da7f2f5864aea548b30313e8f6fd04ef96",
+      "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+      "Unity/Assets/Scripts/Network/VoiceCapture.cs": "aa50beb143641f106f431ff8c0879ebf49471774cdc0d1b57fc79db0435e1981",
+      "Unity/Assets/Scripts/Network/VoicePacket.cs": "514e05a64a75cb05c828785d5fea8242fc63943186194fb3d9e16d0c13d6c5f9",
+      "Unity/Assets/Scripts/Network/Wire.cs": "fe053948ce643460dee64dda2237a40e4023f06edffec21eda4abb9b7ee13565"
+    },
+    "from": "q113-spot",
+    "archive": "0cb5181401ac3281fc13b70a6a72485452cb8020f32ea176223c4b21f256c613",
+    "esbuild": "0.25.10",
+    "tapeDllHash": "635a5b1a9cccd39734f1d372af9886ed1445fc5cf4926214cfe67731e0a58d81",
+    "tapeSource": "bc2d5d7edee7c3b9f27c17b771c8e480cab9fe9883e4a018eb9534b8aaeed12a",
+    "replayedTape": "9d20859edf6f048eb695e7e29c9dcf21ae0f9706801266d1cf0fac4899bc4453",
+    "manifest": {
+      "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+      "cards/05.jpg": "7599419e66135d99b0ee0f97aa9cacbf9a128bb0ab88fd65a1f8abd05dc0f7a7",
+      "cards/10.jpg": "167bdbe13349929181b8041db9204f5ab68ca348efe87585a04f3268e99d2b89",
+      "cards/24.jpg": "1e2d437952722d026f0077a3b5e278500df606d8eca72f5b3707c4b4abf7967f",
+      "flight.js": "859d0bb161b9cbb3b015db5a0d692055a05d3bc6b7273eeddab521aa32a35afa",
+      "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+      "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+      "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+      "fx/alarm.wav": "ae590ecf3f805997d78022dfa2cd9986c5f8a1f133d8858e255532e1246e4541",
+      "fx/breach.wav": "c5c9fbdd50a71224fb17a350ddb239d3471552050c3346e1b5d0e695ae507398",
+      "fx/bullet.wav": "c5deb174758b099851fe248f0d0782b2353b1f5816c16b4e7d5d50750ad9453d",
+      "fx/buy.wav": "05c615d1ceddcd7e58b0a2e410933598e659c34d13156483f89ca16654c57782",
+      "fx/cannon.wav": "bc77caf676afd57f86310837f2a4eb592e4c6befde7debc381e6b07fd08c1374",
+      "fx/click.wav": "f3858faa4a7214f131e34f85a04653748a2568f5f70b0db6d7060335d3eec88f",
+      "fx/cutlass.wav": "ba9869442e2c2cb8e20bd0a7a5e04d2eb92c6b7475d68b7f0949197dea0c19e1",
+      "fx/dock.wav": "4290922d29155073af2ddc279c09f16379ea36086f7570bc6e30e804c87cb1fd",
+      "fx/engine.wav": "d209f4cd8eb2e459e8c51245f17f7d5c4dbb8c120230415b295e03403dbc3241",
+      "fx/explosion.wav": "5d299b2215bfd571a0c38e6fe2face791b671b0ea7ff3689f0c20087766399fd",
+      "fx/flare.wav": "5d38f6a031ed717e604f07e8c1e2b24d339a3ec782850ce8084d10ca5a4191e5",
+      "fx/hurt.wav": "e6e0f8227eb3340dc0e7ddca081b9c994d3ae90d1dc57170015109d1627662b5",
+      "fx/impact.wav": "f11f5bad9c3bd632bde410d8e2ffea7c0d817483267fa7ddc3a483e1e9453f3f",
+      "fx/laser.wav": "b341b77c44778bcc591e9e54361ee21117ae00b0a652f495646eaeafdae58589",
+      "fx/missile.wav": "7e30406bad5e3a6a02a9da0ea20ff685e311a3ec05d571baaa288488cd8de02f",
+      "fx/ore.wav": "530b775b3606ad69808b1c28ed28112fb2db26183d8acacfe57c28014d479799",
+      "fx/patch.wav": "b56e7ef1c60efe7582f7286ccef73a4099926bf2bf9418a1f71ed6c09e17b0cc",
+      "fx/seal.wav": "8039308ea7f76bf26335e4e83559ddadec15743f51b5aced47d89f649756704e",
+      "fx/tear.wav": "eaf252037190c560bc1c60c843d57e400f7ad89f936255a5671c17a974a26a6a",
+      "fx/wind.wav": "ecbbf244b38b3991982c74997668a73bb318bba8e2a04388c698dd9018a2e077",
+      "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+      "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+      "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+      "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+      "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+      "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+      "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+      "index.html": "f0e26aab9d3b27d8c29f08871c0a22550f7b06523627e909211e39a01b1e5968",
+      "licenses/barlow-condensed.txt": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "licenses/cinzel.txt": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+      "licenses/ibm-plex-mono.txt": "37784b44044a4ffd9256702b7c0982c37e5c8887ba90c6dca0479aea93dc898d",
+      "licenses/three.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+      "pcm.js": "aa43b583cb218f619e2f30e7154ea8f6af54273bf721e641946a09d259539146",
+      "style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47",
+      "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+      "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+      "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+      "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+      "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+      "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+      "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+      "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+      "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+      "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+      "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+      "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+      "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+      "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+      "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+      "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+      "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+      "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+      "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7",
+      "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+      "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+      "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+      "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7"
+    },
+    "bundleHash": "859d0bb161b9cbb3b015db5a0d692055a05d3bc6b7273eeddab521aa32a35afa",
+    "flags": [
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--disable-gpu-compositing",
+      "--disable-accelerated-2d-canvas"
+    ]
+  },
+  "stockHash": "859d0bb161b9cbb3b015db5a0d692055a05d3bc6b7273eeddab521aa32a35afa",
+  "inputHash": "859d0bb161b9cbb3b015db5a0d692055a05d3bc6b7273eeddab521aa32a35afa",
+  "servedHash": "9c4f1e7f95de2d8a979ee9792d8d1cbb1826f445f86742d1904efd04caadacb2",
+  "probeHash": "00559797ce026864c644dc2cf6e6aee7a0aa59cd0ac084e1652959155902c0de",
+  "started": "2026-12-29T14:16:44.448Z",
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: Cold retry left duplicate scene roots\n    at Module.verify (file:///D:/space%20pirates/Tests/Reembark/cold.mjs:85:12)\n    at file:///D:/space%20pirates/Tests/Reembark/run.mjs:195:10"
+  ],
+  "warnings": [
+    "THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported.",
+    "[.WebGL-0x23dc03edaa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x23dc03edaa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x23dc03edaa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x23dc03edaa00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+    "THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported."
+  ],
+  "files": {
+    "index.html": "f0e26aab9d3b27d8c29f08871c0a22550f7b06523627e909211e39a01b1e5968",
+    "style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47",
+    "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+    "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+    "flight.js": "859d0bb161b9cbb3b015db5a0d692055a05d3bc6b7273eeddab521aa32a35afa",
+    "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+    "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+    "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+    "cards/05.jpg": "7599419e66135d99b0ee0f97aa9cacbf9a128bb0ab88fd65a1f8abd05dc0f7a7",
+    "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+    "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+    "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+    "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "fx/cannon.wav": "bc77caf676afd57f86310837f2a4eb592e4c6befde7debc381e6b07fd08c1374",
+    "fx/missile.wav": "7e30406bad5e3a6a02a9da0ea20ff685e311a3ec05d571baaa288488cd8de02f",
+    "fx/laser.wav": "b341b77c44778bcc591e9e54361ee21117ae00b0a652f495646eaeafdae58589",
+    "fx/bullet.wav": "c5deb174758b099851fe248f0d0782b2353b1f5816c16b4e7d5d50750ad9453d",
+    "fx/impact.wav": "f11f5bad9c3bd632bde410d8e2ffea7c0d817483267fa7ddc3a483e1e9453f3f",
+    "fx/tear.wav": "eaf252037190c560bc1c60c843d57e400f7ad89f936255a5671c17a974a26a6a",
+    "fx/explosion.wav": "5d299b2215bfd571a0c38e6fe2face791b671b0ea7ff3689f0c20087766399fd",
+    "fx/breach.wav": "c5c9fbdd50a71224fb17a350ddb239d3471552050c3346e1b5d0e695ae507398",
+    "fx/cutlass.wav": "ba9869442e2c2cb8e20bd0a7a5e04d2eb92c6b7475d68b7f0949197dea0c19e1",
+    "fx/flare.wav": "5d38f6a031ed717e604f07e8c1e2b24d339a3ec782850ce8084d10ca5a4191e5",
+    "fx/click.wav": "f3858faa4a7214f131e34f85a04653748a2568f5f70b0db6d7060335d3eec88f",
+    "fx/buy.wav": "05c615d1ceddcd7e58b0a2e410933598e659c34d13156483f89ca16654c57782",
+    "fx/ore.wav": "530b775b3606ad69808b1c28ed28112fb2db26183d8acacfe57c28014d479799",
+    "fx/patch.wav": "b56e7ef1c60efe7582f7286ccef73a4099926bf2bf9418a1f71ed6c09e17b0cc",
+    "fx/seal.wav": "8039308ea7f76bf26335e4e83559ddadec15743f51b5aced47d89f649756704e",
+    "fx/dock.wav": "4290922d29155073af2ddc279c09f16379ea36086f7570bc6e30e804c87cb1fd",
+    "fx/hurt.wav": "e6e0f8227eb3340dc0e7ddca081b9c994d3ae90d1dc57170015109d1627662b5",
+    "fx/alarm.wav": "ae590ecf3f805997d78022dfa2cd9986c5f8a1f133d8858e255532e1246e4541",
+    "fx/wind.wav": "ecbbf244b38b3991982c74997668a73bb318bba8e2a04388c698dd9018a2e077",
+    "fx/engine.wav": "d209f4cd8eb2e459e8c51245f17f7d5c4dbb8c120230415b295e03403dbc3241",
+    "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+    "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+    "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+    "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+    "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+    "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+    "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+    "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+    "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+    "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+    "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+    "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+    "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+    "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+    "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+    "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+    "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+    "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+    "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+    "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+    "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+    "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7",
+    "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3"
+  },
+  "runs": [],
+  "screens": [
+    "failure.png"
+  ],
+  "complete": false,
+  "attributeProbe": "16ad9285f1d9a50338a0951ca82e586b8f52de14e247588ae052b8e02963d68a",
+  "tapeHash": "9d20859edf6f048eb695e7e29c9dcf21ae0f9706801266d1cf0fac4899bc4453",
+  "browser": "159.0.8154.113",
+  "cold": {
+    "control": {
+      "overlap": false,
+      "cancel": {
+        "ui": {
+          "menu": true,
+          "game": false,
+          "loading": false,
+          "paused": false,
+          "disabled": false,
+          "reload": 0,
+          "note": "Auto-loads this hull’s last port save, if any. F1: guide.",
+          "focus": "",
+          "codeCleared": true,
+          "audio": "running",
+          "callsign": "Rook",
+          "navigation": "navigate",
+          "origin": 1798553804737.3
+        },
+        "ops": [
+          {
+            "op": "stop"
+          }
+        ]
+      },
+      "launch": {
+        "tag": "free",
+        "step": "launch",
+        "generation": 1,
+        "snapshots": 1,
+        "frame": 0,
+        "room": 1,
+        "name": "Pilot 1",
+        "player": 1,
+        "ship": 1,
+        "design": 2,
+        "rank": 2,
+        "online": false,
+        "host": true,
+        "links": 0,
+        "docked": false,
+        "tab": 0,
+        "mode": 0,
+        "shots": 0,
+        "holes": 0,
+        "calls": 85,
+        "triangles": 383364,
+        "draws": 2,
+        "submits": {
+          "Berth": 8,
+          "Heraldry": 10,
+          "Curtain": 16,
+          "Livery": 2
+        },
+        "world": {
+          "packet": true,
+          "hand": true,
+          "ship": true,
+          "home": true,
+          "fleet": 1,
+          "people": 1,
+          "lodes": 10,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 28,
+          "flowPanels": 0
+        },
+        "three": {
+          "geometries": 78,
+          "textures": 29,
+          "programs": 38,
+          "usedTimes": 209
+        },
+        "sent": [
+          {
+            "op": "start",
+            "design": 2,
+            "mode": "solo",
+            "raid": false,
+            "name": "Pilot 1",
+            "join": -1
+          },
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        ],
+        "intervals": 0,
+        "reset": {
+          "pre": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 17,
+            "flowPanels": 0
+          },
+          "post": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 17,
+            "flowPanels": 0
+          },
+          "three": {
+            "geometries": 0,
+            "textures": 1,
+            "programs": 36,
+            "usedTimes": 202
+          }
+        }
+      },
+      "market": {
+        "tag": "free",
+        "step": "market",
+        "generation": 1,
+        "snapshots": 3,
+        "frame": 36,
+        "room": 5,
+        "name": "Pilot 1",
+        "player": 1,
+        "ship": 1,
+        "design": 2,
+        "rank": 2,
+        "online": false,
+        "host": true,
+        "links": 0,
+        "docked": true,
+        "tab": 6,
+        "mode": 0,
+        "shots": 0,
+        "holes": 0,
+        "calls": 34,
+        "triangles": 168018,
+        "draws": 2,
+        "submits": {
+          "Moonside / trade seals": 6,
+          "Livery": 2
+        },
+        "world": {
+          "packet": true,
+          "hand": true,
+          "ship": true,
+          "home": true,
+          "fleet": 1,
+          "people": 1,
+          "lodes": 10,
+          "bodies": 1,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": true,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 28,
+          "flowPanels": 0
+        },
+        "three": {
+          "geometries": 93,
+          "textures": 29,
+          "programs": 38,
+          "usedTimes": 209
+        },
+        "sent": [
+          {
+            "op": "press",
+            "key": "market",
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "intervals": 0
+      },
+      "before": {
+        "children": [
+          407,
+          408,
+          409,
+          410,
+          412,
+          413,
+          414,
+          420,
+          434,
+          444,
+          487,
+          445,
+          466,
+          488,
+          506,
+          507,
+          508,
+          608,
+          684,
+          686,
+          688,
+          690,
+          692,
+          694,
+          696,
+          698,
+          700,
+          702
+        ],
+        "market": 488,
+        "marketVisible": true,
+        "oldMarket": false,
+        "oldVisible": false,
+        "wreckWitnesses": 1,
+        "packet": true,
+        "game": true,
+        "log": {
+          "issued": 2,
+          "loads": 1,
+          "finished": [
+            {
+              "call": 1,
+              "at": 1784.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 2,
+              "at": 1799.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "settled": {
+        "children": [
+          407,
+          408,
+          409,
+          410,
+          412,
+          413,
+          414,
+          420,
+          434,
+          444,
+          487,
+          445,
+          466,
+          488,
+          506,
+          507,
+          508,
+          608,
+          684,
+          686,
+          688,
+          690,
+          692,
+          694,
+          696,
+          698,
+          700,
+          702
+        ],
+        "market": 488,
+        "marketVisible": true,
+        "oldMarket": true,
+        "oldVisible": true,
+        "wreckWitnesses": 1,
+        "packet": true,
+        "game": true,
+        "log": {
+          "issued": 2,
+          "loads": 1,
+          "finished": [
+            {
+              "call": 1,
+              "at": 1784.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 2,
+              "at": 1799.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "watched": 48,
+      "exit": {
+        "generation": 1,
+        "auto": false,
+        "sent": [
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "op": "pause"
+          },
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "op": "stop"
+          }
+        ],
+        "submits": {
+          "Berth": 14,
+          "Heraldry": 20,
+          "Curtain": 32,
+          "Livery": 11,
+          "Moonside / trade seals": 21,
+          "PoseRig": 44
+        },
+        "notice": "Auto-loads this hull’s last port save, if any. F1: guide."
+      },
+      "menu": {
+        "generation": 1,
+        "elapsed": 7005,
+        "frames": [
+          "hv"
+        ],
+        "timers": [],
+        "callbacks": {
+          "started": 1,
+          "fired": 0,
+          "cancelled": 1,
+          "peak": 1,
+          "draws": 11,
+          "frames": 70,
+          "watchdogs": 0
+        },
+        "sockets": 1,
+        "canvases": 1,
+        "media": 0,
+        "dom": 246,
+        "audio": {
+          "nodes": 0,
+          "ended": 0
+        },
+        "timings": 69,
+        "level": 0,
+        "muted": true,
+        "bus": 0,
+        "oneShots": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "size": [
+          800,
+          450
+        ],
+        "gl": {
+          "Texture": {
+            "alloc": 36,
+            "freed": 5,
+            "expired": 0,
+            "tracked": 31,
+            "active": 31
+          },
+          "Program": {
+            "alloc": 44,
+            "freed": 5,
+            "expired": 0,
+            "tracked": 39,
+            "active": 39
+          },
+          "Buffer": {
+            "alloc": 387,
+            "freed": 84,
+            "expired": 0,
+            "tracked": 303,
+            "active": 303
+          },
+          "VertexArray": {
+            "alloc": 112,
+            "freed": 23,
+            "expired": 0,
+            "tracked": 89,
+            "active": 89
+          },
+          "Framebuffer": {
+            "alloc": 5,
+            "freed": 1,
+            "expired": 0,
+            "tracked": 4,
+            "active": 1
+          },
+          "Renderbuffer": {
+            "alloc": 0,
+            "freed": 0,
+            "expired": 0,
+            "tracked": 0,
+            "active": 0
+          }
+        },
+        "error": 0,
+        "lost": false,
+        "three": {
+          "geometries": 84,
+          "textures": 27,
+          "programs": 39,
+          "usedTimes": 216
+        },
+        "world": {
+          "packet": false,
+          "hand": false,
+          "ship": false,
+          "home": false,
+          "fleet": 0,
+          "people": 0,
+          "lodes": 0,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 17,
+          "flowPanels": 0
+        },
+        "alive": [],
+        "inventory": {
+          "items": {
+            "salvos": {
+              "root": 506,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 618240,
+              "uploadedTextures": 0
+            },
+            "wreckage": {
+              "root": 507,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 104880,
+              "uploadedTextures": 0
+            },
+            "slipstream": {
+              "root": 508,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 5472,
+              "uploadedTextures": 0
+            },
+            "market": {
+              "root": 488,
+              "geometries": 15,
+              "materials": 17,
+              "textures": 15,
+              "uniqueAttributeBytes": 2281032,
+              "uploadedTextures": 15
+            },
+            "cabin": {
+              "root": 445,
+              "geometries": 16,
+              "materials": 14,
+              "textures": 17,
+              "uniqueAttributeBytes": 1507880,
+              "uploadedTextures": 15
+            },
+            "deck": {
+              "root": 466,
+              "geometries": 8,
+              "materials": 8,
+              "textures": 16,
+              "uniqueAttributeBytes": 674782,
+              "uploadedTextures": 15
+            },
+            "berth": {
+              "root": 482,
+              "geometries": 4,
+              "materials": 3,
+              "textures": 1,
+              "uniqueAttributeBytes": 330672,
+              "uploadedTextures": 1
+            },
+            "sparks": {
+              "root": 444,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 0,
+              "uniqueAttributeBytes": 840,
+              "uploadedTextures": 0
+            },
+            "cutter": {
+              "root": 487,
+              "geometries": 0,
+              "materials": 0,
+              "textures": 0,
+              "uniqueAttributeBytes": 0,
+              "uploadedTextures": 0
+            },
+            "orbit": {
+              "root": 407,
+              "geometries": 2,
+              "materials": 4,
+              "textures": 4,
+              "uniqueAttributeBytes": 1652608,
+              "uploadedTextures": 4
+            },
+            "scene": {
+              "root": 3,
+              "geometries": 63,
+              "materials": 56,
+              "textures": 26,
+              "uniqueAttributeBytes": 9980822,
+              "uploadedTextures": 21
+            }
+          },
+          "models": 9,
+          "lods": 4,
+          "materials": 19,
+          "renderList": [
+            0,
+            0,
+            0
+          ],
+          "foleyBuffers": 20,
+          "programs": [
+            {
+              "id": 2,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 3,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 4,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 5,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 6,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 7,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 8,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 9,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 10,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 11,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 12,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 13,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 14,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 15,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 16,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 17,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 18,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 19,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 38,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 21,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 22,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 23,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 24,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 25,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 26,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 27,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 28,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 29,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 30,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 31,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 32,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 33,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 34,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 35,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 36,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 37,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 43,
+              "name": "ink",
+              "uses": 7
+            },
+            {
+              "id": 41,
+              "name": "Signal enamel",
+              "uses": 1
+            },
+            {
+              "id": 42,
+              "name": "suit",
+              "uses": 4
+            }
+          ]
+        },
+        "lastSubmitted": "",
+        "attributeRefs": [],
+        "heap": {
+          "usedSize": 10558956,
+          "totalSize": 11624448,
+          "embedderHeapUsedSize": 2370592,
+          "backingStorageSize": 114837989
+        },
+        "domCounters": {
+          "documents": 2,
+          "nodes": 1031,
+          "jsEventListeners": 51
+        },
+        "listeners": {
+          "window": {
+            "click": 2,
+            "keydown": 1,
+            "keyup": 1,
+            "pointerdown": 2,
+            "pointerup": 2,
+            "pointercancel": 1,
+            "lostpointercapture": 1,
+            "blur": 1,
+            "focus": 1,
+            "pagehide": 1,
+            "resize": 1,
+            "__playwright_global_listeners_check__": 1,
+            "mousemove": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1
+          },
+          "document": {
+            "visibilitychange": 1
+          },
+          "#sky": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 2,
+            "webglcontextcreationerror": 1,
+            "contextmenu": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "lostpointercapture": 1,
+            "pointerup": 1,
+            "wheel": 1
+          },
+          "#scope": {},
+          "#commission": {
+            "submit": 1
+          },
+          "#join": {
+            "change": 1
+          },
+          "#joinId": {
+            "input": 1
+          }
+        }
+      },
+      "post": {
+        "children": [
+          407,
+          408,
+          409,
+          410,
+          412,
+          413,
+          414,
+          420,
+          434,
+          444,
+          487,
+          445,
+          466,
+          488,
+          506,
+          507,
+          508
+        ],
+        "market": 488,
+        "marketVisible": false,
+        "oldMarket": true,
+        "oldVisible": false,
+        "wreckWitnesses": 0,
+        "packet": false,
+        "game": false,
+        "log": {
+          "issued": 2,
+          "loads": 1,
+          "finished": [
+            {
+              "call": 1,
+              "at": 1784.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 2,
+              "at": 1799.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "next": {
+        "tag": "host",
+        "step": "launch",
+        "generation": 2,
+        "snapshots": 6,
+        "frame": 0,
+        "room": 1,
+        "name": "Pilot 1",
+        "player": 1,
+        "ship": 1,
+        "design": 5,
+        "rank": 2,
+        "online": true,
+        "host": true,
+        "links": 1,
+        "docked": false,
+        "tab": 0,
+        "mode": 0,
+        "shots": 0,
+        "holes": 0,
+        "calls": 82,
+        "triangles": 368298,
+        "draws": 2,
+        "submits": {
+          "Berth": 8,
+          "Heraldry": 10,
+          "Curtain": 8,
+          "Livery": 2
+        },
+        "world": {
+          "packet": true,
+          "hand": true,
+          "ship": true,
+          "home": true,
+          "fleet": 1,
+          "people": 1,
+          "lodes": 10,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 28,
+          "flowPanels": 0
+        },
+        "three": {
+          "geometries": 129,
+          "textures": 31,
+          "programs": 40,
+          "usedTimes": 234
+        },
+        "sent": [
+          {
+            "op": "start",
+            "design": 5,
+            "mode": "host",
+            "raid": false,
+            "name": "Pilot 1",
+            "join": -1
+          },
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        ],
+        "intervals": 0,
+        "reset": {
+          "pre": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 17,
+            "flowPanels": 0
+          },
+          "post": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 17,
+            "flowPanels": 0
+          },
+          "three": {
+            "geometries": 84,
+            "textures": 27,
+            "programs": 39,
+            "usedTimes": 216
+          }
+        }
+      },
+      "nextMenu": {
+        "generation": 2,
+        "elapsed": 8764,
+        "frames": [
+          "hv"
+        ],
+        "timers": [],
+        "callbacks": {
+          "started": 2,
+          "fired": 0,
+          "cancelled": 2,
+          "peak": 1,
+          "draws": 18,
+          "frames": 82,
+          "watchdogs": 0
+        },
+        "sockets": 1,
+        "canvases": 1,
+        "media": 0,
+        "dom": 246,
+        "audio": {
+          "nodes": 0,
+          "ended": 0
+        },
+        "timings": 70,
+        "level": 0,
+        "muted": true,
+        "bus": 0,
+        "oneShots": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "size": [
+          800,
+          450
+        ],
+        "gl": {
+          "Texture": {
+            "alloc": 40,
+            "freed": 7,
+            "expired": 0,
+            "tracked": 33,
+            "active": 33
+          },
+          "Program": {
+            "alloc": 45,
+            "freed": 6,
+            "expired": 0,
+            "tracked": 39,
+            "active": 39
+          },
+          "Buffer": {
+            "alloc": 609,
+            "freed": 108,
+            "expired": 0,
+            "tracked": 501,
+            "active": 501
+          },
+          "VertexArray": {
+            "alloc": 157,
+            "freed": 28,
+            "expired": 0,
+            "tracked": 129,
+            "active": 129
+          },
+          "Framebuffer": {
+            "alloc": 5,
+            "freed": 1,
+            "expired": 0,
+            "tracked": 4,
+            "active": 1
+          },
+          "Renderbuffer": {
+            "alloc": 0,
+            "freed": 0,
+            "expired": 0,
+            "tracked": 0,
+            "active": 0
+          }
+        },
+        "error": 0,
+        "lost": false,
+        "three": {
+          "geometries": 124,
+          "textures": 29,
+          "programs": 39,
+          "usedTimes": 231
+        },
+        "world": {
+          "packet": false,
+          "hand": false,
+          "ship": false,
+          "home": false,
+          "fleet": 0,
+          "people": 0,
+          "lodes": 0,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 17,
+          "flowPanels": 0
+        },
+        "alive": [],
+        "inventory": {
+          "items": {
+            "salvos": {
+              "root": 506,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 618240,
+              "uploadedTextures": 0
+            },
+            "wreckage": {
+              "root": 507,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 104880,
+              "uploadedTextures": 0
+            },
+            "slipstream": {
+              "root": 508,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 5472,
+              "uploadedTextures": 0
+            },
+            "market": {
+              "root": 488,
+              "geometries": 15,
+              "materials": 17,
+              "textures": 15,
+              "uniqueAttributeBytes": 2281032,
+              "uploadedTextures": 15
+            },
+            "cabin": {
+              "root": 445,
+              "geometries": 16,
+              "materials": 14,
+              "textures": 17,
+              "uniqueAttributeBytes": 1507880,
+              "uploadedTextures": 15
+            },
+            "deck": {
+              "root": 466,
+              "geometries": 8,
+              "materials": 8,
+              "textures": 16,
+              "uniqueAttributeBytes": 674782,
+              "uploadedTextures": 15
+            },
+            "berth": {
+              "root": 482,
+              "geometries": 4,
+              "materials": 3,
+              "textures": 1,
+              "uniqueAttributeBytes": 330672,
+              "uploadedTextures": 1
+            },
+            "sparks": {
+              "root": 444,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 0,
+              "uniqueAttributeBytes": 840,
+              "uploadedTextures": 0
+            },
+            "cutter": {
+              "root": 487,
+              "geometries": 0,
+              "materials": 0,
+              "textures": 0,
+              "uniqueAttributeBytes": 0,
+              "uploadedTextures": 0
+            },
+            "orbit": {
+              "root": 407,
+              "geometries": 2,
+              "materials": 4,
+              "textures": 4,
+              "uniqueAttributeBytes": 1652608,
+              "uploadedTextures": 4
+            },
+            "scene": {
+              "root": 3,
+              "geometries": 63,
+              "materials": 56,
+              "textures": 26,
+              "uniqueAttributeBytes": 9980822,
+              "uploadedTextures": 21
+            }
+          },
+          "models": 9,
+          "lods": 4,
+          "materials": 19,
+          "renderList": [
+            0,
+            0,
+            0
+          ],
+          "foleyBuffers": 20,
+          "programs": [
+            {
+              "id": 2,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 3,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 4,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 5,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 6,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 7,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 8,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 9,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 10,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 11,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 12,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 13,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 14,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 15,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 16,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 17,
+              "name": "iron",
+              "uses": 14
+            },
+            {
+              "id": 18,
+              "name": "deck",
+              "uses": 6
+            },
+            {
+              "id": 19,
+              "name": "",
+              "uses": 10
+            },
+            {
+              "id": 38,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 21,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 22,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 23,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 24,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 25,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 26,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 27,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 28,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 29,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 30,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 31,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 32,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 33,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 34,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 35,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 36,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 37,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 43,
+              "name": "ink",
+              "uses": 7
+            },
+            {
+              "id": 41,
+              "name": "Signal enamel",
+              "uses": 1
+            },
+            {
+              "id": 42,
+              "name": "suit",
+              "uses": 4
+            }
+          ]
+        },
+        "lastSubmitted": "",
+        "attributeRefs": [],
+        "heap": {
+          "usedSize": 10944020,
+          "totalSize": 12148736,
+          "embedderHeapUsedSize": 2605040,
+          "backingStorageSize": 115077676
+        },
+        "domCounters": {
+          "documents": 2,
+          "nodes": 1030,
+          "jsEventListeners": 51
+        },
+        "listeners": {
+          "window": {
+            "click": 2,
+            "keydown": 1,
+            "keyup": 1,
+            "pointerdown": 2,
+            "pointerup": 2,
+            "pointercancel": 1,
+            "lostpointercapture": 1,
+            "blur": 1,
+            "focus": 1,
+            "pagehide": 1,
+            "resize": 1,
+            "__playwright_global_listeners_check__": 1,
+            "mousemove": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1
+          },
+          "document": {
+            "visibilitychange": 1
+          },
+          "#sky": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 2,
+            "webglcontextcreationerror": 1,
+            "contextmenu": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "lostpointercapture": 1,
+            "pointerup": 1,
+            "wheel": 1
+          },
+          "#scope": {},
+          "#commission": {
+            "submit": 1
+          },
+          "#join": {
+            "change": 1
+          },
+          "#joinId": {
+            "input": 1
+          }
+        }
+      },
+      "final": {
+        "children": [
+          407,
+          408,
+          409,
+          410,
+          412,
+          413,
+          414,
+          420,
+          434,
+          444,
+          487,
+          445,
+          466,
+          488,
+          506,
+          507,
+          508
+        ],
+        "market": 488,
+        "marketVisible": false,
+        "oldMarket": true,
+        "oldVisible": false,
+        "wreckWitnesses": 0,
+        "packet": false,
+        "game": false,
+        "log": {
+          "issued": 3,
+          "loads": 1,
+          "finished": [
+            {
+              "call": 1,
+              "at": 1784.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 2,
+              "at": 1799.5,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 3,
+              "at": 7013.4000000003725,
+              "market": 488,
+              "children": 17,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "ops": [
+        {
+          "op": "start",
+          "design": 2,
+          "mode": "solo"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "press",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "pause"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "stop"
+        },
+        {
+          "op": "start",
+          "design": 5,
+          "mode": "host"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "stop"
+        }
+      ],
+      "requests": 1
+    },
+    "immediate": {
+      "overlap": true,
+      "cancel": {
+        "ui": {
+          "menu": true,
+          "game": false,
+          "loading": false,
+          "paused": false,
+          "disabled": false,
+          "reload": 0,
+          "note": "Auto-loads this hull’s last port save, if any. F1: guide.",
+          "focus": "",
+          "codeCleared": true,
+          "audio": "running",
+          "callsign": "Pilot 1",
+          "navigation": "reload",
+          "origin": 1798553813520
+        },
+        "ops": [
+          {
+            "op": "stop"
+          }
+        ]
+      },
+      "launch": {
+        "tag": "free",
+        "step": "launch",
+        "generation": 1,
+        "snapshots": 1,
+        "frame": 0,
+        "room": 1,
+        "name": "Pilot 1",
+        "player": 1,
+        "ship": 1,
+        "design": 2,
+        "rank": 2,
+        "online": false,
+        "host": true,
+        "links": 0,
+        "docked": false,
+        "tab": 0,
+        "mode": 0,
+        "shots": 0,
+        "holes": 0,
+        "calls": 85,
+        "triangles": 383364,
+        "draws": 2,
+        "submits": {
+          "Berth": 8,
+          "Heraldry": 10,
+          "Curtain": 16,
+          "Livery": 2
+        },
+        "world": {
+          "packet": true,
+          "hand": true,
+          "ship": true,
+          "home": true,
+          "fleet": 1,
+          "people": 1,
+          "lodes": 10,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 28,
+          "flowPanels": 0
+        },
+        "three": {
+          "geometries": 78,
+          "textures": 30,
+          "programs": 38,
+          "usedTimes": 209
+        },
+        "sent": [
+          {
+            "op": "start",
+            "design": 2,
+            "mode": "solo",
+            "raid": false,
+            "name": "Pilot 1",
+            "join": -1
+          },
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        ],
+        "intervals": 0,
+        "reset": {
+          "pre": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 17,
+            "flowPanels": 0
+          },
+          "post": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 17,
+            "flowPanels": 0
+          },
+          "three": {
+            "geometries": 0,
+            "textures": 2,
+            "programs": 36,
+            "usedTimes": 202
+          }
+        }
+      },
+      "market": {
+        "tag": "free",
+        "step": "market",
+        "generation": 1,
+        "snapshots": 3,
+        "frame": 36,
+        "room": 5,
+        "name": "Pilot 1",
+        "player": 1,
+        "ship": 1,
+        "design": 2,
+        "rank": 2,
+        "online": false,
+        "host": true,
+        "links": 0,
+        "docked": true,
+        "tab": 6,
+        "mode": 0,
+        "shots": 0,
+        "holes": 0,
+        "calls": 34,
+        "triangles": 168018,
+        "draws": 2,
+        "submits": {
+          "Moonside / trade seals": 6,
+          "Livery": 2
+        },
+        "world": {
+          "packet": true,
+          "hand": true,
+          "ship": true,
+          "home": true,
+          "fleet": 1,
+          "people": 1,
+          "lodes": 10,
+          "bodies": 1,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": true,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 28,
+          "flowPanels": 0
+        },
+        "three": {
+          "geometries": 93,
+          "textures": 30,
+          "programs": 38,
+          "usedTimes": 209
+        },
+        "sent": [
+          {
+            "op": "press",
+            "key": "market",
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "intervals": 0
+      },
+      "before": {
+        "children": [
+          801,
+          802,
+          803,
+          804,
+          806,
+          807,
+          808,
+          814,
+          828,
+          838,
+          881,
+          839,
+          860,
+          882,
+          900,
+          901,
+          902,
+          1002,
+          1078,
+          1080,
+          1082,
+          1084,
+          1086,
+          1088,
+          1090,
+          1092,
+          1094,
+          1096
+        ],
+        "market": 882,
+        "marketVisible": true,
+        "oldMarket": false,
+        "oldVisible": false,
+        "wreckWitnesses": 1,
+        "packet": true,
+        "game": true,
+        "log": {
+          "issued": 2,
+          "loads": 2,
+          "finished": [
+            {
+              "call": 2,
+              "at": 5255.5999999996275,
+              "market": 882,
+              "children": 17,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "settled": {
+        "children": [
+          801,
+          802,
+          803,
+          804,
+          806,
+          807,
+          808,
+          814,
+          828,
+          838,
+          881,
+          839,
+          860,
+          882,
+          900,
+          901,
+          902,
+          1078,
+          1080,
+          1082,
+          1084,
+          1086,
+          1088,
+          1090,
+          1092,
+          1094,
+          1096,
+          1098,
+          1099,
+          1100,
+          1101,
+          1103,
+          1104,
+          1105,
+          1111,
+          1125,
+          1135,
+          1178,
+          1136,
+          1157,
+          1179,
+          1197,
+          1198,
+          1199
+        ],
+        "market": 1179,
+        "marketVisible": false,
+        "oldMarket": true,
+        "oldVisible": true,
+        "wreckWitnesses": 0,
+        "packet": false,
+        "game": true,
+        "log": {
+          "issued": 2,
+          "loads": 2,
+          "finished": [
+            {
+              "call": 2,
+              "at": 5255.5999999996275,
+              "market": 882,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 1,
+              "at": 16490.400000000373,
+              "market": 1179,
+              "children": 44,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "watched": 27,
+      "exit": {
+        "generation": 1,
+        "auto": false,
+        "sent": [
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "op": "pause"
+          },
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          {
+            "op": "stop"
+          }
+        ],
+        "submits": {
+          "Berth": 14,
+          "Heraldry": 50,
+          "Curtain": 78,
+          "Livery": 12,
+          "Moonside / trade seals": 39,
+          "Cabin": 24
+        },
+        "notice": "Auto-loads this hull’s last port save, if any. F1: guide."
+      },
+      "menu": {
+        "generation": 1,
+        "elapsed": 19169,
+        "frames": [
+          "hv"
+        ],
+        "timers": [],
+        "callbacks": {
+          "started": 1,
+          "fired": 0,
+          "cancelled": 1,
+          "peak": 1,
+          "draws": 18,
+          "frames": 92,
+          "watchdogs": 0
+        },
+        "sockets": 1,
+        "canvases": 1,
+        "media": 0,
+        "dom": 246,
+        "audio": {
+          "nodes": 0,
+          "ended": 0
+        },
+        "timings": 92,
+        "level": 0,
+        "muted": true,
+        "bus": 0,
+        "oneShots": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "size": [
+          800,
+          450
+        ],
+        "gl": {
+          "Texture": {
+            "alloc": 40,
+            "freed": 8,
+            "expired": 1,
+            "tracked": 31,
+            "active": 31
+          },
+          "Program": {
+            "alloc": 84,
+            "freed": 9,
+            "expired": 0,
+            "tracked": 75,
+            "active": 75
+          },
+          "Buffer": {
+            "alloc": 530,
+            "freed": 120,
+            "expired": 0,
+            "tracked": 410,
+            "active": 410
+          },
+          "VertexArray": {
+            "alloc": 289,
+            "freed": 57,
+            "expired": 0,
+            "tracked": 232,
+            "active": 232
+          },
+          "Framebuffer": {
+            "alloc": 7,
+            "freed": 2,
+            "expired": 1,
+            "tracked": 4,
+            "active": 1
+          },
+          "Renderbuffer": {
+            "alloc": 0,
+            "freed": 0,
+            "expired": 0,
+            "tracked": 0,
+            "active": 0
+          }
+        },
+        "error": 0,
+        "lost": false,
+        "three": {
+          "geometries": 109,
+          "textures": 28,
+          "programs": 75,
+          "usedTimes": 455
+        },
+        "world": {
+          "packet": false,
+          "hand": false,
+          "ship": false,
+          "home": false,
+          "fleet": 0,
+          "people": 0,
+          "lodes": 0,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 44,
+          "flowPanels": 0
+        },
+        "alive": [],
+        "inventory": {
+          "items": {
+            "salvos": {
+              "root": 1197,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 618240,
+              "uploadedTextures": 0
+            },
+            "wreckage": {
+              "root": 1198,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 104880,
+              "uploadedTextures": 0
+            },
+            "slipstream": {
+              "root": 1199,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 5472,
+              "uploadedTextures": 0
+            },
+            "market": {
+              "root": 1179,
+              "geometries": 15,
+              "materials": 17,
+              "textures": 15,
+              "uniqueAttributeBytes": 2281032,
+              "uploadedTextures": 15
+            },
+            "cabin": {
+              "root": 1136,
+              "geometries": 16,
+              "materials": 14,
+              "textures": 17,
+              "uniqueAttributeBytes": 1507880,
+              "uploadedTextures": 15
+            },
+            "deck": {
+              "root": 1157,
+              "geometries": 8,
+              "materials": 8,
+              "textures": 16,
+              "uniqueAttributeBytes": 674782,
+              "uploadedTextures": 15
+            },
+            "berth": {
+              "root": 1173,
+              "geometries": 4,
+              "materials": 3,
+              "textures": 1,
+              "uniqueAttributeBytes": 330672,
+              "uploadedTextures": 0
+            },
+            "sparks": {
+              "root": 1135,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 0,
+              "uniqueAttributeBytes": 840,
+              "uploadedTextures": 0
+            },
+            "cutter": {
+              "root": 1178,
+              "geometries": 0,
+              "materials": 0,
+              "textures": 0,
+              "uniqueAttributeBytes": 0,
+              "uploadedTextures": 0
+            },
+            "orbit": {
+              "root": 1098,
+              "geometries": 2,
+              "materials": 4,
+              "textures": 4,
+              "uniqueAttributeBytes": 1652608,
+              "uploadedTextures": 4
+            },
+            "scene": {
+              "root": 3,
+              "geometries": 107,
+              "materials": 80,
+              "textures": 34,
+              "uniqueAttributeBytes": 18451604,
+              "uploadedTextures": 23
+            }
+          },
+          "models": 9,
+          "lods": 4,
+          "materials": 19,
+          "renderList": [
+            0,
+            0,
+            0
+          ],
+          "foleyBuffers": 20,
+          "programs": [
+            {
+              "id": 4,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 5,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 6,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 7,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 8,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 9,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 10,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 11,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 12,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 13,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 14,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 15,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 16,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 17,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 18,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 19,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 20,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 21,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 40,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 23,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 24,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 25,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 26,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 27,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 28,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 29,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 30,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 31,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 32,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 33,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 34,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 35,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 36,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 37,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 38,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 39,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 81,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 43,
+              "name": "Signal enamel",
+              "uses": 1
+            },
+            {
+              "id": 44,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 45,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 46,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 47,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 48,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 49,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 50,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 51,
+              "name": "",
+              "uses": 10
+            },
+            {
+              "id": 52,
+              "name": "",
+              "uses": 6
+            },
+            {
+              "id": 53,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 54,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 55,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 56,
+              "name": "Signal enamel",
+              "uses": 2
+            },
+            {
+              "id": 57,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 58,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 59,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 60,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 61,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 62,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 82,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 64,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 65,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 66,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 67,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 68,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 69,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 70,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 71,
+              "name": "",
+              "uses": 10
+            },
+            {
+              "id": 72,
+              "name": "",
+              "uses": 6
+            },
+            {
+              "id": 73,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 74,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 75,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 76,
+              "name": "Signal enamel",
+              "uses": 2
+            },
+            {
+              "id": 77,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 78,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 79,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 80,
+              "name": "iron",
+              "uses": 7
+            }
+          ]
+        },
+        "lastSubmitted": "",
+        "attributeRefs": [],
+        "heap": {
+          "usedSize": 11846276,
+          "totalSize": 12673024,
+          "embedderHeapUsedSize": 2377744,
+          "backingStorageSize": 120866540
+        },
+        "domCounters": {
+          "documents": 2,
+          "nodes": 1031,
+          "jsEventListeners": 51
+        },
+        "listeners": {
+          "window": {
+            "click": 2,
+            "keydown": 1,
+            "keyup": 1,
+            "pointerdown": 2,
+            "pointerup": 2,
+            "pointercancel": 1,
+            "lostpointercapture": 1,
+            "blur": 1,
+            "focus": 1,
+            "pagehide": 1,
+            "resize": 1,
+            "__playwright_global_listeners_check__": 1,
+            "mousemove": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1
+          },
+          "document": {
+            "visibilitychange": 1
+          },
+          "#sky": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 2,
+            "webglcontextcreationerror": 1,
+            "contextmenu": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "lostpointercapture": 1,
+            "pointerup": 1,
+            "wheel": 1
+          },
+          "#scope": {},
+          "#commission": {
+            "submit": 1
+          },
+          "#join": {
+            "change": 1
+          },
+          "#joinId": {
+            "input": 1
+          }
+        }
+      },
+      "post": {
+        "children": [
+          801,
+          802,
+          803,
+          804,
+          806,
+          807,
+          808,
+          814,
+          828,
+          838,
+          881,
+          839,
+          860,
+          882,
+          900,
+          901,
+          902,
+          1078,
+          1080,
+          1082,
+          1084,
+          1086,
+          1088,
+          1090,
+          1092,
+          1094,
+          1096,
+          1098,
+          1099,
+          1100,
+          1101,
+          1103,
+          1104,
+          1105,
+          1111,
+          1125,
+          1135,
+          1178,
+          1136,
+          1157,
+          1179,
+          1197,
+          1198,
+          1199
+        ],
+        "market": 1179,
+        "marketVisible": false,
+        "oldMarket": true,
+        "oldVisible": true,
+        "wreckWitnesses": 0,
+        "packet": false,
+        "game": false,
+        "log": {
+          "issued": 2,
+          "loads": 2,
+          "finished": [
+            {
+              "call": 2,
+              "at": 5255.5999999996275,
+              "market": 882,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 1,
+              "at": 16490.400000000373,
+              "market": 1179,
+              "children": 44,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "next": {
+        "tag": "host",
+        "step": "launch",
+        "generation": 2,
+        "snapshots": 6,
+        "frame": 0,
+        "room": 1,
+        "name": "Pilot 1",
+        "player": 1,
+        "ship": 1,
+        "design": 5,
+        "rank": 2,
+        "online": true,
+        "host": true,
+        "links": 1,
+        "docked": false,
+        "tab": 0,
+        "mode": 0,
+        "shots": 0,
+        "holes": 0,
+        "calls": 88,
+        "triangles": 541818,
+        "draws": 2,
+        "submits": {
+          "Berth": 8,
+          "Heraldry": 10,
+          "Curtain": 8,
+          "Livery": 2
+        },
+        "world": {
+          "packet": true,
+          "hand": true,
+          "ship": true,
+          "home": true,
+          "fleet": 1,
+          "people": 1,
+          "lodes": 10,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 55,
+          "flowPanels": 0
+        },
+        "three": {
+          "geometries": 158,
+          "textures": 33,
+          "programs": 76,
+          "usedTimes": 473
+        },
+        "sent": [
+          {
+            "op": "start",
+            "design": 5,
+            "mode": "host",
+            "raid": false,
+            "name": "Pilot 1",
+            "join": -1
+          },
+          {
+            "op": "move",
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        ],
+        "intervals": 0,
+        "reset": {
+          "pre": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 44,
+            "flowPanels": 0
+          },
+          "post": {
+            "packet": false,
+            "hand": false,
+            "ship": false,
+            "home": false,
+            "fleet": 0,
+            "people": 0,
+            "lodes": 0,
+            "bodies": 0,
+            "poseBank": 0,
+            "scars": 0,
+            "sparks": 0,
+            "particles": 0,
+            "salvos": 0,
+            "wreckage": 0,
+            "field": false,
+            "breach": false,
+            "grapnels": false,
+            "cutter": 0,
+            "cutterPool": 0,
+            "market": false,
+            "cabin": false,
+            "weather": false,
+            "sceneChildren": 44,
+            "flowPanels": 0
+          },
+          "three": {
+            "geometries": 109,
+            "textures": 28,
+            "programs": 75,
+            "usedTimes": 455
+          }
+        }
+      },
+      "nextMenu": {
+        "generation": 2,
+        "elapsed": 22842,
+        "frames": [
+          "hv"
+        ],
+        "timers": [],
+        "callbacks": {
+          "started": 2,
+          "fired": 0,
+          "cancelled": 2,
+          "peak": 1,
+          "draws": 27,
+          "frames": 108,
+          "watchdogs": 0
+        },
+        "sockets": 1,
+        "canvases": 1,
+        "media": 0,
+        "dom": 246,
+        "audio": {
+          "nodes": 0,
+          "ended": 0
+        },
+        "timings": 93,
+        "level": 0,
+        "muted": true,
+        "bus": 0,
+        "oneShots": 0,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "size": [
+          800,
+          450
+        ],
+        "gl": {
+          "Texture": {
+            "alloc": 45,
+            "freed": 10,
+            "expired": 1,
+            "tracked": 34,
+            "active": 34
+          },
+          "Program": {
+            "alloc": 85,
+            "freed": 10,
+            "expired": 0,
+            "tracked": 75,
+            "active": 75
+          },
+          "Buffer": {
+            "alloc": 768,
+            "freed": 144,
+            "expired": 0,
+            "tracked": 624,
+            "active": 624
+          },
+          "VertexArray": {
+            "alloc": 338,
+            "freed": 62,
+            "expired": 0,
+            "tracked": 276,
+            "active": 276
+          },
+          "Framebuffer": {
+            "alloc": 7,
+            "freed": 2,
+            "expired": 1,
+            "tracked": 4,
+            "active": 1
+          },
+          "Renderbuffer": {
+            "alloc": 0,
+            "freed": 0,
+            "expired": 0,
+            "tracked": 0,
+            "active": 0
+          }
+        },
+        "error": 0,
+        "lost": false,
+        "three": {
+          "geometries": 153,
+          "textures": 31,
+          "programs": 75,
+          "usedTimes": 470
+        },
+        "world": {
+          "packet": false,
+          "hand": false,
+          "ship": false,
+          "home": false,
+          "fleet": 0,
+          "people": 0,
+          "lodes": 0,
+          "bodies": 0,
+          "poseBank": 0,
+          "scars": 0,
+          "sparks": 0,
+          "particles": 0,
+          "salvos": 0,
+          "wreckage": 0,
+          "field": false,
+          "breach": false,
+          "grapnels": false,
+          "cutter": 0,
+          "cutterPool": 0,
+          "market": false,
+          "cabin": false,
+          "weather": false,
+          "sceneChildren": 44,
+          "flowPanels": 0
+        },
+        "alive": [],
+        "inventory": {
+          "items": {
+            "salvos": {
+              "root": 1197,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 618240,
+              "uploadedTextures": 0
+            },
+            "wreckage": {
+              "root": 1198,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 104880,
+              "uploadedTextures": 0
+            },
+            "slipstream": {
+              "root": 1199,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 1,
+              "uniqueAttributeBytes": 5472,
+              "uploadedTextures": 0
+            },
+            "market": {
+              "root": 1179,
+              "geometries": 15,
+              "materials": 17,
+              "textures": 15,
+              "uniqueAttributeBytes": 2281032,
+              "uploadedTextures": 15
+            },
+            "cabin": {
+              "root": 1136,
+              "geometries": 16,
+              "materials": 14,
+              "textures": 17,
+              "uniqueAttributeBytes": 1507880,
+              "uploadedTextures": 15
+            },
+            "deck": {
+              "root": 1157,
+              "geometries": 8,
+              "materials": 8,
+              "textures": 16,
+              "uniqueAttributeBytes": 674782,
+              "uploadedTextures": 15
+            },
+            "berth": {
+              "root": 1173,
+              "geometries": 4,
+              "materials": 3,
+              "textures": 1,
+              "uniqueAttributeBytes": 330672,
+              "uploadedTextures": 1
+            },
+            "sparks": {
+              "root": 1135,
+              "geometries": 1,
+              "materials": 1,
+              "textures": 0,
+              "uniqueAttributeBytes": 840,
+              "uploadedTextures": 0
+            },
+            "cutter": {
+              "root": 1178,
+              "geometries": 0,
+              "materials": 0,
+              "textures": 0,
+              "uniqueAttributeBytes": 0,
+              "uploadedTextures": 0
+            },
+            "orbit": {
+              "root": 1098,
+              "geometries": 2,
+              "materials": 4,
+              "textures": 4,
+              "uniqueAttributeBytes": 1652608,
+              "uploadedTextures": 4
+            },
+            "scene": {
+              "root": 3,
+              "geometries": 107,
+              "materials": 80,
+              "textures": 34,
+              "uniqueAttributeBytes": 18451604,
+              "uploadedTextures": 24
+            }
+          },
+          "models": 9,
+          "lods": 4,
+          "materials": 19,
+          "renderList": [
+            0,
+            0,
+            0
+          ],
+          "foleyBuffers": 20,
+          "programs": [
+            {
+              "id": 4,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 5,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 6,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 7,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 8,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 9,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 10,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 11,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 12,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 13,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 14,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 15,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 16,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 17,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 18,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 19,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 20,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 21,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 40,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 23,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 24,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 25,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 26,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 27,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 28,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 29,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 30,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 31,
+              "name": "",
+              "uses": 3
+            },
+            {
+              "id": 32,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 33,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 34,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 35,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 36,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 37,
+              "name": "",
+              "uses": 1
+            },
+            {
+              "id": 38,
+              "name": "iron",
+              "uses": 7
+            },
+            {
+              "id": 39,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 81,
+              "name": "deck",
+              "uses": 3
+            },
+            {
+              "id": 43,
+              "name": "Signal enamel",
+              "uses": 1
+            },
+            {
+              "id": 44,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 45,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 46,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 47,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 48,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 49,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 50,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 51,
+              "name": "",
+              "uses": 10
+            },
+            {
+              "id": 52,
+              "name": "",
+              "uses": 6
+            },
+            {
+              "id": 53,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 54,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 55,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 56,
+              "name": "Signal enamel",
+              "uses": 2
+            },
+            {
+              "id": 57,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 58,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 59,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 60,
+              "name": "iron",
+              "uses": 14
+            },
+            {
+              "id": 61,
+              "name": "deck",
+              "uses": 6
+            },
+            {
+              "id": 62,
+              "name": "",
+              "uses": 10
+            },
+            {
+              "id": 82,
+              "name": "",
+              "uses": 5
+            },
+            {
+              "id": 64,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 65,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 66,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 67,
+              "name": "",
+              "uses": 4
+            },
+            {
+              "id": 68,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 69,
+              "name": "ink",
+              "uses": 37
+            },
+            {
+              "id": 70,
+              "name": "ice",
+              "uses": 31
+            },
+            {
+              "id": 71,
+              "name": "",
+              "uses": 10
+            },
+            {
+              "id": 72,
+              "name": "",
+              "uses": 6
+            },
+            {
+              "id": 73,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 74,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 75,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 76,
+              "name": "Signal enamel",
+              "uses": 2
+            },
+            {
+              "id": 77,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 78,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 79,
+              "name": "",
+              "uses": 2
+            },
+            {
+              "id": 80,
+              "name": "iron",
+              "uses": 7
+            }
+          ]
+        },
+        "lastSubmitted": "",
+        "attributeRefs": [],
+        "heap": {
+          "usedSize": 12235076,
+          "totalSize": 13197312,
+          "embedderHeapUsedSize": 2585896,
+          "backingStorageSize": 121003442
+        },
+        "domCounters": {
+          "documents": 2,
+          "nodes": 1030,
+          "jsEventListeners": 51
+        },
+        "listeners": {
+          "window": {
+            "click": 2,
+            "keydown": 1,
+            "keyup": 1,
+            "pointerdown": 2,
+            "pointerup": 2,
+            "pointercancel": 1,
+            "lostpointercapture": 1,
+            "blur": 1,
+            "focus": 1,
+            "pagehide": 1,
+            "resize": 1,
+            "__playwright_global_listeners_check__": 1,
+            "mousemove": 1,
+            "touchstart": 1,
+            "touchend": 1,
+            "touchcancel": 1,
+            "mousedown": 1,
+            "mouseup": 1,
+            "auxclick": 1,
+            "dblclick": 1,
+            "contextmenu": 1
+          },
+          "document": {
+            "visibilitychange": 1
+          },
+          "#sky": {
+            "webglcontextlost": 1,
+            "webglcontextrestored": 2,
+            "webglcontextcreationerror": 1,
+            "contextmenu": 1,
+            "pointerdown": 1,
+            "pointermove": 1,
+            "lostpointercapture": 1,
+            "pointerup": 1,
+            "wheel": 1
+          },
+          "#scope": {},
+          "#commission": {
+            "submit": 1
+          },
+          "#join": {
+            "change": 1
+          },
+          "#joinId": {
+            "input": 1
+          }
+        }
+      },
+      "final": {
+        "children": [
+          801,
+          802,
+          803,
+          804,
+          806,
+          807,
+          808,
+          814,
+          828,
+          838,
+          881,
+          839,
+          860,
+          882,
+          900,
+          901,
+          902,
+          1078,
+          1080,
+          1082,
+          1084,
+          1086,
+          1088,
+          1090,
+          1092,
+          1094,
+          1096,
+          1098,
+          1099,
+          1100,
+          1101,
+          1103,
+          1104,
+          1105,
+          1111,
+          1125,
+          1135,
+          1178,
+          1136,
+          1157,
+          1179,
+          1197,
+          1198,
+          1199
+        ],
+        "market": 1179,
+        "marketVisible": false,
+        "oldMarket": true,
+        "oldVisible": true,
+        "wreckWitnesses": 0,
+        "packet": false,
+        "game": false,
+        "log": {
+          "issued": 3,
+          "loads": 2,
+          "finished": [
+            {
+              "call": 2,
+              "at": 5255.5999999996275,
+              "market": 882,
+              "children": 17,
+              "packet": false
+            },
+            {
+              "call": 1,
+              "at": 16490.400000000373,
+              "market": 1179,
+              "children": 44,
+              "packet": false
+            },
+            {
+              "call": 3,
+              "at": 19184.900000000373,
+              "market": 1179,
+              "children": 44,
+              "packet": false
+            }
+          ]
+        }
+      },
+      "ops": [
+        {
+          "op": "start",
+          "design": 2,
+          "mode": "solo"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "press",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "pause"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "stop"
+        },
+        {
+          "op": "start",
+          "design": 5,
+          "mode": "host"
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "stop"
+        }
+      ],
+      "requests": 2
+    },
+    "rejection": {
+      "loads": 3,
+      "reasons": [
+        "fixture-1",
+        "fixture-2",
+        "fixture-3"
+      ]
+    }
+  },
+  "pages": 1,
+  "closed": true,
+  "finished": "2026-12-29T14:17:16.651Z"
+}

@@ -1,0 +1,41 @@
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -48,4 +48,5 @@
+   }
+   const wasLost=signalLost(),wasRecovering=recovering();
++  if(packet.ui.duel!==state?.ui?.duel)uiRefresh=true;
+   hand=self;ship=vessel;state=packet;
+   const lost=signalLost(),down=recovering();
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -64,4 +64,5 @@
+   say('pilot',!u.canPilot?u.pilotHint:ship.nav===u.locked?'Cancel ↵':'Set course ↵');$('pilot').classList.toggle('on',ship.nav===u.locked);
+   const sol=Math.round(Math.abs(u.windZ)*100);
++  $('speeds').hidden=hand.room===0&&!!u.foe&&!!u.advice&&innerHeight<740;
+   say('speeds',`SOL ${sol?(u.windZ<0?'-':'+'):''}${sol}   /   ALT ${Math.round(u.altitude)} m   /   ${u.speed.toFixed(1)} m/s`);
+   say('alarm',u.warning);$('alarm').style.color=ship.docked?'var(--cyan)':'';
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -124,5 +124,5 @@
+   }
+   for(const [i,t] of this.fleet)if(!active.has(i)){t.dispose();this.fleet.delete(i);}
+-  this.fx.sync(w,s,h,this.fleet,this.cabin);
++  this.fx.sync(w,s,h,this.fleet,this.cabin,packet.ui.defending);
+   this.cabin.visible=h.room===0;this.market.visible=h.room===5;const inside=this.cabin.visible,market=this.market.visible;
+   const r=this.fleet.get(s.id).root;
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -126,5 +126,5 @@
+   if(anchor&&bank)pos.copy(anchor).applyMatrix4(bank.matrixWorld).applyMatrix4(boat.damage.inverse);
+  }
+- sync(w,s,h,fleet,cabin){
++ sync(w,s,h,fleet,cabin,defending=false){
+   const inside=h.room===0,access=new Set();this.tools.length=0;
+   for(const b of w.holes){
+@@ -134,5 +134,5 @@
+    let n=b.zone===3?v(0,-1,0):b.zone===4?v(0,0,-1):v(b.at.x>0?-1:1,0,0);let pos=point(b.at);
+    if(inside){pos.x=T.MathUtils.clamp(pos.x,-4.2,4.2);pos.y=b.zone===3?.1:1.21;pos.z=T.MathUtils.clamp(pos.z,-15,15);n.negate();}
+-   const atDeck=b.ship===s.id&&(h.room===2||h.room===6)&&b.zone!==3,working=!!(b.done||b.worker),sail=b.zone>=5;
++   const atDeck=b.ship===s.id&&(defending||h.room===2||h.room===6)&&s.mode!==3&&s.mode!==4&&b.zone!==3,working=!!(b.done||b.worker),sail=b.zone>=5;
+    if(atDeck){pos=point(b.outlet);n.set(0,1,0);}
+    else if(sail){

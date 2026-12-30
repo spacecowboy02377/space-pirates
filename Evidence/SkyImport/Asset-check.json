@@ -1,0 +1,297 @@
+{
+  "references": {
+    "02": {
+      "source": "Broadside-v2",
+      "count": 6
+    },
+    "05": {
+      "source": "Broadside-v2",
+      "count": 6
+    },
+    "10": {
+      "source": "Broadside-v2",
+      "count": 6
+    },
+    "24": {
+      "source": "Ghost-v3",
+      "count": 8
+    }
+  },
+  "hulls": {
+    "02": {
+      "bytes": 7881064,
+      "triangles": 145854,
+      "vertices": 116636,
+      "materials": 13,
+      "meshes": 46,
+      "digest": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "curtains": 8
+    },
+    "05": {
+      "bytes": 7095304,
+      "triangles": 130980,
+      "vertices": 115145,
+      "materials": 12,
+      "meshes": 43,
+      "digest": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "curtains": 4
+    },
+    "10": {
+      "bytes": 7828492,
+      "triangles": 157740,
+      "vertices": 125471,
+      "materials": 12,
+      "meshes": 41,
+      "digest": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "curtains": 2
+    },
+    "24": {
+      "bytes": 8581980,
+      "triangles": 167202,
+      "vertices": 137921,
+      "materials": 12,
+      "meshes": 45,
+      "digest": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "curtains": 6
+    }
+  },
+  "harbor": {
+    "Captain": {
+      "bytes": 660172,
+      "triangles": 9696,
+      "vertices": 18478,
+      "materials": 11,
+      "meshes": 1,
+      "digest": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d"
+    },
+    "Crew": {
+      "bytes": 514372,
+      "triangles": 7452,
+      "vertices": 14402,
+      "materials": 9,
+      "meshes": 1,
+      "digest": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04"
+    },
+    "Officer": {
+      "bytes": 603424,
+      "triangles": 8812,
+      "vertices": 16900,
+      "materials": 10,
+      "meshes": 1,
+      "digest": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b"
+    },
+    "Port": {
+      "bytes": 2587552,
+      "triangles": 40512,
+      "vertices": 72898,
+      "materials": 12,
+      "meshes": 1,
+      "digest": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc"
+    },
+    "Market": {
+      "bytes": 1979008,
+      "triangles": 30424,
+      "vertices": 55716,
+      "materials": 14,
+      "meshes": 1,
+      "digest": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8"
+    }
+  },
+  "surface": {
+    "Earth": [
+      4096,
+      2048,
+      "RGB"
+    ],
+    "Moon": [
+      4096,
+      2048,
+      "RGB"
+    ],
+    "Clouds": [
+      4096,
+      2048,
+      "RGBA"
+    ],
+    "Night": [
+      4096,
+      2048,
+      "RGB"
+    ],
+    "cloth": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "cloth_M": [
+      1024,
+      1024,
+      "RGBA"
+    ],
+    "cloth_N": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "gold": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "gold_M": [
+      1024,
+      1024,
+      "RGBA"
+    ],
+    "gold_N": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "glass": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "glass_M": [
+      1024,
+      1024,
+      "RGBA"
+    ],
+    "glass_N": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "rock": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "rock_M": [
+      1024,
+      1024,
+      "RGBA"
+    ],
+    "rock_N": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "metal": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "metal_M": [
+      1024,
+      1024,
+      "RGBA"
+    ],
+    "metal_N": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "wood": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "wood_M": [
+      1024,
+      1024,
+      "RGBA"
+    ],
+    "wood_N": [
+      1024,
+      1024,
+      "RGB"
+    ],
+    "Sky.hdr": {
+      "bytes": 13306994
+    }
+  },
+  "foley": {
+    "cannon": {
+      "rate": 48000,
+      "seconds": 0.795
+    },
+    "missile": {
+      "rate": 48000,
+      "seconds": 0.842
+    },
+    "laser": {
+      "rate": 48000,
+      "seconds": 0.335
+    },
+    "bullet": {
+      "rate": 48000,
+      "seconds": 0.191
+    },
+    "impact": {
+      "rate": 48000,
+      "seconds": 0.387
+    },
+    "tear": {
+      "rate": 48000,
+      "seconds": 0.699
+    },
+    "explosion": {
+      "rate": 48000,
+      "seconds": 1.575
+    },
+    "breach": {
+      "rate": 48000,
+      "seconds": 1.132
+    },
+    "alarm": {
+      "rate": 48000,
+      "seconds": 0.581
+    },
+    "patch": {
+      "rate": 48000,
+      "seconds": 0.471
+    },
+    "seal": {
+      "rate": 48000,
+      "seconds": 0.486
+    },
+    "dock": {
+      "rate": 48000,
+      "seconds": 0.936
+    },
+    "cutlass": {
+      "rate": 48000,
+      "seconds": 0.572
+    },
+    "hurt": {
+      "rate": 48000,
+      "seconds": 0.346
+    },
+    "flare": {
+      "rate": 48000,
+      "seconds": 0.858
+    },
+    "ore": {
+      "rate": 48000,
+      "seconds": 0.349
+    },
+    "buy": {
+      "rate": 48000,
+      "seconds": 0.347
+    },
+    "click": {
+      "rate": 48000,
+      "seconds": 0.067
+    },
+    "wind": {
+      "rate": 48000,
+      "seconds": 11.52
+    },
+    "engine": {
+      "rate": 48000,
+      "seconds": 8.4
+    }
+  }
+}

@@ -1,0 +1,39 @@
+SDK 8.0.408 Release, offline
+Signed laps, simulated seconds (DNFs excluded from times):
+  free   24/24  148.60-237.20 s
+  ferry   8/ 8  165.00-216.87 s
+  low     8/ 8  126.53-197.10 s
+  high    8/ 8  189.43-296.27 s
+  chart   8/ 8  159.73-256.30 s
+  raid   21/24  151.20-229.33 s  10+X:Suffocated 10-X:Suffocated 24+X:Suffocated
+  guard  21/24  148.60-228.77 s  10+X:Suffocated 10-X:Suffocated 24+X:Suffocated
+  fight   6/ 8  148.60-218.47 s  10-X:Suffocated 24+X:Suffocated
+  crew   24/24  148.60-240.27 s
+  dive    5/ 8  129.83-192.40 s  10+X:Suffocated 10-X:Suffocated 24+X:Suffocated
+  jink    5/ 8  149.27-214.93 s  10+X:Split 10-X:Suffocated 24+X:Suffocated
+Cold starts by design (Free sail / Raid with crew fire), seconds:
+  02: 161.33-204.90 / 161.33-204.90
+  05: 148.60-188.80 / 148.60-188.80
+  10: 185.33-237.20 / 185.33-240.27
+  24: 171.00-218.47 / 180.47-218.47
+Signed metres (-X / +X gust): at 300 m, same +Z bore; at 20 m, bend from default launch line on a 65 m stern shot; unmarked crossing hits at 65 / 450 m:
+  Cannon  -25.16 / +23.75 m; -0.139 / +0.132 m; 256 / 27 hits of 256 each
+  Missile -14.92 / +14.08 m; -0.173 / +0.165 m; 256 / 12 hits of 256 each
+  Bullet  -12.85 / +12.14 m; -0.084 / +0.080 m; 256 / 69 hits of 256 each
+  Laser   -9.50 / +8.98 m; -0.078 / +0.074 m; 256 / 139 hits of 256 each
+52 stock-spawn close hits, aim range 33.71-43.44 m; 16 dead-astern denials before rear-quarter hits.
+Axial launch controls against/with the gust: max |bend at 20 m| 0.00279 m. Changing weather remains live.
+One cannon tear: 22.21-22.34% less speed in second 6; 13.09% less yaw; +41.97-51.10 s per lap.
+16 repairs, impact to seal 18.07-20.17 s including approach. All retraced intact XYZ each tick.
+.NET 8.0.21, 30 Hz World.Step
+CONTROL standby for 30 s, rig=0.7818: rejected (tear still impairs sail)
+CONTROL neutral cannon mistaken for +Z bore, vx/unit=0.027895: rejected (different launch bearing)
+CONTROL 130 s yaw only, zero closure gap: rejected (no signed revolution)
+CONTROL opposite pole -360.02 deg: rejected (no signed revolution)
+CONTROL 18 ticks W on 10, 356.00 s: rejected (outside 120-300 s)
+CONTROL live 10 jink Split at 358.65 deg inside 99 m: rejected (no signed revolution)
+CONTROL live 10 jink Suffocated at 358.90 deg inside 99 m: rejected (no signed revolution)
+24 crew +X: 3144 Sailing->Drifting, hull=9.76, air=44.59, throttle=0
+24 crew +X: 3711 Drifting->Sailing, hull=29.60, air=20.93, throttle=0
+CONTROL five retrograde stops, 352.154 deg: rejected (no signed revolution)
+PASS Tests/Simulation 31 scenarios; Tests/RigTrial full (no --survey)

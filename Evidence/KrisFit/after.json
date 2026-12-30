@@ -1,0 +1,625 @@
+{
+  "glb_sha256": "1cef822c02d91a0326d32aeca26d950f741c80a33fd42d7514949375a7542fec",
+  "hull_sha256": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+  "triangles": 5306,
+  "recorded": {
+    "lance": [
+      {
+        "target_x": -65,
+        "dial": "Bow",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.408823,
+        "iron_m": 0.314763,
+        "old_first": false,
+        "new_crest": null,
+        "min_distance_m": 0.41004,
+        "core_gap_m": 0.13504
+      },
+      {
+        "target_x": -65,
+        "dial": "Hull",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.450042,
+        "iron_m": 0.494474,
+        "old_first": true,
+        "new_crest": null,
+        "min_distance_m": 0.385409,
+        "core_gap_m": 0.110409
+      },
+      {
+        "target_x": -65,
+        "dial": "Keel",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.458318,
+        "iron_m": 0.503448,
+        "old_first": true,
+        "new_crest": null,
+        "min_distance_m": 0.347316,
+        "core_gap_m": 0.072316
+      },
+      {
+        "target_x": -65,
+        "dial": "ForeSail",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.410468,
+        "iron_m": 0.361983,
+        "old_first": false,
+        "new_crest": null,
+        "min_distance_m": 0.422292,
+        "core_gap_m": 0.147292
+      },
+      {
+        "target_x": -65,
+        "dial": "AftSail",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.461275,
+        "iron_m": 0.506963,
+        "old_first": true,
+        "new_crest": null,
+        "min_distance_m": 0.422292,
+        "core_gap_m": 0.147292
+      },
+      {
+        "target_x": 65,
+        "dial": "Bow",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.408686,
+        "iron_m": 0.314733,
+        "old_first": false,
+        "new_crest": null,
+        "min_distance_m": 0.409834,
+        "core_gap_m": 0.134834
+      },
+      {
+        "target_x": 65,
+        "dial": "Hull",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.450036,
+        "iron_m": 0.494418,
+        "old_first": true,
+        "new_crest": null,
+        "min_distance_m": 0.385413,
+        "core_gap_m": 0.110413
+      },
+      {
+        "target_x": 65,
+        "dial": "Keel",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.45831,
+        "iron_m": 0.503361,
+        "old_first": true,
+        "new_crest": null,
+        "min_distance_m": 0.347326,
+        "core_gap_m": 0.072326
+      },
+      {
+        "target_x": 65,
+        "dial": "ForeSail",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.407266,
+        "iron_m": 0.342403,
+        "old_first": false,
+        "new_crest": null,
+        "min_distance_m": 0.421599,
+        "core_gap_m": 0.146599
+      },
+      {
+        "target_x": 65,
+        "dial": "AftSail",
+        "origin": [
+          0.0,
+          3.0,
+          21.350527
+        ],
+        "old_crest_m": 0.55123,
+        "iron_m": 0.598055,
+        "old_first": true,
+        "new_crest": null,
+        "min_distance_m": 0.422286,
+        "core_gap_m": 0.147286
+      }
+    ],
+    "lance_crossings": 0,
+    "station_crossings": 0,
+    "incoming_crossings": 0,
+    "raking": 6,
+    "lance_first": 0,
+    "launch_envelope_7.5m": 0,
+    "launch_envelope_8m": 0
+  },
+  "full": {
+    "shots": 1708,
+    "hits": 1571,
+    "locks": {
+      "Helm": 56,
+      "Lookout": 224,
+      "Gun": 672
+    },
+    "edge_refusals": 80,
+    "axis_gaps_m": {
+      "battery": {
+        "count": 8,
+        "minimum": 11.290383
+      },
+      "lance": {
+        "count": 1,
+        "minimum": 0.147083
+      },
+      "visual_ports": {
+        "count": 240,
+        "minimum": 5.241282
+      },
+      "trim_hardware": {
+        "count": 4,
+        "minimum": 6.33895
+      },
+      "trim_wake": {
+        "count": 4,
+        "minimum": 6.220049
+      },
+      "drive_bell": {
+        "count": 2,
+        "minimum": 40.087999
+      },
+      "auxiliary": {
+        "count": 2,
+        "minimum": 40.880049
+      }
+    },
+    "sight_lines": 889,
+    "helmet": {
+      "eye": [
+        -0.004287,
+        3.707,
+        -9.912018
+      ],
+      "gap_m": 0.205548,
+      "base_mesh": "AftSail_inset",
+      "base_hit_m": 8.248049
+    },
+    "grid_shots": 238,
+    "launch_capsule_gap_m": 0.068649,
+    "contacts": {
+      "geometry_errors": 0,
+      "deck_contacts": 0,
+      "station_crossings": 0,
+      "lance_crossings": 0,
+      "packet_contacts": 0,
+      "incoming_crossings": 0,
+      "sight_errors": 0,
+      "repair_errors": 0,
+      "cloth_errors": 0,
+      "tear_misses": 0,
+      "scanner_contacts": 0,
+      "gun_crossings": 0,
+      "sights_behind_base": 0,
+      "scope_overlays": 4,
+      "repair_envelopes": 0,
+      "raking": 7,
+      "behind_base": 0,
+      "width_only": 0,
+      "raking_scars": 0,
+      "scar_envelopes": 0
+    },
+    "remaining": {
+      "raking": [
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6173573,
+            -9.6427355,
+            109.5748
+          ],
+          "dial": "Bow",
+          "trim": [
+            0.032496195,
+            0.032864798
+          ],
+          "result": "Bow",
+          "entry": {
+            "tick": 9,
+            "metre": 67.716759,
+            "part": "Bow_SilkKnife_AntiqueGold/AntiqueGold",
+            "point": [
+              -0.483272,
+              1.096033,
+              21.383914
+            ],
+            "segment": [
+              [
+                -0.47740155,
+                1.1564941,
+                22.498997
+              ],
+              [
+                -0.49055824,
+                1.0209961,
+                20.0
+              ]
+            ],
+            "original": {
+              "tick": 9,
+              "metre": 67.764335,
+              "part": "Bow_iron",
+              "point": [
+                -0.483522,
+                1.093457,
+                21.336408
+              ]
+            },
+            "crest_first": true
+          },
+          "impact": [
+            -0.49055824,
+            1.0210018,
+            20
+          ]
+        },
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.61674815,
+            -9.6427355,
+            109.57481
+          ],
+          "dial": "Bow",
+          "trim": [
+            0.032464128,
+            0.10004294
+          ],
+          "result": "Bow",
+          "entry": {
+            "tick": 9,
+            "metre": 67.763096,
+            "part": "Bow_SilkKnife_BurnishedGilt/BurnishedGilt",
+            "point": [
+              -0.483826,
+              2.093201,
+              21.289402
+            ],
+            "segment": [
+              [
+                -0.47770396,
+                2.138916,
+                22.451561
+              ],
+              [
+                -0.49061874,
+                2.0424805,
+                20.0
+              ]
+            ],
+            "original": {
+              "tick": 9,
+              "metre": 67.813937,
+              "part": "Bow_iron",
+              "point": [
+                -0.484094,
+                2.091203,
+                21.2386
+              ]
+            },
+            "crest_first": true
+          },
+          "impact": [
+            -0.49061874,
+            2.0425181,
+            20
+          ]
+        },
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.61553335,
+            -9.6427355,
+            109.574814
+          ],
+          "dial": "Bow",
+          "trim": [
+            0.032400183,
+            0.23387703
+          ],
+          "result": null,
+          "entry": {
+            "tick": 9,
+            "metre": 67.830047,
+            "part": "Bow_SilkKnife_BurnishedGilt/BurnishedGilt",
+            "point": [
+              -0.484537,
+              4.096813,
+              21.170245
+            ],
+            "segment": [
+              [
+                -0.4780506,
+                4.1085205,
+                22.400196
+              ],
+              [
+                -0.5170728,
+                4.038086,
+                15.00063
+              ]
+            ],
+            "original": {
+              "tick": 9,
+              "metre": 67.877644,
+              "part": "Bow_iron",
+              "point": [
+                -0.484788,
+                4.09636,
+                21.122651
+              ]
+            },
+            "crest_first": true
+          },
+          "impact": null
+        },
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            -0.6143234,
+            -9.6427355,
+            109.574814
+          ],
+          "dial": "Bow",
+          "trim": [
+            0.03233649,
+            0.36701936
+          ],
+          "result": null,
+          "entry": {
+            "tick": 8,
+            "metre": 65.268626,
+            "part": "Bow_SilkKnife_CyanSilk/CyanSilk",
+            "point": [
+              -0.471046,
+              6.053269,
+              23.73825
+            ],
+            "segment": [
+              [
+                -0.43911734,
+                5.9327393,
+                29.805576
+              ],
+              [
+                -0.4780506,
+                6.079712,
+                22.407135
+              ]
+            ],
+            "original": {
+              "tick": 8,
+              "metre": 65.513391,
+              "part": "Bow_brass",
+              "point": [
+                -0.472334,
+                6.05813,
+                23.493537
+              ]
+            },
+            "crest_first": true
+          },
+          "impact": null
+        },
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ],
+          "dial": "Bow",
+          "trim": [
+            0,
+            -0.034480505
+          ],
+          "result": "Bow",
+          "entry": {
+            "tick": 9,
+            "metre": 67.653316,
+            "part": "Bow_SilkKnife_AntiqueGold/AntiqueGold",
+            "point": [
+              0.017299,
+              0.104019,
+              21.508731
+            ],
+            "segment": [
+              [
+                0.016881952,
+                0.17663574,
+                22.559525
+              ],
+              [
+                0.017898824,
+                -0.00024414062,
+                20.0
+              ]
+            ],
+            "original": {
+              "tick": 9,
+              "metre": 67.751686,
+              "part": "Bow_iron",
+              "point": [
+                0.017338,
+                0.097237,
+                21.410595
+              ]
+            },
+            "crest_first": true
+          },
+          "impact": [
+            0.017898824,
+            -0.00026862323,
+            20
+          ]
+        },
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0,
+            -9.6427355,
+            109.57654
+          ],
+          "dial": "Bow",
+          "trim": [
+            0,
+            0.10005015
+          ],
+          "result": "Bow",
+          "entry": {
+            "tick": 9,
+            "metre": 67.451195,
+            "part": "Bow_SilkKnife_AntiqueGold/AntiqueGold",
+            "point": [
+              0.017134,
+              2.105362,
+              21.599751
+            ],
+            "segment": [
+              [
+                0.016798485,
+                2.138794,
+                22.45027
+              ],
+              [
+                0.017763978,
+                2.0424805,
+                20.0
+              ]
+            ],
+            "original": {
+              "tick": 9,
+              "metre": 67.65071,
+              "part": "Bow_iron",
+              "point": [
+                0.017212,
+                2.097526,
+                21.400389
+              ]
+            },
+            "crest_first": true
+          },
+          "impact": [
+            0.017763978,
+            2.042447,
+            20
+          ]
+        },
+        {
+          "case": "grid",
+          "room": "Helm",
+          "slot": -1,
+          "kind": 4,
+          "target": [
+            0.6143234,
+            -9.6427355,
+            109.574814
+          ],
+          "dial": "Bow",
+          "trim": [
+            -0.03233649,
+            0.36701936
+          ],
+          "result": null,
+          "entry": {
+            "tick": 9,
+            "metre": 67.765875,
+            "part": "Bow_SilkKnife_BlackenedBronze/BlackenedBronze",
+            "point": [
+              0.518502,
+              6.103348,
+              21.241732
+            ],
+            "segment": [
+              [
+                0.51143825,
+                6.079712,
+                22.407316
+              ],
+              [
+                0.55627215,
+                6.2297363,
+                15.008966
+              ]
+            ],
+            "original": {
+              "tick": 8,
+              "metre": 65.605086,
+              "part": "Bow_brass",
+              "point": [
+                0.505409,
+                6.059951,
+                23.402045
+              ]
+            },
+            "crest_first": false
+          },
+          "impact": null
+        }
+      ]
+    }
+  },
+  "flight": {
+    "launches": 56,
+    "launch_contacts": 0,
+    "optical_card_contacts": 56,
+    "scorches": 1,
+    "scorch_contacts": 0
+  }
+}

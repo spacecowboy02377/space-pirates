@@ -1,0 +1,44 @@
+Command (Tests/MarketFix): export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1; dotnet build ../Succession/Succession.csproj -c Release --artifacts-path 'D:/space pirates/Evidence/MarketFix/build/Succession' --disable-build-servers -v:q -p:NuGetAudit=false -p:RestoreConfigFile='D:/space pirates/Tests/TradeAudit/NuGet.Config' && dotnet 'D:/space pirates/Evidence/MarketFix/build/Succession/bin/Succession/release/Succession.dll' 
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.43
+PASS loyal-control: resumed=False officerRebel=True captain=#5 loyal=#5 officer=#3 officerKills=0 frame=9
+PASS hostile-resume: resumed=True officerRebel=True captain=#5 loyal=#5 officer=#3 officerKills=0 frame=9
+PASS selected-deck: HUD=Skipper  /  240 HP  /  Helm selected=#1 captainHP=240 loyalHP=160 cooldown=0.00 frame=6
+PASS armed-demotion: demotedGunTier=1 legal=False deckhandCredits=250 promotedDamage=56.544 frame=500
+PASS lookout-hud: rank=Deckhand room=Windscreen watch enemy=mutineer secondary=terms offersSidearm=False legal=False HP=160
+PASS officer-aboard: captainBoards=False boarded=True frame=1440 order=0 nav=0 progress=1079.8m tank=30.0 power=1.00 navAfterReturn=0
+PASS ordered-aboard: captainBoards=True boarded=True frame=1440 order=6 nav=0 progress=2.0m tank=30.0 power=1.00 navAfterReturn=6
+PASS loss-rescue: rescue=True hull=#36->#67 humans=4 power=0.80->1.00 claims=1 frame=1074
+PASS loss-relaunch: rescue=False hull=#36->#78 humans=4 power=0.80->1.00 claims=1 frame=372
+PASS two-captives: 2 captured skippers -> flag=#7 HP=41.6 escort=#4 HP=48.0 oldHP=120 claims=2 frame=1122
+PASS coup-ordered: breakFirst=False hits=8 captain=#7 oldHP=120 claims=0 power=0.80 frame=681
+PASS coup-deserter: breakFirst=True hits=10 captain=#7 oldHP=120 claims=0 power=0.80 frame=723
+PASS victory-boarding: hull=16.8 boarderHP=158.4 shots=7 sidearm=39.68->49.60 power=1.00 claims=1 frame=363
+PASS victory-fresh: previousPrize=False victim=#40 mode=Split humans=3 killer=#36 claims=1 cargo=26 power=1.00 frame=270
+PASS victory-recrewed: previousPrize=True victim=#40 mode=Split humans=3 killer=#36 claims=0 cargo=0 power=1.00 frame=816
+PASS hold-3: hull=02 humans=3 captainHP=176 officerHP=160 frame=363
+PASS coup-3: hull=02 humans=3 victor=#2 promotedHP=69.6 survivedHP=26.6 loyalOfficer=#3 frame=498
+PASS hold-4: hull=05 humans=4 captainHP=176 officerHP=160 frame=363
+PASS coup-4: hull=05 humans=4 victor=#4 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-5: hull=10 humans=5 captainHP=176 officerHP=160 frame=363
+PASS coup-5: hull=10 humans=5 victor=#5 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-6: hull=24 humans=6 captainHP=176 officerHP=160 frame=363
+PASS coup-6: hull=24 humans=6 victor=#6 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-7: hull=02 humans=7 captainHP=176 officerHP=160 frame=363
+PASS coup-7: hull=02 humans=7 victor=#7 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-8: hull=05 humans=8 captainHP=176 officerHP=160 frame=363
+PASS coup-8: hull=05 humans=8 victor=#8 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-9: hull=10 humans=9 captainHP=176 officerHP=160 frame=363
+PASS coup-9: hull=10 humans=9 victor=#9 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-10: hull=24 humans=10 captainHP=176 officerHP=160 frame=363
+PASS coup-10: hull=24 humans=10 victor=#10 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-11: hull=02 humans=11 captainHP=176 officerHP=160 frame=363
+PASS coup-11: hull=02 humans=11 victor=#11 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+PASS hold-12: hull=05 humans=12 captainHP=176 officerHP=160 frame=363
+PASS coup-12: hull=05 humans=12 victor=#12 promotedHP=48.0 survivedHP=5.0 loyalOfficer=#3 frame=447
+35 scenarios: 35 passed, 0 failed, 0 errors.
+Exit: 0

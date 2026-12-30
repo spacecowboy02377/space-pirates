@@ -1,0 +1,15 @@
+RadioFlush | PASS | Chromium 159.0.8154.113 · synthetic bridge · OfflineAudioContext, 16 kHz stereo
+Playtest/src/audio.js: stop playing and scheduled sources on mute or voyage reset; keep V release capture-only. Separate queues for 31 remote peers and a 280 ms start horizon per peer, 20 ms blocks.
+Playtest/src/flight.js: removed only the introductory role/controls toast. Startup silence and live status both checked. Integrated TideGlass is separate.
+
+Chromium 8/8 (green.tap). All 4 boundaries: 0 stale PCM samples on either channel. Positive pre-gate controls, same-ID fresh speech at 45 ms after unmute/rejoin. No new playback on a dead bridge.
+Burst: 1112 -> 132 radio sources scheduled for the same input; one flooding talker 512 -> 12. All 31 voices mixed intact. Reclaimed seats with delayed ended callbacks.
+RadioWatch ACCEPTED (25 PASS lines, strict). Soundings: 84 scenarios / 1343 snapshots per client, 20 clips (Flight and .NET CPU probe).
+LinkRecovery 14/14; FlightFocus 20/20.
+
+Historical failures: red.tap (playout), gates.tap (initial toast), burst-red.tap (stacked queues and nonstandard packets), expiry-red.tap (late callbacks). Baseline Evidence/RadioWatch/results.txt was not changed.
+Browser measures the pre-compressor Web Audio graph, not hardware latency. The offline close hook records close without suppressing output, so context shutdown cannot mask an unstopped source. No real audio I/O, user saves, Unity process, shared build or external services.
+
+Reproduce from D:/space pirates:
+node --test Tests/RadioFlush/check.mjs
+python -B Tests/RadioFlush/regressions.py

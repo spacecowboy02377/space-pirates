@@ -1,0 +1,1241 @@
+{
+  "patch": "40a24b73749bee6ae68439c22c0d77eed1f8641664780b95df341aae524a9649",
+  "inputs": {
+    "Playtest/src/assets.js": "3a3953f69ed02344fb4d2a218997a99c8e9f0e6815db40a08d1caf2bdb68d31b",
+    "Playtest/src/audio.js": "442ab168d2c0ebcd5d6c34747a95d00cb865d3c6c2d0efca66e4c2c55c27d9bc",
+    "Playtest/src/berth.js": "b563d35419d65fc7b770285cf02197090eed83e65ea914d95d7a355b0f72677f",
+    "Playtest/src/breach-fx.js": "c8cb24b1f23b487a9ae0daa7df3c796cc8c2db5bb746b52625298df4189dbb56",
+    "Playtest/src/canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+    "Playtest/src/cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+    "Playtest/src/crests.js": "956784b8e9bc9bf67bbd800cb88e1ea0c02fd2d87921bd65525529b8c5d1fb3e",
+    "Playtest/src/cutter.js": "4b68d8496f312b1233d3298c7ceb096a889d0c3a49a8928fdf6ae80cb1643d90",
+    "Playtest/src/deck-shade.js": "2024191cf923e5e5c0cc9624d9f027fe571613c0af6e002b6669381547d7940e",
+    "Playtest/src/earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+    "Playtest/src/fencing.js": "a18dd46e29b92b2aa47785a3333db2c64203c01dc2cd2c19f4360a62115f6bdb",
+    "Playtest/src/firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+    "Playtest/src/flight.js": "a1c0c056b25370843ec933db6fb4a0fd3e292ff9b85bca889012d17830f72b0c",
+    "Playtest/src/globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+    "Playtest/src/grapnels.js": "6fc1c840497af520550c828e1dbf379a3b8fb70c0df371bdeb2991c89f4bd805",
+    "Playtest/src/heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+    "Playtest/src/hud.js": "81970b2af04071ced59e5f800f1943d508c4d0ebbaa7f323d737a3c3f346db82",
+    "Playtest/src/index.html": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+    "Playtest/src/intercept-field.js": "479e332ae9a3be341548449cbd1189a3e5726ebf8d312f3fa7ef073aae8a5c03",
+    "Playtest/src/livery.js": "cfdee4d88208b88aca85997c7e3b87f88ed82bcfc4b7adbcc7d1e88d1f038352",
+    "Playtest/src/lodes.js": "d50cb5b77d59462da13b66e1ce9220abef56c223af0116467dbaf3cf087edc1b",
+    "Playtest/src/manometer.js": "1037cfc25ae013c76083f76d422099e5ea35b1516ce0817f68912320e002ba79",
+    "Playtest/src/motion.js": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960",
+    "Playtest/src/optics.js": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+    "Playtest/src/orrery.js": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4",
+    "Playtest/src/pcm.js": "5dc3dda5ae207eae03a9cbb6a8f5c854e548774893249d857840833cbbcdfb69",
+    "Playtest/src/placards.js": "53247fd0e2839ac6c964998f4aff046a9954fe4ea628756e44cf2fc00543ed6e",
+    "Playtest/src/PoseRig.js": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64",
+    "Playtest/src/salvos.js": "05eff3d4e010d6969a42f2175913bba46e40c11f069b559cd0b6f71215a3ccc0",
+    "Playtest/src/sampler.js": "fda489738c4835a967c5d1089aed0c3375c6e5d4ed16aebdf3b7576f61698afe",
+    "Playtest/src/ships.js": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b",
+    "Playtest/src/slipstream.js": "e74d1f31c439cd665d9dfaa4b50fd005c4a26f9863417a36ea0d2d2999263bc2",
+    "Playtest/src/stage.js": "faf0ec6baee5f3e34c8e2e2317d9e0c849890cc345b8f02cf1aeee53ae70903f",
+    "Playtest/src/stall-signs.js": "7070ea2d950f40bc25fdfb3afa14c0672044cac6dd9659b52aac946a78681a9b",
+    "Playtest/src/stations.js": "b335c6a094dc484a4333061166f2a3712cc50ad48994afdee7b3c94799aaa127",
+    "Playtest/src/style.css": "68862284f83e4ff10bdacd40bdd2ae284cb931fe546613d9459893d8dc4f18f5",
+    "Playtest/src/wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+    "Playtest/src/wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+    "Art/Anchors/fleet.json": "a09974a56aafa023091981f2021c80d50a18cbae3fabe15589145d14915984e8",
+    "Tools/Heraldry/catalog.mjs": "0477edc2a07477447485f05ffd5a75ac419132b0756474a6243348b89e375617",
+    "Unity/Assets/Resources/HullPortraits/02.png": "2d9b2323beb8112f73981c5c2d32fae8bcd8b5f246d34219eb2d39743c17256c",
+    "Unity/Assets/Resources/HullPortraits/05.png": "efe1fccf23a556baf5f7f7ac89087d9e0b0bc866a6dd84e3b5f55f5ae09b8bce",
+    "Unity/Assets/Resources/HullPortraits/10.png": "00fed67eeef28675c07a8db626bbeaa0e4e829f750389bd8fbdbb4179a645d4e",
+    "Unity/Assets/Resources/HullPortraits/24.png": "076b1babe75c5b7b93a489b8ed97a8b7c1b15fceb6c6d0d6357f5ac097dc3db1"
+  },
+  "files": {
+    "index.html": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+    "style.css": "68862284f83e4ff10bdacd40bdd2ae284cb931fe546613d9459893d8dc4f18f5",
+    "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+    "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+    "flight.js": "ad6852265739a97986d6b2f0da746fdc47e6236c3a3edd9f3c7c59e926adfe51",
+    "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+    "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+    "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+    "cards/24.jpg": "1e2d437952722d026f0077a3b5e278500df606d8eca72f5b3707c4b4abf7967f",
+    "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+    "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+    "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+    "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+    "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+    "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+    "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+    "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+    "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+    "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+    "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+    "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+    "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+    "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+    "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+    "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+    "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+    "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+    "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+    "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+    "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+    "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+    "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+    "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+    "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+    "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7",
+    "fx/cannon.wav": "bc77caf676afd57f86310837f2a4eb592e4c6befde7debc381e6b07fd08c1374",
+    "fx/missile.wav": "7e30406bad5e3a6a02a9da0ea20ff685e311a3ec05d571baaa288488cd8de02f",
+    "fx/laser.wav": "b341b77c44778bcc591e9e54361ee21117ae00b0a652f495646eaeafdae58589",
+    "fx/bullet.wav": "c5deb174758b099851fe248f0d0782b2353b1f5816c16b4e7d5d50750ad9453d",
+    "fx/impact.wav": "f11f5bad9c3bd632bde410d8e2ffea7c0d817483267fa7ddc3a483e1e9453f3f",
+    "fx/tear.wav": "eaf252037190c560bc1c60c843d57e400f7ad89f936255a5671c17a974a26a6a",
+    "fx/explosion.wav": "5d299b2215bfd571a0c38e6fe2face791b671b0ea7ff3689f0c20087766399fd",
+    "fx/breach.wav": "c5c9fbdd50a71224fb17a350ddb239d3471552050c3346e1b5d0e695ae507398",
+    "fx/cutlass.wav": "ba9869442e2c2cb8e20bd0a7a5e04d2eb92c6b7475d68b7f0949197dea0c19e1",
+    "fx/flare.wav": "5d38f6a031ed717e604f07e8c1e2b24d339a3ec782850ce8084d10ca5a4191e5",
+    "fx/click.wav": "f3858faa4a7214f131e34f85a04653748a2568f5f70b0db6d7060335d3eec88f",
+    "fx/buy.wav": "05c615d1ceddcd7e58b0a2e410933598e659c34d13156483f89ca16654c57782",
+    "fx/ore.wav": "530b775b3606ad69808b1c28ed28112fb2db26183d8acacfe57c28014d479799",
+    "fx/patch.wav": "b56e7ef1c60efe7582f7286ccef73a4099926bf2bf9418a1f71ed6c09e17b0cc",
+    "fx/seal.wav": "8039308ea7f76bf26335e4e83559ddadec15743f51b5aced47d89f649756704e",
+    "fx/dock.wav": "4290922d29155073af2ddc279c09f16379ea36086f7570bc6e30e804c87cb1fd",
+    "fx/hurt.wav": "e6e0f8227eb3340dc0e7ddca081b9c994d3ae90d1dc57170015109d1627662b5",
+    "fx/alarm.wav": "ae590ecf3f805997d78022dfa2cd9986c5f8a1f133d8858e255532e1246e4541",
+    "fx/wind.wav": "ecbbf244b38b3991982c74997668a73bb318bba8e2a04388c698dd9018a2e077",
+    "fx/engine.wav": "d209f4cd8eb2e459e8c51245f17f7d5c4dbb8c120230415b295e03403dbc3241"
+  },
+  "frames": {
+    "approaches.frame.json": "7f60cd97753df6db83ce88b4f5c4d44cb57f7a4f7206f752351afa297ae52f3d",
+    "closed.frame.json": "7552df4b2fe1eeb9275e21b3905521d88136fc95cb79a2cb5d0edba898b57816",
+    "curtain-10.frame.json": "8b4f45f2a8a0e03459038a555883a80725f3a071fe22a996c084e660415508a3",
+    "curtain-2.frame.json": "6253f44283b9ce101d9fa6aef117d1979924eef10c3f40857f5bbf74a19c513c",
+    "curtain-pair-10.frame.json": "31252d986b80745df4c729d516fca254ea936323aef750f32daad16dbe2d2784",
+    "curtain-pair-2.frame.json": "b037148e6a190245ea89f66aafb17a982453f63d01f442f4c2b7af0c0b925f36",
+    "curtain-place-10.frame.json": "69ddb869baa634f22325bbc8cd11bb9954233c1b1dd6df0f2cdc0682d20f01e7",
+    "curtain-place-2.frame.json": "a63b9f3de4689bd70e24397043fdd78e687dd2d54700b52e8c4a691cf9b40581",
+    "final-hold.frame.json": "e4bf3a44bfd3a27ec5b5bf8fd1587b28e66e8a2e09166d9da7b9a06b616dda11",
+    "final-weave.frame.json": "7f7f9e502031ddeb3d2019056295aa9b278a8504c1e3238c10af622ea3684bfd",
+    "free.frame.json": "dd503fc273e995ed6b9e05cf2cdbd31e41ac7276a4fb25156f4232d2bec4408e",
+    "interrupted.frame.json": "3ec7614679ad4605db8ebc955de24c6ed41864d3baf90be9afe92bcac2560c6a",
+    "left.frame.json": "32b0a902611714e1a11fbd5478f8dacde4c2d7d659cbf83456cb38820636623f",
+    "nearing.frame.json": "713e9687fe291b30e0bf9dfc2907a5944280ac3ee4f55e41b9cb7f45332d5d1c",
+    "placing-guest.frame.json": "0d21636b39a8bc77e3f9f41acd7776794d8821b7f19df414889599fcbbd4daea",
+    "placing.frame.json": "abd6c6d0b6a1b8944113373035c3375d5ac335080659e8e78e38eeb0ca2e2622",
+    "relief.frame.json": "dc54d1f64248918c489851ed94f9183ec6e18ccddc9f21c826231f581f15a1d9",
+    "resumed.frame.json": "fa1c1bcab5f32781ae3a5e587ccf076b34836d2a1e00ad420a596fcd6d74ef61",
+    "retry.frame.json": "8c1b2e3b58cb85caa95c6243744379427845230d7d2631b21efc1847b0891c79",
+    "skin.frame.json": "bd420e88a80a91c87b32d007ab64d8cf1a03c16be95f3897d5e4620b38852145",
+    "two-weaves.frame.json": "a1a094e1adbdd6987572d0115aa892671cf754d7562b51558d1bb7ecb74c8ff6",
+    "walk-up.frame.json": "f3327d722e9d19a48e6174f679c8d17567b704e39958cba730ac0d0b2af92b91",
+    "walking-guest.frame.json": "a88a3264fe09d0ecf7512b5f27965668c97b4276c68d616db77733bb9e149a4c",
+    "walking.frame.json": "93c68c1273345f2808eac516eaa0a6314b0122ac9f6c9ed0010a779a44838940",
+    "weaving.frame.json": "cb62523f5635dc5e6e014000b653d429782c9b85a8da649ad8cef5982b97b875"
+  },
+  "commands": [
+    [
+      "tab:4"
+    ],
+    [
+      "repair"
+    ],
+    [
+      "repair:39"
+    ],
+    [
+      "repair"
+    ],
+    [],
+    [],
+    []
+  ],
+  "samples": [
+    {
+      "name": "free",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": []
+    },
+    {
+      "name": "walking",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~2s",
+          "Crew en route",
+          27
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~2s",
+          "Crew en route",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "walking",
+      "control": true,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2)",
+          "Crew en route",
+          27
+        ],
+        [
+          "Hull −7 (2/2)",
+          "Crew en route",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "walking",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~2s",
+          "Crew en route",
+          27
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~2s",
+          "Crew en route",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "nearing",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~1s",
+          "Crew en route",
+          27
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~1s",
+          "Crew en route",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "placing",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) P3",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "left",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "relief",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · B3 ~2s",
+          "Crew en route",
+          27
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "final-hold",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) B3",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 1s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "weaving",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 B3",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "retry",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 P3",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "two-weaves",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 12s",
+          27
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "final-weave",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 1s",
+          27
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 4s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "skin",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 4s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "walking-guest",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 242.109375,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~2s",
+          "Crew en route",
+          27
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~2s",
+          "You en route",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "placing-guest",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) P3",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Hold 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "resumed",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 9,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "approaches",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 266.921875,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −4 · P2 ~2s · P3 ~1s",
+          "Crew en route",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "walk-up",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 248.078125,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −4 P3",
+          "Placing 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "interrupted",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 9,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": []
+    },
+    {
+      "name": "curtain-2",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "curtain-pair-2",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          46
+        ],
+        [
+          "Fore curtain −16 (2/2) P1",
+          "You walk ~1s",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "curtain-place-2",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore −16 (1/2) P12",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Fore −16 (2/2) P1",
+          "Hold 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "curtain-10",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "curtain-pair-10",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 275.375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          46
+        ],
+        [
+          "Fore curtain −16 (2/2) P1",
+          "You walk ~1s",
+          46
+        ]
+      ]
+    },
+    {
+      "name": "curtain-place-10",
+      "control": false,
+      "width": 1280,
+      "height": 720,
+      "tray": 309.59375,
+      "list": 236.609375,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore −16 (1/2) P12",
+          "Placing 3s",
+          27
+        ],
+        [
+          "Fore −16 (2/2) P1",
+          "Hold 3s",
+          27
+        ]
+      ]
+    },
+    {
+      "name": "walking",
+      "control": true,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 2,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2)",
+          "Crew en route",
+          25
+        ],
+        [
+          "Hull −7 (2/2)",
+          "Crew en route",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "walking",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~2s",
+          "Crew en route",
+          42
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~2s",
+          "Crew en route",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "nearing",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~1s",
+          "Crew en route",
+          42
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~1s",
+          "Crew en route",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "placing",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) P3",
+          "Placing 3s",
+          25
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 3s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "left",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 3s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "relief",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · B3 ~2s",
+          "Crew en route",
+          42
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 3s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "final-hold",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) B3",
+          "Placing 3s",
+          25
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Placing 1s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "weaving",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 B3",
+          "Placing 3s",
+          25
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "retry",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 P3",
+          "Placing 3s",
+          25
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "two-weaves",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 12s",
+          25
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "final-weave",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 1s",
+          25
+        ],
+        [
+          "Hull −7 · Weaving",
+          "Robot 4s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "skin",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 4s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "walking-guest",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) · P3 ~2s",
+          "Crew en route",
+          42
+        ],
+        [
+          "Hull −7 (2/2) · P2 ~2s",
+          "You en route",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "placing-guest",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 (1/2) P3",
+          "Placing 3s",
+          25
+        ],
+        [
+          "Hull −7 (2/2) P2",
+          "Hold 3s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "resumed",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 9,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −7 · Weaving",
+          "Robot 15s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "approaches",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −4 · P2 ~2s · P3 ~1s",
+          "Crew en route",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "walk-up",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 7,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Hull −4 P3",
+          "Placing 3s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "interrupted",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 9,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": []
+    },
+    {
+      "name": "curtain-2",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "curtain-pair-2",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          42
+        ],
+        [
+          "Fore curtain −16 (2/2) P1",
+          "You walk ~1s",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "curtain-place-2",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore −16 (1/2) P12",
+          "Placing 3s",
+          42
+        ],
+        [
+          "Fore −16 (2/2) P1",
+          "Hold 3s",
+          25
+        ]
+      ]
+    },
+    {
+      "name": "curtain-10",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 10,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "curtain-pair-10",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 106.671875,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore curtain −16 (1/2) P12",
+          "Crew walk ~2s",
+          42
+        ],
+        [
+          "Fore curtain −16 (2/2) P1",
+          "You walk ~1s",
+          42
+        ]
+      ]
+    },
+    {
+      "name": "curtain-place-10",
+      "control": false,
+      "width": 800,
+      "height": 500,
+      "tray": 211,
+      "list": 70.28125,
+      "rows": 8,
+      "legendLines": 1,
+      "problems": [],
+      "jobs": [
+        [
+          "Fore −16 (1/2) P12",
+          "Placing 3s",
+          42
+        ],
+        [
+          "Fore −16 (2/2) P1",
+          "Hold 3s",
+          25
+        ]
+      ]
+    }
+  ],
+  "screens": {
+    "1280-old": "06ab4c599e8dec18a5e7f8f5f0125a984f1f7e0f68fe304ae8210b9ff5e83d44",
+    "1280-walking": "904c32a881af83d3d144a11058f7d3bba01cec891418a4319b7ac4f7f830c036",
+    "1280-relief": "fc061042721ec30d9f68337e1deaafbea24c916c3e67769361c89b7eb0636e6d",
+    "1280-retry": "c36bd925f3fa68195d45ca99c0a99d1b00ddd0a7cc1e6a96a6f9eea959651e4a",
+    "1280-two-weaves": "46cfb3d2e1ff3d9d5a99488392b9e7554b3bedd20a499a93cd2bc540a9ce1bd4",
+    "1280-placing-guest": "3c9c147d55112f9fd88f31fa2513e3e4e899288acfc3d8208070243ceabf2aa3",
+    "1280-curtain-pair-10": "02c6a00976cecf5d3775f1d7d3afef2d5fcec1eae229b6c355305f7804d6b9ab",
+    "1280-curtain-place-10": "882e067bef120921947885ed2645fb5b46ce151a840faf6f0b35f7799f3c9edb",
+    "800-old": "474b03e3fa48e326521ea6cf39ea4e97624ec557096b7f823528d6098f348d00",
+    "800-walking": "cc621d6a30ade61bcd6264b3a814eab12ed150700db197ecc19bea3fa264bfa5",
+    "800-relief": "e0b6ec4334826d3712eef454e02a353c2d99bbfda19b99ecd80bdc8708199c7c",
+    "800-retry": "4761751427bea670433d40f172e188ed395b37c316393b7a5f0dd23cf1ff72cd",
+    "800-two-weaves": "84ac8ca4e163d339059f134809f10f98d47a27173d651bba2326b45454fb2e73",
+    "800-placing-guest": "d199a307463973f64a3cf825ad5a8b17e9b207c5ecc79e8b61ac0badf2e82429",
+    "800-curtain-pair-10": "c4e7de4e53ca24e8d11d2132f163c3a035221613924e9efe159f5405b5e63c6a",
+    "800-curtain-place-10": "a8221721d5d68465f7f387e7885a50dcfee69a5d3518a990964a6d3ef666b5de"
+  },
+  "errors": [],
+  "pass": true,
+  "controlFrames": 25,
+  "chrome": "159.0.8154.113",
+  "webgl": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "lost": false,
+    "width": 800,
+    "height": 500
+  }
+}

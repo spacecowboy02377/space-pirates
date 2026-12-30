@@ -1,0 +1,57 @@
+node --no-warnings --test Tests/TornShadow/lifetime.test.mjs
+TAP version 13
+# 10: 11 distinct depth materials released; 23 resources watched
+# 24: 11 distinct depth materials released; 32 resources watched
+# 02: 11 distinct depth materials released; 34 resources watched
+# 05: 11 distinct depth materials released; 25 resources watched
+# Subtest: a failed warm-up cannot leave an orphaned scene root
+not ok 1 - a failed warm-up cannot leave an orphaned scene root
+  ---
+  duration_ms: 22.2376
+  location: 'file:///D:/space%20pirates/Tests/TornShadow/lifetime.test.mjs:59:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception (TypeError): a missing paint is not a depth pass'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/TornShadow/lifetime.test.mjs:64:9)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.start (node:internal/test_runner/test:542:17)
+    startSubtest (node:internal/test_runner/harness:216:17)
+  ...
+# Subtest: failed replacement paint cannot release the active shadow or publish a partial tier
+ok 2 - failed replacement paint cannot release the active shadow or publish a partial tier
+  ---
+  duration_ms: 19.2675
+  ...
+# Subtest: 10: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 3 - 10: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 31.7762
+  ...
+# Subtest: 24: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 4 - 24: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 31.5373
+  ...
+# Subtest: 02: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 5 - 02: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 7.9577
+  ...
+# Subtest: 05: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 6 - 05: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 11.7265
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 5
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 286.501
+exit 1

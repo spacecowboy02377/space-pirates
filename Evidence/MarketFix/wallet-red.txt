@@ -1,0 +1,13 @@
+Command (Tests/MarketFix): export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1; dotnet build ../MarketFix/MarketFix.csproj -c Release --artifacts-path 'D:/space pirates/Evidence/MarketFix/red/MarketFix' --disable-build-servers -v:q -p:NuGetAudit=false -p:RestoreConfigFile='D:/space pirates/Tests/TradeAudit/NuGet.Config' && dotnet 'D:/space pirates/Evidence/MarketFix/red/MarketFix/bin/MarketFix/release/MarketFix.dll' 
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.98
+PASS exact display, snapshot, interruption and seeded last ticks
+System.InvalidOperationException: second starter wallet funded a refit
+   at MarketFix.Check(Boolean ok, String message) in D:\space pirates\Tests\MarketFix\Program.cs:line 6
+   at MarketFix.CrewWallets() in D:\space pirates\Tests\MarketFix\Program.cs:line 40
+   at MarketFix.Main() in D:\space pirates\Tests\MarketFix\Program.cs:line 59
+Exit: 1

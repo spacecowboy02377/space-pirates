@@ -1,0 +1,173 @@
+{
+  "started": "2026-12-29T11:11:31.029Z",
+  "url": "http://127.0.0.1:39469",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "stage": "D:\\space pirates\\Evidence\\Builds\\Stage-L",
+  "build": {
+    "SolarCutthroats.exe": "c717b84df5be8d245b96c8cad14affe1019aa057b707de31a3870b93aebceee4",
+    "SolarCutthroats.dll": "04e4fd5bc47ee893a31d131c0b89ad32993d33707c757403cbe871db4b9c7624",
+    "Flight/flight.js": "d79d6c4c5d42334aead7dfdc858964bd4f518b1df8daf41fde5acff01ee329aa",
+    "Flight/index.html": "4ac64bdc11b2fd20f8cb6f7e057d311f769482eeb13da6afc0c00568f4011671",
+    "Flight/style.css": "b847f8e8e50bf6919418d49d9eb820b4a36da3904f35937f774d2f731f743b09"
+  },
+  "hosts": [
+    {
+      "pid": 57112,
+      "started": "2026-12-29T11:11:31.180Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-y6TetY\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:12:06.240Z",
+      "reason": "Abrupt sim exit; player presses Reload before relaunching Flight"
+    },
+    {
+      "pid": 48440,
+      "started": "2026-12-29T11:12:07.398Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-y6TetY\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:12:20.248Z",
+      "reason": "cleanup"
+    }
+  ],
+  "screens": [
+    "01-failure.jpg",
+    "02-normal-exit.jpg",
+    "03-left-and-rejoined.jpg",
+    "04-reload-offer.jpg",
+    "05-reload-while-down.jpg",
+    "06-back-in-play.jpg"
+  ],
+  "events": [
+    {
+      "pid": 57112,
+      "time": "2026-12-29T11:11:31.180Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "current": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 250,
+        "kit": 0,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:11:47.288Z",
+      "name": "First suit banked"
+    },
+    {
+      "pid": 17800,
+      "time": "2026-12-29T11:11:47.511Z",
+      "name": "Held primary read-only; replacement denied"
+    },
+    {
+      "visible": "HULL 05 / #1\n80 CR · 0 HOLD\nSilk Knife\nCAPTAIN / ANCHORAGE\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nANCHORAGE • SERVICED\nD to move right to the factor.\nUnable to save loadout at port\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nPressure suit fitted\nTACTICAL / 600 M\n40.0 S\nEVA TANK\n240 HP\nROOK\nSOLO\nE Armourer / WASD move\nWALK TO A STALL • CLICK THE TRADE MENU\nSPACETRADE\nFCAST OFF\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nTRADE\n✕\n80 CR / 0 IN HOLD\nNo contract\nCast off\nO\nWALK FORWARD TO A STALL • A / D TO CROSS\nLEFT / SHIPWRIGHT • CENTRE / ARMOURER • RIGHT / FACTOR\nPressure suit 2\nNEED 85 CR\nArc cutlass 0\nNEED 100 CR\nOfficer sidearm 0\nNEED 120 CR\nESC\nOPTIONS",
+      "time": "2026-12-29T11:11:53.478Z",
+      "name": "01-failure"
+    },
+    {
+      "visible": "ORBITAL PRIVATEERS\nEARTH   /   3000 AD\nSOUND OFF\nGRAPHICS · LEAN\n⛶\nSOLAR\nCUTTHROATS\nTHE AGE OF SOLAR SAIL\nSOLO\nHOST MATCH\nJOIN CREW\nCALLSIGN\nCREW · 4+ ADVISED\n−\n4 / 12\n+\nRAID\nRival captains\nFREE SAIL\nNo raiders\nSET SAIL\n❖\n⟶\nSolo equipment saves at port. F1 opens the field guide.\n05 / SOLAR CLIPPER\nSilk Knife\n48 M/S CRUISE • 8 CANNON PORTS • 3–12 HANDS\nCHOOSE YOUR VESSEL\n02 / 44 M/S\nKeelwing\n05 / 48 M/S\nSilk Knife\n10 / 38 M/S\nShearwater\n24 / 41 M/S\nSecondhand Ghost",
+      "time": "2026-12-29T11:11:58.923Z",
+      "name": "02-normal-exit"
+    },
+    {
+      "visible": "HULL 05 / #1\n165 CR · 0 HOLD\nSilk Knife\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +94 / ALT 285 m / 0.0 m/s\nO to dock at Anchorage for your first iron contract.\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n35.0 S\nEVA TANK\n240 HP\nROOK\nSOLO\nW / S throttle · A / D steer · Q / E climb\nREADY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+      "time": "2026-12-29T11:12:03.752Z",
+      "name": "03-left-and-rejoined"
+    },
+    {
+      "pid": 17800,
+      "time": "2026-12-29T11:12:06.222Z",
+      "name": "Released reader"
+    },
+    {
+      "pid": 57112,
+      "reason": "Abrupt sim exit; player presses Reload before relaunching Flight",
+      "time": "2026-12-29T11:12:06.242Z",
+      "name": "Stopped only Stage-L child"
+    },
+    {
+      "visible": "ORBITAL PRIVATEERS\nEARTH   /   3000 AD\nSOUND OFF\nGRAPHICS · LEAN\n⛶\nSOLAR\nCUTTHROATS\nTHE AGE OF SOLAR SAIL\nLocal flight deck disconnected.\n\nChoose hull 05 after reloading. The last successful port save, if any, keeps credits, equipment and any accepted contract, not cargo, contract progress or position.\n\nRELOAD FLIGHT DECK\nIF FLIGHT HAS CLOSED, RUN PLAY.CMD AGAIN.\n05 / SOLAR CLIPPER\nSilk Knife\n48 M/S CRUISE • 8 CANNON PORTS • 3–12 HANDS\nCHOOSE YOUR VESSEL\n02 / 44 M/S\nKeelwing\n05 / 48 M/S\nSilk Knife\n10 / 38 M/S\nShearwater\n24 / 41 M/S\nSecondhand Ghost",
+      "time": "2026-12-29T11:12:06.904Z",
+      "name": "04-reload-offer"
+    },
+    {
+      "failure": "net::ERR_CONNECTION_REFUSED",
+      "time": "2026-12-29T11:12:07.120Z",
+      "name": "Navigation while Flight stopped"
+    },
+    {
+      "visible": "This site can’t be reached\n\n127.0.0.1 refused to connect.\n\nTry:\n\nChecking the connection\nChecking the proxy and the firewall\nERR_CONNECTION_REFUSED\nReload\nDetails",
+      "time": "2026-12-29T11:12:07.186Z",
+      "name": "05-reload-while-down"
+    },
+    {
+      "pid": 48440,
+      "time": "2026-12-29T11:12:07.398Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "visible": "HULL 05 / #1\n165 CR · 0 HOLD\nSilk Knife\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +88 / ALT 285 m / 0.0 m/s\nANCHORAGE • SERVICED\nG to enter the market and meet the factor.\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nAnchorage • repairs and supplies • +0 cr\nTACTICAL / 600 M\n35.0 S\nEVA TANK\n240 HP\nROOK\nSOLO\nG enter market · O undock\nREADY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMARKET\nFCAST OFF\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nTRADE\n✕\n165 CR / 0 IN HOLD\nNo contract\nCast off\nO\nEnter market\nG\nESC\nOPTIONS",
+      "time": "2026-12-29T11:12:18.731Z",
+      "name": "06-back-in-play"
+    },
+    {
+      "pid": 48440,
+      "reason": "cleanup",
+      "time": "2026-12-29T11:12:20.249Z",
+      "name": "Stopped only Stage-L child"
+    }
+  ],
+  "diagnostics": [],
+  "errors": [],
+  "findings": [
+    {
+      "code": "silent-exit",
+      "problem": "Leaving a blocked save drops the unbanked purchase without confirmation or a menu warning."
+    },
+    {
+      "code": "reload-while-down",
+      "problem": "Reload before restarting Flight replaces recovery instructions with a browser connection error."
+    }
+  ],
+  "passed": true,
+  "saves": "D:\\space pirates\\Tests\\SalvageLedger\\work-y6TetY\\saves",
+  "browser": "159.0.8154.113",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "behaviorPassed": true,
+  "strictUX": false,
+  "workRemoved": true,
+  "finished": "2026-12-29T11:12:20.284Z"
+}

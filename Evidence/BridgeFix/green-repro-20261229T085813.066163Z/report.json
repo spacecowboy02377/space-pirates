@@ -1,0 +1,313 @@
+{
+  "run": "20261229T085813.066163Z",
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-repro-20261229T085813.066163Z/Saves",
+      "dll_sha256": "1e427475f5e649c025b482a94bbd935719896f5d8a40e3e6b13fd740f90da12b"
+    },
+    {
+      "event": "boot",
+      "pid": 35936,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:58972"
+    },
+    {
+      "event": "reload",
+      "path": "/",
+      "status": 200,
+      "sha256": "ca78cddf0e1af9babe4718acbd33a60bc28d726fd51860dca6e9c4c0810b92db"
+    },
+    {
+      "event": "reload",
+      "path": "/flight.js",
+      "status": 200,
+      "sha256": "f7997a953c1e50b8b50597c7ac28d807c3dd55295dfbcb6c1a8ee82820320d40"
+    },
+    {
+      "event": "A buys suit; B only docks before first reload",
+      "before": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "design": 5,
+      "second_status": "Solo design 05 is already in use. Leave the other voyage or choose another ship.",
+      "after_stop": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS 05: suit survives second tab",
+      "saved": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "A buys suit; B buys cutlass from existing save",
+      "before": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "design": 10,
+      "second_status": "Solo design 10 is already in use. Leave the other voyage or choose another ship.",
+      "after_stop": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS 10: suit survives second tab",
+      "saved": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS close 1000 acknowledged",
+      "received": 1000,
+      "reason": "leaving"
+    },
+    {
+      "event": "PASS close 1001 acknowledged",
+      "received": 1001,
+      "reason": "leaving"
+    },
+    {
+      "event": "child exited",
+      "pid": 35936,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "PASS forced player exit drops live sockets",
+      "codes": [
+        1006
+      ]
+    },
+    {
+      "event": "boot",
+      "pid": 13056,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:59000"
+    },
+    {
+      "event": "reload",
+      "path": "/",
+      "status": 200,
+      "sha256": "ca78cddf0e1af9babe4718acbd33a60bc28d726fd51860dca6e9c4c0810b92db"
+    },
+    {
+      "event": "reload",
+      "path": "/flight.js",
+      "status": 200,
+      "sha256": "f7997a953c1e50b8b50597c7ac28d807c3dd55295dfbcb6c1a8ee82820320d40"
+    },
+    {
+      "event": "PASS 05: suit survives forced restart",
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS 10: suit survives forced restart",
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 30.0
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.7
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 29.9
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 31.2
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.9
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.7
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.8
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "child exited",
+      "pid": 13056,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

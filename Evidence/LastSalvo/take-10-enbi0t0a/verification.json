@@ -1,0 +1,116 @@
+{
+  "action": {
+    "ship": 10,
+    "opponent": 24,
+    "firstTick": 65,
+    "lastTick": 886,
+    "samples": 824,
+    "rangeMetres": [
+      161.3,
+      67.2
+    ],
+    "hullPct": [
+      100,
+      58,
+      34,
+      10,
+      0
+    ],
+    "ammo": [
+      70,
+      69,
+      68,
+      67,
+      66
+    ],
+    "impacts": [
+      {
+        "launchedMs": 1205,
+        "seenMs": 1874,
+        "event": "Storm lance \u00b7 Secondhand Ghost \u2022 Hull hit",
+        "ticks": 21
+      },
+      {
+        "launchedMs": 10434,
+        "seenMs": 10972,
+        "event": "Cannon \u00b7 Secondhand Ghost \u2022 ForeSail hit",
+        "ticks": 17
+      },
+      {
+        "launchedMs": 14243,
+        "seenMs": 14808,
+        "event": "Cannon \u00b7 Secondhand Ghost \u2022 Hull hit",
+        "ticks": 18
+      },
+      {
+        "launchedMs": 18037,
+        "seenMs": 18680,
+        "event": "Cannon \u00b7 Secondhand Ghost \u2022 Hull hit",
+        "ticks": 20
+      },
+      {
+        "launchedMs": 21836,
+        "seenMs": 22716,
+        "event": "Missile \u00b7 Secondhand Ghost \u2022 Hull hit",
+        "ticks": 27
+      }
+    ],
+    "tearMs": 10972,
+    "disabledMs": 18680,
+    "splitMs": 22716
+  },
+  "duration": 27.382,
+  "wallMs": 27400,
+  "decoded": 1632,
+  "distinctTransitions": 1631,
+  "changesPerSecond": 59.56,
+  "maxChangedGapMs": 37.8,
+  "p95IntervalMs": 17.3,
+  "largestIntervalMs": 37.8,
+  "largestGapSeconds": [
+    26.3745,
+    26.4123
+  ],
+  "intervalsOverOneThirtieth": 7,
+  "maxTimestampErrorUs": 0.0,
+  "fractionChangedP10MedianP90": [
+    0.0476,
+    0.0923,
+    0.1864
+  ],
+  "changesInEachFullSecond": [
+    57,
+    61,
+    58,
+    61,
+    59,
+    60,
+    59,
+    60,
+    60,
+    59,
+    60,
+    60,
+    59,
+    60,
+    59,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    59,
+    59,
+    60,
+    58,
+    60,
+    60
+  ],
+  "sha256": {
+    "Last-Salvo.mp4": "d2417899548d710961b3ac6acc2c025df078410df169b7d702f0918afe5d92d5",
+    "Contact.jpg": "ef9fcb25c007fbd5d05f6dbc59d3a2ce1af6196bd1cc8efe71fbcb956b36dd6c",
+    "take.json": "2a5a5a5509d8dfbb54d4620e299b8b72013147f4ea3b05f328b3135fedee5a23",
+    "receipt.json": "8c20a51cc068fc86da8d774cfad805620d10f96e17faf1f675131981ea435c90"
+  }
+}

@@ -1,0 +1,3018 @@
+[
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "AftSail_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "AftSail_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "AftSail_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "AftSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "AftSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "AftSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "AftSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "AftSail_lamp",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / pulse",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Boarding / blade & coil",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / pulse",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Boarding / grapnels",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_blade",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_deck",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_flux",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_ion",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Bow_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Bow_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Bow_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Bow_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_lamp",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_shell",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_shell",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Bow_window",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / ",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Brass",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Breach / frost and foil",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material BreachFX.cs:269",
+    "renderer": "Breach / pressure and weave",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cabin",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cabin",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cabin",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cabin",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cabin",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Captain",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Captain",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Captain",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Captain",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cinder",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/Clouds",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/rock_M",
+    "material": "",
+    "normal": "Surface/rock_N",
+    "origin": "Material OrbitalStage.cs:60",
+    "renderer": "Clouds",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Collector",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/05_Canvas_10",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/05_Canvas_10",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_AftSail_-11",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_2",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/05_Canvas_2",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_AftSail_-11",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_10",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_10",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_AftSail_-12",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_2",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_2",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_AftSail_-12",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/10_Canvas_10",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/10_Canvas_10",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_AftSail_-3",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/10_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_AftSail_-3",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/10_Canvas_10",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/10_Canvas_10",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_ForeSail_8",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/10_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Colours_ForeSail_8",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "dynamic",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Stations.cs:40",
+    "renderer": "Companionway / signal enamel",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Contact",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cooling front",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Crew",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Crew",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Crew",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Crew",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/24_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/24_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Afterimage",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/24_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Afterimage",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/10_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/10_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_AmberKnife",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/10_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_AmberKnife",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/24_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/24_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Cache",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/24_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Cache",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/24_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/24_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Flash",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/24_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Flash",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Forescythe",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Forescythe",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/05_Canvas_11",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/05_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Jib",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/05_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Jib",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_11",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Moonwake",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Moonwake",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/24_Canvas_10",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/24_Canvas_10",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_PixelSkull",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_2",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/24_Canvas_2",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_PixelSkull",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/05_Canvas_11",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/05_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Razor",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/05_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Razor",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Royals",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Royals",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/05_Canvas_11",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/05_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Scimitar",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/05_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Scimitar",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/24_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/24_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_StaticCrown",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/24_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_StaticCrown",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/05_Canvas_11",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/05_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Stiletto",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/05_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Stiletto",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/10_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/10_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_SunShred",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/10_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_SunShred",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Topsail",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Topsail",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/24_Canvas_11",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/24_Canvas_11",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Violet",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_3",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/24_Canvas_3",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_Violet",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingAftPort",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingAftPort",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingAftStarboard",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingAftStarboard",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingForePort",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingForePort",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Fleet/02_Canvas_12",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Fleet/02_Canvas_12",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingForeStarboard",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_4",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "FleetLOD/02_Canvas_4",
+    "normal": "Surface/cloth_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Curtain_WingForeStarboard",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Cutter",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Drive_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Drive_flux",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Drive_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Drive_ion",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Drive_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Drive_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Drive_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Drive_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Drive_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/Earth",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Surface/Night",
+    "mask": "Surface/rock_M",
+    "material": "",
+    "normal": "Surface/rock_N",
+    "origin": "Material OrbitalStage.cs:60",
+    "renderer": "Earth",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / ",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Enamel",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "ForeSail_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "ForeSail_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "ForeSail_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "ForeSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "ForeSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "ForeSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "ForeSail_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "ForeSail_lamp",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Fracture",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Lode / growth bands",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Lode / growth bands",
+    "mask": "Surface/gold_M",
+    "material": "",
+    "normal": "Surface/gold_N",
+    "origin": "Material Lodes.cs:68",
+    "renderer": "Gold lode",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / ",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Gold lode",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "Surface/rock",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/rock_M",
+    "material": "Solar / rock",
+    "normal": "Surface/rock_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Gold lode",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / heraldry",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Heraldry",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_deck",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Hull_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Hull_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Hull_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Hull_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_lamp",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_shell",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_shell",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Hull_window",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Ion / falloff",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material IonWake.cs:164",
+    "renderer": "Ion wake",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Lode / growth bands",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Lode / growth bands",
+    "mask": "Surface/metal_M",
+    "material": "",
+    "normal": "Surface/metal_N",
+    "origin": "Material Lodes.cs:68",
+    "renderer": "Iron lode",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / ",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Iron lode",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "Surface/rock",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/rock_M",
+    "material": "Solar / rock",
+    "normal": "Surface/rock_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Iron lode",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Keel_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Keel_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Keel_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Keel_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Keel_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Keel_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Keel_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Keel_lamp",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Moonside / signal",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Berth.cs:176",
+    "renderer": "Lanterns",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Moonside / signal",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Berth.cs:176",
+    "renderer": "Leading lights",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Signal enamel",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Signal enamel",
+    "mask": "",
+    "material": "Signal enamel",
+    "normal": "",
+    "origin": "Material Livery.cs:100",
+    "renderer": "Livery",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "dynamic",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Manometer.cs:21",
+    "renderer": "Lock / brass hand",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "dynamic",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Manometer.cs:21",
+    "renderer": "Lock / low pressure",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "dynamic",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Manometer.cs:21",
+    "renderer": "Lock / turned bezel",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Market",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Market",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Market",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Market",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Market",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/Moon",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/rock_M",
+    "material": "",
+    "normal": "Surface/rock_N",
+    "origin": "Material OrbitalStage.cs:60",
+    "renderer": "Moon",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "Solar / ",
+    "normal": "",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Moonside trade seals",
+    "shader": "HDRP/Lit",
+    "state": "plain-lit"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Officer",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Officer",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Officer",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Officer",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Ore",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material OrbitalStage.cs:44",
+    "renderer": "Ozone",
+    "shader": "OrbitalHaze",
+    "state": "other"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Port",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Port",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Port",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Port",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "PoseRig",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "PoseRig",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "PoseRig",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "PoseRig",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Quench",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Rail",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/cloth",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/cloth_M",
+    "material": "Solar / cloth",
+    "normal": "Surface/cloth_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Rigging",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Rigging",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Rigging",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Rigging",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Rigging",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Salvos / spectrum",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Salvos.cs:292",
+    "renderer": "Salvos / live ordnance",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Scan",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Wind / metal dust",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Slipstream.cs:103",
+    "renderer": "Solar wind / metallic dust",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Spark",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/gold",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/gold_M",
+    "material": "Solar / gold",
+    "normal": "Surface/gold_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_brass",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_deck",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_flux",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_inset",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_ion",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_iron",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/02_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/02_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Stern_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/05_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/05_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Stern_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/10_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/10_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Stern_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "FleetLOD/24_Canvas_0",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "FleetLOD/24_Canvas_0",
+    "normal": "Surface/metal_N",
+    "origin": "Material FleetMesh.cs:183",
+    "renderer": "Stern_laminate",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_lamp",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_shell",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/wood",
+    "cases": [
+      "yard",
+      "normal"
+    ],
+    "emission": "",
+    "mask": "Surface/wood_M",
+    "material": "Solar / wood",
+    "normal": "Surface/wood_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_shell",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "Surface/glass",
+    "cases": [
+      "yard",
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/glass_M",
+    "material": "Solar / glass",
+    "normal": "Surface/glass_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "Stern_window",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Ion / falloff",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material IonWake.cs:164",
+    "renderer": "Trim pulse",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Watch / filament",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material InterceptField.cs:195",
+    "renderer": "Watch / interception",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "Wreckage / temper",
+    "mask": "",
+    "material": "",
+    "normal": "",
+    "origin": "Material Wreckage.cs:259",
+    "renderer": "Wreckage / frame joints",
+    "shader": "HDRP/Unlit",
+    "state": "unlit"
+  },
+  {
+    "albedo": "Surface/metal",
+    "cases": [
+      "normal",
+      "raid"
+    ],
+    "emission": "",
+    "mask": "Surface/metal_M",
+    "material": "Solar / metal",
+    "normal": "Surface/metal_N",
+    "origin": "Material Finish.cs:54",
+    "renderer": "sample",
+    "shader": "HDRP/Lit",
+    "state": "mapped"
+  }
+]

@@ -1,0 +1,36 @@
+PASS namesake purchase is not my success; recovery preserved: P2 'Visit the armourer • centre stall', P3 'Recovered solo design 02 from backup.'
+PASS each fit shows its buyer: P3 · Pressure suit fitted / P2 · Pressure suit fitted
+PASS confirmed guest fit retires its refusal without a second toast: kit=1, credits=165, notice=''
+RAIL #37 who=3 'Pressure suit fitted' / #38 who=2 'Pressure suit fitted'
+SAMPLE PASS only buyer's fit resolves: P3 · Pressure suit fitted / P2 · Pressure suit fitted
+PASS confirmed guest signature retires its refusal: contract=1, notice=''
+PASS old signature cannot erase fresh rejection: Finish the current contract first
+SAMPLE PASS resolve factor refusal, never its successor
+PASS two legitimate fits, later refusal survives: kit=2, credits=80, signals=2, notice='Need 85 cr'
+SAMPLE PASS older same-frame fits do not cancel newer shortage
+PASS promoted buyer is no longer rank-blocked: rank=2, gun=1, credits=130, notice=''
+SAMPLE PASS same hand after promotion, acknowledged sidearm
+PASS ordinary guest denial cleared after captain docks: 'Anchorage • serviced', notice=''
+PASS Voyage log attributes odd share and contract: captain 343, guest 517 | Deliveries 1 · Pay 267 cr | Deliveries 1 · Pay 93 cr
+RAIL on both copies: 'Anchorage • repairs and supplies • +92 cr', who=2 'Contract paid • 175 cr'
+PASS separate personal pay and general service share: Base 92 cr · see Voyage log
+SAMPLE PASS 'Base 92 cr · see Voyage log', 'P2 · Contract paid • 175 cr'
+PASS repeated frames and empty redock: credits=517, 'Recovered solo design 02 from backup.'
+SAMPLE PASS service predates cast-off refusal
+PASS earlier service cannot cancel newer cast-off refusal: 'Only the captain can cast off' -> 'Only the captain can cast off'
+PASS guest hit retires wrong-deck hint: #39 'Rook hit Gale', P1 Gale  /  208 HP  /  10.0 m, notice=''
+SAMPLE PASS confirmed personal sidearm hit, same target
+PASS personal takedown across a coup: P2 kills=1, P3 kills=0
+PASS demoted host and peer clear the same obsolete dock refusal: Anchorage • serviced, host='', peer=''
+SAMPLE PASS same-hull service confirmed under guest captain
+PASS cargo paid once under new command: former captain=312, new captain=312, officer=311
+PASS host cutlass retires wrong-deck hint: HP=93.35, notice=''
+SAMPLE PASS local cutlass hit
+PASS namesake hit leaves original deck warning alone: Target on another deck • 2 below / 3 above
+RAIL #38 who=3 'Rook hit Gale' / #39 who=2 'Rook hit Gale'
+SAMPLE PASS P3 hit P1 / P2 hit P1
+PASS rail preserves victim and actor IDs: P3 Rook hit Gale P1 / P2 Rook hit Gale P1
+PASS later recovery alert survives hit confirmation: Recovered solo design 02 from backup.
+SAMPLE PASS ignore namesake hit and never retire a newer alert
+Live sources: 20 passed, 0 failed, 0 setup errors
+Sample policy only (not wired): 11 passed, 0 failed

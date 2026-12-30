@@ -1,0 +1,210 @@
+{
+  "scenario": "cost",
+  "clean": true,
+  "unowned": 0,
+  "errors": [],
+  "rejections": 0,
+  "details": [],
+  "allocated": {
+    "coldEightTiers": 145602392,
+    "warmEightTiersX8": 5648784,
+    "warmFixturesX16": 25607048
+  },
+  "cache": {
+    "Material Finish.cs:52": 51,
+    "Material FleetMesh.cs:116": 22,
+    "Material Lodes.cs:62": 1,
+    "Mesh FleetMesh.cs:150": 240,
+    "Mesh Harbor.cs:95": 1,
+    "Mesh Lodes.cs:112": 1,
+    "Texture2D FleetMesh.cs:110": 22,
+    "Texture2D Lodes.cs:57": 1
+  },
+  "calls": {
+    "frames": 29,
+    "highIncludingBorrowed": 1445,
+    "direct": 495,
+    "cascaded": 15301,
+    "duplicateRoots": 0,
+    "duplicateAssets": 0,
+    "created": 16135,
+    "retired": 15796,
+    "borrowed": 41,
+    "sites": [
+      {
+        "site": "GameObject",
+        "created": 4265,
+        "retired": 4265,
+        "live": 0,
+        "peak": 304
+      },
+      {
+        "site": "Material Berth.cs:168",
+        "created": 18,
+        "retired": 18,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Finish.cs:52",
+        "created": 51,
+        "retired": 0,
+        "live": 51,
+        "peak": 51
+      },
+      {
+        "site": "Material FleetMesh.cs:116",
+        "created": 22,
+        "retired": 0,
+        "live": 22,
+        "peak": 22
+      },
+      {
+        "site": "Material IonWake.cs:162",
+        "created": 18,
+        "retired": 18,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Livery.cs:100",
+        "created": 18,
+        "retired": 18,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Lodes.cs:62",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Berth.cs:40",
+        "created": 90,
+        "retired": 90,
+        "live": 0,
+        "peak": 5
+      },
+      {
+        "site": "Mesh FleetMesh.cs:150",
+        "created": 240,
+        "retired": 0,
+        "live": 240,
+        "peak": 240
+      },
+      {
+        "site": "Mesh Harbor.cs:95",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh IonWake.cs:141",
+        "created": 108,
+        "retired": 108,
+        "live": 0,
+        "peak": 6
+      },
+      {
+        "site": "Mesh Livery.cs:127",
+        "created": 18,
+        "retired": 18,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Lodes.cs:112",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "MeshFilter",
+        "created": 3462,
+        "retired": 3462,
+        "live": 0,
+        "peak": 240
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 3462,
+        "retired": 3462,
+        "live": 0,
+        "peak": 240
+      },
+      {
+        "site": "Texture2D Berth.cs:165",
+        "created": 18,
+        "retired": 18,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:110",
+        "created": 22,
+        "retired": 0,
+        "live": 22,
+        "peak": 22
+      },
+      {
+        "site": "Texture2D IonWake.cs:157",
+        "created": 18,
+        "retired": 18,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Livery.cs:91",
+        "created": 36,
+        "retired": 36,
+        "live": 0,
+        "peak": 2
+      },
+      {
+        "site": "Texture2D Lodes.cs:57",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Transform",
+        "created": 4265,
+        "retired": 4265,
+        "live": 0,
+        "peak": 304
+      }
+    ]
+  },
+  "samples": [
+    {
+      "coldEightTiers": 145602392,
+      "warmEightTiersX8": 5648784,
+      "warmFixturesX16": 25607048
+    },
+    {
+      "coldEightTiers": 145602392,
+      "warmEightTiersX8": 5648784,
+      "warmFixturesX16": 25607048
+    },
+    {
+      "coldEightTiers": 145602392,
+      "warmEightTiersX8": 5648784,
+      "warmFixturesX16": 25607048
+    },
+    {
+      "coldEightTiers": 145602392,
+      "warmEightTiersX8": 5648784,
+      "warmFixturesX16": 25607048
+    },
+    {
+      "coldEightTiers": 145602392,
+      "warmEightTiersX8": 5648784,
+      "warmFixturesX16": 25607048
+    }
+  ]
+}

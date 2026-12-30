@@ -1,0 +1,545 @@
+{
+  "summary": {
+    "frames": 24,
+    "images": 29,
+    "identical": 19,
+    "worstMeanRGB": 0.000009645061728395062,
+    "worstP99": 0,
+    "avoidedMipBytes": 83886060,
+    "firstRepairSaved": 50331636,
+    "farMipBytes": 4894588
+  },
+  "budget": {
+    "before": {
+      "firstRepair": {
+        "uploads": 9,
+        "base": 37748736,
+        "mipped": 50331636
+      },
+      "cabin": {
+        "uploads": 6,
+        "base": 25165824,
+        "mipped": 33554424
+      },
+      "allFinishes": {
+        "uploads": 30,
+        "base": 125829120,
+        "mipped": 167772120
+      },
+      "farDepthWitnesses": 13
+    },
+    "after": {
+      "firstRepair": {
+        "uploads": 0,
+        "base": 0,
+        "mipped": 0
+      },
+      "cabin": {
+        "uploads": 0,
+        "base": 0,
+        "mipped": 0
+      },
+      "allFinishes": {
+        "uploads": 15,
+        "base": 62914560,
+        "mipped": 83886060
+      },
+      "farDepthWitnesses": 13
+    }
+  },
+  "frames": {
+    "tick-29": {
+      "textures": [
+        51,
+        51
+      ],
+      "finishUpdates": [
+        372,
+        0
+      ],
+      "calls": 397,
+      "triangles": 805876
+    },
+    "tick-30": {
+      "textures": [
+        60,
+        51
+      ],
+      "finishUpdates": [
+        403,
+        0
+      ],
+      "calls": 396,
+      "triangles": 807516
+    },
+    "tick-30-starboard": {
+      "textures": [
+        60,
+        51
+      ],
+      "finishUpdates": [
+        137,
+        0
+      ],
+      "calls": 83,
+      "triangles": 174300
+    },
+    "helm": {
+      "textures": [
+        67,
+        58
+      ],
+      "finishUpdates": [
+        149,
+        0
+      ],
+      "calls": 162,
+      "triangles": 584930
+    },
+    "cabin": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        192,
+        0
+      ],
+      "calls": 117,
+      "triangles": 241089
+    },
+    "chart": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        192,
+        0
+      ],
+      "calls": 161,
+      "triangles": 276653
+    },
+    "closed": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        192,
+        0
+      ],
+      "calls": 161,
+      "triangles": 276653
+    },
+    "repairs": {
+      "textures": [
+        76,
+        61
+      ],
+      "finishUpdates": [
+        192,
+        0
+      ],
+      "calls": 173,
+      "triangles": 277361
+    },
+    "placing": {
+      "textures": [
+        77,
+        62
+      ],
+      "finishUpdates": [
+        194,
+        0
+      ],
+      "calls": 161,
+      "triangles": 267254
+    },
+    "working": {
+      "textures": [
+        77,
+        62
+      ],
+      "finishUpdates": [
+        225,
+        0
+      ],
+      "calls": 135,
+      "triangles": 244445
+    },
+    "inside": {
+      "textures": [
+        77,
+        62
+      ],
+      "finishUpdates": [
+        225,
+        0
+      ],
+      "calls": 168,
+      "triangles": 270313
+    },
+    "deck": {
+      "textures": [
+        76,
+        61
+      ],
+      "finishUpdates": [
+        171,
+        0
+      ],
+      "calls": 143,
+      "triangles": 465621
+    },
+    "returned": {
+      "textures": [
+        76,
+        61
+      ],
+      "finishUpdates": [
+        223,
+        0
+      ],
+      "calls": 135,
+      "triangles": 244445
+    },
+    "sealed": {
+      "textures": [
+        76,
+        61
+      ],
+      "finishUpdates": [
+        192,
+        0
+      ],
+      "calls": 119,
+      "triangles": 241771
+    },
+    "outer-skin": {
+      "textures": [
+        76,
+        61
+      ],
+      "finishUpdates": [
+        146,
+        0
+      ],
+      "calls": 157,
+      "triangles": 409828
+    },
+    "intact": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        151,
+        0
+      ],
+      "calls": 155,
+      "triangles": 432982
+    },
+    "cutout": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        151,
+        0
+      ],
+      "calls": 156,
+      "triangles": 433054
+    },
+    "lookout": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        1,
+        0
+      ],
+      "calls": 34,
+      "triangles": 63618
+    },
+    "charge": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        1,
+        0
+      ],
+      "calls": 34,
+      "triangles": 63618
+    },
+    "flare": {
+      "textures": [
+        76,
+        61
+      ],
+      "finishUpdates": [
+        198,
+        0
+      ],
+      "calls": 178,
+      "triangles": 451482
+    },
+    "skin-02": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        149,
+        0
+      ],
+      "calls": 164,
+      "triangles": 540110
+    },
+    "skin-05": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        146,
+        0
+      ],
+      "calls": 158,
+      "triangles": 509978
+    },
+    "skin-10": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        151,
+        0
+      ],
+      "calls": 164,
+      "triangles": 563470
+    },
+    "skin-24": {
+      "textures": [
+        75,
+        60
+      ],
+      "finishUpdates": [
+        145,
+        0
+      ],
+      "calls": 162,
+      "triangles": 581466
+    }
+  },
+  "images": {
+    "tick-29.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "tick-30.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "tick-30-starboard.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "helm.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "cabin.png": {
+      "differentPixels": 14,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000009002057613168725
+    },
+    "chart.png": {
+      "differentPixels": 12,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.00000771604938271605
+    },
+    "chart-hud.png": {
+      "differentPixels": 5,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000003215020576131687
+    },
+    "closed.png": {
+      "differentPixels": 7,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000004501028806584362
+    },
+    "repairs.png": {
+      "differentPixels": 5,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000003215020576131687
+    },
+    "placing.png": {
+      "differentPixels": 7,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000004501028806584362
+    },
+    "working.png": {
+      "differentPixels": 3,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.0000019290123456790124
+    },
+    "working-hud.png": {
+      "differentPixels": 2,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000001286008230452675
+    },
+    "inside.png": {
+      "differentPixels": 12,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.00000771604938271605
+    },
+    "deck.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "deck-hud.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "returned.png": {
+      "differentPixels": 15,
+      "above10": 0,
+      "peak": 1,
+      "p99": 0,
+      "meanRGB": 0.000009645061728395062
+    },
+    "sealed.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "sealed-hud.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "outer-skin.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "intact.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "cutout.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "lookout.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "charge.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "flare.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "flare-hud.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "skin-02.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "skin-05.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "skin-10.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    },
+    "skin-24.png": {
+      "differentPixels": 0,
+      "above10": 0,
+      "peak": 0,
+      "p99": 0,
+      "meanRGB": 0
+    }
+  }
+}

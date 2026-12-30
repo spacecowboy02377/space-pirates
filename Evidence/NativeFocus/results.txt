@@ -1,0 +1,100 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 35642ca5846e70b8e9b4d7ba8ff2c2952500ce75dd1bb86d3775787e0f5ee26f
+Linked production sources sha256 feff930c8799ff7d534dc65ed466c6546f1bcc7c83590f6781ac2807f6eb367e
+
+HelmPause build exit=0 | suite inputs sha256 bfeaf488d8a0a783feea47391b9d6395e9164af0571a1b91e178b803afaa1ee3
+PASS solo Esc neutralizes axes, blocks keys, respects clock | menu=True paused=True axes=0 ticks=0
+PASS solo menu clears trim | trim.x=0
+PASS solo Esc resume requires fresh held input | axes=0 trim.x=0
+PASS solo fresh W works | z=1
+PASS host Esc neutralizes axes, blocks keys, respects clock | menu=True paused=False axes=0 ticks=3
+PASS host menu clears trim | trim.x=0
+PASS host Esc resume requires fresh held input | axes=0 trim.x=0
+PASS host fresh W works | z=1
+PASS button resume accepts fresh W within previous resend interval | z=1
+PASS button resume ignores controls first held in menu | z=0 trim.y=0
+PASS menu drops partial audio and stops held V | capture=False status=Hold V to talk extra packets=0
+PASS fresh V inside menu cannot transmit | capture=False extra packets=0
+PASS resume cannot inherit menu V | capture=False extra packets=0
+PASS fresh V after resume reaches peer | new packets=1
+PASS OnApplicationFocus immediate neutralization without another Update | axes=0 trim.x=0
+PASS OnApplicationFocus continued updates ignore input | axes=0 trim.x=0 hidden=False
+PASS OnApplicationFocus return needs fresh controls | axes=0 trim.x=0
+PASS OnApplicationFocus drops incomplete audio, no auto-reopen | capture=False packets=0
+PASS OnApplicationFocus fresh movement and V work | x=1 packets=1
+PASS OnApplicationPause immediate neutralization without another Update | axes=0 trim.x=0
+PASS OnApplicationPause continued updates ignore input | axes=0 trim.x=0 hidden=False
+PASS OnApplicationPause return needs fresh controls | axes=0 trim.x=0
+PASS OnApplicationPause drops incomplete audio, no auto-reopen | capture=False packets=0
+PASS OnApplicationPause fresh movement and V work | x=1 packets=1
+PASS EndGame releases radio and clears flags | capture=False menu=False trim.x=0
+PASS new voyage discards prior fractional tick and V | frame=0 capture=False
+PASS new voyage ignores inherited movement and arrows | axes=0 trim.x=0
+PASS new voyage accepts fresh W and V | axes=1 capture=True
+PASS guest menu zeros remote input and keeps polling | remote z=0 guest frame=3
+PASS guest resume does not replay W remotely | remote z=0
+PASS guest blur immediately neutralizes remote axes | remote z=0
+PASS solo pause preserves fractional tick but adds no paused time | frame=1
+PASS incomplete snapshot without self rejected | playing=False
+PASS no capture while waiting for valid snapshot | capture=False
+PASS admission excludes pre-join speech and keys | packets=0 firstSample= axes=0
+PASS snapshot lacking local vessel stays non-interactive | playing=False ui=False capture=False F exception=False
+PASS same-number complete snapshot restores UI | playing=True ship=True ui=True
+PASS newer complete snapshot restores UI | frame=3 ui=True
+38 passed; 0 failed
+HelmPause exit=0
+
+RadioWatch build exit=0 | suite inputs sha256 b49382b516a6afeb5bb063cc7bfd2b8a598b0438d756317ba33aef09458a80f6
+PASS mute-held
+PASS mute-queue
+PASS mute-between-updates
+PASS listener-pause
+PASS app-pause
+PASS focus
+PASS market-x6
+PASS board-yield-accept
+PASS board-yield-exile
+PASS 12-hands-rejoin
+PASS host-loss
+PASS 12-hands-boarding
+PASS playtest-bridge
+PASS berth-expiry
+PASS bridge-loss-order
+PASS bridge-queue-expiry
+PASS keyup-duplex
+PASS quick-repress
+PASS stalled-partial
+PASS controller-menu
+PASS controller-join
+RadioWatch exit=0
+
+NativeFocus build exit=0 | suite inputs sha256 566dcda8ce70ca462020047536dae6cd7caf583bb217cde39d9146c78af3b4ca
+PASS controller first, menu and fresh V
+PASS radio first, menu and fresh V
+PASS immediate pause/resume
+PASS immediate mute/unmute
+PASS join and key-down during the same poll
+PASS missing vessel after valid admission
+PASS focus loss, suspend, refocus, then resume
+PASS suspend, focus loss, resume, then refocus
+PASS background guest polls and sends one neutral
+PASS disabled controller closes its radio and helm
+PASS bounded active solo debt survives pause
+PASS host repays hitches and sends menu snapshots
+PASS Esc resume excludes previous paused interval
+PASS no carry-over of a seven-second backlog
+PASS hull 02 held W+D versus 60 Hz
+PASS hull 05 held W+D versus 60 Hz
+PASS hull 10 held W+D versus 60 Hz
+PASS hull 24 held W+D versus 60 Hz
+PASS guest movement through host catch-up
+PASS context E cannot become inherited lift
+PASS gun order includes hitch-time trim
+PASS fresh controls after explicit rescue button
+PASS fresh controls after Space rescue
+PASS no held speech or movement across medbay
+PASS OS input reset cannot manufacture fresh edges on refocus
+PASS OS input reset cannot re-arm background presses
+PASS six seconds at nine common refresh rates
+27 passed; 0 failed
+NativeFocus exit=0

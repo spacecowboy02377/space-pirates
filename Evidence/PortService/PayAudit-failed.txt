@@ -1,0 +1,86 @@
+Exchange.cs SHA256: b630da71c70e14ef1319e373a422ed8dc114d55150788476219bb3529278f687
+
+PayAudit (exit 1)
+  lookout denied, mark+batteries allowed at 213.1m; 70 rounds, empty blocked, lance independent, dock restocked; gun+lance denied at 568.4m
+PASS range
+FAIL rotation: System.InvalidOperationException: tick 186 #2 cabin expected True, got False: Station occupied or inaccessible
+   at Pay.Check(Boolean ok, String why) in D:\space pirates\Tests\PayAudit\Session.cs:line 7
+   at Pay.Match.Press(GameSession g, String key, Boolean ok) in D:\space pirates\Tests\PayAudit\Session.cs:line 83
+   at Pay.Rotation(Boolean strict) in D:\space pirates\Tests\PayAudit\Program.cs:line 41
+   at Pay.<>c__DisplayClass9_0.<Main>b__1() in D:\space pirates\Tests\PayAudit\Program.cs:line 11
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+  n=12 bots=0 helm/gun/look=0/8/4 first(lance/port/look)=0/4/4 arc-denied=4 ammo-used=8 split=9t dock=961t ship=48.70cr/min avg=4.06/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=none
+PASS posts
+  last hand alone mined twice: first=[16,16,16,16,16,15,15,15,15,15,15,15] second=[16,16,16,16,16,15,15,15,15,15,15,15] cumulative=[32,32,32,32,32,30,30,30,30,30,30,30]
+PASS repeat
+  guarded via Instruments only: 1 cannons on Port 1 over 33t before first reload; screened, no salvage
+PASS relay
+  relaunch requested by #1; old wallets/equipment retained; next sale=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS first-relaunch
+  relaunch requested by #12; old wallets/equipment retained; next sale=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS last-relaunch
+  n=3 bots=9 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1069t ship=43.78cr/min avg=14.59/hand shares=[9,9,8] medbay=none
+PASS hired
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=1516t ship=30.87cr/min avg=2.57/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=only captain revived
+PASS medbay
+  AI-only fire: 5 rounds, 9 hired hands, human shares=[9,9,8]
+PASS watch
+  rejoin before service, one miner, relief contract progress=1; 12 human shares=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS resume-before
+  rejoin after service, one miner, relief contract progress=1; 11 human shares=[17,17,17,17,17,17,17,17,17,16,16]
+  absent at sale: zero cargo, empty redock paid resumed contract=175 cr
+PASS resume-after
+  n=3 bots=0 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1069t ship=43.78cr/min avg=14.59/hand shares=[9,9,8] medbay=none
+PASS helm3
+  n=3 bots=0 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1532t ship=30.55cr/min avg=10.18/hand shares=[9,9,8] medbay=second revived, last down
+PASS early3
+  n=3 bots=0 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1532t ship=30.55cr/min avg=10.18/hand shares=[9,9,8] medbay=last revived, second down
+PASS late3
+  gold n=3 miners=3 cut=600t trip=1113t shares=[62,62,61] contracts=525 earned=710 hull=1140/1385 gear=240 cash=[22,32,26]
+PASS gold3
+FAIL raid3: System.InvalidOperationException: tick 427: raider did not yield
+   at Pay.Check(Boolean ok, String why) in D:\space pirates\Tests\PayAudit\Session.cs:line 7
+   at Pay.Match.Until(Func`1 ready, Int32 max, String reason) in D:\space pirates\Tests\PayAudit\Session.cs:line 67
+   at Pay.Raid(Int32 n) in D:\space pirates\Tests\PayAudit\Trade.cs:line 119
+   at Pay.<>c__DisplayClass9_1.<Main>b__11() in D:\space pirates\Tests\PayAudit\Program.cs:line 20
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+  n=4 bots=0 helm/gun/look=1/3/0 first(lance/port/look)=1/3/0 arc-denied=0 ammo-used=3 split=9t dock=961t ship=48.70cr/min avg=12.17/hand shares=[7,7,6,6] medbay=none
+PASS helm4
+  n=4 bots=0 helm/gun/look=1/3/0 first(lance/port/look)=1/3/0 arc-denied=0 ammo-used=3 split=9t dock=1424t ship=32.87cr/min avg=8.22/hand shares=[7,7,6,6] medbay=second revived, last down
+PASS early4
+  n=4 bots=0 helm/gun/look=1/3/0 first(lance/port/look)=1/3/0 arc-denied=0 ammo-used=3 split=9t dock=1378t ship=33.96cr/min avg=8.49/hand shares=[7,7,6,6] medbay=last revived, second down
+PASS late4
+  gold n=4 miners=4 cut=600t trip=1113t shares=[47,46,46,46] contracts=700 earned=885 hull=1275/1385 gear=325 cash=[7,16,11,251]
+PASS gold4
+FAIL raid4: System.InvalidOperationException: tick 427: raider did not yield
+   at Pay.Match.Until(Func`1 ready, Int32 max, String reason) in D:\space pirates\Tests\PayAudit\Session.cs:line 67
+   at Pay.Raid(Int32 n) in D:\space pirates\Tests\PayAudit\Trade.cs:line 119
+   at Pay.<>c__DisplayClass9_1.<Main>b__11() in D:\space pirates\Tests\PayAudit\Program.cs:line 20
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+  n=6 bots=0 helm/gun/look=1/5/0 first(lance/port/look)=1/4/0 arc-denied=1 ammo-used=4 split=9t dock=961t ship=48.70cr/min avg=8.12/hand shares=[5,5,4,4,4,4] medbay=none
+PASS helm6
+  n=6 bots=0 helm/gun/look=1/5/0 first(lance/port/look)=1/4/0 arc-denied=1 ammo-used=4 split=9t dock=1424t ship=32.87cr/min avg=5.48/hand shares=[5,5,4,4,4,4] medbay=second revived, last down
+PASS early6
+  n=6 bots=0 helm/gun/look=1/5/0 first(lance/port/look)=1/4/0 arc-denied=1 ammo-used=4 split=9t dock=1378t ship=33.96cr/min avg=5.66/hand shares=[5,5,4,4,4,4] medbay=last revived, second down
+PASS late6
+  gold n=6 miners=6 cut=600t trip=1113t shares=[31,31,31,31,31,30] contracts=1050 earned=1235 hull=1385/1385 gear=325 cash=[21,26,51,236,346,345]
+PASS gold6
+FAIL raid6: System.InvalidOperationException: tick 427: raider did not yield
+   at Pay.Match.Until(Func`1 ready, Int32 max, String reason) in D:\space pirates\Tests\PayAudit\Session.cs:line 67
+   at Pay.Raid(Int32 n) in D:\space pirates\Tests\PayAudit\Trade.cs:line 119
+   at Pay.<>c__DisplayClass9_1.<Main>b__11() in D:\space pirates\Tests\PayAudit\Program.cs:line 20
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=961t ship=48.70cr/min avg=4.06/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=none
+PASS helm12
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=1424t ship=32.87cr/min avg=2.74/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=second revived, last down
+PASS early12
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=1378t ship=33.96cr/min avg=2.83/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=last revived, second down
+PASS late12
+  gold n=12 miners=12 cut=600t trip=1113t shares=[16,16,16,16,16,15,15,15,15,15,15,15] contracts=2100 earned=2285 hull=1385/1385 gear=325 cash=[6,11,36,221,331,330,440,440,440,440,440,440]
+PASS gold12
+FAIL raid12: System.InvalidOperationException: tick 427: raider did not yield
+   at Pay.Match.Until(Func`1 ready, Int32 max, String reason) in D:\space pirates\Tests\PayAudit\Session.cs:line 67
+   at Pay.Raid(Int32 n) in D:\space pirates\Tests\PayAudit\Trade.cs:line 119
+   at Pay.<>c__DisplayClass9_1.<Main>b__11() in D:\space pirates\Tests\PayAudit\Program.cs:line 20
+   at Pay.Main(String[] args) in D:\space pirates\Tests\PayAudit\Program.cs:line 26
+32 cases: 27 passed, 5 failed

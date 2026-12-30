@@ -1,0 +1,133 @@
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.87
+RUN fast-port
+  host 5 guests, miners P1/#1,P2/#1,P3/#1, raiders P4/#36,P5/#36,P6/#36
+  Relay #2 iron 84 after 300 ticks, P5/#36 denied, P2/#1 -> P3/#1
+  9 live rounds: Split hull=0, attacker holds 47+0, claims=1
+  Wreck #1 -> #98 relaunch f1266, dock f1266, visible f1269, coalesced mate UI=False, salvage=47; authority paid two iron contracts, no ore
+  P1/#98 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Captain · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P2/#98 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P3/#98 balance=250, contract=2:0 | Deliveries 0 · Pay 0 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P4/#36 return f1269, inside 99m f1419, two refusals, unlocked f2074 (961 ticks), hold unchanged 47
+  P4/#36 balance=266, contract=3:0 | Deliveries 1 · Pay 16 cr | Captain · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 16 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P5/#36 balance=266, contract=2:0 | Deliveries 1 · Pay 16 cr | Officer · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 16 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#36 balance=265, contract=1:0 | Deliveries 1 · Pay 15 cr | Officer · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 15 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #36 47 cargo + 0 gold = 47; Crew: 2×16 + 1×15 cr; +175 × 0
+  FINAL f2091, 3490 remote frames, 66 commands, 3 denied, wallets [425,425,250,266,266,265]; net 47 cargo + 2 jobs = 397, empty redocks +0
+PASS fast-port
+RUN paced-port
+  host 5 guests, miners P1/#1,P2/#1,P3/#1, raiders P4/#36,P5/#36,P6/#36
+  Relay #2 iron 84 after 300 ticks, P5/#36 denied, P2/#1 -> P3/#1
+  9 live rounds: Split hull=0, attacker holds 47+0, claims=1
+  Wreck #1 -> #98 relaunch f1266, dock f1269, visible f1272, coalesced mate UI=False, salvage=47; authority paid two iron contracts, no ore
+  P1/#98 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Captain · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P2/#98 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P3/#98 balance=250, contract=2:0 | Deliveries 0 · Pay 0 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P4/#36 return f1272, inside 99m f1422, two refusals, unlocked f2074 (961 ticks), hold unchanged 47
+  P4/#36 balance=266, contract=3:0 | Deliveries 1 · Pay 16 cr | Captain · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 16 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P5/#36 balance=266, contract=2:0 | Deliveries 1 · Pay 16 cr | Officer · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 16 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#36 balance=265, contract=1:0 | Deliveries 1 · Pay 15 cr | Officer · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 15 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #36 47 cargo + 0 gold = 47; Crew: 2×16 + 1×15 cr; +175 × 0
+  FINAL f2091, 3490 remote frames, 66 commands, 3 denied, wallets [425,425,250,266,266,265]; net 47 cargo + 2 jobs = 397, empty redocks +0
+PASS paced-port
+RUN harbour-port
+  harbour 6 guests, miners P2/#1,P3/#1,P4/#1, raiders P5/#37,P6/#37,P7/#37
+  Relay #2 iron 84 after 300 ticks, P6/#37 denied, P3/#1 -> P4/#1
+  9 live rounds: Split hull=0, attacker holds 47+0, claims=1
+  Wreck #1 -> #99 relaunch f1266, dock f1269, visible f1272, coalesced mate UI=True, salvage=47; authority paid two iron contracts, no ore
+  P2/#99 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Captain · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P3/#99 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P4/#99 balance=250, contract=2:0 | Deliveries 0 · Pay 0 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P5/#37 return f1272, inside 99m f1422, two refusals, unlocked f2074 (961 ticks), hold unchanged 47
+  P5/#37 balance=266, contract=3:0 | Deliveries 1 · Pay 16 cr | Captain · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 16 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#37 balance=266, contract=2:0 | Deliveries 1 · Pay 16 cr | Officer · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 16 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P7/#37 balance=265, contract=1:0 | Deliveries 1 · Pay 15 cr | Officer · Contracts 0 | Salvage: Cargo 47 · Gold 0 cr | Last sale 47 cr · 3 crew | Crew: 2×16 + 1×15 cr | Your share 15 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #37 47 cargo + 0 gold = 47; Crew: 2×16 + 1×15 cr; +175 × 0
+  FINAL f2091, 4188 remote frames, 80 commands, 3 denied, wallets [425,425,250,266,266,265]; net 47 cargo + 2 jobs = 397, empty redocks +0
+PASS harbour-port
+RUN harbour-bounty
+  harbour 6 guests, miners P2/#1,P3/#1,P4/#1, raiders P5/#37,P6/#37,P7/#37
+  P3/#1 #7 iron 60s completed f3108, +299 to hold
+  P7/#37 #5 iron 40s completed f4308, +213 to hold
+  P4/#1 #6 gold 50s completed f5811, +314 to hold
+  Relay #4 iron 170 after 900 ticks, P6/#37 denied, P3/#1 -> P4/#1
+  7 live rounds: Drifting hull=4, attacker holds 213+0, claims=0
+  P5/#37 return f7200, inside 99m f7779, two refusals, unlocked f8155 (961 ticks), hold unchanged 1146
+  P5/#37 balance=807, contract=0:0 | Deliveries 1 · Pay 557 cr | Captain · Contracts 1 | Mined: Iron 213 · Gold 0 cr | Capture +933 cr to hold | Loot: Iron 469 · Gold 314 cr | Prize 105 · Bounty 45 cr | Last sale 1146 cr · 3 crew | Crew: 3 × 382 cr | Your share 382 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 1 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 1 | Ships lost 0 · Times down 0
+  P6/#37 balance=807, contract=0:0 | Deliveries 1 · Pay 557 cr | Officer · Contracts 1 | Mined: Iron 213 · Gold 0 cr | Capture +933 cr to hold | Loot: Iron 469 · Gold 314 cr | Prize 105 · Bounty 45 cr | Last sale 1146 cr · 3 crew | Crew: 3 × 382 cr | Your share 382 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 3 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 1 | Ships lost 0 · Times down 0
+  P7/#37 balance=632, contract=2:0 | Deliveries 1 · Pay 382 cr | Officer · Contracts 0 | Mined: Iron 213 · Gold 0 cr | Capture +933 cr to hold | Loot: Iron 469 · Gold 314 cr | Prize 105 · Bounty 45 cr | Last sale 1146 cr · 3 crew | Crew: 3 × 382 cr | Your share 382 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 3 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 1 | Ships lost 0 · Times down 0
+  SOLD #37 832 cargo + 314 gold = 1146; Crew: 3 × 382 cr; +175 × 2
+  P2/#102 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Captain · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Taken 1×: guard the captain.
+  P3/#102 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Taken 1×: guard the captain.
+  P4/#102 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Taken 1×: guard the captain.
+  FINAL f8337, 16680 remote frames, 88 commands, 4 denied, wallets [425,425,425,807,807,632]; net 1146 cargo + 5 jobs = 2021, empty redocks +0
+PASS harbour-bounty
+RUN host-accept
+  host 5 guests, miners P1/#1,P2/#1,P3/#1, raiders P4/#36,P5/#36,P6/#36
+  P2/#1 #7 iron 60s completed f3108, +299 to hold
+  P6/#36 #5 iron 40s completed f4308, +213 to hold
+  P3/#1 #6 gold 50s completed f5811, +314 to hold
+  Relay #4 iron 170 after 900 ticks, P5/#36 denied, P2/#1 -> P3/#1
+  7 live rounds: Drifting hull=4, attacker holds 213+0, claims=0
+  P4/#36 return f7200, inside 99m f7779, two refusals, unlocked f8155 (961 ticks), hold unchanged 1101
+  P1/#36 balance=609, contract=0:0 | Deliveries 1 · Pay 359 cr | Deckhand · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Last sale 1101 cr · 6 crew | Crew: 3×184 + 3×183 cr | Your share 184 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Taken 1×: guard the captain.
+  P2/#36 balance=609, contract=0:0 | Deliveries 1 · Pay 359 cr | Deckhand · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Last sale 1101 cr · 6 crew | Crew: 3×184 + 3×183 cr | Your share 184 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Taken 1×: guard the captain.
+  P3/#36 balance=609, contract=0:0 | Deliveries 1 · Pay 359 cr | Deckhand · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Last sale 1101 cr · 6 crew | Crew: 3×184 + 3×183 cr | Your share 184 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Taken 1×: guard the captain.
+  P4/#36 balance=608, contract=0:0 | Deliveries 1 · Pay 358 cr | Captain · Contracts 1 | Mined: Iron 213 · Gold 0 cr | Capture +888 cr to hold | Loot: Iron 469 · Gold 314 cr | Prize 105 · Bounty 0 cr | Last sale 1101 cr · 6 crew | Crew: 3×184 + 3×183 cr | Your share 183 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 1 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 0 | Ships lost 0 · Times down 0
+  P5/#36 balance=608, contract=0:0 | Deliveries 1 · Pay 358 cr | Officer · Contracts 1 | Mined: Iron 213 · Gold 0 cr | Capture +888 cr to hold | Loot: Iron 469 · Gold 314 cr | Prize 105 · Bounty 0 cr | Last sale 1101 cr · 6 crew | Crew: 3×184 + 3×183 cr | Your share 183 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 3 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#36 balance=433, contract=2:0 | Deliveries 1 · Pay 183 cr | Officer · Contracts 0 | Mined: Iron 213 · Gold 0 cr | Capture +888 cr to hold | Loot: Iron 469 · Gold 314 cr | Prize 105 · Bounty 0 cr | Last sale 1101 cr · 6 crew | Crew: 3×184 + 3×183 cr | Your share 183 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 3 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #36 787 cargo + 314 gold = 1101; Crew: 3×184 + 3×183 cr; +175 × 5
+  FINAL f8166, 13615 remote frames, 70 commands, 4 denied, wallets [609,609,609,608,608,433]; net 1101 cargo + 5 jobs = 1976, empty redocks +0
+PASS host-accept
+RUN harbour-split
+  harbour 6 guests, miners P2/#1,P3/#1,P4/#1, raiders P5/#37,P6/#37,P7/#37
+  P3/#1 #7 iron 60s completed f3108, +299 to hold
+  P7/#37 #5 iron 40s completed f4308, +213 to hold
+  P4/#1 #6 gold 50s completed f5811, +314 to hold
+  Relay #4 iron 170 after 900 ticks, P6/#37 denied, P3/#1 -> P4/#1
+  9 live rounds: Split hull=0, attacker holds 356+78, claims=1
+  P5/#37 return f7275, inside 99m f7854, two refusals, unlocked f8179 (961 ticks), hold unchanged 434
+  P5/#37 balance=395, contract=3:0 | Deliveries 1 · Pay 145 cr | Captain · Contracts 0 | Mined: Iron 213 · Gold 0 cr | Salvage: Cargo 143 · Gold 78 cr | Last sale 434 cr · 3 crew | Crew: 2×145 + 1×144 cr | Your share 145 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#37 balance=570, contract=0:0 | Deliveries 1 · Pay 320 cr | Officer · Contracts 1 | Mined: Iron 213 · Gold 0 cr | Salvage: Cargo 143 · Gold 78 cr | Last sale 434 cr · 3 crew | Crew: 2×145 + 1×144 cr | Your share 145 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P7/#37 balance=394, contract=2:0 | Deliveries 1 · Pay 144 cr | Officer · Contracts 0 | Mined: Iron 213 · Gold 0 cr | Salvage: Cargo 143 · Gold 78 cr | Last sale 434 cr · 3 crew | Crew: 2×145 + 1×144 cr | Your share 144 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 4 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 1 · Salvage 1 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #37 356 cargo + 78 gold = 434; Crew: 2×145 + 1×144 cr; +175 × 1
+  P2/#109 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Captain · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P3/#109 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  P4/#109 balance=425, contract=0:0 | Deliveries 0 · Pay 175 cr | Officer · Contracts 1 | Mined: Iron 469 · Gold 314 cr | Your share 0 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 1 · Times down 0 | Hull split: patch the outer skin.
+  FINAL f8202, 16410 remote frames, 86 commands, 3 denied, wallets [425,425,425,395,570,394]; net 434 cargo + 4 jobs = 1134, empty redocks +0
+PASS harbour-split
+RUN harbour-retreat
+  harbour 6 guests, miners P2/#1,P3/#1,P4/#1, raiders P5/#37,P6/#37,P7/#37
+  P3/#1 #3 gold 20s completed f1320, +185 to hold
+  P5/#37 refusal f1701; Extract iron, Our crew cutting at f1710; notice '', signal 1->2
+  P2/#1 return f1701, inside 99m f2010, two refusals, unlocked f2660 (961 ticks), hold unchanged 185
+  P2/#1 balance=487, contract=0:0 | Deliveries 1 · Pay 237 cr | Captain · Contracts 1 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 62 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P3/#1 balance=312, contract=1:0 | Deliveries 1 · Pay 62 cr | Officer · Contracts 0 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 62 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P4/#1 balance=486, contract=0:0 | Deliveries 1 · Pay 236 cr | Officer · Contracts 1 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 61 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #1 0 cargo + 185 gold = 185; Crew: 2×62 + 1×61 cr; +175 × 2
+  P5/#37 balance=453, contract=0:0 | Deliveries 1 · Pay 203 cr | Captain · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#37 balance=278, contract=3:0 | Deliveries 1 · Pay 28 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P7/#37 balance=278, contract=2:0 | Deliveries 1 · Pay 28 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #37 84 cargo + 0 gold = 84; Crew: 3 × 28 cr; +175 × 1
+  FINAL f2832, 5670 remote frames, 73 commands, 5 denied, wallets [487,312,486,453,278,278]; net 269 cargo + 3 jobs = 794, empty redocks +0
+PASS harbour-retreat
+RUN host-retreat
+  host 5 guests, miners P1/#1,P2/#1,P3/#1, raiders P4/#36,P5/#36,P6/#36
+  P5/#36 #3 gold 20s completed f1383, +185 to hold
+  P1/#1 refusal f1767; Extract iron, Our crew cutting at f1776; notice '', signal 1->2
+  P4/#36 return f1767, inside 99m f2076, two refusals, unlocked f2727 (961 ticks), hold unchanged 185
+  P4/#36 balance=487, contract=0:0 | Deliveries 1 · Pay 237 cr | Captain · Contracts 1 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 62 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P5/#36 balance=312, contract=1:0 | Deliveries 1 · Pay 62 cr | Officer · Contracts 0 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 62 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P6/#36 balance=486, contract=0:0 | Deliveries 1 · Pay 236 cr | Officer · Contracts 1 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 61 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #36 0 cargo + 185 gold = 185; Crew: 2×62 + 1×61 cr; +175 × 2
+  P1/#1 balance=453, contract=0:0 | Deliveries 1 · Pay 203 cr | Captain · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 1 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P2/#1 balance=278, contract=3:0 | Deliveries 1 · Pay 28 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  P3/#1 balance=278, contract=2:0 | Deliveries 1 · Pay 28 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0
+  SOLD #1 84 cargo + 0 gold = 84; Crew: 3 × 28 cr; +175 × 1
+  FINAL f2895, 4830 remote frames, 55 commands, 4 denied, wallets [453,278,278,487,312,486]; net 269 cargo + 3 jobs = 794, empty redocks +0
+PASS host-retreat
+8 voyages: 8 passed, 0 failed

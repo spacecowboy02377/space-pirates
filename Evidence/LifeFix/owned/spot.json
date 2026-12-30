@@ -1,0 +1,134 @@
+{
+  "mode": "owned",
+  "passed": true,
+  "failures": [],
+  "apiCompile": "C# 9 -warnaserror+",
+  "inputsSha256": "dbddfa8d37a3ed8e9fc165b9b8b41c62e43f823b84832cd2f579b94404fb92f2",
+  "baselineSha256": "1b042ab92f7299df100154b5ee01fed20856a442568ba78d70189c86ba71f47d",
+  "tests": {
+    "check.py": "e0112601b8aba561cfa9630c4a1f652bfd22a3134037cd4187e8e2aed5d8107b",
+    "Owners.cs": "71ed4806bcb6727af53aeed57c8bd7ef323bd1be41f842a7b23e5c129f836f06",
+    "pre-wiring.zip": "317a51e3ae1e5a378028436cf78ac1b5334f49ae47bb2d23010d02f03fe6e595",
+    "integration.diff": "aa4b862e363f5e2b06efc450edb8392935676672c0b6bf8b114c887b95909a54"
+  },
+  "cases": {
+    "malformed": {
+      "clean": true,
+      "rejections": 34,
+      "unowned": 0,
+      "errors": []
+    },
+    "owners": {
+      "clean": true,
+      "rejections": 6,
+      "unowned": 0,
+      "errors": []
+    },
+    "cost": {
+      "clean": true,
+      "allocated": {
+        "coldEightTiers": 145600136,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25604488
+      },
+      "delta": {
+        "coldEightTiers": -2256,
+        "warmEightTiersX8": 0,
+        "warmFixturesX16": -2560
+      }
+    },
+    "yard": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 6855,
+      "retired": 6535,
+      "peak": 764,
+      "cache": 320,
+      "matchesBaseline": "Evidence/NativeLifetime/original-yard.json"
+    },
+    "normal": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 852547,
+      "retired": 852103,
+      "peak": 3657,
+      "cache": 444,
+      "matchesBaseline": "Evidence/NativeLifetime/original-normal.json"
+    },
+    "marathon": {
+      "clean": true,
+      "orphans": [
+        0
+      ],
+      "debris": 0,
+      "created": 176741,
+      "retired": 176297,
+      "peak": 3657,
+      "cache": 444,
+      "matchesBaseline": "Evidence/NativeLifetime/original-marathon.json"
+    },
+    "raid": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 7908,
+      "retired": 7580,
+      "peak": 2269,
+      "cache": 328,
+      "matchesBaseline": "Evidence/NativeLifetime/original-raid.json"
+    },
+    "far": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 3968,
+      "retired": 3797,
+      "peak": 1202,
+      "cache": 171
+    },
+    "lode": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 2013,
+      "retired": 1882,
+      "peak": 686,
+      "cache": 131
+    },
+    "reset": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 54867,
+      "retired": 54736,
+      "peak": 3657,
+      "cache": 131
+    }
+  }
+}

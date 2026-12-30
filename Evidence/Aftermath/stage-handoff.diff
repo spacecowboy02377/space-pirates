@@ -1,0 +1,18 @@
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -120,5 +120,5 @@
+    if(metres>(this.level?1000:640))continue;
+    active.add(a.id);let boat=this.fleet.get(a.id);
+-   if(!boat||boat.design!==a.design){boat?.dispose();boat=new Vessel(this.scene,this.yard,a,metres>290);this.fleet.set(a.id,boat);}
++   if(!boat||boat.design!==a.design){boat?.dispose();boat=new Vessel(this.scene,this.yard,a,metres>290,this.wreckage.witness(a));this.fleet.set(a.id,boat);}
+    else boat.snap(a);
+   }
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -87,5 +87,5 @@
+                 float eye=a==s?0:lastHolder==s.id&&lastRoom==(int)self.room?Vector3.Distance(camera.transform.position,P(a.p)):metres;
+                 if(!fleet.TryGetValue(a.id,out var craft)||craft.design!=a.design){
+-                    var next=new Craft(kit,a,eye>290);craft?.Dispose();fleet[a.id]=craft=next;
++                    var next=new Craft(kit,a,eye>290,wreckage.WitnessFor(a));craft?.Dispose();fleet[a.id]=craft=next;
+                 }
+                 bool deck=a==s&&(ui.defending||self.room==Room.Deck||self.room==Room.Boarding);

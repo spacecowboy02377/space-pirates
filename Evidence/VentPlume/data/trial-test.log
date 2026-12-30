@@ -1,0 +1,29 @@
+PASS Unity managed starboard jet, pressure and vacuum
+PASS World.Act/Step deployment, lattice, cabin seal, recovery, scar and structural restoration
+PASS range, cutaways, 4072 vertices under load; 0 B allocated over 600 managed samples
+quarter02 @53 270.00m, lock 34  Hull (-4.71,-1.17,5.67) 98.088 kPa, 12 quads
+bow05 @54 308.00m, lock 34  Bow (-3.30,3.04,20.00) 98.088 kPa, 12 quads
+keel10 @57 347.00m, lock 34  Keel (-5.00,-2.83,-12.68) 98.088 kPa, 12 quads
+stern24 @59 375.00m, lock 34  Stern (-5.00,-2.58,-8.77) 98.088 kPa, 12 quads
+face24 @56 318.00m, lock 34  Hull (-5.00,3.00,3.51) 98.088 kPa, 12 quads
+earth02 @57 335.00m, lock 34  Hull (3.42,3.40,2.60) 98.088 kPa, 12 quads
+steep10 @56 321.00m, lock 34  Hull (4.94,3.40,2.23) 98.088 kPa, 12 quads
+helm10 @57 347.00m, lock 34  Keel (-5.00,-2.83,-12.68) 98.088 kPa, 12 quads
+sail2 @43 111.00m, lock 34  ForeSail (-4.85,10.48,13.83) 100.000 kPa, 0 quads
+sail5 @44 111.00m, lock 34  ForeSail (5.18,12.28,9.73) 100.000 kPa, 0 quads
+sail10 @44 111.00m, lock 34  ForeSail (6.25,14.29,9.35) 100.000 kPa, 0 quads
+sail24 @43 111.00m, lock 34  ForeSail (-0.12,11.49,12.99) 100.000 kPa, 0 quads
+deploy @82 270.00m, lock 34  Hull (-4.71,-1.17,5.67) 96.590 kPa, 12 quads
+weave @172 270.00m, lock 34  Hull (-4.71,-1.17,5.67) 91.940 kPa, 12 quads
+lastOpen @621 270.00m, lock 34  Hull (-4.71,-1.17,5.67) 68.742 kPa, 12 quads
+insideSeal @622 270.00m, lock 34  Hull (-4.71,-1.17,5.67) 68.690 kPa, 0 quads
+replaceSkin @649 270.00m, lock 34  Hull (-4.71,-1.17,5.67) 73.730 kPa, 0 quads
+restored @1189 270.00m, lock 34   (,,) 100.000 kPa, 0 quads
+split @54 308.00m, lock 7 No hostile lock  /  T to cycle  (,,) 98.088 kPa, 0 quads
+relaunch @215 1154.65m, lock 7 No hostile lock  /  T to cycle  (,,) 100.000 kPa, 0 quads
+weak @1764 375.00m, lock 34  Stern (-5.00,-2.58,-8.77) 9.997 kPa, 12 quads
+vacuum @1958 375.00m, lock 34  Stern (-5.00,-2.58,-8.77) 0.000 kPa, 0 quads
+spent @3637 375.00m, lock 20 No hostile lock  /  T to cycle  (,,) 0.000 kPa, 0 quads
+12 ships / 121 holes: 132 quads, 0 B allocated / 5000 managed composes, 48.224 us/compose
+PASS 22 managed boundary, secondary, eligibility and transfer checks
+347 m managed pressure sheet: 48 vertices

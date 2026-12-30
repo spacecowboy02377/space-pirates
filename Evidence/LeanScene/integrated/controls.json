@@ -1,0 +1,22 @@
+{
+  "node --no-warnings --test Tests/LeanScene/current.test.mjs": {
+    "output": "TAP version 13\n# { attachments: 192, swaps: 28 }\n# Subtest: a fresh hit, a held draw and a clear require no pre-render mesh compositions\nnot ok 1 - a fresh hit, a held draw and a clear require no pre-render mesh compositions\n  ---\n  duration_ms: 63.5609\n  location: 'file:///D:/space%20pirates/Tests/LeanScene/current.test.mjs:29:1'\n  failureType: 'testCodeFailure'\n  error: 'damage traversed meshes instead of sail pivots'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 0\n  actual: 1578\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/LeanScene/current.test.mjs:40:9)\n    Test.runInAsyncScope (node:async_hooks:206:9)\n    Test.run (node:internal/test_runner/test:631:25)\n    Test.start (node:internal/test_runner/test:542:17)\n    startSubtest (node:internal/test_runner/harness:216:17)\n  ...\n# Subtest: held wounds track moving ancestors, both posed banks and first-frame tier swaps\nnot ok 2 - held wounds track moving ancestors, both posed banks and first-frame tier swaps\n  ---\n  duration_ms: 21.6759\n  location: 'file:///D:/space%20pirates/Tests/LeanScene/current.test.mjs:49:1'\n  failureType: 'testCodeFailure'\n  error: 'stale navigation inverse'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: true\n  actual: false\n  operator: '=='\n  stack: |-\n    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/LeanScene/current.test.mjs:63:4)\n    Test.runInAsyncScope (node:async_hooks:206:9)\n    Test.run (node:internal/test_runner/test:631:25)\n    Test.processPendingSubtests (node:internal/test_runner/test:374:18)\n    Test.postRun (node:internal/test_runner/test:715:19)\n    Test.run (node:internal/test_runner/test:673:12)\n    async startSubtest (node:internal/test_runner/harness:216:3)\n  ...\n# Subtest: each live drive and trim jet follows the new mesh, not a detached or unposed section\nok 3 - each live drive and trim jet follows the new mesh, not a detached or unposed section\n  ---\n  duration_ms: 56.7245\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 1\n# fail 2\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 427.015",
+    "exit_code": 1,
+    "error": null
+  },
+  "node --no-warnings Tests/Wakes/flight.mjs": {
+    "output": "node:internal/process/esm_loader:34\r\n      internalBinding('errors').triggerUncaughtException(\r\n                                ^\r\n\r\nAssertionError [ERR_ASSERTION]: 24 must light the two real Drive mouths\r\n    at file:///D:/space%20pirates/Tests/Wakes/flight.mjs:30:9 {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: 3,\r\n  expected: 2,\r\n  operator: 'strictEqual'\r\n}\r\n\r\nNode.js v20.11.0",
+    "exit_code": 1,
+    "error": null
+  },
+  "LEAN_VARIANT=trial node --no-warnings --experimental-loader=./Tests/LeanScene/overlay.mjs --test Tests/LeanScene/current.test.mjs": {
+    "output": "TAP version 13\n# { checks: 144, tools: 30, swaps: 56 }\n# { attachments: 192, swaps: 28 }\n# Subtest: a fresh hit, a held draw and a clear require no pre-render mesh compositions\nok 1 - a fresh hit, a held draw and a clear require no pre-render mesh compositions\n  ---\n  duration_ms: 61.8209\n  ...\n# Subtest: held wounds track moving ancestors, both posed banks and first-frame tier swaps\nok 2 - held wounds track moving ancestors, both posed banks and first-frame tier swaps\n  ---\n  duration_ms: 88.9101\n  ...\n# Subtest: each live drive and trim jet follows the new mesh, not a detached or unposed section\nok 3 - each live drive and trim jet follows the new mesh, not a detached or unposed section\n  ---\n  duration_ms: 27.4985\n  ...\n1..3\n# tests 3\n# suites 0\n# pass 3\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 543.1442",
+    "exit_code": 0,
+    "error": null
+  },
+  "node --input-type=module -e \"import {readFileSync as read} from 'node:fs'; import {createHash} from 'node:crypto';for (const p of ['Evidence/LeanScene/integrated/trial/Playtest/src/ships.js','Playtest/src/ships.js']){let t=read(p,'utf8');console.log(p,t.split('\\r\\n').length,createHash('sha256').update(t.replaceAll('\\r\\n','\\n')).digest('hex'))}\"": {
+    "output": "Evidence/LeanScene/integrated/trial/Playtest/src/ships.js 181 0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b\nPlaytest/src/ships.js 1 6d279b1279fab186c15038a0ab32c47425065cffef11102bc0807b2e5f76005d",
+    "exit_code": 0,
+    "error": null
+  }
+}

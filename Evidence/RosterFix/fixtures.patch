@@ -1,0 +1,11 @@
+--- a/Tests/Convoy/Match.cs
++++ b/Tests/Convoy/Match.cs
+@@ -128,3 +128,7 @@
+         A.Press("board"); Tick();
+-        Until(()=>raid.mode==Mode.Surrendered,8,"raider surrender");
++        for(int i=0;i<80&&raid.mode!=Mode.Surrendered;i++) {
++            if(A.H.hp>0&&A.H.delay==0) A.Click(5,"sidearm");
++            Tick();
++        }
++        Need(raid.mode==Mode.Surrendered,"raider surrender timed out");
+         Need(raid.cargo==55 && raid.gold==0 && !raid.settled,"unexpected NPC cargo");

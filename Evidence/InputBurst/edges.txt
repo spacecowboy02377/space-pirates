@@ -1,0 +1,36 @@
+start {"room":1}
+2 + E uses once through OS repeat and 1s without views {"room":2,"y":0}
+held use cannot become helm lift {"room":1,"y":0}
+establish foot view {"room":0}
+1 + W + E before helm view {"room":1,"y":1,"z":1}
+opposing keys cancel {"y":0,"z":1}
+Q release restores E {"y":1,"z":1}
+helm round trip invalidates old E but not W {"room":1,"y":0,"z":1}
+fresh Q {"y":-1,"z":0}
+E through stale Q still uses grating {"room":2,"y":0}
+lifting Q does not arm on-foot E {"room":1,"y":0}
+delay old foot view {"room":0}
+late foot view cannot release fresh helm lift {"room":1,"y":1}
+free sail lookout opens chart {"room":4,"tab":1,"focus":0}
+cabin refill instead of course {"room":0,"nav":0}
+strip click at new post {"room":3,"kind":1,"focus":0}
+held E dismounts once {"room":0,"y":0}
+second E remounts {"room":3,"y":0}
+course on new lock {"room":1,"focus":0}
+second F cancels course {"nav":0}
+Options neutral {"y":0,"paused":true}
+no held lift on resume {"y":0,"paused":false}
+reach armourer {"room":5,"docked":true,"kit":0}
+use vendor {"tab":6}
+purchase at dock {"kit":1,"docked":true}
+F casts off {"docked":false,"room":1}
+end voyage {"world":false}
+same hull reopens lease and restores purchase {"credits":165,"kit":1,"room":1}
+O + F docks and casts off {"room":1,"docked":false,"nav":0}
+O + 4 + F: dock action takes priority over ammunition {"room":1,"docked":false,"kind":0}
+market refused at sea: E still lifts {"room":1,"y":1,"docked":false}
+lift release after refused station {"y":0}
+6s held E: lease active every tick without a draw {"y":1}
+ticks, packets, altitude gain 180 76 96.89733999999999
+instant release {"y":0}
+short hold, asymmetric radial limit and reset [{"op":"press","key":"primary","x":0.09799999743700027,"y":-0.5099999904632568},{"op":"press","key":"primary","x":0.09753276407718658,"y":-0.9952322840690613},{"op":"press","key":"primary","x":0,"y":0}]

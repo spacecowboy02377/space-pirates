@@ -1,0 +1,11 @@
+--- Wire.cs
++++ TestWire.cs
+@@ -145,7 +145,7 @@
+         public string Error { get; private set; }
+         public int PeerId { get; private set; }
+ 
+-        public void Listen(int port, string code) => Listen(port, code, Socket.OSSupportsIPv6 ? IPAddress.IPv6Any : IPAddress.Any);
++        public void Listen(int port, string code) => Listen(port, code, IPAddress.Loopback);
+ 
+         internal void Listen(int port, string code, IPAddress address)
+         {

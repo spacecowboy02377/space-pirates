@@ -1,0 +1,7 @@
+--- a/Art/Shipyard/carving.py
++++ b/Art/Shipyard/carving.py
+@@ -236,2 +236,4 @@
+                 a=c+X*(i-2)*.207-.483*Y+Z*.604; rod(bronze,a,a-Y*.554,.1,6,.057)
++            from prow_relief import chase
++            chase(y)
+ 

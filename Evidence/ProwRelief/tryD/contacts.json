@@ -1,0 +1,181 @@
+{
+  "source": {
+    "ordinary": "71e294cc75fc5cc0bcbf9acf65fd4de43f9f99b3de914cb02ee01bb976df5eab",
+    "held": "348a8fece81fcabfc43f1a1fbeb40c66fbe6e99dec5a001d441b8804ce5b4058"
+  },
+  "ordinary": {
+    "shots": 2218,
+    "impact": 2046,
+    "repairs": 61,
+    "own_centres": 0,
+    "own_swept": 0,
+    "own_ticks": 30917,
+    "launch": 0,
+    "rival_centres": 0,
+    "rival_swept": 0,
+    "rival_ticks": 30917,
+    "miss": 172
+  },
+  "labels": {
+    "deck": 2,
+    "lock": 952,
+    "cross_Bow": 448,
+    "cross_Stern": 448,
+    "refused": 80,
+    "edge": 64,
+    "scan": 54,
+    "Curtain_Violet": 1,
+    "Curtain_Flash": 1,
+    "Curtain_Cache": 1,
+    "Curtain_PixelSkull": 1,
+    "Curtain_StaticCrown": 1,
+    "Curtain_Afterimage": 1,
+    "mouth": 2,
+    "slit": 6,
+    "grid": 238
+  },
+  "ordinary_contacts": [],
+  "held": {
+    "grazing_misses": 0,
+    "novel_grazing_misses": 0,
+    "shots": 9216,
+    "impact": 5660,
+    "miss": 3556,
+    "surface": 338,
+    "first": 323
+  },
+  "by_station": {
+    "0": {
+      "shots": 3072,
+      "impact": 2104,
+      "miss": 968,
+      "surface": 110,
+      "first": 108
+    },
+    "-38": {
+      "shots": 3072,
+      "impact": 1875,
+      "miss": 1197,
+      "surface": 113,
+      "first": 107
+    },
+    "38": {
+      "shots": 3072,
+      "impact": 1681,
+      "miss": 1391,
+      "surface": 115,
+      "first": 108
+    }
+  },
+  "areas": {
+    "Bow": 323
+  },
+  "first_without_impact": [],
+  "witness": [
+    {
+      "side": 0,
+      "shot": 1164,
+      "goal": [
+        -1.171875,
+        1.953125,
+        19
+      ],
+      "entry": [
+        9,
+        0.7804730519984734,
+        "Bow_brass",
+        [
+          -1.131586043326788,
+          2.130365751463417,
+          21.302407443549374
+        ]
+      ],
+      "receipt": "impact",
+      "wound": {
+        "area": "Bow",
+        "at": [
+          -1.1479867,
+          2.0789201,
+          20
+        ],
+        "outlet": [
+          -1.1479867,
+          2.12,
+          14.8
+        ],
+        "loss": 42,
+        "patch": null
+      }
+    },
+    {
+      "side": -38,
+      "shot": 4476,
+      "goal": [
+        -0.390625,
+        1.953125,
+        19
+      ],
+      "entry": [
+        10,
+        0.766108508087662,
+        "Bow_brass",
+        [
+          -1.139683655867188,
+          2.147039531671235,
+          21.284366502594615
+        ]
+      ],
+      "receipt": "impact",
+      "wound": {
+        "area": "Bow",
+        "at": [
+          -0.60140365,
+          2.096352,
+          20
+        ],
+        "outlet": [
+          -0.60140365,
+          2.12,
+          14.8
+        ],
+        "loss": 42,
+        "patch": null
+      }
+    },
+    {
+      "side": 38,
+      "shot": 7068,
+      "goal": [
+        -1.953125,
+        1.953125,
+        19
+      ],
+      "entry": [
+        10,
+        1.6396760818704519,
+        "Bow_brass",
+        [
+          -1.1151593169974248,
+          2.1516583745101032,
+          21.29783122471144
+        ]
+      ],
+      "receipt": "impact",
+      "wound": {
+        "area": "Bow",
+        "at": [
+          -1.6916105,
+          2.1007094,
+          20
+        ],
+        "outlet": [
+          -1.6916105,
+          2.12,
+          14.8
+        ],
+        "loss": 42,
+        "patch": null
+      }
+    }
+  ]
+}

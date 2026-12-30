@@ -1,0 +1,19 @@
+kit  08a6e7b675788c7f7b92e49673094ef5495f823cb2247af762210c0b6297232b  Builds/Milestones/Solar-Cutthroats-04-3-developer.zip
+frozen from the shipped 04.3 developer kit; all 26 game sources byte-identical to the kit
+test fixtures in the working tree are newer than the kit and were not used as frozen inputs
+files that changed on disk after the freeze (frozen copy still authoritative here):
+  Unity/Assets/Scripts/Session/Explain.cs
+    frozen b6af3b76b2182089dffed9276047adee933979d65208e2774170208c38d6a042
+    live   38157aeabc75de1b043692b1fd22e521f7724c9e7b71947bfcd73bd3cafecf4a
+  Unity/Assets/Scripts/Session/GameSession.cs
+    frozen 67679622fad56a3bdd5404bf4d0364e16e3df34d6a9245cf9b1a1677b2f992b2
+    live   2092f5258c27452d1a68b24d950dd49123ec19580726b84388b8daf452383b4d
+  Unity/Assets/Scripts/Session/Instruments.cs
+    frozen cc93a08a004b4f5f5e8a319bb76212fb105397454294b73fa416e9ad7adb8dbd
+    live   045377433d2d8ad747604685ecbade4c9021d7e63c9b35e8c21fd0dc47343680
+  Unity/Assets/Scripts/Session/Telemetry.cs
+    frozen d5144cb7f640de240e7730818abbfe6ab48b023476a52aebd05930f911e11b99
+    live   400218b0295cee70fe1646e2b9e20ad3696dc2ea091b0e718231ba126eab8fa3
+  Unity/Assets/Scripts/Simulation/Guns.cs
+    frozen 3d51e5eebc56b8d6e85ef4cb285718a4b290b92c68be9c24a3040e599e68b2ce
+    live   e70356ee5db282bab4cd6f41a72842866238f5246e5db5fdc32617c2c976642a

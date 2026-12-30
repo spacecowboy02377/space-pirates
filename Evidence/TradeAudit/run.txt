@@ -1,0 +1,109 @@
+Working directory: D:/space pirates/Tests/TradeAudit/
+cd 'D:/space pirates/Tests/TradeAudit' && export DOTNET_CLI_HOME='D:/space pirates/Tests/TradeAudit/obj/cli' DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_GENERATE_ASPNET_CERTIFICATE=false
+
+$ dotnet --version && dotnet restore --configfile NuGet.Config && dotnet build --no-restore -c Release
+8.0.408
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  TradeAudit -> D:\space pirates\Tests\TradeAudit\bin\Release\net8.0\TradeAudit.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.75
+[exit 0]
+
+$ dotnet run -c Release --no-build --no-restore
+PASS prize-accept-banks-once
+PASS prize-execute-banks-once
+  84 iron stolen, rescued hold before dock=0, pirate wallet=484, rescued miner wallet=425, quest=0
+PASS steal-actual-ore-not-bank-balance
+PASS split-transfers-quarter-of-each-hold
+FAIL salvage-is-not-a-prize: 5 shots, no boarders, Split: salvage=26, prize progress=1, dock paid 201, contract=0
+  tick 1800 of 1800: progress=59.999428, owner=1, cargo delta=0
+  32 nodes, seconds:ticks 10:300, 20:600, 30:900, 40:1200, 50:1500, 60:1801
+FAIL mining-deadlines: 5 nodes exceeded posted extraction time: 7,13,19,25,31
+  lance flight=9 ticks, extraction lead=0, salvage=26, cooldown=0.00s
+  lance flight=9 ticks, extraction lead=1, salvage=47, cooldown=89.97s
+PASS incoming-lance-on-extraction-tick
+  64 races: every hull pairing, both arrival orders, 3 or 12 miners
+PASS contested-belt
+PASS interrupted-cut-restarts
+PASS split-before-cut
+PASS suffocate-on-final-tick
+PASS dock-permissions-and-neutrality
+PASS fire-refreshes-both-locks
+PASS no-dock-with-boarding-party
+FAIL dock-explains-missing-away-team: captain is at helm and 89.1m away, officer aboard #35: 'Captain at helm • within 99 m of Anchorage'
+FAIL bounty-renews-port-lock: execution after waiting below deck: 150 cargo, lock=0.00s, docked same tick=True, wallet=400
+FAIL boarding-ends-port-immunity: hostile boarder on #2, attacker hull still immune 6.00s, immediate return fire=False
+FAIL spotter-cannot-instantly-dock: rival marked for 14s, marking ship lock=0.0, docked same tick=True
+  32 autonomous rendezvous, human/AI escort, largest settled range 24.57 m
+PASS two-ships-one-node
+PASS escort-defends-while-mining
+PASS unallied-bot-rearms-only-after-combat
+FAIL empty-bot-escort-can-rearm-at-port: 90s after order home: range=77.2m, lock=0.0s, order=0, docked=False, bot captain=True, ammo=0/70
+FAIL flagship-cannot-dock-behind-escort-fire: captain ordered fire: escort lock=32.0, victim lock=32.0, flagship lock=0.0, docked=True
+PASS three-stalls-proximity-and-stock
+PASS upgrades-price-owner-and-caps
+PASS equipment-stays-with-hand-or-hull
+PASS iron-quest
+PASS gold-quest
+  8 fresh admissions to one docked ship: spent=1385, max hull=True, host credits=250
+FAIL fresh-berth-shipwright-funding: one guest at a time signing on fresh bought every hull upgrade (1385 cr) without a voyage
+PASS remote-buyer-rank-and-wallet
+PASS remote-miner-has-exclusive-claim
+FAIL armourer-discloses-rank-gate: deckhand sees a live buy:6 'Officer sidearm  0' for 120 cr, but host refuses the sale even with 250 cr
+  Captain-02.json: after shopping 10, ore 84, after restart 269; design 05 untouched
+PASS flight-solo-port-only-reload
+PASS full-loadout-ledger-roundtrip
+34 cases: 24 passed, 10 failed, 0 errors
+[exit 1]
+
+$ dotnet run -c Release --no-build --no-restore
+PASS prize-accept-banks-once
+PASS prize-execute-banks-once
+  84 iron stolen, rescued hold before dock=0, pirate wallet=484, rescued miner wallet=425, quest=0
+PASS steal-actual-ore-not-bank-balance
+PASS split-transfers-quarter-of-each-hold
+FAIL salvage-is-not-a-prize: 5 shots, no boarders, Split: salvage=26, prize progress=1, dock paid 201, contract=0
+  tick 1800 of 1800: progress=59.999428, owner=1, cargo delta=0
+  32 nodes, seconds:ticks 10:300, 20:600, 30:900, 40:1200, 50:1500, 60:1801
+FAIL mining-deadlines: 5 nodes exceeded posted extraction time: 7,13,19,25,31
+  lance flight=9 ticks, extraction lead=0, salvage=26, cooldown=0.00s
+  lance flight=9 ticks, extraction lead=1, salvage=47, cooldown=89.97s
+PASS incoming-lance-on-extraction-tick
+  64 races: every hull pairing, both arrival orders, 3 or 12 miners
+PASS contested-belt
+PASS interrupted-cut-restarts
+PASS split-before-cut
+PASS suffocate-on-final-tick
+PASS dock-permissions-and-neutrality
+PASS fire-refreshes-both-locks
+PASS no-dock-with-boarding-party
+FAIL dock-explains-missing-away-team: captain is at helm and 89.1m away, officer aboard #35: 'Captain at helm • within 99 m of Anchorage'
+FAIL bounty-renews-port-lock: execution after waiting below deck: 150 cargo, lock=0.00s, docked same tick=True, wallet=400
+FAIL boarding-ends-port-immunity: hostile boarder on #2, attacker hull still immune 6.00s, immediate return fire=False
+FAIL spotter-cannot-instantly-dock: rival marked for 14s, marking ship lock=0.0, docked same tick=True
+  32 autonomous rendezvous, human/AI escort, largest settled range 24.57 m
+PASS two-ships-one-node
+PASS escort-defends-while-mining
+PASS unallied-bot-rearms-only-after-combat
+FAIL empty-bot-escort-can-rearm-at-port: 90s after order home: range=77.2m, lock=0.0s, order=0, docked=False, bot captain=True, ammo=0/70
+FAIL flagship-cannot-dock-behind-escort-fire: captain ordered fire: escort lock=32.0, victim lock=32.0, flagship lock=0.0, docked=True
+PASS three-stalls-proximity-and-stock
+PASS upgrades-price-owner-and-caps
+PASS equipment-stays-with-hand-or-hull
+PASS iron-quest
+PASS gold-quest
+  8 fresh admissions to one docked ship: spent=1385, max hull=True, host credits=250
+FAIL fresh-berth-shipwright-funding: one guest at a time signing on fresh bought every hull upgrade (1385 cr) without a voyage
+PASS remote-buyer-rank-and-wallet
+PASS remote-miner-has-exclusive-claim
+FAIL armourer-discloses-rank-gate: deckhand sees a live buy:6 'Officer sidearm  0' for 120 cr, but host refuses the sale even with 250 cr
+  Captain-02.json: after shopping 10, ore 84, after restart 269; design 05 untouched
+PASS flight-solo-port-only-reload
+PASS full-loadout-ledger-roundtrip
+34 cases: 24 passed, 10 failed, 0 errors
+[exit 1]

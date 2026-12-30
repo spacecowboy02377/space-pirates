@@ -1,0 +1,17 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\BowClearance\\BowClearance.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-guc8k5k2\\b", "-o", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-guc8k5k2\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.67
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-guc8k5k2\\out\\BowClearance.dll"]
+02 closest stop 39.54, farthest 47.25 m, min margin 2.97 m, 0 envelope violations
+05 closest stop 36.55, farthest 44.25 m, min margin 2.61 m, 0 envelope violations
+10 closest stop 46.52, farthest 53.25 m, min margin 1.12 m, 0 envelope violations
+24 closest stop 38.55, farthest 46.25 m, min margin 2.69 m, 0 envelope violations
+1152 approaches, 1152 arrived, 1152 completed, 0 inside safety envelope, 0 beyond reach, 0 failed
+
+[run: PASS, exit 0]

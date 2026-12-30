@@ -1,0 +1,163 @@
+{
+  "rim": "7e00d527fd542199b4828ec45729f222ef48449e54c6558ca7233c38af02fe28",
+  "patched": "5c66127e49f7322f1e1c12d328cd1161edc8861222130b719ec005809b2499d5",
+  "highUnchanged": 12,
+  "lean": {
+    "Pacific": {
+      "outsidePixels": 584260,
+      "outsideChanges": 30,
+      "outsideOver4": 0,
+      "stock": 0.2876979352168263,
+      "both": 0.03751443904317274,
+      "glint": 14279,
+      "fullRGB_MAE_to_HDR": [
+        30.859020055417894,
+        23.362115441735938,
+        13.339308456314669
+      ],
+      "directCoreClip": 0
+    },
+    "Baja": {
+      "outsidePixels": 604578,
+      "outsideChanges": 6,
+      "outsideOver4": 0,
+      "stock": 0.30683758219864765,
+      "both": 0.040115182206335025,
+      "glint": 7367,
+      "fullRGB_MAE_to_HDR": [
+        29.229264745407097,
+        23.77666549622424,
+        15.048103016273485
+      ],
+      "directCoreClip": 0
+    },
+    "Desert": {
+      "outsidePixels": 578208,
+      "outsideChanges": 7,
+      "outsideOver4": 1,
+      "stock": 0.30590939169069337,
+      "both": 0.03903554379165288,
+      "glint": 0
+    },
+    "Overcast": {
+      "outsidePixels": 591370,
+      "outsideChanges": 33,
+      "outsideOver4": 0,
+      "stock": 0.3263597812058263,
+      "both": 0.040218794173683244,
+      "glint": 9160
+    },
+    "Cities": {
+      "outsidePixels": 4312,
+      "outsideChanges": 0,
+      "outsideOver4": 0,
+      "stock": 0.0005242979323000295,
+      "both": 0.0005242979323000295,
+      "glint": 0
+    },
+    "DateLine": {
+      "outsidePixels": 486964,
+      "outsideChanges": 62,
+      "outsideOver4": 2,
+      "stock": 0.23589492918077815,
+      "both": 0.026803067863086717,
+      "glint": 18632
+    },
+    "Greenland": {
+      "outsidePixels": 600412,
+      "outsideChanges": 27,
+      "outsideOver4": 1,
+      "stock": 0.3663574442530461,
+      "both": 0.05651342509916715,
+      "glint": 3339
+    },
+    "Coast": {
+      "outsidePixels": 533818,
+      "outsideChanges": 121,
+      "outsideOver4": 0,
+      "stock": 0.3000835945663532,
+      "both": 0.036489028213166144,
+      "glint": 6296
+    },
+    "Grazing": {
+      "outsidePixels": 707502,
+      "outsideChanges": 60,
+      "outsideOver4": 1,
+      "stock": 0.3345492245720998,
+      "both": 0.04030988581402095,
+      "glint": 3345
+    },
+    "Atlantic": {
+      "outsidePixels": 354966,
+      "outsideChanges": 26,
+      "outsideOver4": 0,
+      "stock": 0.2646807032123105,
+      "both": 0.029948849471301258,
+      "glint": 40800
+    },
+    "Terminator": {
+      "outsidePixels": 74550,
+      "outsideChanges": 85,
+      "outsideOver4": 0,
+      "stock": 0.08262718650461769,
+      "both": 0.02130600091345327,
+      "glint": 0
+    },
+    "Launch": {
+      "outsidePixels": 704388,
+      "outsideChanges": 29,
+      "outsideOver4": 0
+    }
+  },
+  "motion": {
+    "pan": {
+      "n": 48,
+      "peak": 90.20639999999999,
+      "worstP99": 3.7874015197753934,
+      "travel": 30.936569399368356,
+      "predicted": 30.879309877581104,
+      "maxStep": 0.6641571530132684
+    },
+    "coast": {
+      "n": 48,
+      "peak": 87.63559999999998,
+      "worstP99": 6.29519921569824,
+      "travel": 6.488081406212757,
+      "predicted": 2.266762929965929,
+      "maxStep": 0.22464507253140087
+    },
+    "inland": {
+      "n": 48,
+      "peak": 0,
+      "worstP99": 4.152397607421872
+    }
+  },
+  "gpu": {
+    "AB": {
+      "pairs": 288,
+      "p50_A_B_paired": [
+        0.10752,
+        0.093184,
+        0.004096
+      ],
+      "p95_A_B_paired": [
+        0.507904,
+        0.47616,
+        0.315392
+      ]
+    },
+    "AA": {
+      "pairs": 144,
+      "p50_A_B_paired": [
+        0.123904,
+        0.124928,
+        0.001024
+      ],
+      "p95_A_B_paired": [
+        1.5872,
+        1.632256,
+        0.487424
+      ]
+    }
+  }
+}

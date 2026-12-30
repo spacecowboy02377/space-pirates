@@ -1,0 +1,83 @@
+{
+  "tier": "deep",
+  "started_utc": "20261229T094856Z",
+  "seconds": 20.14,
+  "passed": 4,
+  "failed": 2,
+  "timeout": 300,
+  "results": [
+    {
+      "name": "BridgeDeck",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.82,
+      "log": "BridgeDeck.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "FirstWatch",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.98,
+      "log": "FirstWatch.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "PilotBook",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.73,
+      "log": "PilotBook.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "RoutePlan",
+      "args": [],
+      "status": "FAIL",
+      "phase": "run",
+      "exit_code": 1,
+      "seconds": 3.54,
+      "log": "RoutePlan.log",
+      "diagnostics": [
+        "FAIL Mine now must correspond to an executable M on the current lock",
+        "FAIL spent deposit and stale course disappear from chart"
+      ],
+      "scenarios": {}
+    },
+    {
+      "name": "RouteAdvice",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.99,
+      "log": "RouteAdvice.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "ClaimRace",
+      "args": [],
+      "status": "FAIL",
+      "phase": "run",
+      "exit_code": 1,
+      "seconds": 4.09,
+      "log": "ClaimRace.log",
+      "diagnostics": [
+        "FAIL stale Enter should explain recharge and offer a new target, not blame the helm",
+        "FAIL Enter on a spent lock defeated the automatic depletion stop",
+        "FAIL spent lock has no visible course action but Enter silently consumed a stale pilot order"
+      ],
+      "scenarios": {}
+    }
+  ]
+}

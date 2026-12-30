@@ -1,0 +1,3470 @@
+{
+  "packed": {
+    "audit": {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 77,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        220.45004911493314,
+        -1252.3564179690454
+      ],
+      "rotation": [
+        -0.5000867508277447,
+        0.5791575817496553,
+        -0.4056802872976347,
+        0.49991323411823096
+      ],
+      "total": {
+        "frame": 136,
+        "calls": 446,
+        "triangles": 823782,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 23,
+          "triangles": 18928,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 23
+        },
+        "ships": {
+          "calls": 412,
+          "triangles": 720224,
+          "points": 0,
+          "lines": 0,
+          "transparent": 24,
+          "passed": 380
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2640,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 296,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1618,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.011810055649371588,
+            -0.07844999967350895,
+            0.9972963157206458
+          ],
+          "distance": 102.754461181666,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.82290091475399,
+          "loaded": true,
+          "projected": [
+            0.5032440709359473,
+            -0.10932303907719194,
+            0.9981054885605225
+          ],
+          "distance": 158.9187629938589,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 75.96473969862623,
+          "loaded": true,
+          "projected": [
+            -0.5128166807885522,
+            -0.11031943766462263,
+            0.9981054255357199
+          ],
+          "distance": 159.38518425584977,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 113.92829414663598,
+          "loaded": true,
+          "projected": [
+            0.09013760836049353,
+            -0.5194957730133513,
+            0.9986602380128373
+          ],
+          "distance": 212.2109957464378,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 46,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 408.6850243173809,
+          "loaded": true,
+          "projected": [
+            0.5510382535916105,
+            0.41946426881018894,
+            0.9993897982531527
+          ],
+          "distance": 495.78616259109486,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 472.4899910339182,
+          "loaded": true,
+          "projected": [
+            -0.5521408929795247,
+            0.4197376394030688,
+            0.9994637508163475
+          ],
+          "distance": 561.514253881816,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.5211940751273,
+          "loaded": true,
+          "projected": [
+            0.1758842387147904,
+            0.4402969020812572,
+            0.9994520372722356
+          ],
+          "distance": 506.1172390241353,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.3751489107004,
+          "loaded": true,
+          "projected": [
+            -0.18495438198224537,
+            0.4396315290708515,
+            0.9993953806873289
+          ],
+          "distance": 460.93225879701,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 334.93445699657644,
+          "loaded": true,
+          "projected": [
+            0.30965412507004725,
+            0.14000973307447748,
+            0.9993519292985745
+          ],
+          "distance": 432.0765207972844,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 318.80941361381474,
+          "loaded": true,
+          "projected": [
+            -0.31419807542261446,
+            0.13941885508340313,
+            0.9993264611105883
+          ],
+          "distance": 416.6734503188908,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 344.0648722739323,
+          "loaded": true,
+          "projected": [
+            0.384851273526288,
+            -0.4788097347436185,
+            0.999335245463324
+          ],
+          "distance": 438.0219064187524,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 16,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 363.25086559812587,
+          "loaded": true,
+          "projected": [
+            -0.32810395848836077,
+            -0.4816124959847034,
+            0.9993752635760169
+          ],
+          "distance": 459.3186286273937,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          6
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          6
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          6
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          6
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          6
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          6
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          6
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          6
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          6
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          6
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          6
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          6
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          6
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          6
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          6
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          6
+        ]
+      ],
+      "crew": 2,
+      "shots": 37,
+      "liveShots": 37,
+      "glError": 0,
+      "png": null,
+      "verified": {
+        "loaded": 12,
+        "visible": 12,
+        "full": 4,
+        "lod": 8,
+        "near": 3,
+        "far": 8,
+        "issues": []
+      }
+    },
+    "test": [
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4038.4,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.7136
+        },
+        "A": {
+          "ts": 4046.8,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.386368
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4055.1,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.120256
+        },
+        "B": {
+          "ts": 4063.5,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.956416
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4088.4,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.19808
+        },
+        "B": {
+          "ts": 4096.8,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.646464
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4138.5,
+          "submit": 2.099999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.434944
+        },
+        "A": {
+          "ts": 4146.8,
+          "submit": 2.1000000005587935,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.110912
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4171.8,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.488192
+        },
+        "A": {
+          "ts": 4180.1,
+          "submit": 2.1000000005587935,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.815424
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4188.4,
+          "submit": 2.400000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.6864
+        },
+        "B": {
+          "ts": 4196.8,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.18816
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4221.8,
+          "submit": 1.8999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.295232
+        },
+        "B": {
+          "ts": 4230.1,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.436544
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4271.8,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.937984
+        },
+        "A": {
+          "ts": 4280.1,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.953344
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4305.1,
+          "submit": 1.900000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.093632
+        },
+        "A": {
+          "ts": 4313.5,
+          "submit": 2.699999999254942,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.27008
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4321.8,
+          "submit": 2.599999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.465664
+        },
+        "B": {
+          "ts": 4330.1,
+          "submit": 2.900000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.262336
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4355.1,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.144832
+        },
+        "B": {
+          "ts": 4363.4,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.246528
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4405.1,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.50208
+        },
+        "A": {
+          "ts": 4413.4,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.941376
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4438.4,
+          "submit": 3.099999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.23936
+        },
+        "A": {
+          "ts": 4446.7,
+          "submit": 2.8999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.605504
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4455.2,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.056768
+        },
+        "B": {
+          "ts": 4463.5,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.508672
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4488.5,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.866624
+        },
+        "B": {
+          "ts": 4496.8,
+          "submit": 2.8999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.435648
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4538.5,
+          "submit": 3,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.707904
+        },
+        "A": {
+          "ts": 4546.8,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.1728
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4571.8,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.1744
+        },
+        "A": {
+          "ts": 4580.1,
+          "submit": 2.400000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.479552
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4588.4,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.33152
+        },
+        "B": {
+          "ts": 4596.8,
+          "submit": 2.3999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.463296
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4621.8,
+          "submit": 3.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.049344
+        },
+        "B": {
+          "ts": 4630.1,
+          "submit": 2.7000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.811776
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4671.8,
+          "submit": 3,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.88096
+        },
+        "A": {
+          "ts": 4680.2,
+          "submit": 2.900000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.252672
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4705.1,
+          "submit": 2.7000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.052992
+        },
+        "A": {
+          "ts": 4713.4,
+          "submit": 2.599999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.457152
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4721.8,
+          "submit": 2.900000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.59232
+        },
+        "B": {
+          "ts": 4730.1,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.63008
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4755.1,
+          "submit": 3,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.247552
+        },
+        "B": {
+          "ts": 4763.4,
+          "submit": 2.3999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.729408
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4805.1,
+          "submit": 2.7000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.252672
+        },
+        "A": {
+          "ts": 4813.4,
+          "submit": 2.699999999254942,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.347584
+        }
+      }
+    ],
+    "control": [
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4021.8,
+          "submit": 2.099999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.226624
+        },
+        "B": {
+          "ts": 4030.2,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.323904
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4071.8,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.229824
+        },
+        "A": {
+          "ts": 4080.2,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.786752
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4105.2,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.974144
+        },
+        "A": {
+          "ts": 4113.5,
+          "submit": 3,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.043776
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4121.7,
+          "submit": 2.400000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.253248
+        },
+        "B": {
+          "ts": 4130.2,
+          "submit": 2.099999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.24608
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4155.1,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.90144
+        },
+        "B": {
+          "ts": 4163.5,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.66432
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4205.1,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.479552
+        },
+        "A": {
+          "ts": 4213.4,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.200448
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4238.4,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.879936
+        },
+        "A": {
+          "ts": 4246.8,
+          "submit": 1.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.119232
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4255.1,
+          "submit": 2.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.866624
+        },
+        "B": {
+          "ts": 4263.4,
+          "submit": 2.099999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.723264
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4288.5,
+          "submit": 1.8999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.204544
+        },
+        "B": {
+          "ts": 4296.8,
+          "submit": 1.900000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.272704
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4338.5,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.890624
+        },
+        "A": {
+          "ts": 4346.8,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.182016
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4371.8,
+          "submit": 2.7000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.695616
+        },
+        "A": {
+          "ts": 4380.1,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.380352
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4388.5,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.748864
+        },
+        "B": {
+          "ts": 4396.8,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.3792
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4421.8,
+          "submit": 3.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.357824
+        },
+        "B": {
+          "ts": 4430.1,
+          "submit": 3.400000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.549632
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4471.8,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.414464
+        },
+        "A": {
+          "ts": 4480.1,
+          "submit": 3,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.340288
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4505.2,
+          "submit": 2.7000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.77344
+        },
+        "A": {
+          "ts": 4513.4,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.446784
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4521.8,
+          "submit": 2.3999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.472384
+        },
+        "B": {
+          "ts": 4530.1,
+          "submit": 2.5,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.923648
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4555.2,
+          "submit": 2.900000000372529,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.0448
+        },
+        "B": {
+          "ts": 4563.4,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.389888
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4605.1,
+          "submit": 2.1000000005587935,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.338368
+        },
+        "A": {
+          "ts": 4613.4,
+          "submit": 2,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.125696
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4638.5,
+          "submit": 2.699999999254942,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.294336
+        },
+        "A": {
+          "ts": 4646.8,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.611776
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4655.1,
+          "submit": 2.6000000005587935,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.352
+        },
+        "B": {
+          "ts": 4663.5,
+          "submit": 2.599999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.366912
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4688.5,
+          "submit": 2.599999999627471,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.572736
+        },
+        "B": {
+          "ts": 4696.8,
+          "submit": 2.2999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.171456
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4738.4,
+          "submit": 2.8999999994412065,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.21888
+        },
+        "A": {
+          "ts": 4746.8,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.243584
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 4771.8,
+          "submit": 3.2000000001862645,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.946496
+        },
+        "A": {
+          "ts": 4780.1,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.375232
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4788.4,
+          "submit": 2.699999999254942,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.70496
+        },
+        "B": {
+          "ts": 4796.8,
+          "submit": 2.7999999998137355,
+          "calls": 446,
+          "triangles": 823782,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.412416
+        }
+      }
+    ],
+    "summary": {
+      "test": {
+        "gpu": {
+          "A": {
+            "n": 24,
+            "mean": 3.035306666666667,
+            "min": 0.953344,
+            "p50": 3.479552,
+            "p95": 4.465664,
+            "p99": 5.049344,
+            "max": 5.049344
+          },
+          "B": {
+            "n": 24,
+            "mean": 3.4080853333333327,
+            "min": 0.937984,
+            "p50": 3.707904,
+            "p95": 4.811776,
+            "p99": 5.262336,
+            "max": 5.262336
+          },
+          "saved": {
+            "n": 24,
+            "mean": -0.3727786666666666,
+            "min": -3.451904,
+            "p50": -0.1413120000000001,
+            "p95": 2.8682240000000006,
+            "p99": 3.176448,
+            "max": 3.176448
+          },
+          "wins": 12,
+          "AB": -0.50176,
+          "BA": 0.01535999999999993
+        },
+        "submit": {
+          "A": {
+            "n": 24,
+            "mean": 2.5291666666356227,
+            "min": 1.8999999994412065,
+            "p50": 2.5,
+            "p95": 3,
+            "p99": 3.2999999998137355,
+            "max": 3.2999999998137355
+          },
+          "B": {
+            "n": 24,
+            "mean": 2.470833333247962,
+            "min": 1.900000000372529,
+            "p50": 2.3999999994412065,
+            "p95": 3,
+            "p99": 3.099999999627471,
+            "max": 3.099999999627471
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0.05833333338766048,
+            "min": -0.5,
+            "p50": -9.313225746154785e-10,
+            "p95": 0.6000000005587935,
+            "p99": 0.7999999988824129,
+            "max": 0.7999999988824129
+          },
+          "wins": 12,
+          "AB": 0.20000000018626451,
+          "BA": -0.09999999962747097
+        },
+        "triangles": {
+          "A": {
+            "n": 24,
+            "mean": 823782,
+            "min": 823782,
+            "p50": 823782,
+            "p95": 823782,
+            "p99": 823782,
+            "max": 823782
+          },
+          "B": {
+            "n": 24,
+            "mean": 823782,
+            "min": 823782,
+            "p50": 823782,
+            "p95": 823782,
+            "p99": 823782,
+            "max": 823782
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        },
+        "calls": {
+          "A": {
+            "n": 24,
+            "mean": 446,
+            "min": 446,
+            "p50": 446,
+            "p95": 446,
+            "p99": 446,
+            "max": 446
+          },
+          "B": {
+            "n": 24,
+            "mean": 446,
+            "min": 446,
+            "p50": 446,
+            "p95": 446,
+            "p99": 446,
+            "max": 446
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        }
+      },
+      "control": {
+        "gpu": {
+          "A": {
+            "n": 24,
+            "mean": 3.1484159999999997,
+            "min": 1.119232,
+            "p50": 3.472384,
+            "p95": 4.204544,
+            "p99": 4.352,
+            "max": 4.352
+          },
+          "B": {
+            "n": 24,
+            "mean": 3.3566293333333337,
+            "min": 0.923648,
+            "p50": 3.695616,
+            "p95": 4.66432,
+            "p99": 4.890624,
+            "max": 4.890624
+          },
+          "saved": {
+            "n": 24,
+            "mean": -0.20821333333333328,
+            "min": -3.191808,
+            "p50": -0.09728000000000003,
+            "p95": 2.556928,
+            "p99": 2.7873279999999996,
+            "max": 2.7873279999999996
+          },
+          "wins": 12,
+          "AB": 0.007168000000000063,
+          "BA": -0.7086079999999999
+        },
+        "submit": {
+          "A": {
+            "n": 24,
+            "mean": 2.4791666665890566,
+            "min": 1.7999999998137355,
+            "p50": 2.5,
+            "p95": 3,
+            "p99": 3.2000000001862645,
+            "max": 3.2000000001862645
+          },
+          "B": {
+            "n": 24,
+            "mean": 2.470833333247962,
+            "min": 1.900000000372529,
+            "p50": 2.2999999998137355,
+            "p95": 3.2000000001862645,
+            "p99": 3.400000000372529,
+            "max": 3.400000000372529
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0.008333333341094354,
+            "min": -0.5,
+            "p50": -0.09999999962747097,
+            "p95": 0.6000000005587935,
+            "p99": 0.7000000001862645,
+            "max": 0.7000000001862645
+          },
+          "wins": 10,
+          "AB": 9.313225746154785e-10,
+          "BA": -0.20000000018626451
+        },
+        "triangles": {
+          "A": {
+            "n": 24,
+            "mean": 823782,
+            "min": 823782,
+            "p50": 823782,
+            "p95": 823782,
+            "p99": 823782,
+            "max": 823782
+          },
+          "B": {
+            "n": 24,
+            "mean": 823782,
+            "min": 823782,
+            "p50": 823782,
+            "p95": 823782,
+            "p99": 823782,
+            "max": 823782
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        },
+        "calls": {
+          "A": {
+            "n": 24,
+            "mean": 446,
+            "min": 446,
+            "p50": 446,
+            "p95": 446,
+            "p99": 446,
+            "max": 446
+          },
+          "B": {
+            "n": 24,
+            "mean": 446,
+            "min": 446,
+            "p50": 446,
+            "p95": 446,
+            "p99": 446,
+            "max": 446
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        }
+      }
+    }
+  },
+  "range": {
+    "audit": {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 77,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        220.25094282718453,
+        -1252.3913333334813
+      ],
+      "rotation": [
+        -0.5001166407457818,
+        0.5791333242787555,
+        -0.4057149155624399,
+        0.49988333203774116
+      ],
+      "total": {
+        "frame": 249,
+        "calls": 346,
+        "triangles": 766758,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 11
+        },
+        "ships": {
+          "calls": 323,
+          "triangles": 673856,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 296
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 1512,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 296,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1098,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.012812446332457376,
+            -0.07845218972574171,
+            0.9972963162262752
+          ],
+          "distance": 102.75539464807419,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.86821316203995,
+          "loaded": true,
+          "projected": [
+            0.5026929256386787,
+            -0.10931072259170943,
+            0.9981054837508897
+          ],
+          "distance": 158.89158631146302,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 75.91968798074406,
+          "loaded": true,
+          "projected": [
+            -0.5134559258440851,
+            -0.11033897801657945,
+            0.9981054316537885
+          ],
+          "distance": 159.41729584849975,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 113.93535984266033,
+          "loaded": true,
+          "projected": [
+            0.09034494117512865,
+            -0.5195105567434608,
+            0.9986602383284968
+          ],
+          "distance": 212.21406731499042,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 45,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 408.7130212740542,
+          "loaded": true,
+          "projected": [
+            0.5507612289580914,
+            0.4195141790269527,
+            0.9993897902158801
+          ],
+          "distance": 495.73851415057595,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 472.46287276933725,
+          "loaded": true,
+          "projected": [
+            -0.552310255269169,
+            0.4197076186812214,
+            0.9994637596999265
+          ],
+          "distance": 561.5518756473391,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.5310176808651,
+          "loaded": true,
+          "projected": [
+            0.17583440066404146,
+            0.4402933998398077,
+            0.9994520341776112
+          ],
+          "distance": 506.11133991466903,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.3646768753149,
+          "loaded": true,
+          "projected": [
+            -0.1850859067820806,
+            0.4396280609498065,
+            0.999395383930845
+          ],
+          "distance": 460.94203757660625,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.6815731125871,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2930255947151,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.9732395164583,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.6490104545915,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          6
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          6
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          6
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          6
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          6
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          6
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          6
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          6
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          6
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          6
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          6
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          6
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          6
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          6
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          6
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          6
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          6
+        ]
+      ],
+      "crew": 1,
+      "shots": 29,
+      "liveShots": 29,
+      "glError": 0,
+      "png": null,
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    },
+    "test": [
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5013.4,
+          "submit": 1.6000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.637376
+        },
+        "A": {
+          "ts": 5021.7,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.122304
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5030.1,
+          "submit": 2.5,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.782656
+        },
+        "B": {
+          "ts": 5038.4,
+          "submit": 2.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.770368
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5063.4,
+          "submit": 1.699999999254942,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.816896
+        },
+        "B": {
+          "ts": 5071.8,
+          "submit": 2.3999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.563968
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5113.4,
+          "submit": 1.900000000372529,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.593664
+        },
+        "A": {
+          "ts": 5121.8,
+          "submit": 1.800000000745058,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.127744
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5146.8,
+          "submit": 1.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.407872
+        },
+        "A": {
+          "ts": 5155.1,
+          "submit": 2.1000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.3792
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5163.4,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.845248
+        },
+        "B": {
+          "ts": 5171.7,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.02944
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5196.8,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.028864
+        },
+        "B": {
+          "ts": 5205.1,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.549632
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5246.7,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.598784
+        },
+        "A": {
+          "ts": 5255.1,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.304896
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5280.1,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.48
+        },
+        "A": {
+          "ts": 5288.4,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.457472
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5296.8,
+          "submit": 1.900000000372529,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.607552
+        },
+        "B": {
+          "ts": 5305.1,
+          "submit": 2.1000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.738624
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5330.1,
+          "submit": 1.900000000372529,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.151296
+        },
+        "B": {
+          "ts": 5338.5,
+          "submit": 2.5,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.17792
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5380.1,
+          "submit": 1.900000000372529,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.553728
+        },
+        "A": {
+          "ts": 5388.5,
+          "submit": 3,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.467712
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5413.4,
+          "submit": 2.1000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.118528
+        },
+        "A": {
+          "ts": 5421.8,
+          "submit": 2.599999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.032512
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5430.1,
+          "submit": 2.1000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.463168
+        },
+        "B": {
+          "ts": 5438.5,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.7104
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5463.4,
+          "submit": 1.599999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.057088
+        },
+        "B": {
+          "ts": 5471.8,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.385792
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5513.5,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.7632
+        },
+        "A": {
+          "ts": 5521.8,
+          "submit": 2.2999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.667392
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5546.8,
+          "submit": 2.099999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.24928
+        },
+        "A": {
+          "ts": 5555.1,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.063936
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5563.4,
+          "submit": 1.699999999254942,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.255744
+        },
+        "B": {
+          "ts": 5571.8,
+          "submit": 2.3999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.03456
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5596.8,
+          "submit": 1.599999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.06016
+        },
+        "B": {
+          "ts": 5605,
+          "submit": 2.2999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.522688
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5646.8,
+          "submit": 1.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.490816
+        },
+        "A": {
+          "ts": 5655.1,
+          "submit": 1.7000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.445888
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5680.1,
+          "submit": 2.099999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.899392
+        },
+        "A": {
+          "ts": 5688.4,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.664896
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5696.8,
+          "submit": 1.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.902144
+        },
+        "B": {
+          "ts": 5705.1,
+          "submit": 1.800000000745058,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.6096
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5730.1,
+          "submit": 1.6000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.816448
+        },
+        "B": {
+          "ts": 5738.4,
+          "submit": 3.400000000372529,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.121024
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5780,
+          "submit": 2.2999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.728384
+        },
+        "A": {
+          "ts": 5788.4,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.9984
+        }
+      }
+    ],
+    "control": [
+      {
+        "order": "AB",
+        "A": {
+          "ts": 4996.8,
+          "submit": 3.3999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.209664
+        },
+        "B": {
+          "ts": 5005.1,
+          "submit": 2.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.077568
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5046.8,
+          "submit": 2.5,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.8384
+        },
+        "A": {
+          "ts": 5055.1,
+          "submit": 2.599999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.595264
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5080.1,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.16256
+        },
+        "A": {
+          "ts": 5088.5,
+          "submit": 1.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.449856
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5096.8,
+          "submit": 1.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.980736
+        },
+        "B": {
+          "ts": 5105.1,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.793344
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5130,
+          "submit": 1.900000000372529,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.89632
+        },
+        "B": {
+          "ts": 5138.4,
+          "submit": 1.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.873792
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5180.2,
+          "submit": 2.5,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.508672
+        },
+        "A": {
+          "ts": 5188.4,
+          "submit": 2.199999999254942,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.278272
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5213.5,
+          "submit": 2.199999999254942,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.373184
+        },
+        "A": {
+          "ts": 5221.8,
+          "submit": 2.099999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.936256
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5230,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.591168
+        },
+        "B": {
+          "ts": 5238.4,
+          "submit": 2.7000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.857856
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5263.4,
+          "submit": 1.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.767296
+        },
+        "B": {
+          "ts": 5271.8,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.80768
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5313.5,
+          "submit": 1.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.097024
+        },
+        "A": {
+          "ts": 5321.8,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.836928
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5346.8,
+          "submit": 1.7000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.54816
+        },
+        "A": {
+          "ts": 5355.1,
+          "submit": 2.800000000745058,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.411968
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5363.4,
+          "submit": 1.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.270656
+        },
+        "B": {
+          "ts": 5371.7,
+          "submit": 1.7000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.288064
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5396.7,
+          "submit": 1.7000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.480576
+        },
+        "B": {
+          "ts": 5405.1,
+          "submit": 1.6000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.211264
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5446.7,
+          "submit": 1.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.940928
+        },
+        "A": {
+          "ts": 5455.1,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.142528
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5480.1,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.61984
+        },
+        "A": {
+          "ts": 5488.5,
+          "submit": 1.7999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.072448
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5496.8,
+          "submit": 2.3999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.621888
+        },
+        "B": {
+          "ts": 5505.1,
+          "submit": 2.5,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.371136
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5530.1,
+          "submit": 1.7000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.236288
+        },
+        "B": {
+          "ts": 5538.4,
+          "submit": 2.2999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.975168
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5580.1,
+          "submit": 1.5,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.047872
+        },
+        "A": {
+          "ts": 5588.4,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.05504
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5613.4,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.468736
+        },
+        "A": {
+          "ts": 5621.7,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.255744
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5630.1,
+          "submit": 2,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.549184
+        },
+        "B": {
+          "ts": 5638.4,
+          "submit": 2.2999999998137355,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.009984
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5663.4,
+          "submit": 3,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.8384
+        },
+        "B": {
+          "ts": 5671.8,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.602432
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5713.4,
+          "submit": 2.1000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.68128
+        },
+        "A": {
+          "ts": 5721.8,
+          "submit": 2.8999999994412065,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.949568
+        }
+      },
+      {
+        "order": "BA",
+        "B": {
+          "ts": 5746.7,
+          "submit": 2.2000000001862645,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.128448
+        },
+        "A": {
+          "ts": 5755.1,
+          "submit": 2.300000000745058,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.798464
+        }
+      },
+      {
+        "order": "AB",
+        "A": {
+          "ts": 5763.4,
+          "submit": 2.599999999627471,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.091328
+        },
+        "B": {
+          "ts": 5771.7,
+          "submit": 2.1000000005587935,
+          "calls": 346,
+          "triangles": 766758,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.025344
+        }
+      }
+    ],
+    "summary": {
+      "test": {
+        "gpu": {
+          "A": {
+            "n": 24,
+            "mean": 3.3966506666666674,
+            "min": 0.902144,
+            "p50": 3.816448,
+            "p95": 4.816896,
+            "p99": 5.028864,
+            "max": 5.028864
+          },
+          "B": {
+            "n": 24,
+            "mean": 3.8222933333333344,
+            "min": 1.24928,
+            "p50": 4.02944,
+            "p95": 4.7104,
+            "p99": 5.121024,
+            "max": 5.121024
+          },
+          "saved": {
+            "n": 24,
+            "mean": -0.4256426666666669,
+            "min": -2.729984,
+            "p50": -0.18534399999999995,
+            "p95": 0.9041920000000006,
+            "p99": 2.5374719999999997,
+            "max": 2.5374719999999997
+          },
+          "wins": 6,
+          "AB": -0.13107200000000008,
+          "BA": -0.23449600000000004
+        },
+        "submit": {
+          "A": {
+            "n": 24,
+            "mean": 2.041666666705472,
+            "min": 1.599999999627471,
+            "p50": 2,
+            "p95": 2.599999999627471,
+            "p99": 3,
+            "max": 3
+          },
+          "B": {
+            "n": 24,
+            "mean": 2.162500000015522,
+            "min": 1.6000000005587935,
+            "p50": 2.099999999627471,
+            "p95": 2.7999999998137355,
+            "p99": 3.400000000372529,
+            "max": 3.400000000372529
+          },
+          "saved": {
+            "n": 24,
+            "mean": -0.12083333331005026,
+            "min": -1.7999999998137355,
+            "p50": -0.09999999962747097,
+            "p95": 0.4999999990686774,
+            "p99": 1.099999999627471,
+            "max": 1.099999999627471
+          },
+          "wins": 10,
+          "AB": -0.40000000037252903,
+          "BA": 0.09999999962747097
+        },
+        "triangles": {
+          "A": {
+            "n": 24,
+            "mean": 766758,
+            "min": 766758,
+            "p50": 766758,
+            "p95": 766758,
+            "p99": 766758,
+            "max": 766758
+          },
+          "B": {
+            "n": 24,
+            "mean": 766758,
+            "min": 766758,
+            "p50": 766758,
+            "p95": 766758,
+            "p99": 766758,
+            "max": 766758
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        },
+        "calls": {
+          "A": {
+            "n": 24,
+            "mean": 346,
+            "min": 346,
+            "p50": 346,
+            "p95": 346,
+            "p99": 346,
+            "max": 346
+          },
+          "B": {
+            "n": 24,
+            "mean": 346,
+            "min": 346,
+            "p50": 346,
+            "p95": 346,
+            "p99": 346,
+            "max": 346
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        }
+      },
+      "control": {
+        "gpu": {
+          "A": {
+            "n": 24,
+            "mean": 4.054826666666667,
+            "min": 3.270656,
+            "p50": 3.936256,
+            "p95": 5.091328,
+            "p99": 5.142528,
+            "max": 5.142528
+          },
+          "B": {
+            "n": 24,
+            "mean": 3.679530666666667,
+            "min": 1.128448,
+            "p50": 3.975168,
+            "p95": 4.8384,
+            "p99": 4.857856,
+            "max": 4.857856
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0.3752959999999999,
+            "min": -1.2666879999999998,
+            "p50": 0.02252799999999988,
+            "p95": 2.563072,
+            "p99": 3.6700160000000004,
+            "max": 3.6700160000000004
+          },
+          "wins": 14,
+          "AB": 0.13209599999999977,
+          "BA": -0.1361920000000003
+        },
+        "submit": {
+          "A": {
+            "n": 24,
+            "mean": 2.2166666665580124,
+            "min": 1.7000000001862645,
+            "p50": 2,
+            "p95": 3,
+            "p99": 3.3999999994412065,
+            "max": 3.3999999994412065
+          },
+          "B": {
+            "n": 24,
+            "mean": 2.125000000038805,
+            "min": 1.5,
+            "p50": 2.199999999254942,
+            "p95": 2.7000000001862645,
+            "p99": 2.7999999998137355,
+            "max": 2.7999999998137355
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0.09166666651920725,
+            "min": -0.7000000001862645,
+            "p50": 0.09999999962747097,
+            "p95": 0.7999999998137355,
+            "p99": 1.1000000005587935,
+            "max": 1.1000000005587935
+          },
+          "wins": 14,
+          "AB": -0.10000000055879354,
+          "BA": 0.10000000055879354
+        },
+        "triangles": {
+          "A": {
+            "n": 24,
+            "mean": 766758,
+            "min": 766758,
+            "p50": 766758,
+            "p95": 766758,
+            "p99": 766758,
+            "max": 766758
+          },
+          "B": {
+            "n": 24,
+            "mean": 766758,
+            "min": 766758,
+            "p50": 766758,
+            "p95": 766758,
+            "p99": 766758,
+            "max": 766758
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        },
+        "calls": {
+          "A": {
+            "n": 24,
+            "mean": 346,
+            "min": 346,
+            "p50": 346,
+            "p95": 346,
+            "p99": 346,
+            "max": 346
+          },
+          "B": {
+            "n": 24,
+            "mean": 346,
+            "min": 346,
+            "p50": 346,
+            "p95": 346,
+            "p99": 346,
+            "max": 346
+          },
+          "saved": {
+            "n": 24,
+            "mean": 0,
+            "min": 0,
+            "p50": 0,
+            "p95": 0,
+            "p99": 0,
+            "max": 0
+          },
+          "wins": 0,
+          "AB": 0,
+          "BA": 0
+        }
+      }
+    }
+  }
+}

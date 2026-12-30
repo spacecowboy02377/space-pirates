@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrewTriage\run.py", line 67, in <module>
+    raise SystemExit(run(Path(tmp),mode,sys.argv[2:]))
+                     ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\space pirates\Tests\CrewTriage\run.py", line 34, in run
+    if p in GAME and data!=archive.read(p.as_posix()): raise RuntimeError(f'Not 04.3: {p}')
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Not 04.3: Unity\Assets\Scripts\Session\Explain.cs
+Exit 1

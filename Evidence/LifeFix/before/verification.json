@@ -1,0 +1,313 @@
+{
+  "mode": "before",
+  "passed": false,
+  "failures": [
+    "malformed",
+    "owners",
+    "fleet",
+    "far",
+    "png",
+    "crest",
+    "stage",
+    "wake",
+    "berth",
+    "finish",
+    "livery",
+    "lode",
+    "swap",
+    "rootFirst",
+    "reset"
+  ],
+  "apiCompile": "C# 9 -warnaserror+",
+  "inputsSha256": "2ba1f7169bd8b600a480b626b21e6df876842ba64698fe9652bb4401bd5a5570",
+  "baselineSha256": "1b042ab92f7299df100154b5ee01fed20856a442568ba78d70189c86ba71f47d",
+  "tests": {
+    "check.py": "e0112601b8aba561cfa9630c4a1f652bfd22a3134037cd4187e8e2aed5d8107b",
+    "Owners.cs": "71ed4806bcb6727af53aeed57c8bd7ef323bd1be41f842a7b23e5c129f836f06",
+    "pre-wiring.zip": "317a51e3ae1e5a378028436cf78ac1b5334f49ae47bb2d23010d02f03fe6e595",
+    "integration.diff": "aa4b862e363f5e2b06efc450edb8392935676672c0b6bf8b114c887b95909a54"
+  },
+  "cases": {
+    "malformed": {
+      "clean": false,
+      "rejections": 34,
+      "unowned": 844,
+      "errors": [
+        "Fleet/02 extra byte: 52 unowned",
+        "Fleet/02 short last index: 51 unowned",
+        "Fleet/02 bad last index: 51 unowned",
+        "Fleet/02 PNG: 1 unowned",
+        "FleetLOD/02 extra byte: 27 unowned",
+        "FleetLOD/02 short last index: 26 unowned",
+        "FleetLOD/02 bad last index: 26 unowned",
+        "FleetLOD/02 PNG: 1 unowned",
+        "Fleet/05 extra byte: 47 unowned",
+        "Fleet/05 short last index: 46 unowned",
+        "Fleet/05 bad last index: 46 unowned",
+        "Fleet/05 PNG: 1 unowned",
+        "FleetLOD/05 extra byte: 21 unowned",
+        "FleetLOD/05 short last index: 20 unowned",
+        "FleetLOD/05 bad last index: 20 unowned",
+        "FleetLOD/05 PNG: 1 unowned",
+        "Fleet/10 extra byte: 45 unowned",
+        "Fleet/10 short last index: 44 unowned",
+        "Fleet/10 bad last index: 44 unowned",
+        "Fleet/10 PNG: 1 unowned",
+        "FleetLOD/10 extra byte: 21 unowned",
+        "FleetLOD/10 short last index: 20 unowned",
+        "FleetLOD/10 bad last index: 20 unowned",
+        "FleetLOD/10 PNG: 1 unowned",
+        "Fleet/24 extra byte: 49 unowned",
+        "Fleet/24 short last index: 48 unowned",
+        "Fleet/24 bad last index: 48 unowned",
+        "Fleet/24 PNG: 1 unowned",
+        "FleetLOD/24 extra byte: 22 unowned",
+        "FleetLOD/24 short last index: 21 unowned",
+        "FleetLOD/24 bad last index: 21 unowned",
+        "FleetLOD/24 PNG: 1 unowned"
+      ]
+    },
+    "owners": {
+      "clean": false,
+      "rejections": 6,
+      "unowned": 22,
+      "errors": [
+        "Finish: 1 unowned",
+        "IonWake: 2 unowned",
+        "Berth glow: 6 unowned",
+        "Berth enamel: 8 unowned",
+        "Livery: 3 unowned",
+        "Lodes: 5 unowned",
+        "Use after release 279 / MeshFilter / ",
+        "Detached torn mesh was not released"
+      ]
+    },
+    "cost": {
+      "clean": true,
+      "allocated": {
+        "coldEightTiers": 145602392,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25607048
+      }
+    },
+    "yard": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 6855,
+      "retired": 6535,
+      "peak": 764,
+      "cache": 320,
+      "matchesBaseline": "Evidence/NativeLifetime/original-yard.json"
+    },
+    "normal": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 852547,
+      "retired": 852103,
+      "peak": 3657,
+      "cache": 444,
+      "matchesBaseline": "Evidence/NativeLifetime/original-normal.json"
+    },
+    "marathon": {
+      "clean": true,
+      "orphans": [
+        0
+      ],
+      "debris": 0,
+      "created": 176741,
+      "retired": 176297,
+      "peak": 3657,
+      "cache": 444,
+      "matchesBaseline": "Evidence/NativeLifetime/original-marathon.json"
+    },
+    "raid": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 7908,
+      "retired": 7580,
+      "peak": 2269,
+      "cache": 328,
+      "matchesBaseline": "Evidence/NativeLifetime/original-raid.json"
+    },
+    "fleet": {
+      "clean": false,
+      "orphans": [
+        52,
+        104,
+        156
+      ],
+      "debris": 3,
+      "created": 1434,
+      "retired": 1147,
+      "peak": 843,
+      "cache": 131
+    },
+    "far": {
+      "clean": false,
+      "orphans": [
+        27,
+        54,
+        81
+      ],
+      "debris": 0,
+      "created": 3968,
+      "retired": 3716,
+      "peak": 1283,
+      "cache": 171
+    },
+    "png": {
+      "clean": false,
+      "orphans": [
+        1,
+        2,
+        3
+      ],
+      "debris": 3,
+      "created": 1281,
+      "retired": 1147,
+      "peak": 689,
+      "cache": 131
+    },
+    "crest": {
+      "clean": false,
+      "orphans": [
+        200,
+        400,
+        600
+      ],
+      "debris": 3,
+      "created": 1881,
+      "retired": 1150,
+      "peak": 1287,
+      "cache": 131
+    },
+    "stage": {
+      "clean": false,
+      "orphans": [
+        186,
+        372,
+        558
+      ],
+      "debris": 0,
+      "created": 1248,
+      "retired": 559,
+      "peak": 1244,
+      "cache": 131
+    },
+    "wake": {
+      "clean": false,
+      "orphans": [
+        2,
+        4,
+        6
+      ],
+      "debris": 3,
+      "created": 1896,
+      "retired": 1759,
+      "peak": 692,
+      "cache": 131
+    },
+    "berth": {
+      "clean": false,
+      "orphans": [
+        33,
+        66,
+        99
+      ],
+      "debris": 0,
+      "created": 741,
+      "retired": 511,
+      "peak": 785,
+      "cache": 131
+    },
+    "finish": {
+      "clean": false,
+      "orphans": [
+        4,
+        8,
+        12
+      ],
+      "debris": 0,
+      "created": 654,
+      "retired": 511,
+      "peak": 698,
+      "cache": 131
+    },
+    "livery": {
+      "clean": false,
+      "orphans": [
+        7,
+        14,
+        21
+      ],
+      "debris": 0,
+      "created": 2142,
+      "retired": 1990,
+      "peak": 707,
+      "cache": 131
+    },
+    "lode": {
+      "clean": false,
+      "orphans": [
+        5,
+        10,
+        15
+      ],
+      "debris": 0,
+      "created": 2025,
+      "retired": 1879,
+      "peak": 701,
+      "cache": 131
+    },
+    "swap": {
+      "clean": false,
+      "orphans": [
+        356
+      ],
+      "debris": 0,
+      "created": 810,
+      "retired": 307,
+      "peak": 853,
+      "cache": 147
+    },
+    "rootFirst": {
+      "clean": false,
+      "orphans": [
+        72
+      ],
+      "debris": 0,
+      "created": 1385,
+      "retired": 1096,
+      "peak": 1406,
+      "cache": 217
+    },
+    "reset": {
+      "clean": false,
+      "orphans": [
+        105,
+        205,
+        305
+      ],
+      "debris": 0,
+      "created": 54163,
+      "retired": 53476,
+      "peak": 3857,
+      "cache": 382
+    }
+  }
+}

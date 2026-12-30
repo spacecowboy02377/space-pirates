@@ -1,0 +1,197 @@
+{
+  "cases": [
+    {
+      "mode": "ack-first",
+      "drain_delay": 0,
+      "reader_paused": true,
+      "drain_start_ms": 0.39,
+      "closed_ms": 2.48,
+      "code": 1001,
+      "lease_gone_ms": 16.17,
+      "attempts": [
+        {
+          "request_ms": 16.2,
+          "response_ms": 32.33,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "RST",
+      "drain_delay": 0,
+      "reader_paused": true,
+      "closed_ms": 1.26,
+      "code": 1006,
+      "lease_gone_ms": 7.58,
+      "attempts": [
+        {
+          "request_ms": 0.53,
+          "response_ms": 16.21,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "overlap",
+      "drain_delay": 0.45,
+      "reader_paused": true,
+      "lease_gone_ms": 16.21,
+      "drain_start_ms": 456.28,
+      "closed_ms": 457.6,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 16.24,
+          "response_ms": 172.71,
+          "status": 403,
+          "lock": false
+        },
+        {
+          "request_ms": 377.51,
+          "response_ms": 471.45,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "overlap",
+      "drain_delay": 0.8,
+      "reader_paused": true,
+      "lease_gone_ms": 14.83,
+      "drain_start_ms": 801.22,
+      "closed_ms": 802.29,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 14.85,
+          "response_ms": 172.07,
+          "status": 403,
+          "lock": false
+        },
+        {
+          "request_ms": 376.76,
+          "response_ms": 534.51,
+          "status": 403,
+          "lock": false
+        },
+        {
+          "request_ms": 738.55,
+          "response_ms": 816.58,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "overlap",
+      "drain_delay": 0.45,
+      "reader_paused": true,
+      "lease_gone_ms": 16.13,
+      "drain_start_ms": 454.5,
+      "closed_ms": 455.56,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 16.15,
+          "response_ms": 171.16,
+          "status": 403,
+          "lock": false
+        },
+        {
+          "request_ms": 375.18,
+          "response_ms": 470.15,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "ack-first",
+      "drain_delay": 0.45,
+      "reader_paused": true,
+      "lease_gone_ms": 16.18,
+      "drain_start_ms": 451.61,
+      "closed_ms": 452.43,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 452.44,
+          "response_ms": 467.36,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    }
+  ],
+  "completed": true,
+  "different_files": [],
+  "dll": "632d1cff0b088a8b211b0f23259c955be041c488e8341757beeb81e20d2363d1",
+  "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118",
+  "program": "52cb855b3e4227a72550aa51cc728f20922ed1150276b1585aca3eb641a219e7",
+  "listeners": [
+    [
+      39732,
+      "127.0.0.1",
+      63795
+    ]
+  ],
+  "ninth_control": [
+    {
+      "request_ms": 0.0,
+      "response_ms": 157.94,
+      "status": 403,
+      "lock": false
+    },
+    {
+      "request_ms": 360.0,
+      "response_ms": 519.0,
+      "status": 403,
+      "lock": false
+    },
+    {
+      "request_ms": 719.38,
+      "response_ms": 875.84,
+      "status": 403,
+      "lock": false
+    },
+    {
+      "request_ms": 1078.58,
+      "response_ms": 1237.0,
+      "status": 403,
+      "lock": false
+    }
+  ],
+  "refill": 8,
+  "locks_before_kill": [],
+  "events": [
+    {
+      "event": "boot",
+      "pid": 39732,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:63795"
+    },
+    {
+      "event": "child exited",
+      "pid": 39732,
+      "code": 1,
+      "output": ""
+    }
+  ],
+  "post_listeners": [],
+  "locks_after_kill": [],
+  "scratch_removed": true
+}

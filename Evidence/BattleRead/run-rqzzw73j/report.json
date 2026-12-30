@@ -1,0 +1,179 @@
+{
+  "stage": "Evidence\\Release041\\Staging\\Flight",
+  "hosts": [
+    {
+      "phase": "duel",
+      "pid": 119016,
+      "saves": "disposable",
+      "servedSha256": {
+        "/": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "/flight.js": "e51dbec5526743191e0dd7066cb96589ba0436aa709e107c56f2fb523ac5e780",
+        "/style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "ok": false,
+  "phase": "duel",
+  "traceSHA256": "2a79c0af564c736635d65b580f70b87172dcbcfd8db79d73b72e7027c505c755",
+  "checks": {
+    "self HP": 4305,
+    "clear duel": 2824,
+    "duel line": 1481,
+    "duel cooldown": 1481,
+    "marker vs HUD": 1481,
+    "terms action": 473
+  },
+  "errors": {
+    "duel line": 629,
+    "duel cooldown": 620,
+    "marker vs HUD": 145,
+    "self HP": 60,
+    "clear duel": 17,
+    "terms action": 48
+  },
+  "first": {
+    "duel line": {
+      "design": 2,
+      "tick": 140,
+      "foe": -4,
+      "enemy": 240,
+      "self": 240,
+      "duel": "B4 Polaris / 240 HP / 14.0 m",
+      "clock": "Ready",
+      "action": "Cutlass",
+      "time": 7005,
+      "bar": 240,
+      "display": "Lance 14.5 s / 70 rounds / 6 flares / 100% sail",
+      "button": "Space\u00b7Storm lance",
+      "marker": "B4 Polaris 240 HP"
+    },
+    "duel cooldown": {
+      "design": 2,
+      "tick": 140,
+      "foe": -4,
+      "enemy": 240,
+      "self": 240,
+      "duel": "B4 Polaris / 240 HP / 14.0 m",
+      "clock": "Ready",
+      "action": "Cutlass",
+      "time": 7005,
+      "bar": 240,
+      "display": "Lance 14.5 s / 70 rounds / 6 flares / 100% sail",
+      "button": "Space\u00b7Storm lance",
+      "marker": "B4 Polaris 240 HP"
+    },
+    "marker vs HUD": {
+      "design": 2,
+      "tick": 140,
+      "foe": -4,
+      "enemy": 240,
+      "self": 240,
+      "duel": "B4 Polaris / 240 HP / 14.0 m",
+      "clock": "Ready",
+      "action": "Cutlass",
+      "time": 7005,
+      "bar": 240,
+      "display": "Lance 14.5 s / 70 rounds / 6 flares / 100% sail",
+      "button": "Space\u00b7Storm lance",
+      "marker": "B4 Polaris 240 HP"
+    },
+    "self HP": {
+      "design": 2,
+      "tick": 186,
+      "foe": -4,
+      "enemy": 141,
+      "self": 174,
+      "duel": "B4 Polaris / 141 HP / 3.1 m",
+      "clock": "0.4 s",
+      "action": "Cutlass",
+      "time": 8526.800000000745,
+      "bar": 240,
+      "display": "B4 Polaris / 141 HP / 3.1 m \u00b7 0.4 s",
+      "button": "Space\u00b7Cutlass",
+      "marker": "B4 Polaris 141 HP"
+    },
+    "clear duel": {
+      "design": 2,
+      "tick": 228,
+      "foe": 0,
+      "enemy": null,
+      "self": 99,
+      "duel": "",
+      "clock": "Stand down",
+      "action": "Review terms",
+      "time": 9934.900000002235,
+      "bar": 99,
+      "display": "B4 Polaris / 42 HP / 3.1 m \u00b7 0.6 s",
+      "button": "Space\u00b7Cutlass",
+      "marker": ""
+    },
+    "terms action": {
+      "design": 2,
+      "tick": 228,
+      "foe": 0,
+      "enemy": null,
+      "self": 99,
+      "duel": "",
+      "clock": "Stand down",
+      "action": "Review terms",
+      "time": 9934.900000002235,
+      "bar": 99,
+      "display": "B4 Polaris / 42 HP / 3.1 m \u00b7 0.6 s",
+      "button": "Space\u00b7Cutlass",
+      "marker": ""
+    }
+  },
+  "ships": {
+    "2": {
+      "draws": 944,
+      "duelDraws": 317,
+      "frames": 82,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    },
+    "5": {
+      "draws": 1128,
+      "duelDraws": 410,
+      "frames": 103,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    },
+    "10": {
+      "draws": 1050,
+      "duelDraws": 341,
+      "frames": 85,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    },
+    "24": {
+      "draws": 1183,
+      "duelDraws": 413,
+      "frames": 103,
+      "hp": [
+        240,
+        191,
+        141,
+        92,
+        42
+      ]
+    }
+  }
+}

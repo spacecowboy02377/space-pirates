@@ -1,0 +1,156 @@
+BerthRepair / baseline / production snapshot + in-memory match transport
+Compiler 8.0.408 / reference pack 8.0.15
+PASS build Assembly-CSharp
+PASS build BridgeReal
+PASS build BridgeSolo
+PASS build Probe
+FAIL Unity reject [] before start: should reject before starting; 'Enter a valid ship ID'
+FAIL Unity reject [0] before start: should reject before starting; 'Enter a valid ship ID'
+FAIL Unity reject [-1] before start: should reject before starting; 'Enter a valid ship ID'
+FAIL Unity reject [1.5] before start: should reject before starting; 'Enter a valid ship ID'
+FAIL Unity reject [1e2] before start: should reject before starting; 'Enter a valid ship ID'
+FAIL Unity reject [+38] before start: should reject before starting; 'Waiting for your captain…'
+FAIL Unity reject [2147483648] before start: field turned an invalid paste into '21474836'
+FAIL Unity reject [99999999999999] before start: field turned an invalid paste into '99999999'
+FAIL Unity reject [000000000000000000000000000000000000000000000000000000000000000199999999999] before start: field turned an invalid paste into '00000000'
+FAIL Unity max ID, denial, correct #24 to #38: Unity truncates Int32.MaxValue
+PASS Unity inactive number / host
+PASS Unity inactive number / own ship
+FAIL Unity #1 then #38 / HUD and options: expected reservation + actual role and both ship IDs, got 'T   target     F   volley     Space   lance     F1   field guide'
+FAIL Unity failed endpoint preserves reservation: a second player or wallet was created
+FAIL Unity notice after the captain renumbers a held hull: expected reservation + actual role and both ship IDs, got 'T   target     F   volley     Space   lance     F1   field guide'
+FAIL Bridge fresh, alias, failed endpoint, bad controls: solo fresh flag bypassed reservation
+FAIL duplicate live ticket rejected; matching callsign independent: active ticket allocated a second funded hand
+FAIL double reclaim while connected: second copy of just-consumed request funded another hand
+FAIL double reclaim after lost acknowledgement: second copy of just-consumed request funded another hand
+FAIL 2700 ticks inclusive, one precise notice: expected reservation + actual role and both ship IDs, got ''
+PASS 2701 ticks: new hand without wallet transfer
+FAIL denial: prize: missing denial reason: No open berth • choose another ship or launch your own
+FAIL denial: wreck: missing denial reason: No open berth • choose another ship or launch your own
+FAIL denial: full: missing denial reason: No open berth • choose another ship or launch your own
+FAIL denial: held: missing denial reason: No open berth • choose another ship or launch your own
+FAIL reclaim during exile -> rescue: expected reservation + actual role and both ship IDs, got ''
+  Crew: Flag: #38 Ghost > P5 Drift > Promote P5 Drift / Give prize
+  Captain appointment: #1 -> #38, same P5, 79 cr, kit 1; no extra reward
+PASS only captain appoints to a prize without duplicating funds
+Managed failed: 23
+FAIL No implied #1; active numbered join required
+PASS Reject before loading: [0]
+PASS Reject before loading: [-1]
+PASS Reject before loading: [1.5]
+FAIL Reject before loading: [2147483648]
+FAIL Reject before loading: [99999999999999999999]
+FAIL Reject before loading: [1e2]
+FAIL Hidden number not validated: -1
+FAIL Hidden number not validated: 0
+FAIL Hidden number not validated: solo
+FAIL Hidden number not validated: host
+FAIL Max Int32 reaches captain untruncated
+FAIL #24 rejected, no hand, focus number and explain HUD
+FAIL Type 1 to replace selected 24 and clear denial
+PASS Fresh numbered admission is not a reclaim
+FAIL Visible 90 s receipt: resumed officer #1, not #38
+FAIL Receipt retained in options
+FAIL After 2701 host ticks: new hand on #38, not a transfer
+FAIL Hidden zero permits host crew, ordinary reconnect wins
+FAIL Reject before loading: [1.00000000000000001]
+FAIL Reject before loading: []
+PASS Explicit rival launches exactly one new hull
+FAIL Reservation on visible wreck card; rescue countdown intact
+Browser checks: 23 failed: 18 / 39493 released; saves empty
+PASS build Session
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS Handshake assigns independent identities and distinguishes crew vs rival
+PASS New hand inherits officer berth and sanitized name
+PASS Host rejects noncaptain helm input and explains why
+PASS Snapshots contain authoritative motion
+PASS Proximity: hear nearby crew, reject invalid and exclude distant peer
+PASS Reconnect restores identity and replaces bridge bot
+PASS Malformed command packets cannot corrupt the host
+PASS Breach state is shared
+deflated packet: 2359 bytes
+PASS Bounded roundtrip
+PASS Host-only intent, AI clocks and rescue state never reach a client
+PASS Lost connection leaves the game without erasing the reconnect ticket
+PASS Loadout does not restore live combat state
+PASS build PrizeAudit
+PASS board-no-helm
+PASS yield-withdrawal
+PASS captain-down-abandoned
+PASS return-while-home-docked
+PASS allied-boarders
+PASS captain-down-capture-once
+PASS prize-live-order
+PASS prize-boarding-order
+PASS prize-undock-order
+PASS prize-repair-order
+PASS deserter-relaunch
+PASS nested-prize-allegiance
+PASS bot-prize-takeover
+PASS mutiny-by-combat
+PASS rebel-succession
+PASS dead-succession
+PASS newcomer-dead-berth
+PASS newcomer-wallet
+PASS vacated-wallet
+PASS stale-hit-salvage
+PASS empty-prize-salvage
+PASS empty-prize-slot
+PASS recapture-loop
+PASS rescue-last-slot
+PASS rescue-then-accept
+PASS rescue-then-bounty
+PASS rescue-full-world
+  800 matchups: 512 accepted, 288 over-cap refusals followed by bounties; each followed by appointment and bot takeover
+PASS capture-matrix
+  80 mutinies, captain deaths, handovers and respawns
+PASS mutiny-matrix
+PASS release-is-not-a-remote-brake
+PASS a-surrendered-flagship-cannot-issue-orders
+PASS recruit-panel-honours-reconnect-berths
+PASS ai-prize-captain-also-needs-a-berth
+PASS disconnect-during-final-rescue
+PASS rescued-live-officer-takes-command
+PASS deferred-succession
+PASS defender-facing-party-and-recovery
+PASS surrender-decision-deadline
+PASS nested-prize-appointment
+PASS rescued-groups-and-last-slot
+PASS dock-share-conserves-credits
+PASS resume-ticket-cannot-commandeer-other-person
+PASS recapture-only-redistributes-new-cargo
+43 cases: 43 passed, 0 failed, 0 errors
+PASS build PayAudit
+rejoin before service, one miner, relief contract progress=1; 12 human shares=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS resume-before
+  rejoin after service, one miner, relief contract progress=1; 11 human shares=[17,17,17,17,17,17,17,17,17,16,16]
+  absent at sale: zero cargo, empty redock paid resumed contract=175 cr
+PASS resume-after
+2 cases: 2 passed, 0 failed
+PASS build PopulationFix
+PASS demand-only oldest prize, grace, human appointment, cap and payout
+PASS last reconnect frame, expired caretaker, fresh wallet and hull
+PASS mutineer, reserved subordinate, last berth expiration
+PASS Raid after captures: 4 hulls, appointed=False
+PASS Raid after captures: 4 hulls, appointed=True
+PASS Raid after captures: 12 hulls, appointed=False
+PASS Raid after captures: 12 hulls, appointed=True
+PASS moving belt patrol engages outside Anchorage
+PASS patrol chooses a clear lane around parked escorts
+PASS pressure alongside queued and recycled rescues
+PASS 4 to 5 rivals on desertion, no second claim, fresh rescue bounty
+PASS boarding prevents retirement even after combat expires
+PASS no new opposition in Free sail
+PASS a paid deserter does not block a fresh rival for the other player
+PASS 36 successive Raid sweeps across 12-hull pressure, retained hired captain and exact bounties
+PASS build PopulationFinal
+PASS saved contract, proximity, stock, active, docked, protected and lost rivals, unearned and earned jobs
+PASS paid deserter visible but not a prize on host and peer, disconnect and last-frame reconnect
+PASS 12 staffed hulls, paid deserter reserved through 90 s, then replaced on demand by one fresh Raid opponent
+PASS original inputs unchanged; test failures=True
+PASS verified screenshots and browser transcript; sha256 a6365ec60fb8abda0b3c6bf5a62378b49d6bcc96cd4b0dbdd7133402d5bb8e53

@@ -1,0 +1,2434 @@
+{
+  "provenance": {
+    "assets": {
+      "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+      "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+      "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+      "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+      "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+      "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+      "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+      "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+      "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+      "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+      "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+      "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+      "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+      "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+      "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+      "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+      "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+      "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+      "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+      "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+      "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+      "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+      "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+      "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+      "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+      "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+      "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+      "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+      "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+      "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+    },
+    "inputs": {
+      "Reembark/stock/views.tsv.gz": "852deb39898892bd0d722c72e38ccf006bdaeaabc3760fab4b1b2b62ff137a35",
+      "StaticSea/Final/lap.csv": "adcd1fe877044f504936bbb5acd8b304baca2d13767972202b3c1da16f7c08c2"
+    },
+    "src": {
+      "stage.js": "faf0ec6baee5f3e34c8e2e2317d9e0c849890cc345b8f02cf1aeee53ae70903f",
+      "hud.js": "81970b2af04071ced59e5f800f1943d508c4d0ebbaa7f323d737a3c3f346db82",
+      "globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+      "manometer.js": "1037cfc25ae013c76083f76d422099e5ea35b1516ce0817f68912320e002ba79",
+      "firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+      "orrery.js": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4",
+      "placards.js": "53247fd0e2839ac6c964998f4aff046a9954fe4ea628756e44cf2fc00543ed6e",
+      "cutter.js": "4b68d8496f312b1233d3298c7ceb096a889d0c3a49a8928fdf6ae80cb1643d90",
+      "optics.js": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+      "stations.js": "b335c6a094dc484a4333061166f2a3712cc50ad48994afdee7b3c94799aaa127",
+      "fencing.js": "a18dd46e29b92b2aa47785a3333db2c64203c01dc2cd2c19f4360a62115f6bdb",
+      "berth.js": "b563d35419d65fc7b770285cf02197090eed83e65ea914d95d7a355b0f72677f",
+      "livery.js": "cfdee4d88208b88aca85997c7e3b87f88ed82bcfc4b7adbcc7d1e88d1f038352",
+      "slipstream.js": "e74d1f31c439cd665d9dfaa4b50fd005c4a26f9863417a36ea0d2d2999263bc2",
+      "salvos.js": "05eff3d4e010d6969a42f2175913bba46e40c11f069b559cd0b6f71215a3ccc0",
+      "stall-signs.js": "7070ea2d950f40bc25fdfb3afa14c0672044cac6dd9659b52aac946a78681a9b",
+      "wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+      "assets.js": "8dcabb02ba740fd49d7a9a6db1e5841f6b0320086bc65d3e2995f0418be5ff0f",
+      "ships.js": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b",
+      "breach-fx.js": "c8cb24b1f23b487a9ae0daa7df3c796cc8c2db5bb746b52625298df4189dbb56",
+      "grapnels.js": "6fc1c840497af520550c828e1dbf379a3b8fb70c0df371bdeb2991c89f4bd805",
+      "intercept-field.js": "479e332ae9a3be341548449cbd1189a3e5726ebf8d312f3fa7ef073aae8a5c03",
+      "motion.js": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960",
+      "PoseRig.js": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64",
+      "earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+      "lodes.js": "d50cb5b77d59462da13b66e1ce9220abef56c223af0116467dbaf3cf087edc1b",
+      "cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+      "wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+      "heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+      "canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+      "crests.js": "956784b8e9bc9bf67bbd800cb88e1ea0c02fd2d87921bd65525529b8c5d1fb3e"
+    },
+    "bundle": "8ea84bc72a909ecbd0c764fe400eb03fd12d5b9e88a6c1a77facf7e91bb8ab4a",
+    "bytes": 1358866,
+    "version": "159.0.8154.113",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "cap": {
+      "w": 1920,
+      "h": 1080,
+      "level": 1,
+      "timer": true,
+      "materials": 132,
+      "geometries": 315,
+      "textureSources": 37,
+      "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    }
+  },
+  "rows": [
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 414720
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 419840
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 416768
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 730112
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 443392
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 430080
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 448512
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 432128
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 445440
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 434176
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 440320
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 439296
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 424960
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 422912
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 448512
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 451584
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 416768
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 627712
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 448512
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 437248
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 435200
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 595968
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 494592
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 527360
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 445440
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 437248
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 431104
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 410624
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2098944
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 440320
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 905216
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 422912
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 7329792
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 533504
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 415744
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 683008
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5632000
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 522240
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 419840
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2839552
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4143104
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 438272
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 568320
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 424960
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6428672
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 495616
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 628736
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2512896
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4281344
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 430080
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 786432
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 412672
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6226944
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 436224
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 473088
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3704832
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3760128
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 435200
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 434176
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 425984
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5901312
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1199104
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 503808
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4671488
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2078720
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1141760
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3262464
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 415744
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5310464
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 495616
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 906240
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 412672
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4895744
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 425984
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 411648
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6964224
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 473088
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 402432
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2673664
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4433920
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 417792
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3573760
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3252224
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 833536
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 485376
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 700416
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6340608
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 618496
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 641024
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2959360
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4719616
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 425984
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1025024
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5114880
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 583680
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 407552
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 416768
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6313984
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 889856
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 471040
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 558080
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6803456
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1987584
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 729088
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4852736
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 745472
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 473088
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 547840
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6542336
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 420864
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 415744
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 405504
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 7154688
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 637952
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 398336
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2452480
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4163584
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1207296
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 778240
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 905216
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5741568
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 567296
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1152000
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2553856
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3959808
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 899072
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 401408
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 7012352
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 459776
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 411648
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2999296
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4339712
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 411648
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 408576
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6599680
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 474112
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2373632
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4382720
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1397760
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3369984
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3665920
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 786432
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 632832
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 416768
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6489088
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 820224
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 432128
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 401408
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6789120
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 538624
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1047552
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 414720
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5716992
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3255296
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4120576
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 948224
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 419840
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 420864
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 408576
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5947392
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 924672
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 577536
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 409600
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6593536
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 622592
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 7043072
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 670720
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 424960
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 402432
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6675456
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 434176
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 410624
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2480128
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4398080
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 802816
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 429056
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 706560
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6936576
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 418816
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 411648
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 404480
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5950464
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 825344
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 432128
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3266560
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3813376
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1044480
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 581632
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 400384
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6663168
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 427008
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 407552
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6583296
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1024000
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 422912
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 403456
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5912576
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 604160
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 514048
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3026944
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4123648
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1176576
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 905216
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 880640
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5143552
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1015808
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 668672
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2546688
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5901312
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 704512
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 410624
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 413696
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5253120
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 959488
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 831488
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 403456
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6673408
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 577536
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 412672
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6283264
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1009664
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 483328
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2419712
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5079040
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 420864
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3852288
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 402432
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2995200
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 417792
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 461824
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 407552
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6827008
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 667648
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 530432
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3106816
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4305920
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 427008
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 418816
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 409600
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5560320
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 424960
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 518144
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 470016
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6733824
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1122304
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1132544
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3484672
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3062784
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 658432
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 402432
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2895872
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5579776
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 499712
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 410624
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3636224
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2725888
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 786432
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 400384
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1994752
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4396032
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1236992
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 415744
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 405504
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6149120
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 421888
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 437248
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 403456
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6600704
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 416768
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 492544
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6902784
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 647168
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 424960
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3019776
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3860480
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1116160
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 523264
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3340288
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3186688
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 752640
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 466944
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 541696
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 7088128
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 592896
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3890176
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 413696
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3701760
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 527360
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 407552
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3527680
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3903488
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 447488
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 404480
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2396160
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4617216
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 431104
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 574464
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3233792
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3860480
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 445440
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 403456
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3266560
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3651584
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1168384
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2287616
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3843072
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1272832
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 418816
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 406528
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6043648
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 557056
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 400384
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3936256
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3625984
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 438272
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 408576
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3880960
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4045824
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 489472
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 412672
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2546688
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3633152
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 701440
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 459776
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3202048
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4017152
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 791552
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 552960
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 7608320
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 404480
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 439296
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 404480
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3442688
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3573760
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 502784
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 398336
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3309568
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3634176
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 416768
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 428032
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 404480
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6233088
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 423936
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3080192
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 3113984
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1631232
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 617472
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 401408
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2315264
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5241856
+      }
+    },
+    {
+      "order": "DACB",
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 437248
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 404480
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2893824
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 4211712
+      }
+    },
+    {
+      "order": "ABDC",
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 445440
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 676864
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 2187264
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 5097472
+      }
+    },
+    {
+      "order": "BCAD",
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 546816
+      },
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 405504
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 414720
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 6526976
+      }
+    },
+    {
+      "order": "CDBA",
+      "C": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 429056
+      },
+      "D": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 1069056
+      },
+      "B": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 652288
+      },
+      "A": {
+        "calls": 188,
+        "triangles": 695352,
+        "ns": 446464
+      }
+    }
+  ],
+  "settings": [
+    {
+      "name": "window",
+      "family": "glass",
+      "tint": [
+        0.03688945040110004,
+        0.016807375752887384,
+        0.03560131487502034
+      ],
+      "e": [
+        0.0432336359153358,
+        0.011645430905844125,
+        0.00440084974745434
+      ],
+      "power": 1,
+      "metal": 0.32,
+      "rough": 0.6439999999999999,
+      "normal": [
+        0.62,
+        -0.62
+      ],
+      "env": 1.07,
+      "ao": 0.45,
+      "side": 0,
+      "vertices": 797,
+      "indices": 2208,
+      "maps": {
+        "map": [
+          1024,
+          1024,
+          false,
+          1,
+          "srgb"
+        ],
+        "normalMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ],
+        "aoMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ],
+        "metalnessMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ],
+        "roughnessMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ]
+      }
+    },
+    {
+      "name": "window",
+      "family": "glass",
+      "tint": [
+        0.03688945040110004,
+        0.016807375752887384,
+        0.03560131487502034
+      ],
+      "e": [
+        0.15487248593972106,
+        0.04507640702528303,
+        0.012510408995517376
+      ],
+      "power": 1,
+      "metal": 0.32,
+      "rough": 0.6439999999999999,
+      "normal": [
+        0.62,
+        -0.62
+      ],
+      "env": 1.07,
+      "ao": 0.45,
+      "side": 0,
+      "vertices": 797,
+      "indices": 2208,
+      "maps": {
+        "map": [
+          1024,
+          1024,
+          false,
+          1,
+          "srgb"
+        ],
+        "normalMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ],
+        "aoMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ],
+        "metalnessMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ],
+        "roughnessMap": [
+          1024,
+          1024,
+          false,
+          1,
+          ""
+        ]
+      }
+    }
+  ]
+}

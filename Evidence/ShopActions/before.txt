@@ -1,0 +1,8 @@
+dotnet run -c Release -p:UseSharedCompilation=false -p:Before=true
+Crew: 250 -> suit 165 -> iron + contract 382 -> coils 217; plates refused (reserved pay)
+FAIL x13 enabled despite refusal  Port Hull plating L0 95cr [110 cr]
+FAIL x6 unclear row  Port Hull plating L0 95cr [110 cr]
+FAIL x14 unclear denial  Port Hull plating L0 95cr [Check credits, rank, vendor and equipment level]
+FAIL x1 active contract still offers quest:1,quest:2,quest:3
+Purchases: 28 accepted, 14 refused; 34 contract failures
+Exit 1

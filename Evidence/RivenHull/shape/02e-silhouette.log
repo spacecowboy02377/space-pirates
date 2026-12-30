@@ -1,0 +1,9 @@
+108 isolated iron + shell comparisons at 20 mm/px: {'pixels': 31793730, 'gained': 7, 'lost': 0, 'rows': 7}
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\RivenHull\silhouette.py", line 15, in <module>
+    if __name__=='__main__':compare(check(sys.argv[1])/(sys.argv[2] if len(sys.argv)>2 else 'masks'))
+                            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\space pirates\Tests\RivenHull\silhouette.py", line 12, in compare
+    assert not (result['gained'] or result['lost'] or result['rows']),'Projected hull outline changed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Projected hull outline changed

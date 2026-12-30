@@ -1,0 +1,73 @@
+PoseRig / offline, isolated / native = C# pose capture, not a Unity player
+
+$ python -B Tools/PoseRig/bind.py
+Crew: 7452 triangles, GLB = HBR1 = generator, 0 mixed joints; [3636, 208, 436, 228, 208, 436, 228, 168, 346, 254, 168, 346, 742, 0, 0, 48]
+Officer: 8812 triangles, GLB = HBR1 = generator, 0 mixed joints; [3852, 208, 436, 228, 168, 436, 228, 168, 346, 822, 168, 346, 742, 308, 308, 48]
+Captain: 9696 triangles, GLB = HBR1 = generator, 0 mixed joints; [4736, 208, 436, 228, 168, 436, 228, 168, 346, 822, 168, 346, 742, 308, 308, 48]
+Both embedded maps match.
+exit 0
+
+$ node --test --test-reporter=spec Tests/Fencing/motion.test.mjs Tests/PoseRig/pose.test.mjs
+✔ local, boot-pivot gait faces actual displacement; idle breath is restrained and reset is reversible (6.7382ms)
+✔ idle boarders face a real opponent, while keel up is inverted and market strangers are neutral (2.0549ms)
+✔ signed personal hits kick the gunner, stagger the actual victim and resolve once per signal (3.2455ms)
+✔ cutlass: stroke grows to the live chest from the posed weapon, then clears (1.5552ms)
+✔ bullet: stroke grows to the live chest from the posed weapon, then clears (0.833ms)
+✔ ignore cannon, bounty, stale, future, self, absent, cross-layer, wrong-ship and detached hits (0.6381ms)
+✔ no leakage or snapshot replay across camera switches, reparent, respawn, rewind or reset (1.3594ms)
+✔ a side hit knocks the shooter away from its source, even mid-shot and inverted (1.4749ms)
+✔ 24 concurrent signed strokes share a buffer, handle overlap and release in repeated view cycles (19.3499ms)
+✔ Crew: alternate real boots and opposing gauntlets, keep shoulder fittings seated (22.7946ms)
+✔ Officer: alternate real boots and opposing gauntlets, keep shoulder fittings seated (7.1244ms)
+✔ Captain: alternate real boots and opposing gauntlets, keep shoulder fittings seated (7.243ms)
+✔ Crew: held blade sweeps from backswing through contact, trail from the real edge (5.4129ms)
+✔ Officer: held blade sweeps from backswing through contact, trail from the real edge (4.4593ms)
+✔ Captain: held blade sweeps from backswing through contact, trail from the real edge (3.0383ms)
+✔ Officer: muzzle and bore track live chest in deck space (8.7473ms)
+✔ Captain: muzzle and bore track live chest in deck space (3.7408ms)
+✔ idle costs no skinning; shared assets survive independent dress, replay, replacement, death and teardown (15.1209ms)
+✔ a changed index stream fails closed, with no partial skin or hidden clothing (4.8392ms)
+✔ a custom replacement cuff cannot borrow a warm template just by sharing its first batch (14.751ms)
+✔ planted soles stay on deck; the shin bands do not inflate and the joints stay seated (12.8816ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 216.0574
+exit 0
+
+$ node Tests/Livery/flight.mjs
+PASS: Crew HBR1 and GLB positions/indices coincide (7452 body triangles)
+PASS: Officer HBR1 and GLB positions/indices coincide (8812 body triangles)
+PASS: Captain HBR1 and GLB positions/indices coincide (9696 body triangles)
+PASS: actual Harbor actors, 12 outfits, shared fleet finish, refit, mutiny and cache reuse
+12-hand payload (position + normal + UV + uint16 index): { triangles: 2168, bytes: 149328, paletteBytes: 256 }
+PASS: 1/2/3 visible chevrons on both shoulders; 108 socket probes, 82 mm seat / 105 mm real crown / 118+ mm face
+PASS: 75 Fencing poses, including attack, shot, stride and inverted keel
+PASS: Flight; 192 distinct handed cuts, triangle range 168 232 all indexed geometry bytes 1340928
+PASS: 3,000 refits; bounded cache, 135 owned assets released once and fresh on next fit
+exit 0
+
+$ python -B Tests/PoseRig/native.py
+PASS: standalone & Harbor/Livery C# 9 Unity/HDRP API compile, warnings as errors.
+PASS native Crew: boots [-0.879,0.510], held weapon, materials, Livery, settle, remount, death & double reset
+PASS native Officer: boots [-0.541,0.848], held weapon, materials, Livery, settle, remount, death & double reset
+PASS native Captain: boots [-0.877,0.512], held weapon, materials, Livery, settle, remount, death & double reset
+PASS Crew: 14402 matched vertices, 112 active poses, 28 trail origins; max component error 4.710e-6
+PASS Officer: 16900 matched vertices, 112 active poses, 28 trail origins; max component error 4.713e-6
+PASS Captain: 18478 matched vertices, 112 active poses, 28 trail origins; max component error 4.679e-6
+exit 0
+
+$ node Tests/PoseRig/render.mjs
+WebGL 2.0 (OpenGL ES 3.0 Chromium) / 896x504
+Flight Crew skin and trail release OK, changed pixels [ 944, 933, 380, 1064, 0 ]
+Flight Officer skin and trail release OK, changed pixels [ 1107, 961, 544, 869, 250, 0 ]
+Flight Captain skin and trail release OK, changed pixels [ 1039, 942, 450, 979, 251, 0 ]
+Managed Crew skin and trail release OK, changed pixels [ 806, 851, 336, 911, 0 ]
+Managed Officer skin and trail release OK, changed pixels [ 945, 850, 469, 736, 224, 0 ]
+Managed Captain skin and trail release OK, changed pixels [ 898, 818, 384, 822, 225, 0 ]
+Flight motion: 86 frames, (640, 360)
+exit 0

@@ -1,0 +1,63 @@
+free t=3 P1 | Hull −7 (1/2) / Air leak · 2 [repair:37] | Hull −7 (2/2) / Air leak · 2 [repair:39]
+walking t=6 P1 | Hull −7 (1/2) / Crew en route [] | Hull −7 (2/2) / Crew en route []
+walking-guest t=6 P2 | Hull −7 (1/2) / Crew en route [] | Hull −7 (2/2) / You en route []
+nearing t=39 P1 | Hull −7 (1/2) / Crew en route [] | Hull −7 (2/2) / Crew en route []
+placing t=66 P1 | Hull −7 (1/2) / Placing 3s [] | Hull −7 (2/2) / Placing 3s []
+placing-guest t=66 P2 | Hull −7 (1/2) / Placing 3s [] | Hull −7 (2/2) / Hold 3s []
+left t=69 P1 | Hull −7 (1/2) / Air leak · 2 [repair:37] | Hull −7 (2/2) / Placing 3s []
+relief t=75 P1 | Hull −7 (1/2) / Crew en route [] | Hull −7 (2/2) / Placing 3s []
+final-hold t=155 P1 | Hull −7 (1/2) / Placing 3s [] | Hull −7 (2/2) / Placing 1s []
+weaving t=156 P1 | Hull −7 / Placing 3s [] | Hull −7 / Robot 15s []
+resumed t=159 P3 | Hull −7 / Air leak · 2 [repair:37] | Hull −7 / Robot 15s []
+retry t=162 P1 | Hull −7 / Placing 3s [] | Hull −7 / Robot 15s []
+two-weaves t=249 P1 | Hull −7 / Robot 12s [] | Hull −7 / Robot 15s []
+final-weave t=605 P1 | Hull −7 / Robot 1s [] | Hull −7 / Robot 4s []
+skin t=606 P1 | Hull −7 / Robot 4s [] | Hull skin −7 / Outer skin · 3 [repair:39]
+approaches t=39 P1 | Hull −4 / Crew en route []
+walk-up t=42 P1 | Hull −4 / Placing 3s []
+interrupted t=45 P1 | Hull −4 / Air leak · 2 [repair:37]
+curtain-2 t=6 P1 | Fore curtain −16 (1/2) / Crew en route [] | Fore curtain −16 (2/2) / Exposed · 3 [repair:48]
+curtain-pair-2 t=6 P1 | Fore curtain −16 (1/2) / Crew en route [] | Fore curtain −16 (2/2) / You en route []
+curtain-place-2 t=63 P1 | Fore curtain −16 (1/2) / Placing 3s [] | Fore curtain −16 (2/2) / Hold 3s []
+curtain-10 t=6 P1 | Fore curtain −16 (1/2) / Crew en route [] | Fore curtain −16 (2/2) / Exposed · 3 [repair:48]
+curtain-pair-10 t=6 P1 | Fore curtain −16 (1/2) / Crew en route [] | Fore curtain −16 (2/2) / You en route []
+curtain-place-10 t=63 P1 | Fore curtain −16 (1/2) / Placing 3s [] | Fore curtain −16 (2/2) / Hold 3s []
+Managed H: 154 repaints, 600 row probes
+FAIL walk A expected only P3 on Hull −7 (1/2) / Crew en route
+FAIL walk B expected only P2 on Hull −7 (2/2) / Crew en route
+FAIL walk A expected only P3 on Hull −7 (1/2) / Crew en route
+FAIL walk B expected only P2 on Hull −7 (2/2) / You en route
+FAIL walk estimate did not count down on Hull −7 (1/2)
+FAIL walk estimate did not count down on Hull −7 (2/2)
+FAIL walking ETA to socket missing: ~2s on Hull −7 (1/2)
+FAIL walking ETA to socket missing: ~2s on Hull −7 (1/2)
+FAIL placement expected only P3 on Hull −7 (1/2) / Placing 3s
+FAIL placement expected only P3 on Hull −7 (1/2) / Placing 3s
+FAIL walking ETA to socket missing: ~2s on Hull −7 (2/2)
+FAIL walking ETA to socket missing: ~2s on Hull −7 (2/2)
+FAIL placement expected only P2 on Hull −7 (2/2) / Placing 3s
+FAIL placement expected only P2 on Hull −7 (2/2) / Hold 3s
+FAIL uninterrupted expected only P2 on Hull −7 (2/2) / Placing 3s
+FAIL watch walk expected only B3 on Hull −7 (1/2) / Crew en route
+FAIL watch placement expected only B3 on Hull −7 (1/2) / Placing 3s
+FAIL last tick expected only P2 on Hull −7 (2/2) / Placing 1s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 15s
+FAIL other worker expected only B3 on Hull −7 / Placing 3s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 15s
+FAIL returned hand expected only P3 on Hull −7 / Placing 3s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 15s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 15s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 12s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 1s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 4s
+FAIL independent weave / release not explicit on H: Hull −7 / Robot 4s
+FAIL E and routed approaches to one site not both shown: Hull −4
+FAIL walk-up winner expected only P3 on Hull −4 / Placing 3s
+FAIL longest duplicated curtain omitted P12 or walk ETA
+FAIL missing local curtain or walk ETA
+FAIL curtain placement missing P12
+FAIL curtain placement missing P1
+FAIL longest duplicated curtain omitted P12 or walk ETA
+FAIL missing local curtain or walk ETA
+FAIL curtain placement missing P12
+FAIL curtain placement missing P1

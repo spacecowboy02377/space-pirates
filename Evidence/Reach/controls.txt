@@ -1,0 +1,43 @@
+Isolated source controls • only Tests/Reach/obj/Validation/Damage.cs was varied.
+Each copy compiled with no warnings/errors; exit 1 is an expected test failure, 0 is the unmodified positive control.
+
+Original damage logic with current simulation | exit 1
+FAIL System.InvalidOperationException: EVA: each full suit tick must protect HP; damage starts next tick, refill at 10x
+  02 30s: watch 18->108->558; tank[-1,0]=0.0334464,0.0001131, HP@0=240.000, empty=901, hurt=901, refill=30.0000000
+  05 35s: watch 17->107->557; tank[-1,0]=0.0335227,0.0001894, HP@0=240.000, empty=1051, hurt=1051, refill=35.0000000
+  10 40s: watch 17->107->557; tank[-1,0]=0.0335990,0.0002657, HP@0=240.000, empty=1201, hurt=1201, refill=39.9999924
+  24 45s: watch 16->106->556; tank[-1,0]=0.0336753,0.0003420, HP@0=240.000, empty=1351, hurt=1351, refill=44.9999733
+
+HP damage charged as the last tick is spent | exit 1
+FAIL System.InvalidOperationException: EVA: each full suit tick must protect HP; damage starts next tick, refill at 10x
+
+Float accumulation on recharge | exit 1
+FAIL System.InvalidOperationException: EVA: each full suit tick must protect HP; damage starts next tick, refill at 10x
+
+Route left on serviced hull | exit 1
+FAIL System.InvalidOperationException: interrupted #35 still reserved
+
+Competing walk kept after E claim | exit 1
+FAIL System.InvalidOperationException: stale route blocked same-frame redeployment after mate took over
+
+Stale deployment reservation | exit 1
+FAIL System.InvalidOperationException: interrupted #35 still reserved
+
+Interior seal plates the hull | exit 1
+FAIL System.InvalidOperationException: watch plated the hull during cabin seal
+
+One tick late robot | exit 1
+FAIL System.InvalidOperationException: concurrent watch repair timing
+
+Inaccessible transom socket | exit 1
+FAIL System.InvalidOperationException: walk-up endpoint mismatch
+
+Erase the installation stamp on robot handoff | exit 1
+FAIL System.InvalidOperationException: robot handoff stamp
+
+Positive: current unmodified damage logic | exit 0
+PASS max service gap 1.099100 m; longest initial dispatch from station 77 ticks (excludes watch standby)
+  02 30s: watch 18->108->558; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=900, hurt=901, refill=30.0000000
+  05 35s: watch 17->107->557; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=1050, hurt=1051, refill=35.0000000
+  10 40s: watch 17->107->557; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=1200, hurt=1201, refill=40.0000000
+  24 45s: watch 16->106->556; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=1350, hurt=1351, refill=45.0000000

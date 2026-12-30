@@ -1,0 +1,2490 @@
+{
+  "source": {
+    "url": "http://127.0.0.1:39427/",
+    "candidate": "Stage-H"
+  },
+  "viewport": {
+    "width": 960,
+    "height": 600
+  },
+  "strict": true,
+  "started": "2026-12-29T09:28:04.954Z",
+  "players": {
+    "Beacon": {
+      "host": true,
+      "quality": "GRAPHICS · LEAN",
+      "sound": "SOUND OFF"
+    },
+    "Rook": {
+      "host": false,
+      "quality": "GRAPHICS · LEAN",
+      "sound": "SOUND OFF"
+    }
+  },
+  "events": [
+    [
+      6910,
+      "Beacon",
+      "t"
+    ],
+    [
+      6912,
+      "Rook",
+      "t"
+    ],
+    [
+      7012,
+      "Beacon",
+      "l"
+    ],
+    [
+      7105,
+      "Beacon",
+      "k"
+    ],
+    [
+      7265,
+      "Beacon",
+      "click Take lookout"
+    ],
+    [
+      7556,
+      "Rook",
+      "4"
+    ],
+    [
+      13520,
+      "Beacon",
+      "f"
+    ],
+    [
+      13679,
+      "Beacon",
+      "Space"
+    ],
+    [
+      14821,
+      "Beacon",
+      "l"
+    ],
+    [
+      15586,
+      "Rook",
+      "Space"
+    ],
+    [
+      15959,
+      "Beacon",
+      "k"
+    ],
+    [
+      18890,
+      "Beacon",
+      "l"
+    ],
+    [
+      19392,
+      "Rook",
+      "Space"
+    ],
+    [
+      21321,
+      "Beacon",
+      "click flare"
+    ],
+    [
+      21560,
+      "Rook",
+      "x"
+    ],
+    [
+      23485,
+      "Rook",
+      "Space"
+    ],
+    [
+      23795,
+      "Rook",
+      "x"
+    ],
+    [
+      30872,
+      "Beacon",
+      "l"
+    ],
+    [
+      30971,
+      "Rook",
+      "Space"
+    ],
+    [
+      31175,
+      "Rook",
+      "x"
+    ],
+    [
+      35534,
+      "Beacon",
+      "l"
+    ],
+    [
+      35834,
+      "Beacon",
+      "l"
+    ],
+    [
+      36129,
+      "Beacon",
+      "l"
+    ],
+    [
+      36425,
+      "Beacon",
+      "l"
+    ],
+    [
+      36722,
+      "Beacon",
+      "l"
+    ],
+    [
+      37018,
+      "Beacon",
+      "l"
+    ],
+    [
+      39923,
+      "Rook",
+      "Space"
+    ],
+    [
+      40128,
+      "Rook",
+      "1"
+    ],
+    [
+      40327,
+      "Rook",
+      "y"
+    ],
+    [
+      43527,
+      "Beacon",
+      "l"
+    ],
+    [
+      43624,
+      "Beacon",
+      "5"
+    ],
+    [
+      43826,
+      "Beacon",
+      "l"
+    ],
+    [
+      44237,
+      "Beacon",
+      "1"
+    ],
+    [
+      48187,
+      "Beacon",
+      "5"
+    ],
+    [
+      50028,
+      "Beacon",
+      "l"
+    ],
+    [
+      57337,
+      "Beacon",
+      "l"
+    ],
+    [
+      57822,
+      "Beacon",
+      "1"
+    ],
+    [
+      79831,
+      "Beacon",
+      "o"
+    ],
+    [
+      83133,
+      "Beacon",
+      "o"
+    ],
+    [
+      83289,
+      "Beacon",
+      "o"
+    ],
+    [
+      83386,
+      "Beacon",
+      "5"
+    ],
+    [
+      83478,
+      "Beacon",
+      "l"
+    ],
+    [
+      83578,
+      "Rook",
+      "k"
+    ],
+    [
+      83579,
+      "Rook",
+      "click area:4"
+    ],
+    [
+      83935,
+      "Rook",
+      "t"
+    ],
+    [
+      90179,
+      "Rook",
+      "Space"
+    ],
+    [
+      91056,
+      "Rook",
+      "b"
+    ],
+    [
+      91411,
+      "Beacon",
+      "f"
+    ],
+    [
+      92504,
+      "Beacon",
+      "Space"
+    ],
+    [
+      93619,
+      "Beacon",
+      "Space"
+    ],
+    [
+      94586,
+      "Beacon",
+      "Space"
+    ],
+    [
+      94672,
+      "Beacon",
+      "Space"
+    ],
+    [
+      95471,
+      "Beacon",
+      "Escape"
+    ]
+  ],
+  "times": {
+    "firstShot": 765,
+    "retry": 4069,
+    "control": 4571,
+    "second": 6500,
+    "missile": 2164,
+    "repeater": 99,
+    "laser": 2905,
+    "dry": 7309,
+    "barred": 29803,
+    "dock": 33105
+  },
+  "frames": {
+    "helm": {
+      "ms": 7102,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "O dock · N ore · Enter set course · F1 guide",
+        "log": "Rook signed on",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "take": {
+      "ms": 7202,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "O dock · N ore · Enter set course · F1 guide",
+        "log": "Rook signed on",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "",
+        "sheet": "GUNNERY",
+        "hull": 100,
+        "tank": 30,
+        "rows": [
+          [
+            "primary",
+            "Storm lance SPACE"
+          ],
+          [
+            "volley",
+            "Order volley F"
+          ],
+          [
+            "next",
+            "Next target T"
+          ],
+          [
+            "look",
+            "Take lookout 5"
+          ],
+          [
+            "",
+            "LOOKOUT / Mark targets and intercept fire"
+          ],
+          [
+            "",
+            "FOCUS / Z"
+          ],
+          [
+            "area:0",
+            "Bow"
+          ],
+          [
+            "area:1",
+            "Hull LOCKED"
+          ],
+          [
+            "area:2",
+            "Stern"
+          ],
+          [
+            "area:3",
+            "Keel"
+          ],
+          [
+            "area:4",
+            "Ion drive"
+          ],
+          [
+            "area:5",
+            "Fore curtain"
+          ],
+          [
+            "area:6",
+            "Aft curtain"
+          ],
+          [
+            "",
+            "AMMUNITION / X"
+          ],
+          [
+            "kind:0",
+            "Cannon ARMED"
+          ],
+          [
+            "kind:1",
+            "Missile"
+          ],
+          [
+            "kind:2",
+            "Repeater"
+          ],
+          [
+            "kind:3",
+            "Solar laser"
+          ]
+        ],
+        "shot": "take-Beacon.jpg"
+      }
+    },
+    "options": {
+      "ms": 7387,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "O dock · N ore · Enter set course · F1 guide",
+        "log": "Rook signed on",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 110 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FCHART",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "",
+        "sheet": "GUNNERY",
+        "hull": 100,
+        "tank": 30,
+        "rows": [
+          [
+            "primary",
+            "Point defence SPACE"
+          ],
+          [
+            "tab:1",
+            "Chart F"
+          ],
+          [
+            "next",
+            "Next target T"
+          ],
+          [
+            "look",
+            "Next lookout 5"
+          ],
+          [
+            "flare",
+            "Intercept / L 6 LEFT"
+          ],
+          [
+            "",
+            "FOCUS / Z"
+          ],
+          [
+            "area:0",
+            "Bow"
+          ],
+          [
+            "area:1",
+            "Hull LOCKED"
+          ],
+          [
+            "area:2",
+            "Stern"
+          ],
+          [
+            "area:3",
+            "Keel"
+          ],
+          [
+            "area:4",
+            "Ion drive"
+          ],
+          [
+            "area:5",
+            "Fore curtain"
+          ],
+          [
+            "area:6",
+            "Aft curtain"
+          ],
+          [
+            "",
+            "AMMUNITION / X"
+          ],
+          [
+            "kind:0",
+            "Cannon ARMED"
+          ],
+          [
+            "kind:1",
+            "Missile"
+          ],
+          [
+            "kind:2",
+            "Repeater"
+          ],
+          [
+            "kind:3",
+            "Solar laser"
+          ]
+        ],
+        "shot": "options-Beacon.jpg"
+      }
+    },
+    "mark": {
+      "ms": 13616,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Secondhand Ghost marked • lead assist",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30,
+        "shot": "mark-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "point": {
+      "ms": 13993,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • R TO REPAIR",
+        "toast": "",
+        "log": "Hull breached • losing air",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "0.9 S / 69 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Secondhand Ghost • Hull hit Battery 1",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "clear": {
+      "ms": 14818,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 108 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Secondhand Ghost • Hull hit Battery 1",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Deploying nanite tool • Hull Hull breached • losing air",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "armed": {
+      "ms": 14913,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 108 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s Secondhand Ghost • Hull hit",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Deploying nanite tool • Hull Hull breached • losing air",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "active": {
+      "ms": 15520,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Deploying nanite tool • Hull Hull breached • losing air",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30,
+        "shot": "active-Rook.jpg"
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s Secondhand Ghost • Hull hit",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "intercept": {
+      "ms": 15896,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s Secondhand Ghost • Hull hit",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "3.4 S / 69 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30,
+        "shot": "intercept-Rook.jpg"
+      }
+    },
+    "expired": {
+      "ms": 18827,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "0.5 S / 69 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Robot working • hands free Shot deflected",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30,
+        "shot": "expired-Rook.jpg"
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s Secondhand Ghost • Hull hit",
+        "sheet": "GUNNERY",
+        "hull": 100,
+        "tank": 30,
+        "rows": [
+          [
+            "primary",
+            "Point defence SPACE"
+          ],
+          [
+            "spot",
+            "Mark target F"
+          ],
+          [
+            "next",
+            "Next target T"
+          ],
+          [
+            "look",
+            "Next lookout 5"
+          ],
+          [
+            "",
+            "Intercept recharging / 3 s"
+          ],
+          [
+            "",
+            "FOCUS / Z"
+          ],
+          [
+            "area:0",
+            "Bow"
+          ],
+          [
+            "area:1",
+            "Hull LOCKED"
+          ],
+          [
+            "area:2",
+            "Stern"
+          ],
+          [
+            "area:3",
+            "Keel"
+          ],
+          [
+            "area:4",
+            "Ion drive"
+          ],
+          [
+            "area:5",
+            "Fore curtain"
+          ],
+          [
+            "area:6",
+            "Aft curtain"
+          ],
+          [
+            "",
+            "AMMUNITION / X"
+          ],
+          [
+            "kind:0",
+            "Cannon ARMED"
+          ],
+          [
+            "kind:1",
+            "Missile"
+          ],
+          [
+            "kind:2",
+            "Repeater"
+          ],
+          [
+            "kind:3",
+            "Solar laser"
+          ]
+        ]
+      }
+    },
+    "cooldown": {
+      "ms": 19248,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "0.1 S / 69 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Robot working • hands free Shot deflected",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "Interception field • 3.6 s Secondhand Ghost • Hull hit",
+        "sheet": "GUNNERY",
+        "hull": 100,
+        "tank": 30,
+        "rows": [
+          [
+            "primary",
+            "Point defence SPACE"
+          ],
+          [
+            "spot",
+            "Mark target F"
+          ],
+          [
+            "next",
+            "Next target T"
+          ],
+          [
+            "look",
+            "Next lookout 5"
+          ],
+          [
+            "",
+            "Intercept recharging / 2 s"
+          ],
+          [
+            "",
+            "FOCUS / Z"
+          ],
+          [
+            "area:0",
+            "Bow"
+          ],
+          [
+            "area:1",
+            "Hull LOCKED"
+          ],
+          [
+            "area:2",
+            "Stern"
+          ],
+          [
+            "area:3",
+            "Keel"
+          ],
+          [
+            "area:4",
+            "Ion drive"
+          ],
+          [
+            "area:5",
+            "Fore curtain"
+          ],
+          [
+            "area:6",
+            "Aft curtain"
+          ],
+          [
+            "",
+            "AMMUNITION / X"
+          ],
+          [
+            "kind:0",
+            "Cannon ARMED"
+          ],
+          [
+            "kind:1",
+            "Missile"
+          ],
+          [
+            "kind:2",
+            "Repeater"
+          ],
+          [
+            "kind:3",
+            "Solar laser"
+          ]
+        ],
+        "shot": "cooldown-Beacon.jpg"
+      }
+    },
+    "control": {
+      "ms": 20219,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "2.9 S / 68 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Keelwing • Hull hit Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30,
+        "shot": "control-Rook.jpg"
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "Hull breached • losing air Interception field • 3.6 s",
+        "sheet": "GUNNERY",
+        "hull": 76,
+        "tank": 30,
+        "rows": [
+          [
+            "primary",
+            "Point defence SPACE"
+          ],
+          [
+            "spot",
+            "Mark target F"
+          ],
+          [
+            "next",
+            "Next target T"
+          ],
+          [
+            "look",
+            "Next lookout 5"
+          ],
+          [
+            "",
+            "Intercept recharging / 1 s"
+          ],
+          [
+            "",
+            "FOCUS / Z"
+          ],
+          [
+            "area:0",
+            "Bow"
+          ],
+          [
+            "area:1",
+            "Hull LOCKED"
+          ],
+          [
+            "area:2",
+            "Stern"
+          ],
+          [
+            "area:3",
+            "Keel"
+          ],
+          [
+            "area:4",
+            "Ion drive"
+          ],
+          [
+            "area:5",
+            "Fore curtain"
+          ],
+          [
+            "area:6",
+            "Aft curtain"
+          ],
+          [
+            "",
+            "AMMUNITION / X"
+          ],
+          [
+            "kind:0",
+            "Cannon ARMED"
+          ],
+          [
+            "kind:1",
+            "Missile"
+          ],
+          [
+            "kind:2",
+            "Repeater"
+          ],
+          [
+            "kind:3",
+            "Solar laser"
+          ]
+        ]
+      }
+    },
+    "second": {
+      "ms": 21437,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 108 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACECANNON",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "1.7 S / 68 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Keelwing • Hull hit Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 4 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "Interception field • 3.6 s Deploying nanite tool • Hull",
+        "sheet": "GUNNERY",
+        "hull": 76,
+        "tank": 30,
+        "rows": [
+          [
+            "primary",
+            "Point defence SPACE"
+          ],
+          [
+            "spot",
+            "Mark target F"
+          ],
+          [
+            "next",
+            "Next target T"
+          ],
+          [
+            "look",
+            "Next lookout 5"
+          ],
+          [
+            "",
+            "Intercept recharging / 6 s"
+          ],
+          [
+            "",
+            "FOCUS / Z"
+          ],
+          [
+            "area:0",
+            "Bow"
+          ],
+          [
+            "area:1",
+            "Hull LOCKED"
+          ],
+          [
+            "area:2",
+            "Stern"
+          ],
+          [
+            "area:3",
+            "Keel"
+          ],
+          [
+            "area:4",
+            "Ion drive"
+          ],
+          [
+            "area:5",
+            "Fore curtain"
+          ],
+          [
+            "area:6",
+            "Aft curtain"
+          ],
+          [
+            "",
+            "AMMUNITION / X"
+          ],
+          [
+            "kind:0",
+            "Cannon ARMED"
+          ],
+          [
+            "kind:1",
+            "Missile"
+          ],
+          [
+            "kind:2",
+            "Repeater"
+          ],
+          [
+            "kind:3",
+            "Solar laser"
+          ]
+        ]
+      }
+    },
+    "missile": {
+      "ms": 23793,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACEMISSILE",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "6.6 S / 67 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 4 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Robot working • hands free Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      }
+    },
+    "third": {
+      "ms": 30968,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 3 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACEREPEATER",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 67 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "repeater": {
+      "ms": 31172,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACEREPEATER",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "1.0 S / 66 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 3 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      }
+    },
+    "fourth": {
+      "ms": 37314,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESOLAR LASER",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "READY / 66 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Hull sealed • outer skin exposed",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 2 FLARES / 0% SAIL",
+        "alarm": "1 AIR LEAK • SEALING",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30,
+        "shot": "fourth-Beacon.jpg"
+      }
+    },
+    "laser": {
+      "ms": 40125,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / STARBOARD 1",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESOLAR LASER",
+        "secondary": "FNEXT ROUND",
+        "sector": "ZHULL",
+        "guide": "E Leave station / X round · Arrows trim",
+        "readiness": "3.0 S / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 2 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Hull sealed • outer skin exposed Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      }
+    },
+    "helm-clear": {
+      "ms": 42725,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 2 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Hull sealed • outer skin exposed",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "fifth": {
+      "ms": 43622,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 1 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s Hull sealed • outer skin exposed",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      }
+    },
+    "repeat": {
+      "ms": 44181,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / STERN WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 1 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30,
+        "shot": "repeat-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "helm-field": {
+      "ms": 44993,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 69 ROUNDS / 1 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30,
+        "shot": "helm-field-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Shot deflected Battery 2",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "helm-expired": {
+      "ms": 48128,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 69 ROUNDS / 1 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30,
+        "shot": "helm-expired-Beacon.jpg"
+      }
+    },
+    "sixth": {
+      "ms": 50127,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 0 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "dry": {
+      "ms": 57739,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 69 ROUNDS / 0 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Use an available lookout with charged countermeasures",
+        "log": "",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30,
+        "shot": "dry-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "barred": {
+      "ms": 79926,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 69 ROUNDS / 0 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "Port closed until combat ends",
+        "log": "",
+        "sheet": "",
+        "hull": 76,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Robot working • hands free",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "docked": {
+      "ms": 83229,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 76% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEMARKET",
+        "secondary": "FCAST OFF",
+        "sector": "ZHULL",
+        "guide": "G market · O undock",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "ANCHORAGE • SERVICED",
+        "toast": "",
+        "log": "Anchorage • repairs and supplies • +0 cr Deploying nanite tool • Hull",
+        "sheet": "TRADE",
+        "hull": 100,
+        "tank": 30,
+        "rows": [
+          [
+            "",
+            "250 CR / 0 IN HOLD"
+          ],
+          [
+            "",
+            "No contract"
+          ],
+          [
+            "dock",
+            "Cast off O"
+          ],
+          [
+            "market",
+            "Enter market G"
+          ]
+        ],
+        "shot": "docked-Beacon.jpg"
+      }
+    },
+    "restocked": {
+      "ms": 83575,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 70 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "Interception field • 3.6 s Clear of Anchorage",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Iron · 2",
+        "dist": "161 M",
+        "detail": "10 S · 84 CR",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      }
+    },
+    "lance": {
+      "ms": 90176,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 112 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZION DRIVE",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "READY / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 91,
+        "tank": 30
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 115 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 91% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 70 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "",
+        "toast": "",
+        "log": "",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "board": {
+      "ms": 91346,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 105 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEREPEL BOARDER",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "ROOK / 240 HP / 11.0 M · READY",
+        "alarm": "HOSTILE ABOARD",
+        "toast": "",
+        "log": "Rook boarded Keelwing Drive damaged",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30,
+        "shot": "board-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / BOARDING",
+        "health": "240 HP ROOK",
+        "radio": "V HOLD TO TALK · 110 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZION DRIVE",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "readiness": "BEACON / 240 HP / 11.0 M · READY",
+        "alarm": "BOARDING • 30 S",
+        "toast": "",
+        "log": "Rook boarded Keelwing Keelwing • Drive hit",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "sidearm": {
+      "ms": 91618,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 105 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEREPEL BOARDER",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "ROOK / 191 HP / 11.0 M · 0.5 S",
+        "alarm": "HOSTILE ABOARD",
+        "toast": "",
+        "log": "Beacon hit Rook Rook boarded Keelwing",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30,
+        "shot": "sidearm-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / BOARDING",
+        "health": "191 HP ROOK",
+        "radio": "V HOLD TO TALK · 110 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZION DRIVE",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "readiness": "BEACON / 240 HP / 11.0 M · READY",
+        "alarm": "BOARDING • 30 S",
+        "toast": "",
+        "log": "Beacon hit Rook Rook boarded Keelwing",
+        "sheet": "",
+        "hull": 100,
+        "tank": 29.6,
+        "shot": "sidearm-Rook.jpg"
+      }
+    },
+    "repel": {
+      "ms": 92711,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEREPEL BOARDER",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "ROOK / 141 HP / 11.0 M · 0.5 S",
+        "alarm": "HOSTILE ABOARD",
+        "toast": "",
+        "log": "Beacon hit Rook Deploying nanite tool • Drive",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30,
+        "shot": "repel-Beacon.jpg"
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / BOARDING",
+        "health": "141 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZION DRIVE",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "readiness": "BEACON / 240 HP / 11.0 M · READY",
+        "alarm": "BOARDING • 29 S",
+        "toast": "",
+        "log": "Beacon hit Rook Deploying nanite tool • Drive",
+        "sheet": "",
+        "hull": 100,
+        "tank": 28.5
+      }
+    },
+    "duel-0": {
+      "ms": 93750,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / BOARDING",
+        "health": "60 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZION DRIVE",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "readiness": "BEACON / 240 HP / 11.0 M · READY",
+        "alarm": "BOARDING • 28 S",
+        "toast": "",
+        "log": "Beacon hit Rook Latch hit Rook",
+        "sheet": "",
+        "hull": 100,
+        "tank": 27.4
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEREPEL BOARDER",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "ROOK / 60 HP / 11.0 M · 0.6 S",
+        "alarm": "HOSTILE ABOARD",
+        "toast": "",
+        "log": "Beacon hit Rook Latch hit Rook",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "duel-1": {
+      "ms": 94666,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / BOARDING",
+        "health": "10 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZION DRIVE",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "readiness": "BEACON / 240 HP / 11.0 M · READY",
+        "alarm": "BOARDING • 27 S",
+        "toast": "",
+        "log": "Beacon hit Rook Beacon hit Rook",
+        "sheet": "",
+        "hull": 100,
+        "tank": 26.5
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEREPEL BOARDER",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "ROOK / 60 HP / 11.0 M · READY",
+        "alarm": "HOSTILE ABOARD",
+        "toast": "",
+        "log": "Beacon hit Rook Latch hit Rook",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "duel-2": {
+      "ms": 95084,
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "0 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZION DRIVE",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "13.2 S / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "MEDBAY · 11 S",
+        "toast": "",
+        "log": "Rook down Keelwing • Drive hit",
+        "sheet": "",
+        "hull": 100,
+        "tank": 26.1
+      },
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "0.2 S / 70 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "DISABLED • CHECK REPAIRS",
+        "toast": "Close to blade range or use a ranked sidearm",
+        "log": "Latch hit Rook Robot working • hands free",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      }
+    },
+    "down": {
+      "ms": 95403,
+      "Beacon": {
+        "ownCode": "HULL 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "CAPTAIN / BOW WATCH",
+        "health": "240 HP BEACON",
+        "radio": "V HOLD TO TALK · 120 FPS · 1 LINK",
+        "target": "Secondhand Ghost",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL",
+        "guide": "E Leave station / L flare · F mark",
+        "readiness": "READY / 70 ROUNDS / 5 FLARES / 0% SAIL",
+        "alarm": "DISABLED • CHECK REPAIRS",
+        "toast": "Close to blade range or use a ranked sidearm",
+        "log": "Latch hit Rook Robot working • hands free",
+        "sheet": "",
+        "hull": 100,
+        "tank": 30
+      },
+      "Rook": {
+        "ownCode": "HULL 24 / #34",
+        "ownName": "Secondhand Ghost",
+        "berth": "CAPTAIN / HELM",
+        "health": "0 HP ROOK",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "target": "Keelwing",
+        "dist": "52 M",
+        "detail": "DISABLED · 100% HULL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZION DRIVE",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "readiness": "13.0 S / 65 ROUNDS / 6 FLARES / 0% SAIL",
+        "alarm": "MEDBAY · 11 S",
+        "toast": "",
+        "log": "Rook down Keelwing • Drive hit",
+        "sheet": "",
+        "hull": 100,
+        "tank": 26.1,
+        "shot": "down-Rook.jpg"
+      }
+    }
+  },
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: Missing advertised 14 s mark\n    at audit (file:///D:/space%20pirates/Tests/Lookout/audit.mjs:41:3)\n    at file:///D:/space%20pirates/Playtest/qa/screen.mjs:304:16"
+  ],
+  "passed": false,
+  "sha256": {
+    "dll": "98839ef31097c481215ad110d3d0fef292fd20004c9c6c2068b724cf21fc2317",
+    "flight": "41298de7c7625359dfee184c79535de61c8c29f0451480903b8e7fb2dc2b7604"
+  },
+  "args": [
+    "SolarCutthroats.dll",
+    "--site",
+    "D:\\space pirates\\Evidence\\ScreenQA\\2026-12-29T09-28-04-953Z-JfaL9g\\temp\\Stage-H\\Flight",
+    "--no-browser",
+    "--port",
+    "39427",
+    "--saves",
+    "D:\\space pirates\\Evidence\\ScreenQA\\2026-12-29T09-28-04-953Z-JfaL9g\\saves"
+  ],
+  "pid": 39948,
+  "matchPort": 61992,
+  "chrome": "159.0.8154.113",
+  "rearm": [
+    {
+      "elapsed": 4662,
+      "stock": 3,
+      "toast": "Use an available lookout with charged countermeasures",
+      "log": "Interception field • 3.6 s"
+    },
+    {
+      "elapsed": 4962,
+      "stock": 3,
+      "toast": "Use an available lookout with charged countermeasures",
+      "log": "Interception field • 3.6 s"
+    },
+    {
+      "elapsed": 5257,
+      "stock": 3,
+      "toast": "Use an available lookout with charged countermeasures",
+      "log": "Interception field • 3.6 s"
+    },
+    {
+      "elapsed": 5553,
+      "stock": 3,
+      "toast": "Use an available lookout with charged countermeasures",
+      "log": ""
+    },
+    {
+      "elapsed": 5850,
+      "stock": 3,
+      "toast": "Use an available lookout with charged countermeasures",
+      "log": ""
+    },
+    {
+      "elapsed": 6146,
+      "stock": 2,
+      "toast": "Use an available lookout with charged countermeasures",
+      "log": "Interception field • 3.6 s"
+    }
+  ],
+  "sights": {
+    "markPixels": 213,
+    "boardOverlap": 1,
+    "sidearmOverlap": 1,
+    "impact": {
+      "active-Rook": {
+        "cyan": 188,
+        "amber": 167
+      },
+      "intercept-Rook": {
+        "cyan": 188,
+        "amber": 168
+      },
+      "expired-Rook": {
+        "cyan": 188,
+        "amber": 174
+      },
+      "control-Rook": {
+        "cyan": 200,
+        "amber": 322
+      }
+    }
+  },
+  "stopped": true,
+  "ended": "2026-12-29T09:29:40.561Z"
+}

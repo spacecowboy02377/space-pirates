@@ -1,0 +1,12 @@
+--- a/Tests/PrivateCard/check.mjs
++++ b/Tests/PrivateCard/check.mjs
+@@ -58,7 +58,7 @@
+       /3–12 hands/,/including you/i,/8–48/,/28777/,/only with invitees/i,/not encrypted/,/HOST\.cmd.*Join crew.*rival ship.*HUD #/i],
+     joiner: [/127\.0\.0\.1/,/Host address/,/Join the host’s crew.*host’s current ship/,
+-      /Join by ship number.*HUD #.*1–2147483647.*digits only/,/Captain a rival ship.*opponent/,
++      /Join by ship number.*HUD #.*1–2147483647.*digits only/,/Captain a rival ship.*choose hull and crew.*opponent/i,
+       /HULL 02 \/ #38.*enter 38.*02/,/Join voyage/,/held hand.*first/i,/12 berths/,/Relief/,
+-      /32 players.*host.*31 guests/,/12 hulls.*AI.*rescue/,/12 berths.*32 players/],
++      /32 players.*host.*31 guests.*32 guests with HOST\.cmd/,/12 hulls.*AI.*rescue/,/12 berths.*32 players/],
+     voice: [/Hold V/,/54 m/,/rivals/i,/market/i,/permission/i],
+     gunner: [/No arc/,/Hand off the gun/,/Space/,/hired guns/i],

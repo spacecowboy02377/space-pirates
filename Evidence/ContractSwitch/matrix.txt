@@ -1,0 +1,72 @@
+D:/space pirates/Tests/ContractSwitch
+$ DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=true dotnet run -c Release --disable-build-servers
+#02 Raid sign only -> Free dock: 250 cr, progress=0, ships=1, offered=[]
+FAIL Clean port exit with no refits: Raid -> Free: no playable replacement offered after a clean port exit
+  Raid banked {"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false}
+  Free factor: 55 CR   /   0 IN HOLD  | Take a prize • pending  | Cast off O | WALK FORWARD TO A STALL • A / D TO CROSS  | LEFT  /  SHIPWRIGHT     •     CENTRE  /  ARMOURER     •     RIGHT  /  FACTOR  | Signed • Take a prize +175 cr
+  1: rule=True offered=[] after={"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false} notice='Visit the factor with no active contract'
+FAIL Raid -> Free -> Iron: pending prize blocks the ore contract at the Free sail factor
+  Free banked {"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false}
+  Free factor: 55 CR   /   0 IN HOLD  | Take a prize • pending  | Cast off O | WALK FORWARD TO A STALL • A / D TO CROSS  | LEFT  /  SHIPWRIGHT     •     CENTRE  /  ARMOURER     •     RIGHT  /  FACTOR  | Signed • Take a prize +175 cr
+  2: rule=True offered=[] after={"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false} notice='Visit the factor with no active contract'
+FAIL Free -> Free -> Gold: pending prize blocks the ore contract at the Free sail factor
+  Duplicate: Solo design 02 is already in use. Leave the other voyage or choose another ship.
+  Independent relaunch: #02 (55 cr, job 3), #05 (115 cr, job 1)
+PASS Concurrent same design refusal; other design allowed; sequential reuse
+  Private #02 host: 332 cr, guest: 192 cr job=2, rival #02: 250 cr
+  Restored solo, both files unchanged: {"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false}
+PASS Solo Raid -> private host + crew + rejoin + same design rival -> solo Free
+  Take a prize: unrelated iron +84 cr; saved {"credits":139,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false}
+PASS Prize + wrong cargo, four changes of waters
+  Iron run: abandoned cut -> Raid dock 10 cr; Free delivery +84+175 = 269 cr
+PASS Iron run Raid -> Free -> Raid -> Free -> Raid
+  Gold run: abandoned cut -> Raid dock 10 cr; Free delivery +185+175 = 370 cr
+PASS Gold run Raid -> Free -> Raid -> Free -> Raid
+  #02 accept: at sea -> Free dock 55 cr; recapture +160+175 = 390 cr
+  #02 explicit primary damage: recovered=True, credits=55, job=3, offered=[]
+PASS #02 Free -> Raid -> Free -> Raid prize + backup recovery
+  #05 execute: at sea -> Free dock 55 cr; recapture +205+175 = 435 cr
+  #05 explicit primary damage: recovered=True, credits=55, job=3, offered=[]
+PASS #05 Free -> Raid -> Free -> Raid prize + backup recovery
+  #10 accept: at sea -> Free dock 55 cr; recapture +160+175 = 390 cr
+  #10 explicit primary damage: recovered=True, credits=55, job=3, offered=[]
+PASS #10 Free -> Raid -> Free -> Raid prize + backup recovery
+  #24 execute: at sea -> Free dock 55 cr; recapture +205+175 = 435 cr
+  #24 explicit primary damage: recovered=True, credits=55, job=3, offered=[]
+PASS #24 Free -> Raid -> Free -> Raid prize + backup recovery
+9/12 passed
+exit=1
+
+$ sha256sum *.cs *.csproj NuGet.Config global.json ../../Unity/Assets/Scripts/{Simulation,Session}/*.cs
+e7615fab7d482e4b9df2e2b221f93a73c69481091cdc8cc87266046c4781b801 *AtSea.cs
+208e583563a3e58a8afe9ba10f5293d96b4e26b5aaa82e310b23e0bc90c0cd75 *Isolation.cs
+f855b66737416ad6ea6e718cca7797694edc3920826d5c9d5b89147a201df4bb *Program.cs
+3c6f9150256349d542e9e1deed3f1eb4b22c54e34fc610e0c2a971233f08ce20 *Voyage.cs
+dcb4f60e542a3811bf272a4a629304e84503f96cae445c2ca72dff4a7fd48feb *ContractSwitch.csproj
+964302159308872b9729e1828a1ba897f30634f7bd751cde11ea8e6fed8cfb97 *NuGet.Config
+7c0acd051f98e1d735d8f7f5711f1568ac0e6193ecb56223897e2e5696534f5b *global.json
+1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918 *../../Unity/Assets/Scripts/Simulation/CombatGeometry.cs
+667c3f89e39ef7238e00fb796c0a54e9c7b28d24844fe962a0719c90badae8f0 *../../Unity/Assets/Scripts/Simulation/Damage.cs
+442821e5266f60f3b2cf006730d827052acbb9aa0d193a42c2952d3904875e16 *../../Unity/Assets/Scripts/Simulation/Exchange.cs
+f440a2978832a5e868d13ff9727dd795c7355ec2e5c47199b62d0863d234c533 *../../Unity/Assets/Scripts/Simulation/Fleet.cs
+9d760089798eb1c6fa7101b8e981c01b9706b52f13c9bfa1646312d384044d69 *../../Unity/Assets/Scripts/Simulation/Guns.cs
+3953f5fdb2a2e80248ed7fd86493f22111d0c074d9ec26730e39513b946ab92b *../../Unity/Assets/Scripts/Simulation/Navigation.cs
+dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99 *../../Unity/Assets/Scripts/Simulation/PilotBook.cs
+359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082 *../../Unity/Assets/Scripts/Simulation/Population.cs
+67412a686e679d2333579ea585acd7350ea27b8c8b6e0051d4a19a223f61a1a2 *../../Unity/Assets/Scripts/Simulation/Prize.cs
+6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d *../../Unity/Assets/Scripts/Simulation/Space.cs
+0730225f0016ef487669f528d1aeda748d71fc9b9372c8b17233ed065bd666bc *../../Unity/Assets/Scripts/Simulation/WalkUp.cs
+16971c76ff6d5c0282def620d8bcb25573a28ac93b9836e829bd4ee5515865db *../../Unity/Assets/Scripts/Simulation/Watch.cs
+0b7b0a4d137ae0a18b37ea8d0fe8876eb86577cb74ca5dbbc7031b4b18558f66 *../../Unity/Assets/Scripts/Session/Codec.cs
+58487d187d50bd852ad7ef836fd47fafc68d229b6e2ececf09f4185e2f20a580 *../../Unity/Assets/Scripts/Session/Direct.cs
+c3f8b50df83c7e6f96d496e723f648f5d3ba288614ffea6ce40bde0c16c10c2a *../../Unity/Assets/Scripts/Session/Explain.cs
+fb804e49adfb274cd7bdba6b88e9d2f056ecc873c664e55dd8b2aee58627b596 *../../Unity/Assets/Scripts/Session/FirstWatch.cs
+68f8ea064dd3dfff343054928015845747ff57ac7bed3b2af60017b8020eee4e *../../Unity/Assets/Scripts/Session/GameSession.cs
+cff64dd73e11e8e14ffb7949e7834efd5a63b9f9b2777d249fc699c8f6db4eb4 *../../Unity/Assets/Scripts/Session/GunDirector.cs
+63463b9bbdc37646b8fd98e264e907098df087d34bf5fcff9677f53752fffe58 *../../Unity/Assets/Scripts/Session/Instruments.cs
+a4d53a0b5a1466cdef0ff586832399dbdd94bdd37ba0bec26e238682a0ebf3f4 *../../Unity/Assets/Scripts/Session/Panels.cs
+700cedf82f872037917d31d86ea25d86484a1c4aa9306227586633e00d71082d *../../Unity/Assets/Scripts/Session/ShipLog.cs
+6bb9d4fcf5c9e1b0efb398915bde2fb7333102a0a1d76d995c2384b8b446dee1 *../../Unity/Assets/Scripts/Session/SoloSlot.cs
+9d3bf1356963bb5505e117ca169827113a3e97722829f3e7a14f39e617808c09 *../../Unity/Assets/Scripts/Session/Telemetry.cs
+fd39295babe367cac51d1ed8de7e930188da2c4a279b386ec2a664d2edcef046 *../../Unity/Assets/Scripts/Session/Triage.cs
+20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29 *../../Unity/Assets/Scripts/Session/VoyageFile.cs

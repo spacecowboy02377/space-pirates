@@ -1,0 +1,1116 @@
+{
+  "started": "2026-12-29T08:45:28.644Z",
+  "executable": "D:\\space pirates\\Builds\\Milestones\\Flight-03\\Builds\\Playtest\\SolarCutthroats.exe",
+  "origin": "http://127.0.0.1:39421",
+  "saves": "D:\\space pirates\\Evidence\\Plunder\\2026-12-29T08-45-28-641Z-B3Dr6w\\saves",
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "result": "PASS",
+  "inputs": [
+    {
+      "ms": 2304,
+      "who": "miner",
+      "input": "Sound off; Lean; Cobalt; hull 5; Free sail; host match; private 51601; launch"
+    },
+    {
+      "ms": 5232,
+      "who": "captain",
+      "input": "Sound off; Lean; Flint; hull 10; Free sail; join rival; private 51601; launch"
+    },
+    {
+      "ms": 7843,
+      "who": "officer",
+      "input": "Sound off; Lean; Wren; hull 2; Free sail; join ship #34; private 51601; launch"
+    },
+    {
+      "ms": 9622,
+      "who": "officer",
+      "input": "j"
+    },
+    {
+      "ms": 9783,
+      "who": "miner",
+      "input": "n"
+    },
+    {
+      "ms": 9784,
+      "who": "captain",
+      "input": "n"
+    },
+    {
+      "ms": 10174,
+      "who": "officer",
+      "input": "j"
+    },
+    {
+      "ms": 10178,
+      "who": "miner",
+      "input": "Enter"
+    },
+    {
+      "ms": 10178,
+      "who": "captain",
+      "input": "Enter"
+    },
+    {
+      "ms": 13312,
+      "who": "miner",
+      "input": "m"
+    },
+    {
+      "ms": 14646,
+      "who": "captain",
+      "input": "m"
+    },
+    {
+      "ms": 14975,
+      "who": "captain",
+      "input": "t"
+    },
+    {
+      "ms": 14975,
+      "who": "officer",
+      "input": "t"
+    },
+    {
+      "ms": 15129,
+      "who": "captain",
+      "input": "k"
+    },
+    {
+      "ms": 15131,
+      "who": "captain",
+      "input": "Click area:4"
+    },
+    {
+      "ms": 15397,
+      "who": "captain",
+      "input": "k"
+    },
+    {
+      "ms": 15399,
+      "who": "captain",
+      "input": "S down"
+    },
+    {
+      "ms": 18655,
+      "who": "captain",
+      "input": "S up"
+    },
+    {
+      "ms": 18656,
+      "who": "captain",
+      "input": "c"
+    },
+    {
+      "ms": 18657,
+      "who": "officer",
+      "input": "5"
+    },
+    {
+      "ms": 18990,
+      "who": "officer",
+      "input": "f"
+    },
+    {
+      "ms": 23710,
+      "who": "captain",
+      "input": "Space"
+    },
+    {
+      "ms": 24183,
+      "who": "captain",
+      "input": "b"
+    },
+    {
+      "ms": 24183,
+      "who": "officer",
+      "input": "b"
+    },
+    {
+      "ms": 24867,
+      "who": "captain",
+      "input": "f"
+    },
+    {
+      "ms": 24868,
+      "who": "officer",
+      "input": "f"
+    },
+    {
+      "ms": 24868,
+      "who": "miner",
+      "input": "f"
+    },
+    {
+      "ms": 25689,
+      "who": "captain",
+      "input": "f"
+    },
+    {
+      "ms": 25689,
+      "who": "officer",
+      "input": "f"
+    },
+    {
+      "ms": 25690,
+      "who": "miner",
+      "input": "f"
+    },
+    {
+      "ms": 26515,
+      "who": "captain",
+      "input": "f"
+    },
+    {
+      "ms": 26516,
+      "who": "miner",
+      "input": "f"
+    },
+    {
+      "ms": 26516,
+      "who": "officer",
+      "input": "f"
+    },
+    {
+      "ms": 27347,
+      "who": "captain",
+      "input": "Space"
+    },
+    {
+      "ms": 27788,
+      "who": "captain",
+      "input": "Click execute"
+    },
+    {
+      "ms": 28366,
+      "who": "captain",
+      "input": "j"
+    },
+    {
+      "ms": 28368,
+      "who": "captain",
+      "input": "p"
+    },
+    {
+      "ms": 32833,
+      "who": "captain",
+      "input": "o"
+    },
+    {
+      "ms": 58662,
+      "who": "officer",
+      "input": "o"
+    },
+    {
+      "ms": 59198,
+      "who": "captain",
+      "input": "o"
+    },
+    {
+      "ms": 59739,
+      "who": "captain",
+      "input": "o"
+    },
+    {
+      "ms": 59978,
+      "who": "captain",
+      "input": "o"
+    },
+    {
+      "ms": 60593,
+      "who": "miner",
+      "input": "Escape"
+    },
+    {
+      "ms": 60620,
+      "who": "miner",
+      "input": "End hosted match"
+    }
+  ],
+  "shots": [
+    {
+      "stage": "01-chart",
+      "who": "miner",
+      "file": "01-chart-miner.png",
+      "ms": 9875,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "detail": "10 S · 84 CR",
+        "speeds": "SOL +92 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 17°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "01-chart",
+      "who": "captain",
+      "file": "01-chart-captain.png",
+      "ms": 9875,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "240 HP FLINT",
+        "target": "Iron · 2",
+        "dist": "161 M",
+        "detail": "10 S · 84 CR",
+        "speeds": "SOL +92 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 35°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Wren signed on Flint signed on",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "01-chart",
+      "who": "officer",
+      "file": "01-chart-officer.png",
+      "ms": 9875,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / LOWER DECK",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "52 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "speeds": "SOL +92 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 90°",
+        "alarm": "",
+        "toast": "I stations · 4 battery · H repairs · V voice",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "E Climb to deck / WASD move · R patch",
+        "log": "Wren signed on Flint signed on",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEREPAIR",
+        "secondary": "FREFILL SUIT",
+        "sector": "ZHULL",
+        "sheet": "CREW",
+        "choices": "Raise mutiny HOSTILE YOUR CREW Flint CAPTAIN 240 Latch • AI OFFICER 160 Cinder • AI DECKHAND 120 Wren OFFICER 160"
+      }
+    },
+    {
+      "stage": "02-race",
+      "who": "miner",
+      "file": "02-race-miner.png",
+      "ms": 10438,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "134 M",
+        "detail": "10 S · 84 CR",
+        "speeds": "SOL +94 / ALT 285 m / 25.1 m/s",
+        "bearing": "STARBOARD 11°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "PILOT ENGAGED",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 98% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSTOP COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "02-race",
+      "who": "captain",
+      "file": "02-race-captain.png",
+      "ms": 10438,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "240 HP FLINT",
+        "target": "Iron · 2",
+        "dist": "160 M",
+        "detail": "10 S · 84 CR",
+        "speeds": "SOL +95 / ALT 285 m / 13.5 m/s",
+        "bearing": "STARBOARD 28°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "PILOT ENGAGED",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Wren signed on Flint signed on",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 87% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSTOP COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "03-contested",
+      "who": "miner",
+      "file": "03-contested-miner.png",
+      "ms": 14804,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "11 M",
+        "detail": "10 S · 84 CR",
+        "speeds": "SOL +97 / ALT 285 m / 0.1 m/s",
+        "bearing": "PORT 33°",
+        "alarm": "EXTRACTING • STAY WITHIN 54 M",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Cutting iron",
+        "meterText": "EXTRACT IRON / 14%",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "03-contested",
+      "who": "captain",
+      "file": "03-contested-captain.png",
+      "ms": 14804,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "240 HP FLINT",
+        "target": "Iron · 2",
+        "dist": "26 M",
+        "detail": "10 S · 84 CR",
+        "speeds": "SOL +92 / ALT 285 m / 4.3 m/s",
+        "bearing": "STARBOARD 8°",
+        "alarm": "",
+        "toast": "Stop within 54 m of an unclaimed deposit",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "04-loaded",
+      "who": "miner",
+      "file": "04-loaded-miner.png",
+      "ms": 23364,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 84 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "11 M",
+        "detail": "90 S RECHARGE",
+        "speeds": "SOL +86 / ALT 285 m / 0.0 m/s",
+        "bearing": "PORT 36°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Iron secured • dock for 84 cr",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "04-loaded",
+      "who": "captain",
+      "file": "04-loaded-captain.png",
+      "ms": 23364,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "240 HP FLINT",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "speeds": "SOL +64 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Silk Knife marked • lead assist",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FORDER VOLLEY",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "04-loaded",
+      "who": "officer",
+      "file": "04-loaded-officer.png",
+      "ms": 23364,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / BOW WATCH",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "UNDER SAIL · 100% HULL",
+        "speeds": "SOL +64 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "E Leave station / L flare · F mark",
+        "log": "Silk Knife marked • lead assist",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEPOINT DEFENCE",
+        "secondary": "FMARK TARGET",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "05-disabled",
+      "who": "miner",
+      "file": "05-disabled-miner.png",
+      "ms": 23948,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 84 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "11 M",
+        "detail": "90 S RECHARGE",
+        "speeds": "SOL +80 / ALT 285 m / 0.0 m/s",
+        "bearing": "PORT 36°",
+        "alarm": "DISABLED • CHECK REPAIRS",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Drive damaged Disabled • boarding possible",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "05-disabled",
+      "who": "captain",
+      "file": "05-disabled-captain.png",
+      "ms": 23948,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 118 FPS",
+        "health": "240 HP FLINT",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "DISABLED · 100% HULL",
+        "speeds": "SOL +58 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "B board · Disable the captain or take their surrender",
+        "log": "Silk Knife • Drive hit Storm lance",
+        "readiness": "17.9 S / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACESTORM LANCE",
+        "secondary": "FBOARD",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "06-boarding",
+      "who": "miner",
+      "file": "06-boarding-miner.png",
+      "ms": 24423,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 84 HOLD",
+        "radio": "V HOLD TO TALK · 118 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "11 M",
+        "detail": "89 S RECHARGE",
+        "speeds": "SOL +75 / ALT 285 m / 0.0 m/s",
+        "bearing": "PORT 36°",
+        "alarm": "HOSTILE ABOARD",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "2 below · 3 above · J choose target",
+        "log": "Flint boarded Silk Knife Wren boarded Silk Knife",
+        "readiness": "FLINT / 240 HP / 14.0 M · READY",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "06-boarding",
+      "who": "captain",
+      "file": "06-boarding-captain.png",
+      "ms": 24423,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / BOARDING",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 118 FPS",
+        "health": "240 HP FLINT",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "DISABLED · 100% HULL",
+        "speeds": "SOL +53 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "BOARDING • 30 S",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "log": "Flint boarded Silk Knife Wren boarded Silk Knife",
+        "readiness": "COBALT / 240 HP / 14.0 M · READY",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "06-boarding",
+      "who": "officer",
+      "file": "06-boarding-officer.png",
+      "ms": 24424,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / BOARDING",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "DISABLED · 100% HULL",
+        "speeds": "SOL +53 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "BOARDING • 30 S",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "2 below · 3 above · J choose target · B return",
+        "log": "Flint boarded Silk Knife Wren boarded Silk Knife",
+        "readiness": "COBALT / 240 HP / 14.0 M · READY",
+        "primary": "SPACECUTLASS",
+        "secondary": "FSIDEARM",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "07-terms",
+      "who": "miner",
+      "file": "07-terms-miner.png",
+      "ms": 27504,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 84 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "0 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "11 M",
+        "detail": "86 S RECHARGE",
+        "speeds": "SOL +34 / ALT 285 m / 0.0 m/s",
+        "bearing": "PORT 36°",
+        "alarm": "COLOURS STRUCK • 30 S",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "The boarding captain must decide",
+        "log": "Cobalt down Defenders yield • captain down",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEREVIEW CREW",
+        "secondary": "FCREW",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "07-terms",
+      "who": "captain",
+      "file": "07-terms-captain.png",
+      "ms": 27505,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / BOARDING",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "17 HP FLINT",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "SURRENDERED · 100% HULL",
+        "speeds": "SOL +10 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "ENEMY SURRENDERED • 30 S",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "Space to review · Accept the crew or claim the bounty",
+        "log": "Cobalt down Defenders yield • captain down",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEREVIEW TERMS",
+        "secondary": "FCREW",
+        "sector": "ZION DRIVE",
+        "sheet": "CREW",
+        "choices": "DECIDE THEIR FATE / 30 s Accept their crew FULL LOOT Claim bounty EXECUTE Withdraw to vessel B"
+      }
+    },
+    {
+      "stage": "08-prize",
+      "who": "miner",
+      "file": "08-prize-miner.png",
+      "ms": 28006,
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "ownName": "Silk Knife",
+        "berth": "DECKHAND / LOWER DECK",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "0 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "11 M",
+        "detail": "86 S RECHARGE",
+        "speeds": "SOL +28 / ALT 285 m / 0.0 m/s",
+        "bearing": "PORT 36°",
+        "alarm": "RESCUE SKIFF • 8 S",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "A fresh vessel awaits the surviving crew",
+        "log": "Cobalt down Defenders yield • captain down",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACERESCUE PENDING",
+        "secondary": "FCREW",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "08-prize",
+      "who": "captain",
+      "file": "08-prize-captain.png",
+      "ms": 28006,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 234 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "17 HP FLINT",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "PRIZE · 100% HULL",
+        "speeds": "SOL +2 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "PRIZE SECURED",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "J select a living crewmate to take command",
+        "log": "Silk Knife captured • appoint a captain Bounty claimed • Cobalt",
+        "readiness": "13.8 S / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEASSIGN CAPTAIN",
+        "secondary": "FCREW",
+        "sector": "ZION DRIVE",
+        "sheet": "CREW",
+        "choices": "Promote Latch GIVE PRIZE Flag: Silk Knife PRIZE ELIGIBLE FOR COMMAND Latch • AI OFFICER 160 Wren OFFICER 160 Cinder • AI DECKHAND 120"
+      }
+    },
+    {
+      "stage": "08-prize",
+      "who": "officer",
+      "file": "08-prize-officer.png",
+      "ms": 28006,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / LOWER DECK",
+        "wallet": "250 CR · 234 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "56 M",
+        "detail": "PRIZE · 100% HULL",
+        "speeds": "SOL +3 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 14°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "E Climb to deck / WASD move · R patch",
+        "log": "Silk Knife captured • appoint a captain Bounty claimed • Cobalt",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEREPAIR",
+        "secondary": "FREFILL SUIT",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "09-lockout",
+      "who": "captain",
+      "file": "09-lockout-captain.png",
+      "ms": 32993,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 234 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "17 HP FLINT",
+        "target": "Anchorage",
+        "dist": "91 M",
+        "detail": "LOCKOUT · 26 S",
+        "speeds": "SOL -24 / ALT 343 m / 30.0 m/s",
+        "bearing": "STARBOARD 2°",
+        "alarm": "",
+        "toast": "Port closed until combat ends",
+        "radarcap": "PILOT ENGAGED",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "Silk Knife captured • appoint a captain Bounty claimed • Cobalt",
+        "readiness": "8.9 S / 70 ROUNDS / 6 FLARES / 51% SAIL",
+        "primary": "SPACEDOCK",
+        "secondary": "FSTOP COURSE",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "10-refused",
+      "who": "miner",
+      "file": "10-refused-miner.png",
+      "ms": 58820,
+      "hud": {
+        "ownCode": "HULL 05 / #66",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "42 M",
+        "detail": "55 S RECHARGE",
+        "speeds": "SOL +66 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 81°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "10-refused",
+      "who": "captain",
+      "file": "10-refused-captain.png",
+      "ms": 58820,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 234 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "17 HP FLINT",
+        "target": "Anchorage",
+        "dist": "78 M",
+        "detail": "NEUTRAL PORT",
+        "speeds": "SOL -78 / ALT 345 m / 0.0 m/s",
+        "bearing": "STARBOARD 2°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEDOCK",
+        "secondary": "FSET COURSE",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "10-refused",
+      "who": "officer",
+      "file": "10-refused-officer.png",
+      "ms": 58820,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / LOWER DECK",
+        "wallet": "250 CR · 234 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "132 M",
+        "detail": "PRIZE · 100% HULL / −60 M",
+        "speeds": "SOL -78 / ALT 345 m / 0.0 m/s",
+        "bearing": "PORT 173°",
+        "alarm": "",
+        "toast": "Captain at helm • within 99 m of Anchorage",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "E Climb to deck / WASD move · R patch",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEREPAIR",
+        "secondary": "FREFILL SUIT",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "11-paid",
+      "who": "miner",
+      "file": "11-paid-miner.png",
+      "ms": 59362,
+      "hud": {
+        "ownCode": "HULL 05 / #66",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "42 M",
+        "detail": "55 S RECHARGE",
+        "speeds": "SOL +69 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 81°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "11-paid",
+      "who": "captain",
+      "file": "11-paid-captain.png",
+      "ms": 59362,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "367 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "240 HP FLINT",
+        "target": "Anchorage",
+        "dist": "78 M",
+        "detail": "NEUTRAL PORT",
+        "speeds": "SOL -79 / ALT 345 m / 0.0 m/s",
+        "bearing": "STARBOARD 2°",
+        "alarm": "ANCHORAGE • SERVICED",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "G market · O undock",
+        "log": "Anchorage • repairs and supplies • +117 cr",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMARKET",
+        "secondary": "FCAST OFF",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "11-paid",
+      "who": "officer",
+      "file": "11-paid-officer.png",
+      "ms": 59362,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / LOWER DECK",
+        "wallet": "367 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "132 M",
+        "detail": "PRIZE · 100% HULL / −60 M",
+        "speeds": "SOL -79 / ALT 345 m / 0.0 m/s",
+        "bearing": "PORT 173°",
+        "alarm": "ANCHORAGE • SERVICED",
+        "toast": "Captain at helm • within 99 m of Anchorage",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "E Climb to deck / WASD move · R patch",
+        "log": "Anchorage • repairs and supplies • +117 cr",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMARKET",
+        "secondary": "FCAST OFF",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "12-redock",
+      "who": "miner",
+      "file": "12-redock-miner.png",
+      "ms": 60212,
+      "hud": {
+        "ownCode": "HULL 05 / #66",
+        "ownName": "Silk Knife",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS · 2 LINK",
+        "health": "240 HP COBALT",
+        "target": "Iron · 2",
+        "dist": "42 M",
+        "detail": "54 S RECHARGE",
+        "speeds": "SOL +73 / ALT 285 m / 0.0 m/s",
+        "bearing": "STARBOARD 81°",
+        "alarm": "",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "W / S throttle · A / D steer · Q / E climb",
+        "log": "",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMINE",
+        "secondary": "FSET COURSE",
+        "sector": "ZHULL"
+      }
+    },
+    {
+      "stage": "12-redock",
+      "who": "captain",
+      "file": "12-redock-captain.png",
+      "ms": 60212,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "367 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 118 FPS",
+        "health": "240 HP FLINT",
+        "target": "Anchorage",
+        "dist": "78 M",
+        "detail": "NEUTRAL PORT",
+        "speeds": "SOL -81 / ALT 345 m / 0.0 m/s",
+        "bearing": "STARBOARD 2°",
+        "alarm": "ANCHORAGE • SERVICED",
+        "toast": "",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "G market · O undock",
+        "log": "Anchorage • repairs and supplies • +0 cr Clear of Anchorage",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMARKET",
+        "secondary": "FCAST OFF",
+        "sector": "ZION DRIVE"
+      }
+    },
+    {
+      "stage": "12-redock",
+      "who": "officer",
+      "file": "12-redock-officer.png",
+      "ms": 60212,
+      "hud": {
+        "ownCode": "HULL 10 / #34",
+        "ownName": "Shearwater",
+        "berth": "OFFICER / LOWER DECK",
+        "wallet": "367 CR · 0 HOLD",
+        "radio": "V HOLD TO TALK · 120 FPS",
+        "health": "160 HP WREN",
+        "target": "Silk Knife",
+        "dist": "132 M",
+        "detail": "PRIZE · 100% HULL / −60 M",
+        "speeds": "SOL -81 / ALT 345 m / 0.0 m/s",
+        "bearing": "PORT 173°",
+        "alarm": "ANCHORAGE • SERVICED",
+        "toast": "Captain at helm • within 99 m of Anchorage",
+        "radarcap": "TACTICAL / 600 M",
+        "guide": "E Climb to deck / WASD move · R patch",
+        "log": "Anchorage • repairs and supplies • +0 cr Clear of Anchorage",
+        "readiness": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+        "primary": "SPACEMARKET",
+        "secondary": "FCAST OFF",
+        "sector": "ZHULL"
+      }
+    }
+  ],
+  "errors": [],
+  "closed": true,
+  "pid": 50448,
+  "gamePort": 51601,
+  "browser": "159.0.8154.113",
+  "receipt": {
+    "iron": 84,
+    "firstCapture": 105,
+    "bounty": 45,
+    "gross": 234,
+    "receipts": {
+      "captain": {
+        "before": 250,
+        "after": 367,
+        "gain": 117
+      },
+      "officer": {
+        "before": 250,
+        "after": 367,
+        "gain": 117
+      },
+      "miner": {
+        "before": 250,
+        "after": 250,
+        "gain": 0
+      }
+    }
+  },
+  "exit": {
+    "status": null,
+    "signal": "SIGTERM"
+  },
+  "saveFiles": [],
+  "elapsedMs": 61269
+}

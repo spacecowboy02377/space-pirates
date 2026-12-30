@@ -1,0 +1,253 @@
+{
+  "diskDeg_50_10_1pct": [
+    0.0003494635341255699,
+    0.0004077390094966941,
+    0.0007501399779526419
+  ],
+  "disk": {
+    "width": 4096,
+    "height": 2048,
+    "peak": 52535.903999999995,
+    "peakXY": [
+      545,
+      379
+    ],
+    "bands": [
+      {
+        "fraction": 0.5,
+        "axis": {
+          "x": -0.3680511812154017,
+          "y": 0.8355864327317364,
+          "z": -0.4078402155754125
+        },
+        "pixels": 45,
+        "lonLatDeg": [
+          -132.06434629506765,
+          56.67695104190172
+        ],
+        "equivalentDiameterDeg": 0.493084453135894
+      },
+      {
+        "fraction": 0.1,
+        "axis": {
+          "x": -0.36804947320866416,
+          "y": 0.8355828000456907,
+          "z": -0.4078491995071559
+        },
+        "pixels": 73,
+        "lonLatDeg": [
+          -132.0635863072883,
+          56.67657217028747
+        ],
+        "equivalentDiameterDeg": 0.6280900232926024
+      },
+      {
+        "fraction": 0.01,
+        "axis": {
+          "x": -0.36804230887680933,
+          "y": 0.8355877984293818,
+          "z": -0.4078454241407719
+        },
+        "pixels": 92,
+        "lonLatDeg": [
+          -132.06329537466297,
+          56.677093478557495
+        ],
+        "equivalentDiameterDeg": 0.7050561033379025
+      }
+    ]
+  },
+  "key": {
+    "x": -0.40784412415305743,
+    "y": 0.8355830836306544,
+    "z": -0.36805445350397875
+  },
+  "method": "Offline RGBE + StaticSea/Three + managed references + D3D11 constant folding. No Unity import or GPU.",
+  "sha256": {
+    "Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "SkyFlight.hdr": "b031e44a0d6ed19bc72bc1b3211a82e48f57ac20b2f5d10c9d06aad40101eabc"
+  },
+  "rig": {
+    "api": {
+      "editor": "2022.3.57f1",
+      "hdrp": "14.0.11"
+    },
+    "editor": {
+      "sun": [
+        -0.407844156,
+        0.8355831,
+        -0.368054479
+      ],
+      "rim": [
+        0.6509868,
+        0.6742363,
+        0.3487429
+      ],
+      "policy": "registered"
+    },
+    "standalone": {
+      "sun": [
+        -0.407844156,
+        0.8355831,
+        -0.368054479
+      ],
+      "rim": [
+        0.6509868,
+        0.6742363,
+        0.3487429
+      ]
+    },
+    "axisErrorsDeg": {
+      "sun": 1.4410709247169796e-06,
+      "rim": 1.5985197672720994e-06
+    },
+    "assetPresent": true,
+    "yawDeg": 0,
+    "originalFallbackDiskErrorDeg": 0.0012177672035491734,
+    "unboundPreviewVsFallbackKeyDeg": 4.616601747201004e-06
+  },
+  "atlas": {
+    "projection": {
+      "frame": 3128,
+      "originalPx": [
+        686.1168553003604,
+        245.06112656227373
+      ],
+      "flightPx": [
+        1181.2110180117918,
+        843.5044937278445
+      ],
+      "candidatePx": [
+        1181.2129633084337,
+        843.5336870049354
+      ],
+      "offsetBeforePx": 776.6934360836324,
+      "offsetAfterPx": 0.029258017812674265,
+      "candidateFovDeg": 51
+    },
+    "samples": 33514,
+    "maxChannelErrorOverLocalPeak": 0.003898230442743081,
+    "solidAngleFluxRatioRGB": [
+      1.0003686121291577,
+      0.9999773551316137,
+      1.0002569027255295
+    ],
+    "outputToInputRows": [
+      [
+        -0.70497422,
+        -0.06236044,
+        -0.70648604
+      ],
+      [
+        -0.66779344,
+        0.39387319,
+        0.63159784
+      ],
+      [
+        0.23887919,
+        0.91704694,
+        -0.31931434
+      ]
+    ]
+  },
+  "lap": {
+    "samples": 37,
+    "maxAltDeltaDeg": 1.0497358609029561e-05,
+    "maxShadowDeltaDeg": 2.183340065187167e-05,
+    "geometricEarthOccultationMismatches": 0
+  },
+  "haze": {
+    "dxbcBytes": {
+      "vert": 11912,
+      "frag": 2140
+    },
+    "gain": 4.2,
+    "cases": [
+      {
+        "NdotL": -0.99,
+        "NdotV": 0.08,
+        "rgb": [
+          0.029009,
+          0.136925,
+          0.615
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": -0.19,
+        "NdotV": 0.04,
+        "rgb": [
+          0.123437,
+          0.120051,
+          0.358923
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": -0.1,
+        "NdotV": 0.1,
+        "rgb": [
+          0.435032,
+          0.309577,
+          0.652223
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": 0.0,
+        "NdotV": 0.1,
+        "rgb": [
+          0.980016,
+          0.587538,
+          0.831932
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": 0.22,
+        "NdotV": 0.25,
+        "rgb": [
+          0.08312,
+          0.196695,
+          0.462304
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": 0.49,
+        "NdotV": 0.07,
+        "rgb": [
+          0.092766,
+          0.58961,
+          1.402172
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": 0.99,
+        "NdotV": 0.09,
+        "rgb": [
+          0.086939,
+          0.579592,
+          1.382104
+        ],
+        "maxAbsDifference": 0.0
+      },
+      {
+        "NdotL": 0.4,
+        "NdotV": 0.9,
+        "rgb": [
+          4e-06,
+          2.2e-05,
+          5.2e-05
+        ],
+        "maxAbsDifference": 0.0
+      }
+    ]
+  },
+  "bearingDeg": 227.93567344642116,
+  "elevationDeg": 56.676601746692775,
+  "originalKeyDeltaDeg": 38.26174177354982,
+  "originalHazeDeltaDeg": 23.339724234338608,
+  "yawOnlyFloorDeg": 38.17658763669277
+}

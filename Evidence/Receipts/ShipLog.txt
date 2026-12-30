@@ -1,0 +1,21 @@
+cd Tests/ShipLog && export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_NOLOGO=1 DOTNET_CLI_USE_MSBUILD_SERVER=0 && dotnet build ShipLog.csproj -c Release --disable-build-servers --artifacts-path ../../Evidence/Receipts/build/ShipLog -p:UseSharedCompilation=false && dotnet ../../Evidence/Receipts/build/ShipLog/bin/ShipLog/release/ShipLog.dll
+Determining projects to restore...
+  All projects are up-to-date for restore.
+  ShipLog -> D:\space pirates\Evidence\Receipts\build\ShipLog\bin\ShipLog\release\ShipLog.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.43
+PASS shared delivery, credit split, individual purchases and contracts
+PASS confirmed deployments, fire, boarding and personal takedowns
+PASS surrender, capture, bounty, salvage, recapture and rank changes
+PASS suit, respawn, split, relaunch, air loss and joining a wreck
+PASS exile, rescue and mutiny distinguish loss from being downed
+PASS same-frame replays, late snapshots, new identity and reset
+PASS rapid dock, contract-only payment and evicted receipt
+PASS no snapshot mutation; 10000 unchanged views allocated 0 bytes
+PASS compact crew rows and stable prior summaries
+PASS remote readout waits for host settlement and serializes crew entries
+PASS personal takedown spans a rapid promotion without inherited claims

@@ -1,0 +1,95 @@
+faults: Bridge.cs cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118
+[
+  {
+    "test": "duplex",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 12,
+    "blocks": 11,
+    "maxAge": 201,
+    "oldTicks": 45,
+    "newFrame": -1,
+    "error": null,
+    "ms": 1614
+  },
+  {
+    "test": "switch",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 12,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 8,
+    "newFrame": 0,
+    "error": null,
+    "ms": 1463
+  },
+  {
+    "test": "reset",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": "read failure",
+    "ms": 44
+  },
+  {
+    "test": "cancel",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": null,
+    "ms": 256
+  },
+  {
+    "test": "close",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": null,
+    "ms": 1062
+  },
+  {
+    "test": "write-error",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": "write failure",
+    "ms": 126
+  },
+  {
+    "test": "voice-error",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 1,
+    "maxAge": 88,
+    "oldTicks": 4,
+    "newFrame": -1,
+    "error": "write failure",
+    "ms": 206
+  }
+]
+

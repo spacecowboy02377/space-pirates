@@ -1,0 +1,36 @@
+{
+  "before": {
+    "session": "f9b45c43738d80f79f62bdd1835ef7207d71124571c0e9e89414a4a2991b8813",
+    "passes": [
+      "PASS departing captain: queued, pre-notification, same axes after snapshot, release",
+      "PASS captured hull: boarding cabin to free prize helm, same four controls",
+      "PASS delayed snapshots, returning officer and abandoned link",
+      "PASS same rank helm change, pilot, neutral and fresh input",
+      "PASS gun, lookout, deck and crawlway transfers",
+      "PASS immediate market walk, purchase, dockside transfer and cast off",
+      "PASS foreign cabin return and defeated captain's new hull",
+      "PASS legacy sender, caller-owned orders, clamp and local input",
+      "PASS caller-owned orders and station precondition; manual keel sign 1, World.Act remains ship-local",
+      "PASS same remote order object across station acknowledgements",
+      "PASS watch -1 x=2.20 claim=16 install=106",
+      "PASS watch -1 x=-2.20 claim=16 install=106"
+    ]
+  },
+  "after": {
+    "session": "a019f4c87ae74910b06b5b30f6df941bdd71a77e5900cf01ed36623425436287",
+    "passes": [
+      "PASS departing captain: queued, pre-notification, same axes after snapshot, release",
+      "PASS captured hull: boarding cabin to free prize helm, same four controls",
+      "PASS delayed snapshots, returning officer and abandoned link",
+      "PASS same rank helm change, pilot, neutral and fresh input",
+      "PASS gun, lookout, deck and crawlway transfers",
+      "PASS immediate market walk, purchase, dockside transfer and cast off",
+      "PASS foreign cabin return and defeated captain's new hull",
+      "PASS legacy sender, caller-owned orders, clamp and local input",
+      "PASS caller-owned orders and station precondition; manual keel sign -1, World.Act remains ship-local",
+      "PASS same remote order object across station acknowledgements",
+      "PASS watch -1 x=2.20 claim=16 install=106",
+      "PASS watch -1 x=-2.20 claim=16 install=106"
+    ]
+  }
+}

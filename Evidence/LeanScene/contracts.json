@@ -1,0 +1,17 @@
+[
+  {
+    "command": "LEAN_BASE=1 node --test Tests/LeanScene/contract.test.mjs",
+    "exit_code": 1,
+    "tap": "TAP version 13\n# { checks: 90, workers: 45, handOffs: 32 }\n# Subtest: A damage refresh must not walk every draw mesh before scene render\nnot ok 1 - A damage refresh must not walk every draw mesh before scene render\n  ---\n  duration_ms: 78.3282\n  location: 'file:///D:/space%20pirates/Tests/LeanScene/contract.test.mjs:35:1'\n  failureType: 'testCodeFailure'\n  error: 'full mesh matrix compositions outside the renderer'\n  code: 'ERR_ASSERTION'\n  name: 'AssertionError'\n  expected: 0\n  actual: 1146\n  operator: 'strictEqual'\n  stack: |-\n    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/LeanScene/contract.test.mjs:42:10)\n    Test.runInAsyncScope (node:async_hooks:206:9)\n    Test.run (node:internal/test_runner/test:631:25)\n    Test.start (node:internal/test_runner/test:542:17)\n    startSubtest (node:internal/test_runner/harness:216:17)\n    process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n  ...\n# Subtest: Live pivot coordinates and inverse stay current before draw, held tick, handoff, repair and clear\nok 2 - Live pivot coordinates and inverse stay current before draw, held tick, handoff, repair and clear\n  ---\n  duration_ms: 115.3265\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 1\n# fail 1\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 959.9429"
+  },
+  {
+    "command": "node --test Tests/LeanScene/contract.test.mjs",
+    "exit_code": 0,
+    "tap": "TAP version 13\n# { checks: 90, workers: 45, handOffs: 32 }\n# Subtest: A damage refresh must not walk every draw mesh before scene render\nok 1 - A damage refresh must not walk every draw mesh before scene render\n  ---\n  duration_ms: 68.2712\n  ...\n# Subtest: Live pivot coordinates and inverse stay current before draw, held tick, handoff, repair and clear\nok 2 - Live pivot coordinates and inverse stay current before draw, held tick, handoff, repair and clear\n  ---\n  duration_ms: 91.4082\n  ...\n1..2\n# tests 2\n# suites 0\n# pass 2\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 883.4487"
+  },
+  {
+    "command": "node Tests/LeanScene/check-proposal.mjs",
+    "exit_code": 0,
+    "tap": "Dry run OK. Frozen module with proposal: 76f361eb1fd22d1e5840af432af35324cbb7f0e5cf884ace12380a5299c91375"
+  }
+]

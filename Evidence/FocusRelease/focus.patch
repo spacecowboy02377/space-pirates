@@ -1,0 +1,136 @@
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -155,6 +155,7 @@
+   const framed=!!ui.foe&&(ui.defending||h.room===2||h.room===6||this.cabin.visible)&&this.people.has(ui.foe)&&this.people.has(h.id);
+   const inTray=framed&&!!ui.tab;
+   const change=this.inTray!==inTray||this.wasDefending!==!!ui.defending||this.wasParked!==parked||this.lastRoom!==h.room||this.lastTrack!==tracking||this.lastVessel!==this.s.id||this.lastSlot!==h.slot;
++  if(change||!tracking||h.room!==1||ui.defending)this.trackedHull=0;
+   if(change){this.inTray=inTray;this.wasDefending=!!ui.defending;this.wasParked=parked;this.lastRoom=h.room;this.lastVessel=this.s.id;this.lastSlot=h.slot;this.lastTrack=tracking;this.post.step=0;}
+   const outside=h.room===7||h.room===2||h.room===6,walk=outside||this.cabin.visible||this.market.visible;
+   let up=v(0,1,0).applyQuaternion(r.quaternion),forward=v(0,0,1).applyQuaternion(r.quaternion),east=v(1,0,0).applyQuaternion(r.quaternion);
+@@ -183,6 +184,14 @@
+     if(ui.verticalSight)up=forward.multiplyScalar(aim.clone().sub(eye).dot(up)>0?-1:1);
+     at=aim;fov=h.room===3?34:47;
+    }else{
++    // Keep the last hull-relative bearing across an automatic fallback, not a world point we can sail past.
++    const prior=this.trackedHull&&this.trackedHull!==ui.locked&&ui.targetChoice!==ui.locked;
++    const old=prior&&this.packet.world.ships.find(s=>s.id===this.trackedHull);
++    if(prior&&(!old||old.mode===3||old.mode===4))d.copy(this.focusLocal).applyQuaternion(r.quaternion);
++    else{
++     if(this.trackedHull!==ui.locked)this.trackedHull=this.packet.world.ships?.some(s=>s.id===ui.locked)?ui.locked:0;
++     (this.focusLocal??=v()).set(d.dot(east),d.dot(up),d.dot(forward));
++    }
+     // Unnormalised shoulder vanishes at the pole; scale it with the close boom.
+     const side=v().crossVectors(up,d),scale=Math.min(1,this.zoom/96),rise=up.dot(d);
+     eye.addScaledVector(d,-this.zoom-22*scale*rise).addScaledVector(up,22*scale).addScaledVector(side,16*scale);
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -27,6 +27,8 @@
+         readonly Dictionary<int,Craft> fleet=new Dictionary<int,Craft>();
+         readonly HashSet<int> keep=new HashSet<int>();
+         readonly List<int> delete=new List<int>();
++        int trackedHull;
++        Vector3 focusLocal;
+         float azimuth=-88,elevation=30,zoom=72;
+         bool dragging;
+         Vector3 pointer;
+@@ -97,7 +99,21 @@
+             Rocks(w,s);Characters(w,self,s,indoors,port,ui.defending,dt);Impacts(w,s,indoors,port);Effects(w,s,dt);
+             salvos.Draw(w,s,self,dt);wreckage.Draw(w,s,self,dt);grapnels.Draw(w,s,self,dt);
+             cutter.Draw(w,s,self,dt);breach.Draw(w,s,self,dt);field.Draw(w,s,self,dt);
+-            stations.Draw(w,s,self);FrameCamera(self,s,ui,dt,input,focus);berth.Draw(w,s,self,dt);slipstream.Draw(w,s,self,dt);
++            stations.Draw(w,s,self);
++            // A replacement chart lock is not a request to turn Y away from a wreck.
++            Vector3? focusPoint=null;
++            if(focus&&self.room==Room.Helm&&!ui.defending){
++                var root=fleet[s.id].root;
++                if(lastHolder==s.id&&trackedHull!=0&&trackedHull!=ui.locked&&ui.targetChoice!=ui.locked&&w.Find(trackedHull)?.Lost()!=false)
++                    focusPoint=root.TransformPoint(focusLocal);
++                else{
++                    if(trackedHull!=ui.locked)trackedHull=w.Find(ui.locked)?.id??0;
++                    var goal=Tracked(ui,false);focusPoint=goal;
++                    var d=goal-root.position;
++                    focusLocal=new Vector3(Vector3.Dot(d,root.right),Vector3.Dot(d,root.up),Vector3.Dot(d,root.forward));
++                }
++            }else trackedHull=0;
++            FrameCamera(self,s,ui,dt,input,focus,focusPoint);berth.Draw(w,s,self,dt);slipstream.Draw(w,s,self,dt);
+         }
+         void Rocks(World w,Ship s){
+             foreach(var n in w.nodes){
+@@ -145,7 +161,7 @@
+             at+=x*(sx*unitX*depth)+y*(sy*unitY*depth);
+             eye=at-f*depth;
+         }
+-        void FrameCamera(Hand p,Ship s,Readout r,float dt,bool input,bool focus){
++        void FrameCamera(Hand p,Ship s,Readout r,float dt,bool input,bool focus,Vector3? focusPoint=null){
+             int room=(int)p.room;bool walk=p.room==Room.Cabin||p.room==Room.Market||p.room==Room.Deck||p.room==Room.Boarding||p.room==Room.Underbelly;
+             bool parked=!string.IsNullOrEmpty(r.sightNote);
+             bool framed=r.foe!=0&&(r.defending||p.room==Room.Boarding||p.room==Room.Deck||p.room==Room.Cabin)&&people.ContainsKey(p.id)&&people.ContainsKey(r.foe);
+@@ -173,7 +189,7 @@
+                 bool topside=p.room==Room.Deck||p.room==Room.Boarding;
+                 position=at-pivot.forward*(topside?Clamp(p.z+8.8f,1.4f,7.25f):7f)+up*(topside?11.3f:8.8f);
+             }else if((p.room==Room.Gun||p.room==Room.Lookout||focus)&&r.locked!=0){
+-                var dir=(Tracked(r,false)-at).normalized;
++                var dir=((focusPoint??Tracked(r,false))-at).normalized;
+                 if(p.room==Room.Gun||p.room==Room.Lookout){
+                     var sight=ship.TransformPoint(P(r.mount));
+                     at=parked?sight+ship.TransformDirection(P(r.watchAxis))*100f:Tracked(r,true);
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -6,6 +6,7 @@
+     [Serializable] public sealed class Choice {public string key,text,sub;public int tone;}
+     [Serializable] public sealed class Readout {
+         public int locked,zone,kind,tab,leaks,rank,ship,room,pick,foe;
++        public int targetChoice; // Explicit lock, including same-ID T/chart; zero for an automatic fallback.
+         public float fraction;public bool friendly,spent,defending,canPilot,recovering;
+         public string advice="",pilotHint="",readiness="";
+         internal bool cooling;
+@@ -125,7 +126,8 @@
+         bool Unattended(Breach b)=>b.worker==0&&b.done==0&&!W.people.Exists(p=>p.walk==b.id);
+         bool ReadyToPatch()=>H.job==0&&H.walk==0&&H.hp>0&&!H.exiled&&H.aboard==0&&!S.docked&&!S.Lost()&&Damage().Any(Unattended);
+         bool Spent()=>W.nodes.Exists(n=>n.id==locked&&n.cool>0);
+-        void SelectOre()=>locked=Ore().FirstOrDefault()?.id??-1;
++        int targetChoice;
++        void SelectOre()=>targetChoice=locked=Ore().FirstOrDefault()?.id??-1;
+         bool Terms(Ship t)=>H.rank==2&&t!=null&&t.mode==Mode.Surrendered&&W.CanBoard(S,t)&&W.people.Any(a=>a.ship==S.id&&a.aboard==t.id&&a.hp>0);
+         bool Prize(Ship t)=>H.rank==2&&t!=null&&t.mode==Mode.Prize&&t.grantor==S.id&&!t.rescueHull;
+         bool Eligible(Hand q)=>q!=null&&q.ship==S.id&&q.rank!=2&&!q.exiled&&!q.rebel&&q.hp>0;
+@@ -162,6 +164,7 @@
+             var t=W.Find(locked);if(t!=null&&(t.Lost()||t.docked)){locked=Nearest();t=W.Find(locked);}
+             // Auto-selecting a replacement is not consent to fire on it.
+             if(previous>0&&previous!=locked&&H.aboard==0)confirmVolley=t!=null&&locked!=S.focus?locked:0;
++            if(previous!=locked)targetChoice=0; // A later fallback can reuse a previously chosen ID.
+             if(awaiting&&previous!=locked)blockedFrame=W.frame;
+             if(H.exiled||H.hp<=0||S.Lost()){Tab=0;return true;}
+             if(Prize(t)){
+@@ -191,19 +194,19 @@
+             if(Follow(key,t,common,x,y))return;
+             switch(parts[0]){
+                 case "tab":if(n>=0&&n<Tabs.Length)Tab=Tab==n?0:n;break;
+-                case "target":confirmVolley=0;locked=n;Select();break;
++                case "target":confirmVolley=0;locked=n;Select();if(locked==n)targetChoice=n;break;
+                 case "ore":SelectOre();break;
+                 case "mentor":if(Solo)mentorOn=!mentorOn;break;
+                 case "next":{
+                     confirmVolley=0;
+                     var ids=Targets().Select(q=>q.id).ToList();if(ids.Count==0)ids=Ore().Select(q=>q.id).ToList();
+-                    if(ids.Count>0)locked=ids[(ids.IndexOf(locked)+1)%ids.Count];break;}
++                    if(ids.Count>0)targetChoice=locked=ids[(ids.IndexOf(locked)+1)%ids.Count];break;}
+                 case "pick":pick=n;break;
+                 case "round":kind=(kind+1)%4;break;
+                 case "sector":zone=(zone+1)%7;break;
+                 case "kind":kind=Math.Max(0,Math.Min(n,3));break;
+                 case "area":zone=Math.Max(0,Math.Min(n,6));break;
+-                case "home":if(PilotFree()){if(Do("course",-1))locked=-1;}else game.Warn(Explain.Denied(W,H,new Order{op="course",n=-1}));break;
++                case "home":if(PilotFree()){if(Do("course",-1))targetChoice=locked=-1;}else game.Warn(Explain.Denied(W,H,new Order{op="course",n=-1}));break;
+                 case "course":
+                     if(Spent())game.Warn(Explain.Recharging);
+                     else Do("course",S.nav==locked?0:locked);
+@@ -308,6 +311,7 @@
+                 bearing=Atan2(V.Dot(d,S.Right()),V.Dot(d,S.f))*57.29578f,altitude=S.p.Length()-Orbit.Earth,sail=W.Rigging(S),
+                 wind=wind,windX=V.Dot(wind,S.Right()),windZ=V.Dot(wind,S.f),target=Callsigns.Vessel(t)??(node!=null?Rock(node):"Anchorage"),
+                 primary="Storm lance",secondary="Order volley",secondaryKey="volley",warning="",tip="W / S throttle   ·   A / D steer   ·   Q / E climb"};
++            r.targetChoice=targetChoice;
+             if(t!=null)r.aimLocal=World.Local(t,r.aimPoint-loc);
+             // A vertical ray has no azimuth. Quantise once, before the .NET/JS split.
+             float side=V.Dot(d,S.Right()),along=V.Dot(d,S.f);

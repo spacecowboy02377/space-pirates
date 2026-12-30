@@ -1,0 +1,83 @@
+{
+  "stage": "D:\\space pirates\\Evidence\\PortProof\\faults-corl4lk0\\stage",
+  "url": "http://127.0.0.1:39494",
+  "ok": false,
+  "phase": "first-time",
+  "hosts": [
+    {
+      "phase": "loopback",
+      "pid": 137980,
+      "saves": "bank",
+      "servedSha256": {
+        "/": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "/flight.js": "052f99b442d51fa1d0a935cdf5206ff834f4724982bf08967fd7e1015e83fe50",
+        "/style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "restart",
+      "pid": 133936,
+      "saves": "bank",
+      "servedSha256": {
+        "/": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "/flight.js": "052f99b442d51fa1d0a935cdf5206ff834f4724982bf08967fd7e1015e83fe50",
+        "/style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "first-time",
+      "pid": 139636,
+      "saves": "first-time",
+      "servedSha256": {
+        "/": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "/flight.js": "052f99b442d51fa1d0a935cdf5206ff834f4724982bf08967fd7e1015e83fe50",
+        "/style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "exeSha256": "6542b09a2aeffe789f44f393862b234aaf7eea8df648b92315e3f67a64a9cb5f",
+  "loopback": [
+    "PASS bridge rejects foreign origins and does not serve game saves or source code",
+    "PASS real loopback client walks into shop, spends credits, reloads equipment, pauses",
+    "PASS timed flight: shots landed, live contacts = 1 at tick 21"
+  ],
+  "restored": {
+    "hull": 5,
+    "credits": 165,
+    "kit": 1,
+    "close": 1000,
+    "leaseReleased": true
+  },
+  "reacquired": {
+    "hull": 5,
+    "credits": 165,
+    "kit": 1,
+    "close": 1000,
+    "leaseReleased": true
+  },
+  "guides": {
+    "root": "D:\\space pirates",
+    "cards": [
+      "Docs/First-voyage.html",
+      "Docs/Shipyard.html",
+      "Docs/Stations.html",
+      "Docs/Damage-control.html",
+      "Docs/Fire-control.html",
+      "Docs/Private-match.html",
+      "Docs/Handbook.html"
+    ],
+    "landings": 29
+  },
+  "error": "browser exited 1: HTTP 404 /surface/Earth.png; Failed to load resource: the server responded with a status of 404 (Not Found); Event; Could not load Earth.png. Restore the files and retry.",
+  "cleaned": true,
+  "seconds": 10.89
+}

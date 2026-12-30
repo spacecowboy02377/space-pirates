@@ -1,0 +1,218 @@
+{
+  "provenance": {
+    "stage": "Evidence\\Builds\\Stage-L",
+    "published": {
+      "hash": "f93d9a4e93f66238b00508b0b5476158c327cbce2af53575ebbe3beab94c5245",
+      "matched": {
+        "choices": {
+          "index": 656428,
+          "text": "[\"Lean\",\"High\",\"Cinema\"]"
+        },
+        "defaultHigh": {
+          "index": 656476,
+          "text": "getItem(\"sc-quality\")??1"
+        },
+        "dpr": {
+          "index": 648086,
+          "text": "[1,1.25,2][this.level]"
+        },
+        "pixels": {
+          "index": 648133,
+          "text": "[1280*720,1920*1080,2560*1440][this.level]"
+        },
+        "aa": {
+          "index": 645865,
+          "text": "antialias:!0,powerPreference:\"high-performance\""
+        },
+        "shadow": {
+          "index": 647946,
+          "text": "this.r.shadowMap.enabled=e>0"
+        },
+        "shadowSize": {
+          "index": 600358,
+          "text": "===2?3072:1536"
+        },
+        "range": {
+          "index": 649135,
+          "text": "this.level?1e3:640"
+        },
+        "direct": {
+          "index": 644231,
+          "text": "if(!this.level){this.r.setRenderTarget(null),this.r.render(e,t);return}"
+        },
+        "globe": {
+          "index": 598430,
+          "text": "(1,192,128)"
+        },
+        "haze": {
+          "index": 597523,
+          "text": ",144,88)"
+        }
+      }
+    },
+    "staged": {
+      "hash": "d79d6c4c5d42334aead7dfdc858964bd4f518b1df8daf41fde5acff01ee329aa",
+      "matched": {
+        "choices": {
+          "index": 1194906,
+          "text": "[\"Lean\",\"High\",\"Cinema\"]"
+        },
+        "defaultHigh": {
+          "index": 1194954,
+          "text": "getItem(\"sc-quality\")??1"
+        },
+        "dpr": {
+          "index": 1185278,
+          "text": "[1,1.25,2][this.level]"
+        },
+        "pixels": {
+          "index": 1185325,
+          "text": "[1280*720,1920*1080,2560*1440][this.level]"
+        },
+        "aa": {
+          "index": 1182654,
+          "text": "antialias:!0,powerPreference:\"high-performance\""
+        },
+        "shadow": {
+          "index": 1185138,
+          "text": "this.r.shadowMap.enabled=e>0"
+        },
+        "shadowSize": {
+          "index": 619453,
+          "text": "===2?3072:1536"
+        },
+        "range": {
+          "index": 1186340,
+          "text": "this.level?1e3:640"
+        },
+        "direct": {
+          "index": 1097795,
+          "text": "if(!this.level){this.r.setRenderTarget(null),this.r.render(e,t);return}"
+        },
+        "globe": {
+          "index": 617550,
+          "text": "(1,192,128)"
+        },
+        "haze": {
+          "index": 616921,
+          "text": ",144,88)"
+        }
+      }
+    },
+    "checkedFiles": 75,
+    "manifest": "a03d3bd92f2e72ae43d5562e3901ffb70bf5cc94b1fab4b460e8665053e1bbaa",
+    "dll": "04e4fd5bc47ee893a31d131c0b89ad32993d33707c757403cbe871db4b9c7624",
+    "extraSHA": "3877d9fed7fe72f917fb9a926c499c410f1959a0bd3ed332899eb495293460ea",
+    "tape": "97f59fac64f1d2a500cc4c14b1ca61ead2455c725b71dbfb1644e624818e3fcd",
+    "probe": "d7385bef46e0fa8ed0a5adcc2b187db4f5a6f178e563b8d43442fb90403f843b",
+    "candidateSHA": "15de2cb608f86f5b50ca59410e37cbf58b8323fd8105271fd1c68da17d362421",
+    "pairedProbe": "6e4e4a8a1bc5c58efe320127b190f188c3c2137514d3b89ebe54e7986b376a27",
+    "candidateSource": "76f361eb1fd22d1e5840af432af35324cbb7f0e5cf884ace12380a5299c91375"
+  },
+  "environment": {
+    "gpu": "ANGLE (NVIDIA, Vulkan 1.4.351 (NVIDIA NVIDIA GeForce RTX 3080 (0x00002216)), NVIDIA)",
+    "timer": true,
+    "samples": 4,
+    "webgl": {
+      "alpha": true,
+      "antialias": true,
+      "depth": true,
+      "desynchronized": false,
+      "failIfMajorPerformanceCaveat": false,
+      "powerPreference": "high-performance",
+      "premultipliedAlpha": true,
+      "preserveDrawingBuffer": false,
+      "stencil": false,
+      "xrCompatible": false
+    },
+    "dpr": 1,
+    "initial": {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ]
+    },
+    "cases": [
+      "packed",
+      "range",
+      "launch",
+      "market",
+      "cabin",
+      "deck",
+      "keel",
+      "gun",
+      "watch",
+      "board",
+      "sidearm",
+      "invasion",
+      "return",
+      "defend"
+    ]
+  },
+  "hashes": {
+    "index.html": "4ac64bdc11b2fd20f8cb6f7e057d311f769482eeb13da6afc0c00568f4011671",
+    "style.css": "b847f8e8e50bf6919418d49d9eb820b4a36da3904f35937f774d2f731f743b09",
+    "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+    "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+    "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+    "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+    "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+    "cards/05.jpg": "7599419e66135d99b0ee0f97aa9cacbf9a128bb0ab88fd65a1f8abd05dc0f7a7",
+    "cards/10.jpg": "167bdbe13349929181b8041db9204f5ab68ca348efe87585a04f3268e99d2b89",
+    "cards/24.jpg": "1e2d437952722d026f0077a3b5e278500df606d8eca72f5b3707c4b4abf7967f",
+    "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+    "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+    "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+    "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+    "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+    "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+    "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+    "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+    "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+    "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+    "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+    "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+    "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+    "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+    "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+    "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+    "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+    "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+    "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+    "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+    "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+    "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+    "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+    "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+    "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+    "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+  },
+  "browser": "159.0.8154.113"
+}

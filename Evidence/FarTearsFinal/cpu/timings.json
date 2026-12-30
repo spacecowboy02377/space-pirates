@@ -1,0 +1,368 @@
+{
+  "landed": {
+    "sha256": "6de2786c3b8b0ed9be417df9000b25a5c625a5bb2a46a0f127ce6668f7a448b0",
+    "samples": [
+      {
+        "far": false,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 353.4917,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 360.3961,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 355.0307,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 358.4039,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 349.0531,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      },
+      {
+        "far": true,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 74.0452,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 71.2154,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 76.0494,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 72.7258,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 74.511,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      },
+      {
+        "far": false,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 547.2019,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 527.3528,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 527.6218,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 544.4759,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 541.8448,
+        "allocated": 610653464
+      },
+      {
+        "far": false,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      },
+      {
+        "far": true,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 128.4719,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 112.6431,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 121.6935,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 95.5985,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 101.8649,
+        "allocated": 108289656
+      },
+      {
+        "far": true,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      }
+    ],
+    "near": {
+      "count": 10,
+      "hits": 2978,
+      "median_ms": 443.87445,
+      "us_per_cut_repair": 149.05119207521827,
+      "bytes_per_cut_repair": 205054.89053055743
+    },
+    "far": {
+      "count": 10,
+      "hits": 2978,
+      "median_ms": 85.82395,
+      "us_per_cut_repair": 28.819325050369375,
+      "bytes_per_cut_repair": 36363.21558092679
+    }
+  },
+  "final": {
+    "sha256": "f51488d5c7993f790a1804904e109e2a23075059d44a14c6a7ea93117950c285",
+    "samples": [
+      {
+        "far": false,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 269.6808,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 280.5035,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 319.6621,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 374.1993,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 331.6927,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      },
+      {
+        "far": true,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 59.7315,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 61.6184,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 56.5143,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 57.7564,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 61.3425,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      },
+      {
+        "far": false,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 308.9424,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 340.1477,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 450.0206,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 343.2344,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 379.7497,
+        "allocated": 437768488
+      },
+      {
+        "far": false,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      },
+      {
+        "far": true,
+        "iteration": 0,
+        "hits": 2978,
+        "ms": 74.466,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 1,
+        "hits": 2978,
+        "ms": 93.8184,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 2,
+        "hits": 2978,
+        "ms": 84.8742,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 3,
+        "hits": 2978,
+        "ms": 96.5386,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "iteration": 4,
+        "hits": 2978,
+        "ms": 75.3109,
+        "allocated": 79949352
+      },
+      {
+        "far": true,
+        "held": 100000,
+        "writes": 0,
+        "allocated": 0
+      }
+    ],
+    "near": {
+      "count": 10,
+      "hits": 2978,
+      "median_ms": 335.9202,
+      "us_per_cut_repair": 112.80060443250504,
+      "bytes_per_cut_repair": 147000.83546004028
+    },
+    "far": {
+      "count": 10,
+      "hits": 2978,
+      "median_ms": 68.0422,
+      "us_per_cut_repair": 22.848287441235726,
+      "bytes_per_cut_repair": 26846.65950302216
+    }
+  }
+}

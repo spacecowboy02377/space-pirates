@@ -1,0 +1,84 @@
+{
+  "run": "20261229T085855.941486Z",
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-upgrade-20261229T085855.941486Z/Saves",
+      "dll_sha256": "1e427475f5e649c025b482a94bbd935719896f5d8a40e3e6b13fd740f90da12b"
+    },
+    {
+      "event": "pre-fix player",
+      "dll_sha256": "fab466030a033fabfacb4faa74efd15868cda335c667349d6a8fbacf1a63b9ef"
+    },
+    {
+      "event": "boot",
+      "pid": 47624,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:55521"
+    },
+    {
+      "event": "child exited",
+      "pid": 47624,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "boot",
+      "pid": 2324,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:55523"
+    },
+    {
+      "event": "PASS post-crash upgrade reads unmodified old player ledger",
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS first unchanged dock seeds legacy fallback"
+    },
+    {
+      "event": "PASS new purchase extends old loadout, keeping original in .bak",
+      "prior": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "current": {
+        "credits": 65,
+        "kit": 1,
+        "blade": 1,
+        "gun": 0,
+        "contract": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "child exited",
+      "pid": 2324,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

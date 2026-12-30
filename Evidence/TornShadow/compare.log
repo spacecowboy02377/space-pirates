@@ -1,0 +1,8 @@
+python -B Tests/TornShadow/compare.py frozen fixed
+frozen {'holes': 195686, 'blocked': 195552, 'lit': 1, 'excess': 0, 'restored': 40}
+Full hull: [(1536, 1455, 0, 1455), (3072, 5791, 0, 5791)]
+fixed {'holes': 195686, 'blocked': 0, 'lit': 195550, 'excess': 0, 'restored': 40}
+Full hull: [(1536, 1455, 1455, 0), (3072, 5791, 5791, 0)]
+Matched inputs, camera masks, restores and work counts. 45 failures -> 45 passes.
+D:\space pirates\Evidence\TornShadow\fixed\comparison.png
+exit 0

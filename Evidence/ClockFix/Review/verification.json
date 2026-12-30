@@ -1,0 +1,1275 @@
+{
+  "totals": {
+    "timestamp": "2026-12-29T22:43:15+11:00",
+    "suite_runs": 48,
+    "failed": 1,
+    "standalone": 960,
+    "nested": 192,
+    "admission_refused": 24,
+    "proposed_first_try": 21,
+    "listeners_seen": 179,
+    "distinct_ports": 178,
+    "listening_after": [],
+    "scratch_left": [],
+    "snapshot": "Review56H",
+    "input_count": 57,
+    "changed_live": {},
+    "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118",
+    "program": "52cb855b3e4227a72550aa51cc728f20922ed1150276b1585aca3eb641a219e7",
+    "flight": "c8dc287a316399211e89359496c8cc2614cc6b8a1c1bbb7fbfc3943aedcbf976",
+    "max_abs_drift_ms": 27.7,
+    "healthy_hz": 10.02,
+    "healthy_ticks_hz": 30.05,
+    "true_ninth_medians_ms": [
+      158.18,
+      1261.86
+    ],
+    "older_retry_failures": [
+      {
+        "drop": "RST",
+        "refused": 1,
+        "ms": 202.8
+      },
+      {
+        "drop": "RST",
+        "refused": 2,
+        "ms": 392.0
+      }
+    ]
+  },
+  "batches": [
+    {
+      "folder": "Review",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ]
+      }
+    },
+    {
+      "folder": "Review56B",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    },
+    {
+      "folder": "Review56C",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    },
+    {
+      "folder": "Review56D",
+      "bad_suites": [
+        "bridgefix"
+      ],
+      "failed_subtests": [
+        "recovery"
+      ],
+      "bridge_checks": 65,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    },
+    {
+      "folder": "Review56E",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    },
+    {
+      "folder": "Review56F",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    },
+    {
+      "folder": "Review56G",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    },
+    {
+      "folder": "Review56H",
+      "bad_suites": [],
+      "failed_subtests": [],
+      "bridge_checks": 67,
+      "standalone": 120,
+      "nested": 24,
+      "overlaps": {
+        "admission": [
+          403,
+          403,
+          403
+        ],
+        "compare": [
+          101,
+          101,
+          101
+        ]
+      }
+    }
+  ],
+  "complete_details": [
+    {
+      "folder": "Review",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 21,
+      "ports": 21,
+      "listening_again": [],
+      "faults": [
+        7,
+        188,
+        8,
+        0,
+        1031
+      ],
+      "wall": [
+        [
+          "host",
+          0.0121,
+          29.99787,
+          3.00732,
+          14.99736
+        ],
+        [
+          "solo",
+          -0.0172,
+          29.98148,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          0.0121,
+          29.99783,
+          3.00908,
+          14.99737
+        ],
+        [
+          "backpressure",
+          0.0089,
+          29.99782,
+          3.00902,
+          14.99728
+        ]
+      ],
+      "blocked": [
+        13.2630699,
+        396,
+        850,
+        0.0904
+      ],
+      "solo_resume": 0.40713899999991554,
+      "slow": [
+        16.068619800000306,
+        162,
+        483,
+        0.1412,
+        12.010222500000054,
+        0.2513379000001805,
+        0.015185200000814802,
+        457
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          14.2,
+          15.2,
+          76.5
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.06,
+            19.05,
+            16.11
+          ],
+          "first_result_ms": [
+            172.29,
+            185.19,
+            172.21
+          ],
+          "accepted_ms": [
+            468.82,
+            826.55,
+            467.66
+          ],
+          "true_ninth_wait_ms": [
+            155.47,
+            156.64,
+            158.43,
+            156.19
+          ]
+        }
+      }
+    },
+    {
+      "folder": "Review56B",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 22,
+      "ports": 22,
+      "listening_again": [],
+      "faults": [
+        7,
+        186,
+        8,
+        0,
+        1037
+      ],
+      "wall": [
+        [
+          "host",
+          0.0056,
+          30.00989,
+          2.99417,
+          14.99424
+        ],
+        [
+          "solo",
+          -0.0105,
+          29.98174,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          0.0048,
+          30.0099,
+          2.99416,
+          14.99415
+        ],
+        [
+          "backpressure",
+          0.0141,
+          30.0098,
+          2.99418,
+          14.99406
+        ]
+      ],
+      "blocked": [
+        13.2632,
+        396,
+        834,
+        0.1472
+      ],
+      "solo_resume": 0.4046021000003748,
+      "slow": [
+        16.04887239999971,
+        162,
+        483,
+        0.1378,
+        12.004863099999966,
+        0.15513129999999364,
+        0.015519399999902816,
+        455
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          14.0,
+          15.2,
+          55.1
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.84,
+            15.67,
+            16.12
+          ],
+          "first_result_ms": [
+            171.59,
+            173.39,
+            170.45
+          ],
+          "accepted_ms": [
+            467.62,
+            817.73,
+            467.98
+          ],
+          "true_ninth_wait_ms": [
+            158.44,
+            156.23,
+            156.11,
+            155.59
+          ]
+        },
+        "compare": {
+          "attempts": [
+            [
+              101
+            ],
+            [
+              101
+            ],
+            [
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.05,
+            15.63,
+            15.78
+          ],
+          "first_result_ms": [
+            465.86,
+            827.95,
+            466.83
+          ],
+          "accepted_ms": [
+            465.86,
+            827.95,
+            466.83
+          ],
+          "true_ninth_wait_ms": [
+            1263.15,
+            1260.7,
+            1261.95,
+            1264.16
+          ]
+        }
+      }
+    },
+    {
+      "folder": "Review56C",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 22,
+      "ports": 22,
+      "listening_again": [],
+      "faults": [
+        7,
+        202,
+        8,
+        0,
+        1055
+      ],
+      "wall": [
+        [
+          "host",
+          0.0113,
+          30.00814,
+          2.9969,
+          14.9993
+        ],
+        [
+          "solo",
+          -0.0155,
+          29.98035,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          0.0114,
+          30.00813,
+          2.99698,
+          14.99923
+        ],
+        [
+          "backpressure",
+          0.0113,
+          30.00821,
+          2.99694,
+          14.99922
+        ]
+      ],
+      "blocked": [
+        13.253836699999999,
+        399,
+        857,
+        0.0656
+      ],
+      "solo_resume": 0.4059056000005512,
+      "slow": [
+        16.061550200000056,
+        162,
+        483,
+        0.1279,
+        12.015673900000365,
+        0.15590859999974782,
+        0.00526839999929507,
+        457
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          12.2,
+          15.7,
+          41.6
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            16.16,
+            16.19,
+            15.59
+          ],
+          "first_result_ms": [
+            173.93,
+            171.97,
+            170.28
+          ],
+          "accepted_ms": [
+            472.54,
+            828.89,
+            467.89
+          ],
+          "true_ninth_wait_ms": [
+            156.23,
+            157.1,
+            155.72,
+            158.03
+          ]
+        },
+        "compare": {
+          "attempts": [
+            [
+              101
+            ],
+            [
+              101
+            ],
+            [
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            16.2,
+            15.42,
+            15.09
+          ],
+          "first_result_ms": [
+            470.31,
+            828.67,
+            467.06
+          ],
+          "accepted_ms": [
+            470.31,
+            828.67,
+            467.06
+          ],
+          "true_ninth_wait_ms": [
+            1257.38,
+            1261.15,
+            1261.83,
+            1264.1
+          ]
+        }
+      }
+    },
+    {
+      "folder": "Review56E",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 22,
+      "ports": 22,
+      "listening_again": [],
+      "faults": [
+        7,
+        172,
+        8,
+        0,
+        1040
+      ],
+      "wall": [
+        [
+          "host",
+          -0.0009,
+          30.00118,
+          2.99549,
+          15.00987
+        ],
+        [
+          "solo",
+          -0.0307,
+          29.96584,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          -0.0009,
+          30.00115,
+          2.99623,
+          15.00933
+        ],
+        [
+          "backpressure",
+          -0.0009,
+          30.00114,
+          2.99575,
+          15.01023
+        ]
+      ],
+      "blocked": [
+        13.2577926,
+        399,
+        833,
+        0.0992
+      ],
+      "solo_resume": 0.42976720000024216,
+      "slow": [
+        16.069833200000176,
+        162,
+        483,
+        0.1569,
+        12.008298600000671,
+        0.13996439999937138,
+        0.015930200000184414,
+        457
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          14.0,
+          15.25,
+          25.6
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.18,
+            15.67,
+            15.83
+          ],
+          "first_result_ms": [
+            176.85,
+            190.54,
+            174.16
+          ],
+          "accepted_ms": [
+            484.43,
+            855.26,
+            501.81
+          ],
+          "true_ninth_wait_ms": [
+            159.53,
+            156.61,
+            156.78,
+            156.6
+          ]
+        },
+        "compare": {
+          "attempts": [
+            [
+              101
+            ],
+            [
+              101
+            ],
+            [
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.64,
+            15.28,
+            14.98
+          ],
+          "first_result_ms": [
+            472.6,
+            821.67,
+            474.95
+          ],
+          "accepted_ms": [
+            472.6,
+            821.67,
+            474.95
+          ],
+          "true_ninth_wait_ms": [
+            1261.04,
+            1263.18,
+            1259.32,
+            1250.43
+          ]
+        }
+      }
+    },
+    {
+      "folder": "Review56F",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 22,
+      "ports": 22,
+      "listening_again": [],
+      "faults": [
+        7,
+        186,
+        8,
+        0,
+        1034
+      ],
+      "wall": [
+        [
+          "host",
+          -0.0009,
+          30.00873,
+          2.99337,
+          14.99875
+        ],
+        [
+          "solo",
+          -0.0185,
+          29.99204,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          -0.001,
+          30.00836,
+          2.99373,
+          14.99868
+        ],
+        [
+          "backpressure",
+          -0.0014,
+          30.00778,
+          2.99344,
+          14.99862
+        ]
+      ],
+      "blocked": [
+        13.2646396,
+        396,
+        857,
+        0.1368
+      ],
+      "solo_resume": 0.40801699999974517,
+      "slow": [
+        16.099887400000625,
+        163,
+        486,
+        0.1289,
+        12.002303300000676,
+        0.2035612999998193,
+        0.015972799999872223,
+        458
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          13.9,
+          15.2,
+          27.3
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            16.41,
+            15.64,
+            15.23
+          ],
+          "first_result_ms": [
+            173.09,
+            173.21,
+            170.51
+          ],
+          "accepted_ms": [
+            471.7,
+            826.03,
+            467.3
+          ],
+          "true_ninth_wait_ms": [
+            157.76,
+            154.55,
+            155.43,
+            157.83
+          ]
+        },
+        "compare": {
+          "attempts": [
+            [
+              101
+            ],
+            [
+              101
+            ],
+            [
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.59,
+            16.08,
+            15.67
+          ],
+          "first_result_ms": [
+            481.27,
+            826.42,
+            471.64
+          ],
+          "accepted_ms": [
+            481.27,
+            826.42,
+            471.64
+          ],
+          "true_ninth_wait_ms": [
+            1263.6,
+            1264.03,
+            1250.46,
+            1262.87
+          ]
+        }
+      }
+    },
+    {
+      "folder": "Review56G",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 22,
+      "ports": 22,
+      "listening_again": [],
+      "faults": [
+        7,
+        203,
+        8,
+        0,
+        1053
+      ],
+      "wall": [
+        [
+          "host",
+          0.0037,
+          30.01096,
+          2.99719,
+          15.00392
+        ],
+        [
+          "solo",
+          -0.0106,
+          29.9811,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          0.0038,
+          30.01089,
+          2.9972,
+          15.00396
+        ],
+        [
+          "backpressure",
+          0.0037,
+          30.01077,
+          2.99706,
+          15.00414
+        ]
+      ],
+      "blocked": [
+        13.2511805,
+        399,
+        864,
+        0.0336
+      ],
+      "solo_resume": 0.4049951000006331,
+      "slow": [
+        16.069831699999668,
+        162,
+        483,
+        0.1249,
+        12.00512609999987,
+        0.2520819000001211,
+        0.016053899999860732,
+        457
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          11.3,
+          15.3,
+          69.5
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            16.15,
+            15.16,
+            15.99
+          ],
+          "first_result_ms": [
+            174.31,
+            172.79,
+            172.83
+          ],
+          "accepted_ms": [
+            470.69,
+            831.64,
+            471.12
+          ],
+          "true_ninth_wait_ms": [
+            154.02,
+            158.02,
+            155.08,
+            156.67
+          ]
+        },
+        "compare": {
+          "attempts": [
+            [
+              101
+            ],
+            [
+              101
+            ],
+            [
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            16.24,
+            16.28,
+            16.18
+          ],
+          "first_result_ms": [
+            467.57,
+            831.08,
+            467.51
+          ],
+          "accepted_ms": [
+            467.57,
+            831.08,
+            467.51
+          ],
+          "true_ninth_wait_ms": [
+            1262.46,
+            1264.23,
+            1263.48,
+            1265.21
+          ]
+        }
+      }
+    },
+    {
+      "folder": "Review56H",
+      "exit": {
+        "faults": 0,
+        "solo": 0,
+        "slow": 0,
+        "wall": 0,
+        "bridgefix": 0,
+        "churn": 0
+      },
+      "source_count": 54,
+      "listeners": 22,
+      "ports": 22,
+      "listening_again": [],
+      "faults": [
+        7,
+        189,
+        8,
+        0,
+        1026
+      ],
+      "wall": [
+        [
+          "host",
+          0.0106,
+          30.00831,
+          3.00555,
+          14.99674
+        ],
+        [
+          "solo",
+          -0.0277,
+          29.97283,
+          null,
+          null
+        ],
+        [
+          "hitches",
+          0.0104,
+          30.00833,
+          3.00547,
+          14.99675
+        ],
+        [
+          "backpressure",
+          0.0106,
+          30.00831,
+          3.00563,
+          14.99668
+        ]
+      ],
+      "blocked": [
+        13.255907500000001,
+        396,
+        851,
+        0.0237
+      ],
+      "solo_resume": 0.40892020000046614,
+      "slow": [
+        16.07088780000049,
+        162,
+        483,
+        0.1118,
+        12.005555700000514,
+        0.1574866999999358,
+        0.015738000000055763,
+        457
+      ],
+      "bridgefix": [
+        8,
+        67,
+        15
+      ],
+      "churn": [
+        120,
+        24,
+        [
+          11.9,
+          15.2,
+          82.1
+        ]
+      ],
+      "quick": 73,
+      "extra": {
+        "admission": {
+          "attempts": [
+            [
+              403,
+              101
+            ],
+            [
+              403,
+              403,
+              101
+            ],
+            [
+              403,
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            16.21,
+            14.83,
+            16.13
+          ],
+          "first_result_ms": [
+            172.71,
+            172.07,
+            171.16
+          ],
+          "accepted_ms": [
+            471.45,
+            816.58,
+            470.15
+          ],
+          "true_ninth_wait_ms": [
+            157.94,
+            159.0,
+            156.46,
+            158.42
+          ]
+        },
+        "compare": {
+          "attempts": [
+            [
+              101
+            ],
+            [
+              101
+            ],
+            [
+              101
+            ]
+          ],
+          "lease_gone_ms": [
+            15.15,
+            16.21,
+            15.62
+          ],
+          "first_result_ms": [
+            471.19,
+            819.76,
+            471.6
+          ],
+          "accepted_ms": [
+            471.19,
+            819.76,
+            471.6
+          ],
+          "true_ninth_wait_ms": [
+            1252.68,
+            1295.55,
+            1264.59,
+            1259.13
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+Exchange.cs SHA256: 5900c8594d288d513acc3cdda102a77ae333d4b2b3912b810e93697d566121da
+
+PortService (exit 1)
+PASS negative cargo cannot debit
+PASS combined hold cannot wrap
+PASS single wallet cannot wrap
+PASS negative cargo
+PASS bad wallet cannot be repaired by a sale
+PASS counter rolled negative
+PASS watch services unstaffed prize without losing ore
+PASS independent NPC completes a normal delivery
+PASS relief does not cycle service and immunity
+PASS direct service requires this ship's live captain
+PASS make room via armourer then bank exactly once
+PASS 2: 1-12 wallets, free, tiny, odd and maximum splits
+PASS 2: final combat tick, live repair, cast off
+PASS 2: combat and repairs with deferred payout
+PASS 2: home order retires
+PASS 2: follow order retained
+PASS 5: 1-12 wallets, free, tiny, odd and maximum splits
+PASS 5: final combat tick, live repair, cast off
+PASS 5: combat and repairs with deferred payout
+PASS 5: home order retires
+PASS 5: follow order retained
+PASS 10: 1-12 wallets, free, tiny, odd and maximum splits
+PASS 10: final combat tick, live repair, cast off
+PASS 10: combat and repairs with deferred payout
+PASS 10: home order retires
+PASS 10: follow order retained
+PASS 24: 1-12 wallets, free, tiny, odd and maximum splits
+PASS 24: final combat tick, live repair, cast off
+PASS 24: combat and repairs with deferred payout
+PASS 24: home order retires
+PASS 24: follow order retained
+PASS negative gold masked by positive cargo
+PASS two legal fields exceed hold limit
+PASS overflow from first remainder
+PASS later wallet cannot accept its share
+PASS later contract cannot fit with share
+PASS contract-only overflow
+PASS unknown mission cannot earn a bounty
+FAIL trade and command agree on the gate: 99 m Trade still offers a barred dock
+FAIL unsafe hold and deferred mission shown: false trade or service message: Anchorage • serviced
+FAIL unknown contract in Trade and at factor: Index was outside the bounds of the array.
+FAIL sparse service-only receipt after a paid trip: Deliveries 1 · Pay 5 cr / Captain · Contracts 0 / Last sale 5 cr · 1 crew / Crew: 1 × 5 cr / Your share 5 · Contract 0 cr / Service 1 · Repairs & supplies / You: Shots 0 · Robots 0 / Boardings 0 · Takedowns 0 / Crew claims 0 · Salvage 0 / Crew: Captures 0 · Bounties 0 / Ships lost 0 · Times down 0
+42 cases: 38 passed, 4 failed

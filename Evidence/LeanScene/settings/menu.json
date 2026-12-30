@@ -1,0 +1,3848 @@
+{
+  "byQuality": {
+    "0": {
+      "calls": {
+        "n": 32,
+        "mean": 332,
+        "min": 322,
+        "p50": 338,
+        "p95": 338,
+        "p99": 338,
+        "max": 338
+      },
+      "triangles": {
+        "n": 32,
+        "mean": 763816.25,
+        "min": 762064,
+        "p50": 764526,
+        "p95": 765134,
+        "p99": 765154,
+        "max": 765154
+      },
+      "gpu": {
+        "n": 32,
+        "mean": 3.524516,
+        "min": 0.349184,
+        "p50": 3.883008,
+        "p95": 6.423552,
+        "p99": 8.1664,
+        "max": 8.1664
+      },
+      "submit": {
+        "n": 32,
+        "mean": 3.96875,
+        "min": 2,
+        "p50": 3.1000000000931323,
+        "p95": 8.699999999720603,
+        "p99": 8.899999999906868,
+        "max": 8.899999999906868
+      }
+    },
+    "1": {
+      "calls": {
+        "n": 32,
+        "mean": 810,
+        "min": 791,
+        "p50": 815,
+        "p95": 823,
+        "p99": 823,
+        "max": 823
+      },
+      "triangles": {
+        "n": 32,
+        "mean": 1838296.625,
+        "min": 1834984,
+        "p50": 1839082,
+        "p95": 1840866,
+        "p99": 1840886,
+        "max": 1840886
+      },
+      "gpu": {
+        "n": 32,
+        "mean": 4.0706560000000005,
+        "min": 1.800192,
+        "p50": 4.521984,
+        "p95": 6.114304,
+        "p99": 6.173696,
+        "max": 6.173696
+      },
+      "submit": {
+        "n": 32,
+        "mean": 4.203125000029104,
+        "min": 3.2999999998137355,
+        "p50": 4.100000000093132,
+        "p95": 5.199999999720603,
+        "p99": 5.899999999906868,
+        "max": 5.899999999906868
+      }
+    },
+    "2": {
+      "calls": {
+        "n": 32,
+        "mean": 810,
+        "min": 791,
+        "p50": 815,
+        "p95": 823,
+        "p99": 823,
+        "max": 823
+      },
+      "triangles": {
+        "n": 32,
+        "mean": 1838395.625,
+        "min": 1835152,
+        "p50": 1839166,
+        "p95": 1840902,
+        "p99": 1840910,
+        "max": 1840910
+      },
+      "gpu": {
+        "n": 32,
+        "mean": 3.9863680000000006,
+        "min": 1.513472,
+        "p50": 4.063232,
+        "p95": 6.326272,
+        "p99": 6.65088,
+        "max": 6.65088
+      },
+      "submit": {
+        "n": 32,
+        "mean": 4.1906249999883585,
+        "min": 3.1000000000931323,
+        "p50": 3.8999999999068677,
+        "p95": 5.899999999906868,
+        "p99": 6.2999999998137355,
+        "max": 6.2999999998137355
+      }
+    }
+  },
+  "menu": [
+    {
+      "audit": {
+        "level": 0,
+        "setting": "Graphics · Lean",
+        "persisted": "0",
+        "post": 0,
+        "shadows": false,
+        "shadowMap": null,
+        "viewport": [
+          1280,
+          720
+        ],
+        "buffer": [
+          1280,
+          720
+        ],
+        "scope": [
+          1280,
+          720
+        ],
+        "tick": 70,
+        "room": 1,
+        "aboard": 0,
+        "fov": 51,
+        "eye": [
+          100.45039080724521,
+          222.60645138662423,
+          -1251.9751563673337
+        ],
+        "rotation": [
+          -0.4996419107774339,
+          0.5795181804623223,
+          -0.40516500159026475,
+          0.5003578329502544
+        ],
+        "total": {
+          "frame": 53,
+          "calls": 338,
+          "triangles": 765048,
+          "points": 7400,
+          "lines": 0
+        },
+        "layers": {
+          "crew": {
+            "calls": 12,
+            "triangles": 9920,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 11
+          },
+          "ships": {
+            "calls": 315,
+            "triangles": 672492,
+            "points": 0,
+            "lines": 0,
+            "transparent": 16,
+            "passed": 290
+          },
+          "moon": {
+            "calls": 1,
+            "triangles": 48768,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "sparks": {
+            "calls": 1,
+            "triangles": 600,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "lodes": {
+            "calls": 3,
+            "triangles": 3948,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 3
+          },
+          "sky": {
+            "calls": 1,
+            "triangles": 2160,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "stars": {
+            "calls": 1,
+            "triangles": 0,
+            "points": 7400,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "haze": {
+            "calls": 1,
+            "triangles": 25056,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "slipstream": {
+            "calls": 1,
+            "triangles": 144,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "breach": {
+            "calls": 1,
+            "triangles": 270,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "salvos": {
+            "calls": 1,
+            "triangles": 1690,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          }
+        },
+        "rows": [
+          {
+            "id": 1,
+            "design": 2,
+            "range": 0,
+            "loaded": true,
+            "projected": [
+              -0.0036195642406943347,
+              -0.07842252125657483,
+              0.9972963093765533
+            ],
+            "distance": 102.74951016277092,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 151368,
+            "depthPassingDraws": 50,
+            "unresolved": 0
+          },
+          {
+            "id": 34,
+            "design": 5,
+            "range": 76.75092307178025,
+            "loaded": true,
+            "projected": [
+              0.5088517285559966,
+              -0.10985572625247594,
+              0.9981056056181253
+            ],
+            "distance": 159.2037039636216,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 50,
+            "triangles": 136302,
+            "depthPassingDraws": 48,
+            "unresolved": 0
+          },
+          {
+            "id": 35,
+            "design": 10,
+            "range": 76.07385978361067,
+            "loaded": true,
+            "projected": [
+              -0.5063820990239792,
+              -0.1097009960449935,
+              0.9981052915022475
+            ],
+            "distance": 159.05638564984147,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 163048,
+            "depthPassingDraws": 53,
+            "unresolved": 0
+          },
+          {
+            "id": 36,
+            "design": 24,
+            "range": 114.00098576680121,
+            "loaded": true,
+            "projected": [
+              0.08673374326185997,
+              -0.5194029310905274,
+              0.9986602405499039
+            ],
+            "distance": 212.1661661129998,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 52,
+            "triangles": 172102,
+            "depthPassingDraws": 45,
+            "unresolved": 0
+          },
+          {
+            "id": 37,
+            "design": 2,
+            "range": 408.53071875356676,
+            "loaded": true,
+            "projected": [
+              0.5539214395199955,
+              0.4184726370592197,
+              0.9993899105785716
+            ],
+            "distance": 496.2880005091517,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 38,
+            "design": 5,
+            "range": 472.57672282483196,
+            "loaded": true,
+            "projected": [
+              -0.5504376386954322,
+              0.42050885378800557,
+              0.9994636303999569
+            ],
+            "distance": 561.1252571074348,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 39,
+            "design": 10,
+            "range": 408.54760683823673,
+            "loaded": true,
+            "projected": [
+              0.17607138917586332,
+              0.440215342002782,
+              0.9994520778397241
+            ],
+            "distance": 506.16054344453045,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10644,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 40,
+            "design": 24,
+            "range": 363.3865460995551,
+            "loaded": true,
+            "projected": [
+              -0.18361763386644592,
+              0.4398234761918162,
+              0.9993953361942873
+            ],
+            "distance": 460.8314796560827,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 18,
+            "triangles": 11952,
+            "depthPassingDraws": 18,
+            "unresolved": 0
+          },
+          {
+            "id": 41,
+            "design": 2,
+            "range": 725.641304971417,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 42,
+            "design": 5,
+            "range": 725.295450373831,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 43,
+            "design": 10,
+            "range": 1254.9573670016273,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 44,
+            "design": 24,
+            "range": 1254.6708677482295,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          }
+        ],
+        "panels": [
+          [
+            1,
+            "Curtain_Forescythe",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForePort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForeStarboard",
+            29
+          ],
+          [
+            1,
+            "Curtain_Moonwake",
+            29
+          ],
+          [
+            1,
+            "Curtain_Topsail",
+            29
+          ],
+          [
+            1,
+            "Curtain_Royals",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftPort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftStarboard",
+            29
+          ],
+          [
+            34,
+            "Curtain_Jib",
+            29
+          ],
+          [
+            34,
+            "Curtain_Razor",
+            29
+          ],
+          [
+            34,
+            "Curtain_Scimitar",
+            29
+          ],
+          [
+            34,
+            "Curtain_Stiletto",
+            29
+          ],
+          [
+            35,
+            "Curtain_AmberKnife",
+            29
+          ],
+          [
+            35,
+            "Curtain_SunShred",
+            29
+          ],
+          [
+            36,
+            "Curtain_Violet",
+            29
+          ],
+          [
+            36,
+            "Curtain_Flash",
+            29
+          ],
+          [
+            36,
+            "Curtain_Cache",
+            29
+          ],
+          [
+            36,
+            "Curtain_PixelSkull",
+            29
+          ],
+          [
+            36,
+            "Curtain_StaticCrown",
+            29
+          ],
+          [
+            36,
+            "Curtain_Afterimage",
+            29
+          ]
+        ],
+        "crew": 1,
+        "shots": 32,
+        "liveShots": 32,
+        "glError": 0,
+        "png": null,
+        "verified": {
+          "loaded": 8,
+          "visible": 8,
+          "full": 4,
+          "lod": 4,
+          "near": 3,
+          "far": 4,
+          "issues": []
+        }
+      },
+      "samples": [
+        {
+          "ts": 4609,
+          "submit": 2.7999999998137355,
+          "calls": 322,
+          "triangles": 762134,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.47296
+        },
+        {
+          "ts": 4617.4,
+          "submit": 4.600000000093132,
+          "calls": 322,
+          "triangles": 762134,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.168832
+        },
+        {
+          "ts": 4634,
+          "submit": 4.2999999998137355,
+          "calls": 322,
+          "triangles": 762182,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.684736
+        },
+        {
+          "ts": 4625.7,
+          "submit": 4.2000000001862645,
+          "calls": 322,
+          "triangles": 762182,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.38784
+        },
+        {
+          "ts": 4642.3,
+          "submit": 3.3000000002793968,
+          "calls": 322,
+          "triangles": 762064,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.313216
+        },
+        {
+          "ts": 4650.7,
+          "submit": 3.1000000000931323,
+          "calls": 330,
+          "triangles": 763292,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.644128
+        },
+        {
+          "ts": 4667.4,
+          "submit": 3.1000000000931323,
+          "calls": 338,
+          "triangles": 764678,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.262464
+        },
+        {
+          "ts": 4659,
+          "submit": 2.6999999997206032,
+          "calls": 330,
+          "triangles": 763280,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.946624
+        },
+        {
+          "ts": 4675.7,
+          "submit": 2.8999999999068677,
+          "calls": 338,
+          "triangles": 764666,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.009984
+        },
+        {
+          "ts": 4684.1,
+          "submit": 7.5,
+          "calls": 338,
+          "triangles": 764630,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.423552
+        },
+        {
+          "ts": 4700.7,
+          "submit": 8.899999999906868,
+          "calls": 338,
+          "triangles": 764526,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.71392
+        },
+        {
+          "ts": 4692.5,
+          "submit": 8.300000000279397,
+          "calls": 338,
+          "triangles": 764594,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.545376
+        },
+        {
+          "ts": 4709.1,
+          "submit": 8.699999999720603,
+          "calls": 338,
+          "triangles": 764514,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 8.1664
+        },
+        {
+          "ts": 4717.5,
+          "submit": 8.600000000093132,
+          "calls": 338,
+          "triangles": 765070,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.622336
+        },
+        {
+          "ts": 4734.1,
+          "submit": 2,
+          "calls": 338,
+          "triangles": 765062,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 0.349184
+        },
+        {
+          "ts": 4725.9,
+          "submit": 3.6000000000931323,
+          "calls": 338,
+          "triangles": 765074,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.214464
+        }
+      ]
+    },
+    {
+      "audit": {
+        "level": 1,
+        "setting": "Graphics · High",
+        "persisted": "1",
+        "post": 1,
+        "shadows": true,
+        "shadowMap": [
+          1536,
+          1536
+        ],
+        "viewport": [
+          1280,
+          720
+        ],
+        "buffer": [
+          1280,
+          720
+        ],
+        "scope": [
+          1280,
+          720
+        ],
+        "tick": 70,
+        "room": 1,
+        "aboard": 0,
+        "fov": 51,
+        "eye": [
+          100.45039080724521,
+          222.6061011039461,
+          -1251.9752182266288
+        ],
+        "rotation": [
+          -0.4996419133243864,
+          0.5795181783999264,
+          -0.405165004540164,
+          0.5003578304069461
+        ],
+        "total": {
+          "frame": 203,
+          "calls": 823,
+          "triangles": 1840732,
+          "points": 7400,
+          "lines": 0
+        },
+        "layers": {
+          "shadow": {
+            "calls": 117,
+            "triangles": 298686,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "crew": {
+            "calls": 12,
+            "triangles": 9920,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 9
+          },
+          "ships": {
+            "calls": 353,
+            "triangles": 693536,
+            "points": 0,
+            "lines": 0,
+            "transparent": 20,
+            "passed": 316
+          },
+          "moon": {
+            "calls": 1,
+            "triangles": 48768,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "sparks": {
+            "calls": 1,
+            "triangles": 648,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "lodes": {
+            "calls": 3,
+            "triangles": 3948,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 3
+          },
+          "sky": {
+            "calls": 1,
+            "triangles": 2160,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "stars": {
+            "calls": 1,
+            "triangles": 0,
+            "points": 7400,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "haze": {
+            "calls": 1,
+            "triangles": 25056,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "slipstream": {
+            "calls": 1,
+            "triangles": 144,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "breach": {
+            "calls": 1,
+            "triangles": 270,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "salvos": {
+            "calls": 1,
+            "triangles": 1690,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "velocity": {
+            "calls": 327,
+            "triangles": 755900,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "post": {
+            "calls": 3,
+            "triangles": 6,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          }
+        },
+        "rows": [
+          {
+            "id": 1,
+            "design": 2,
+            "range": 0,
+            "loaded": true,
+            "projected": [
+              -0.0036172798571805394,
+              -0.07842252085240972,
+              0.99729630937646
+            ],
+            "distance": 102.74950954869229,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 151368,
+            "depthPassingDraws": 50,
+            "unresolved": 0
+          },
+          {
+            "id": 34,
+            "design": 5,
+            "range": 76.75092307178025,
+            "loaded": true,
+            "projected": [
+              0.5088542617110754,
+              -0.10985620164975671,
+              0.9981056056812458
+            ],
+            "distance": 159.20383490277814,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 50,
+            "triangles": 136302,
+            "depthPassingDraws": 48,
+            "unresolved": 0
+          },
+          {
+            "id": 35,
+            "design": 10,
+            "range": 76.07385978361067,
+            "loaded": true,
+            "projected": [
+              -0.506378668139077,
+              -0.10970044992392275,
+              0.9981052914329154
+            ],
+            "distance": 159.05621069971625,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 163048,
+            "depthPassingDraws": 53,
+            "unresolved": 0
+          },
+          {
+            "id": 36,
+            "design": 24,
+            "range": 114.00098576680121,
+            "loaded": true,
+            "projected": [
+              0.0867408695902333,
+              -0.5194031527548642,
+              0.9986602405682578
+            ],
+            "distance": 212.16626257225568,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 52,
+            "triangles": 172102,
+            "depthPassingDraws": 44,
+            "unresolved": 0
+          },
+          {
+            "id": 37,
+            "design": 2,
+            "range": 408.53071875356676,
+            "loaded": true,
+            "projected": [
+              0.5539226025057851,
+              0.4184720753597862,
+              0.9993899105632198
+            ],
+            "distance": 496.28814980451284,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 38,
+            "design": 5,
+            "range": 472.57672282483196,
+            "loaded": true,
+            "projected": [
+              -0.550436057568359,
+              0.4205095496610226,
+              0.9994636304283768
+            ],
+            "distance": 561.1250361841381,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 39,
+            "design": 10,
+            "range": 408.54760683823673,
+            "loaded": true,
+            "projected": [
+              0.17607459567454004,
+              0.4402149560351304,
+              0.9994520778286717
+            ],
+            "distance": 506.1607079886339,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10644,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 40,
+            "design": 24,
+            "range": 363.3865460995551,
+            "loaded": true,
+            "projected": [
+              -0.18361489635038086,
+              0.43982379650723774,
+              0.9993953362064578
+            ],
+            "distance": 460.83134650020656,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 18,
+            "triangles": 11952,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 41,
+            "design": 2,
+            "range": 725.641304971417,
+            "loaded": true,
+            "projected": [
+              0.22870965222280004,
+              0.13966758275065302,
+              0.9996771175528805
+            ],
+            "distance": 825.5815572366654,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 42,
+            "design": 5,
+            "range": 725.295450373831,
+            "loaded": true,
+            "projected": [
+              -0.23312753152246318,
+              0.13980025927544082,
+              0.999676732967805
+            ],
+            "distance": 825.2491402668858,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 15,
+            "unresolved": 0
+          },
+          {
+            "id": 43,
+            "design": 10,
+            "range": 1254.9573670016273,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 44,
+            "design": 24,
+            "range": 1254.6708677482295,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          }
+        ],
+        "panels": [
+          [
+            1,
+            "Curtain_Forescythe",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForePort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForeStarboard",
+            29
+          ],
+          [
+            1,
+            "Curtain_Moonwake",
+            29
+          ],
+          [
+            1,
+            "Curtain_Topsail",
+            29
+          ],
+          [
+            1,
+            "Curtain_Royals",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftPort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftStarboard",
+            29
+          ],
+          [
+            34,
+            "Curtain_Jib",
+            29
+          ],
+          [
+            34,
+            "Curtain_Razor",
+            29
+          ],
+          [
+            34,
+            "Curtain_Scimitar",
+            29
+          ],
+          [
+            34,
+            "Curtain_Stiletto",
+            29
+          ],
+          [
+            35,
+            "Curtain_AmberKnife",
+            29
+          ],
+          [
+            35,
+            "Curtain_SunShred",
+            29
+          ],
+          [
+            36,
+            "Curtain_Violet",
+            29
+          ],
+          [
+            36,
+            "Curtain_Flash",
+            29
+          ],
+          [
+            36,
+            "Curtain_Cache",
+            29
+          ],
+          [
+            36,
+            "Curtain_PixelSkull",
+            29
+          ],
+          [
+            36,
+            "Curtain_StaticCrown",
+            29
+          ],
+          [
+            36,
+            "Curtain_Afterimage",
+            29
+          ]
+        ],
+        "crew": 1,
+        "shots": 32,
+        "liveShots": 32,
+        "glError": 0,
+        "png": null,
+        "verified": {
+          "loaded": 10,
+          "visible": 10,
+          "full": 4,
+          "lod": 6,
+          "near": 3,
+          "far": 6,
+          "issues": []
+        }
+      },
+      "samples": [
+        {
+          "ts": 5909,
+          "submit": 5.899999999906868,
+          "calls": 791,
+          "triangles": 1835114,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.801088
+        },
+        {
+          "ts": 5917.3,
+          "submit": 4.2000000001862645,
+          "calls": 791,
+          "triangles": 1835090,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.537472
+        },
+        {
+          "ts": 5934,
+          "submit": 4.699999999720603,
+          "calls": 791,
+          "triangles": 1835102,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.640896
+        },
+        {
+          "ts": 5925.7,
+          "submit": 4,
+          "calls": 791,
+          "triangles": 1835138,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.173696
+        },
+        {
+          "ts": 5942.3,
+          "submit": 4.900000000372529,
+          "calls": 791,
+          "triangles": 1834984,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.691072
+        },
+        {
+          "ts": 5950.7,
+          "submit": 5.099999999627471,
+          "calls": 799,
+          "triangles": 1836212,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.093376
+        },
+        {
+          "ts": 5967.5,
+          "submit": 4.100000000093132,
+          "calls": 815,
+          "triangles": 1838974,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.33472
+        },
+        {
+          "ts": 5959,
+          "submit": 4.399999999906868,
+          "calls": 807,
+          "triangles": 1837564,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.793792
+        },
+        {
+          "ts": 5975.6,
+          "submit": 5,
+          "calls": 823,
+          "triangles": 1840314,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.486592
+        },
+        {
+          "ts": 5984,
+          "submit": 4.100000000093132,
+          "calls": 823,
+          "triangles": 1840314,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.24768
+        },
+        {
+          "ts": 6000.6,
+          "submit": 4.300000000279397,
+          "calls": 823,
+          "triangles": 1840222,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.514368
+        },
+        {
+          "ts": 5992.3,
+          "submit": 3.8000000002793968,
+          "calls": 823,
+          "triangles": 1840290,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.974592
+        },
+        {
+          "ts": 6009,
+          "submit": 3.6000000000931323,
+          "calls": 823,
+          "triangles": 1840210,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.558976
+        },
+        {
+          "ts": 6017.4,
+          "submit": 3.7999999998137355,
+          "calls": 823,
+          "triangles": 1840778,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.354496
+        },
+        {
+          "ts": 6034,
+          "submit": 4,
+          "calls": 823,
+          "triangles": 1840746,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.800192
+        },
+        {
+          "ts": 6025.7,
+          "submit": 3.8000000002793968,
+          "calls": 823,
+          "triangles": 1840746,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.23232
+        }
+      ]
+    },
+    {
+      "audit": {
+        "level": 2,
+        "setting": "Graphics · Cinema",
+        "persisted": "2",
+        "post": 2,
+        "shadows": true,
+        "shadowMap": [
+          3072,
+          3072
+        ],
+        "viewport": [
+          1280,
+          720
+        ],
+        "buffer": [
+          1280,
+          720
+        ],
+        "scope": [
+          1280,
+          720
+        ],
+        "tick": 70,
+        "room": 1,
+        "aboard": 0,
+        "fov": 51,
+        "eye": [
+          100.45039080724521,
+          222.60600826357543,
+          -1251.9752345415777
+        ],
+        "rotation": [
+          -0.4996419320355394,
+          0.5795181632485598,
+          -0.4051650262115618,
+          0.5003578117225645
+        ],
+        "total": {
+          "frame": 353,
+          "calls": 823,
+          "triangles": 1840816,
+          "points": 7400,
+          "lines": 0
+        },
+        "layers": {
+          "shadow": {
+            "calls": 117,
+            "triangles": 298686,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "crew": {
+            "calls": 12,
+            "triangles": 9920,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 9
+          },
+          "ships": {
+            "calls": 353,
+            "triangles": 693536,
+            "points": 0,
+            "lines": 0,
+            "transparent": 20,
+            "passed": 316
+          },
+          "moon": {
+            "calls": 1,
+            "triangles": 48768,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "sparks": {
+            "calls": 1,
+            "triangles": 732,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "lodes": {
+            "calls": 3,
+            "triangles": 3948,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 3
+          },
+          "sky": {
+            "calls": 1,
+            "triangles": 2160,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "stars": {
+            "calls": 1,
+            "triangles": 0,
+            "points": 7400,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "haze": {
+            "calls": 1,
+            "triangles": 25056,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "slipstream": {
+            "calls": 1,
+            "triangles": 144,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "breach": {
+            "calls": 1,
+            "triangles": 270,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "salvos": {
+            "calls": 1,
+            "triangles": 1690,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "velocity": {
+            "calls": 327,
+            "triangles": 755900,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "post": {
+            "calls": 3,
+            "triangles": 6,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          }
+        },
+        "rows": [
+          {
+            "id": 1,
+            "design": 2,
+            "range": 0,
+            "loaded": true,
+            "projected": [
+              -0.0036175839970383227,
+              -0.07842251841449625,
+              0.9972963093758971
+            ],
+            "distance": 102.74950960419075,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 151368,
+            "depthPassingDraws": 50,
+            "unresolved": 0
+          },
+          {
+            "id": 34,
+            "design": 5,
+            "range": 76.75092307178025,
+            "loaded": true,
+            "projected": [
+              0.50885424526288,
+              -0.10985619826514129,
+              0.998105605678807
+            ],
+            "distance": 159.2038338831392,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 50,
+            "triangles": 136302,
+            "depthPassingDraws": 48,
+            "unresolved": 0
+          },
+          {
+            "id": 35,
+            "design": 10,
+            "range": 76.07385978361067,
+            "loaded": true,
+            "projected": [
+              -0.5063785507679036,
+              -0.10970043821179533,
+              0.9981052914336725
+            ],
+            "distance": 159.05620499744487,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 163048,
+            "depthPassingDraws": 53,
+            "unresolved": 0
+          },
+          {
+            "id": 36,
+            "design": 24,
+            "range": 114.00098576680121,
+            "loaded": true,
+            "projected": [
+              0.08674177511516615,
+              -0.519403176038128,
+              0.998660240569753
+            ],
+            "distance": 212.16627458459695,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 52,
+            "triangles": 172102,
+            "depthPassingDraws": 44,
+            "unresolved": 0
+          },
+          {
+            "id": 37,
+            "design": 2,
+            "range": 408.53071875356676,
+            "loaded": true,
+            "projected": [
+              0.5539225592352189,
+              0.41847209508685096,
+              0.9993899105578656
+            ],
+            "distance": 496.28813956330714,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 38,
+            "design": 5,
+            "range": 472.57672282483196,
+            "loaded": true,
+            "projected": [
+              -0.5504357327394004,
+              0.4205096347675071,
+              0.9994636304380469
+            ],
+            "distance": 561.1249921699698,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 39,
+            "design": 10,
+            "range": 408.54760683823673,
+            "loaded": true,
+            "projected": [
+              0.1760752559150725,
+              0.4402148953979707,
+              0.9994520778251603
+            ],
+            "distance": 506.16074167050095,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10644,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 40,
+            "design": 24,
+            "range": 363.3865460995551,
+            "loaded": true,
+            "projected": [
+              -0.18361442205652728,
+              0.4398238363266649,
+              0.999395336210066
+            ],
+            "distance": 460.8313238540102,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 18,
+            "triangles": 11952,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 41,
+            "design": 2,
+            "range": 725.641304971417,
+            "loaded": true,
+            "projected": [
+              0.22870976265927542,
+              0.1396675691646777,
+              0.9996771175493542
+            ],
+            "distance": 825.5815628742126,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 42,
+            "design": 5,
+            "range": 725.295450373831,
+            "loaded": true,
+            "projected": [
+              -0.23312726131935657,
+              0.13980030136360638,
+              0.9996767329736751
+            ],
+            "distance": 825.2491194833644,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 15,
+            "unresolved": 0
+          },
+          {
+            "id": 43,
+            "design": 10,
+            "range": 1254.9573670016273,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 44,
+            "design": 24,
+            "range": 1254.6708677482295,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          }
+        ],
+        "panels": [
+          [
+            1,
+            "Curtain_Forescythe",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForePort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForeStarboard",
+            29
+          ],
+          [
+            1,
+            "Curtain_Moonwake",
+            29
+          ],
+          [
+            1,
+            "Curtain_Topsail",
+            29
+          ],
+          [
+            1,
+            "Curtain_Royals",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftPort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftStarboard",
+            29
+          ],
+          [
+            34,
+            "Curtain_Jib",
+            29
+          ],
+          [
+            34,
+            "Curtain_Razor",
+            29
+          ],
+          [
+            34,
+            "Curtain_Scimitar",
+            29
+          ],
+          [
+            34,
+            "Curtain_Stiletto",
+            29
+          ],
+          [
+            35,
+            "Curtain_AmberKnife",
+            29
+          ],
+          [
+            35,
+            "Curtain_SunShred",
+            29
+          ],
+          [
+            36,
+            "Curtain_Violet",
+            29
+          ],
+          [
+            36,
+            "Curtain_Flash",
+            29
+          ],
+          [
+            36,
+            "Curtain_Cache",
+            29
+          ],
+          [
+            36,
+            "Curtain_PixelSkull",
+            29
+          ],
+          [
+            36,
+            "Curtain_StaticCrown",
+            29
+          ],
+          [
+            36,
+            "Curtain_Afterimage",
+            29
+          ]
+        ],
+        "crew": 1,
+        "shots": 32,
+        "liveShots": 32,
+        "glError": 0,
+        "png": null,
+        "verified": {
+          "loaded": 10,
+          "visible": 10,
+          "full": 4,
+          "lod": 6,
+          "near": 3,
+          "far": 6,
+          "issues": []
+        }
+      },
+      "samples": [
+        {
+          "ts": 6175.7,
+          "submit": 3.8999999999068677,
+          "calls": 791,
+          "triangles": 1835222,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.913856
+        },
+        {
+          "ts": 6184,
+          "submit": 3.1000000000931323,
+          "calls": 791,
+          "triangles": 1835222,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.902912
+        },
+        {
+          "ts": 6200.7,
+          "submit": 5.899999999906868,
+          "calls": 791,
+          "triangles": 1835258,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.574784
+        },
+        {
+          "ts": 6192.3,
+          "submit": 4,
+          "calls": 791,
+          "triangles": 1835282,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.941248
+        },
+        {
+          "ts": 6208.9,
+          "submit": 4.7000000001862645,
+          "calls": 791,
+          "triangles": 1835152,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.9648
+        },
+        {
+          "ts": 6217.3,
+          "submit": 3.900000000372529,
+          "calls": 799,
+          "triangles": 1836380,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.763776
+        },
+        {
+          "ts": 6233.9,
+          "submit": 3.7000000001862645,
+          "calls": 815,
+          "triangles": 1839130,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.148352
+        },
+        {
+          "ts": 6225.6,
+          "submit": 4.2999999998137355,
+          "calls": 807,
+          "triangles": 1837684,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.245952
+        },
+        {
+          "ts": 6242.3,
+          "submit": 3.8000000002793968,
+          "calls": 823,
+          "triangles": 1840470,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.193408
+        },
+        {
+          "ts": 6250.7,
+          "submit": 3.5,
+          "calls": 823,
+          "triangles": 1840446,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.92
+        },
+        {
+          "ts": 6267.3,
+          "submit": 4,
+          "calls": 823,
+          "triangles": 1840366,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.41856
+        },
+        {
+          "ts": 6259,
+          "submit": 4.899999999906868,
+          "calls": 823,
+          "triangles": 1840422,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.362816
+        },
+        {
+          "ts": 6275.7,
+          "submit": 5.899999999906868,
+          "calls": 823,
+          "triangles": 1840342,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.326272
+        },
+        {
+          "ts": 6283.9,
+          "submit": 5.5,
+          "calls": 823,
+          "triangles": 1840898,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.540992
+        },
+        {
+          "ts": 6300.7,
+          "submit": 3.5,
+          "calls": 823,
+          "triangles": 1840854,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.601984
+        },
+        {
+          "ts": 6292.3,
+          "submit": 4.5,
+          "calls": 823,
+          "triangles": 1840878,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.128896
+        }
+      ]
+    },
+    {
+      "audit": {
+        "level": 2,
+        "setting": "Graphics · Cinema",
+        "persisted": "2",
+        "post": 2,
+        "shadows": true,
+        "shadowMap": [
+          3072,
+          3072
+        ],
+        "viewport": [
+          1280,
+          720
+        ],
+        "buffer": [
+          1280,
+          720
+        ],
+        "scope": [
+          1280,
+          720
+        ],
+        "tick": 70,
+        "room": 1,
+        "aboard": 0,
+        "fov": 51,
+        "eye": [
+          100.45039080724521,
+          222.60608264032604,
+          -1251.9752213637798
+        ],
+        "rotation": [
+          -0.49964193208900287,
+          0.579518163205268,
+          -0.4051650262734831,
+          0.5003578116691778
+        ],
+        "total": {
+          "frame": 503,
+          "calls": 823,
+          "triangles": 1840864,
+          "points": 7400,
+          "lines": 0
+        },
+        "layers": {
+          "shadow": {
+            "calls": 117,
+            "triangles": 298686,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "crew": {
+            "calls": 12,
+            "triangles": 9920,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 9
+          },
+          "ships": {
+            "calls": 353,
+            "triangles": 693536,
+            "points": 0,
+            "lines": 0,
+            "transparent": 20,
+            "passed": 316
+          },
+          "moon": {
+            "calls": 1,
+            "triangles": 48768,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "sparks": {
+            "calls": 1,
+            "triangles": 780,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "lodes": {
+            "calls": 3,
+            "triangles": 3948,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 3
+          },
+          "sky": {
+            "calls": 1,
+            "triangles": 2160,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "stars": {
+            "calls": 1,
+            "triangles": 0,
+            "points": 7400,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "haze": {
+            "calls": 1,
+            "triangles": 25056,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "slipstream": {
+            "calls": 1,
+            "triangles": 144,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "breach": {
+            "calls": 1,
+            "triangles": 270,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "salvos": {
+            "calls": 1,
+            "triangles": 1690,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "velocity": {
+            "calls": 327,
+            "triangles": 755900,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "post": {
+            "calls": 3,
+            "triangles": 6,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          }
+        },
+        "rows": [
+          {
+            "id": 1,
+            "design": 2,
+            "range": 0,
+            "loaded": true,
+            "projected": [
+              -0.003619057776682849,
+              -0.07842251659252503,
+              0.9972963093754764
+            ],
+            "distance": 102.749509978425,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 151368,
+            "depthPassingDraws": 50,
+            "unresolved": 0
+          },
+          {
+            "id": 34,
+            "design": 5,
+            "range": 76.75092307178025,
+            "loaded": true,
+            "projected": [
+              0.5088535123906209,
+              -0.10985607768888936,
+              0.9981056056627
+            ],
+            "distance": 159.20379623643274,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 50,
+            "triangles": 136302,
+            "depthPassingDraws": 48,
+            "unresolved": 0
+          },
+          {
+            "id": 35,
+            "design": 10,
+            "range": 76.07385978361067,
+            "loaded": true,
+            "projected": [
+              -0.5063796051288174,
+              -0.10970058532876915,
+              0.9981052914524126
+            ],
+            "distance": 159.05625847993502,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 163048,
+            "depthPassingDraws": 53,
+            "unresolved": 0
+          },
+          {
+            "id": 36,
+            "design": 24,
+            "range": 114.00098576680121,
+            "loaded": true,
+            "projected": [
+              0.08673934834496633,
+              -0.5194031089295134,
+              0.9986602405640841
+            ],
+            "distance": 212.16624202296745,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 52,
+            "triangles": 172102,
+            "depthPassingDraws": 44,
+            "unresolved": 0
+          },
+          {
+            "id": 37,
+            "design": 2,
+            "range": 408.53071875356676,
+            "loaded": true,
+            "projected": [
+              0.5539224736423203,
+              0.41847217281533466,
+              0.9993899105598593
+            ],
+            "distance": 496.28813061638516,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 38,
+            "design": 5,
+            "range": 472.57672282483196,
+            "loaded": true,
+            "projected": [
+              -0.5504360540661596,
+              0.4205094885016034,
+              0.99946363043226
+            ],
+            "distance": 561.1250368494012,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 39,
+            "design": 10,
+            "range": 408.54760683823673,
+            "loaded": true,
+            "projected": [
+              0.17607476392021257,
+              0.4402149590996008,
+              0.9994520778269238
+            ],
+            "distance": 506.1607166958347,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10644,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 40,
+            "design": 24,
+            "range": 363.3865460995551,
+            "loaded": true,
+            "projected": [
+              -0.18361488091530118,
+              0.43982377769905423,
+              0.999395336207893
+            ],
+            "distance": 460.8313458624094,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 18,
+            "triangles": 11952,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 41,
+            "design": 2,
+            "range": 725.641304971417,
+            "loaded": true,
+            "projected": [
+              0.22870966068668297,
+              0.13966760841729942,
+              0.9996771175516991
+            ],
+            "distance": 825.5815561679634,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 42,
+            "design": 5,
+            "range": 725.295450373831,
+            "loaded": true,
+            "projected": [
+              -0.23312776350738365,
+              0.13980018897697988,
+              0.99967673296595
+            ],
+            "distance": 825.2491648353098,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 15,
+            "unresolved": 0
+          },
+          {
+            "id": 43,
+            "design": 10,
+            "range": 1254.9573670016273,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 44,
+            "design": 24,
+            "range": 1254.6708677482295,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          }
+        ],
+        "panels": [
+          [
+            1,
+            "Curtain_Forescythe",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForePort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForeStarboard",
+            29
+          ],
+          [
+            1,
+            "Curtain_Moonwake",
+            29
+          ],
+          [
+            1,
+            "Curtain_Topsail",
+            29
+          ],
+          [
+            1,
+            "Curtain_Royals",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftPort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftStarboard",
+            29
+          ],
+          [
+            34,
+            "Curtain_Jib",
+            29
+          ],
+          [
+            34,
+            "Curtain_Razor",
+            29
+          ],
+          [
+            34,
+            "Curtain_Scimitar",
+            29
+          ],
+          [
+            34,
+            "Curtain_Stiletto",
+            29
+          ],
+          [
+            35,
+            "Curtain_AmberKnife",
+            29
+          ],
+          [
+            35,
+            "Curtain_SunShred",
+            29
+          ],
+          [
+            36,
+            "Curtain_Violet",
+            29
+          ],
+          [
+            36,
+            "Curtain_Flash",
+            29
+          ],
+          [
+            36,
+            "Curtain_Cache",
+            29
+          ],
+          [
+            36,
+            "Curtain_PixelSkull",
+            29
+          ],
+          [
+            36,
+            "Curtain_StaticCrown",
+            29
+          ],
+          [
+            36,
+            "Curtain_Afterimage",
+            29
+          ]
+        ],
+        "crew": 1,
+        "shots": 32,
+        "liveShots": 32,
+        "glError": 0,
+        "png": null,
+        "verified": {
+          "loaded": 10,
+          "visible": 10,
+          "full": 4,
+          "lod": 6,
+          "near": 3,
+          "far": 6,
+          "issues": []
+        }
+      },
+      "samples": [
+        {
+          "ts": 6442.3,
+          "submit": 3.5,
+          "calls": 791,
+          "triangles": 1835222,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.947648
+        },
+        {
+          "ts": 6450.7,
+          "submit": 3.7999999998137355,
+          "calls": 791,
+          "triangles": 1835222,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.073344
+        },
+        {
+          "ts": 6467.3,
+          "submit": 5.7999999998137355,
+          "calls": 791,
+          "triangles": 1835282,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.02624
+        },
+        {
+          "ts": 6459.1,
+          "submit": 3.6000000000931323,
+          "calls": 791,
+          "triangles": 1835282,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.783104
+        },
+        {
+          "ts": 6475.6,
+          "submit": 6.2999999998137355,
+          "calls": 791,
+          "triangles": 1835164,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.65088
+        },
+        {
+          "ts": 6484,
+          "submit": 3.8999999999068677,
+          "calls": 799,
+          "triangles": 1836404,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.978688
+        },
+        {
+          "ts": 6500.6,
+          "submit": 4.199999999720603,
+          "calls": 815,
+          "triangles": 1839166,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.06368
+        },
+        {
+          "ts": 6492.3,
+          "submit": 4.800000000279397,
+          "calls": 807,
+          "triangles": 1837756,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.902336
+        },
+        {
+          "ts": 6509,
+          "submit": 3.7999999998137355,
+          "calls": 823,
+          "triangles": 1840530,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.063232
+        },
+        {
+          "ts": 6517.3,
+          "submit": 4.100000000093132,
+          "calls": 823,
+          "triangles": 1840530,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.690944
+        },
+        {
+          "ts": 6534,
+          "submit": 3.1000000000931323,
+          "calls": 823,
+          "triangles": 1840450,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.822144
+        },
+        {
+          "ts": 6525.7,
+          "submit": 3.6999999997206032,
+          "calls": 823,
+          "triangles": 1840506,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.594816
+        },
+        {
+          "ts": 6542.3,
+          "submit": 3.2000000001862645,
+          "calls": 823,
+          "triangles": 1840426,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.745216
+        },
+        {
+          "ts": 6550.6,
+          "submit": 3.1999999997206032,
+          "calls": 823,
+          "triangles": 1840910,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.5312
+        },
+        {
+          "ts": 6567.3,
+          "submit": 3.8999999999068677,
+          "calls": 823,
+          "triangles": 1840902,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.228224
+        },
+        {
+          "ts": 6559,
+          "submit": 4.100000000093132,
+          "calls": 823,
+          "triangles": 1840902,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.513472
+        }
+      ]
+    },
+    {
+      "audit": {
+        "level": 1,
+        "setting": "Graphics · High",
+        "persisted": "1",
+        "post": 1,
+        "shadows": true,
+        "shadowMap": [
+          1536,
+          1536
+        ],
+        "viewport": [
+          1280,
+          720
+        ],
+        "buffer": [
+          1280,
+          720
+        ],
+        "scope": [
+          1280,
+          720
+        ],
+        "tick": 70,
+        "room": 1,
+        "aboard": 0,
+        "fov": 51,
+        "eye": [
+          100.45039080724521,
+          222.6060965927706,
+          -1251.9752188926202
+        ],
+        "rotation": [
+          -0.49964193199379964,
+          0.5795181632823588,
+          -0.40516502616321803,
+          0.5003578117642449
+        ],
+        "total": {
+          "frame": 653,
+          "calls": 823,
+          "triangles": 1840828,
+          "points": 7400,
+          "lines": 0
+        },
+        "layers": {
+          "shadow": {
+            "calls": 117,
+            "triangles": 298686,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "crew": {
+            "calls": 12,
+            "triangles": 9920,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 9
+          },
+          "ships": {
+            "calls": 353,
+            "triangles": 693536,
+            "points": 0,
+            "lines": 0,
+            "transparent": 20,
+            "passed": 316
+          },
+          "moon": {
+            "calls": 1,
+            "triangles": 48768,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "sparks": {
+            "calls": 1,
+            "triangles": 744,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "lodes": {
+            "calls": 3,
+            "triangles": 3948,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 3
+          },
+          "sky": {
+            "calls": 1,
+            "triangles": 2160,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "stars": {
+            "calls": 1,
+            "triangles": 0,
+            "points": 7400,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "haze": {
+            "calls": 1,
+            "triangles": 25056,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "slipstream": {
+            "calls": 1,
+            "triangles": 144,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "breach": {
+            "calls": 1,
+            "triangles": 270,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "salvos": {
+            "calls": 1,
+            "triangles": 1690,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "velocity": {
+            "calls": 327,
+            "triangles": 755900,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          },
+          "post": {
+            "calls": 3,
+            "triangles": 6,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 0
+          }
+        },
+        "rows": [
+          {
+            "id": 1,
+            "design": 2,
+            "range": 0,
+            "loaded": true,
+            "projected": [
+              -0.0036195327916490093,
+              -0.07842251607528127,
+              0.9972963093753571
+            ],
+            "distance": 102.74951009981592,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 151368,
+            "depthPassingDraws": 50,
+            "unresolved": 0
+          },
+          {
+            "id": 34,
+            "design": 5,
+            "range": 76.75092307178025,
+            "loaded": true,
+            "projected": [
+              0.5088541118773042,
+              -0.10985612217374675,
+              0.99810560566866
+            ],
+            "distance": 159.2038262510771,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 50,
+            "triangles": 136302,
+            "depthPassingDraws": 48,
+            "unresolved": 0
+          },
+          {
+            "id": 35,
+            "design": 10,
+            "range": 76.07385978361067,
+            "loaded": true,
+            "projected": [
+              -0.5063787121969167,
+              -0.10970051709059758,
+              0.9981052914437281
+            ],
+            "distance": 159.05621397031206,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 163048,
+            "depthPassingDraws": 53,
+            "unresolved": 0
+          },
+          {
+            "id": 36,
+            "design": 24,
+            "range": 114.00098576680121,
+            "loaded": true,
+            "projected": [
+              0.0867410857899203,
+              -0.5194031497212639,
+              0.9986602405675122
+            ],
+            "distance": 212.16626506673353,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 52,
+            "triangles": 172102,
+            "depthPassingDraws": 44,
+            "unresolved": 0
+          },
+          {
+            "id": 37,
+            "design": 2,
+            "range": 408.53071875356676,
+            "loaded": true,
+            "projected": [
+              0.5539228756948205,
+              0.41847207337411885,
+              0.9993899105573414
+            ],
+            "distance": 496.28818796577434,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 38,
+            "design": 5,
+            "range": 472.57672282483196,
+            "loaded": true,
+            "projected": [
+              -0.5504356543587064,
+              0.4205095954190354,
+              0.9994636304364878
+            ],
+            "distance": 561.124975091844,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 39,
+            "design": 10,
+            "range": 408.54760683823673,
+            "loaded": true,
+            "projected": [
+              0.17607506705521578,
+              0.4402149329336469,
+              0.9994520778262114
+            ],
+            "distance": 506.1607330370105,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10644,
+            "depthPassingDraws": 16,
+            "unresolved": 0
+          },
+          {
+            "id": 40,
+            "design": 24,
+            "range": 363.3865460995551,
+            "loaded": true,
+            "projected": [
+              -0.18361445608730956,
+              0.43982381153005223,
+              0.9993953362091593
+            ],
+            "distance": 460.8313240564908,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 18,
+            "triangles": 11952,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 41,
+            "design": 2,
+            "range": 725.641304971417,
+            "loaded": true,
+            "projected": [
+              0.2287097485526687,
+              0.13966759560164652,
+              0.9996771175509492
+            ],
+            "distance": 825.5815655054803,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 42,
+            "design": 5,
+            "range": 725.295450373831,
+            "loaded": true,
+            "projected": [
+              -0.23312733816264541,
+              0.13980026279229574,
+              0.9996767329710263
+            ],
+            "distance": 825.2491223929987,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 15,
+            "unresolved": 0
+          },
+          {
+            "id": 43,
+            "design": 10,
+            "range": 1254.9573670016273,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 44,
+            "design": 24,
+            "range": 1254.6708677482295,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          }
+        ],
+        "panels": [
+          [
+            1,
+            "Curtain_Forescythe",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForePort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForeStarboard",
+            29
+          ],
+          [
+            1,
+            "Curtain_Moonwake",
+            29
+          ],
+          [
+            1,
+            "Curtain_Topsail",
+            29
+          ],
+          [
+            1,
+            "Curtain_Royals",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftPort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftStarboard",
+            29
+          ],
+          [
+            34,
+            "Curtain_Jib",
+            29
+          ],
+          [
+            34,
+            "Curtain_Razor",
+            29
+          ],
+          [
+            34,
+            "Curtain_Scimitar",
+            29
+          ],
+          [
+            34,
+            "Curtain_Stiletto",
+            29
+          ],
+          [
+            35,
+            "Curtain_AmberKnife",
+            29
+          ],
+          [
+            35,
+            "Curtain_SunShred",
+            29
+          ],
+          [
+            36,
+            "Curtain_Violet",
+            29
+          ],
+          [
+            36,
+            "Curtain_Flash",
+            29
+          ],
+          [
+            36,
+            "Curtain_Cache",
+            29
+          ],
+          [
+            36,
+            "Curtain_PixelSkull",
+            29
+          ],
+          [
+            36,
+            "Curtain_StaticCrown",
+            29
+          ],
+          [
+            36,
+            "Curtain_Afterimage",
+            29
+          ]
+        ],
+        "crew": 1,
+        "shots": 32,
+        "liveShots": 32,
+        "glError": 0,
+        "png": null,
+        "verified": {
+          "loaded": 10,
+          "visible": 10,
+          "full": 4,
+          "lod": 6,
+          "near": 3,
+          "far": 6,
+          "issues": []
+        }
+      },
+      "samples": [
+        {
+          "ts": 6709,
+          "submit": 3.6000000000931323,
+          "calls": 791,
+          "triangles": 1835222,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.583424
+        },
+        {
+          "ts": 6717.3,
+          "submit": 3.5,
+          "calls": 791,
+          "triangles": 1835210,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.159936
+        },
+        {
+          "ts": 6734,
+          "submit": 5.100000000093132,
+          "calls": 791,
+          "triangles": 1835270,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.146624
+        },
+        {
+          "ts": 6725.6,
+          "submit": 3.2999999998137355,
+          "calls": 791,
+          "triangles": 1835270,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 6.114304
+        },
+        {
+          "ts": 6742.3,
+          "submit": 4,
+          "calls": 791,
+          "triangles": 1835104,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.959936
+        },
+        {
+          "ts": 6750.7,
+          "submit": 4.100000000093132,
+          "calls": 799,
+          "triangles": 1836356,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.950016
+        },
+        {
+          "ts": 6767.3,
+          "submit": 4.5,
+          "calls": 815,
+          "triangles": 1839082,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.212288
+        },
+        {
+          "ts": 6759,
+          "submit": 4.399999999906868,
+          "calls": 807,
+          "triangles": 1837660,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.807104
+        },
+        {
+          "ts": 6775.7,
+          "submit": 5.199999999720603,
+          "calls": 823,
+          "triangles": 1840422,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.786752
+        },
+        {
+          "ts": 6784,
+          "submit": 4.100000000093132,
+          "calls": 823,
+          "triangles": 1840410,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.9664
+        },
+        {
+          "ts": 6800.6,
+          "submit": 3.6000000000931323,
+          "calls": 823,
+          "triangles": 1840354,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.862976
+        },
+        {
+          "ts": 6792.3,
+          "submit": 4.600000000093132,
+          "calls": 823,
+          "triangles": 1840410,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.57024
+        },
+        {
+          "ts": 6808.9,
+          "submit": 3.6000000000931323,
+          "calls": 823,
+          "triangles": 1840342,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.781504
+        },
+        {
+          "ts": 6817.3,
+          "submit": 3.6000000000931323,
+          "calls": 823,
+          "triangles": 1840886,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.521984
+        },
+        {
+          "ts": 6834,
+          "submit": 3.8000000002793968,
+          "calls": 823,
+          "triangles": 1840830,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 2.330624
+        },
+        {
+          "ts": 6825.7,
+          "submit": 3.7999999998137355,
+          "calls": 823,
+          "triangles": 1840866,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.271552
+        }
+      ]
+    },
+    {
+      "audit": {
+        "level": 0,
+        "setting": "Graphics · Lean",
+        "persisted": "0",
+        "post": 0,
+        "shadows": false,
+        "shadowMap": null,
+        "viewport": [
+          1280,
+          720
+        ],
+        "buffer": [
+          1280,
+          720
+        ],
+        "scope": [
+          1280,
+          720
+        ],
+        "tick": 70,
+        "room": 1,
+        "aboard": 0,
+        "fov": 51,
+        "eye": [
+          100.45039080724521,
+          222.60592054764854,
+          -1251.975250044389
+        ],
+        "rotation": [
+          -0.49964193208900276,
+          0.5795181632052682,
+          -0.4051650262734831,
+          0.5003578116691778
+        ],
+        "total": {
+          "frame": 683,
+          "calls": 338,
+          "triangles": 765108,
+          "points": 7400,
+          "lines": 0
+        },
+        "layers": {
+          "crew": {
+            "calls": 12,
+            "triangles": 9920,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 11
+          },
+          "ships": {
+            "calls": 315,
+            "triangles": 672492,
+            "points": 0,
+            "lines": 0,
+            "transparent": 16,
+            "passed": 289
+          },
+          "moon": {
+            "calls": 1,
+            "triangles": 48768,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "sparks": {
+            "calls": 1,
+            "triangles": 660,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "lodes": {
+            "calls": 3,
+            "triangles": 3948,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 3
+          },
+          "sky": {
+            "calls": 1,
+            "triangles": 2160,
+            "points": 0,
+            "lines": 0,
+            "transparent": 0,
+            "passed": 1
+          },
+          "stars": {
+            "calls": 1,
+            "triangles": 0,
+            "points": 7400,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "haze": {
+            "calls": 1,
+            "triangles": 25056,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "slipstream": {
+            "calls": 1,
+            "triangles": 144,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "breach": {
+            "calls": 1,
+            "triangles": 270,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          },
+          "salvos": {
+            "calls": 1,
+            "triangles": 1690,
+            "points": 0,
+            "lines": 0,
+            "transparent": 1,
+            "passed": 1
+          }
+        },
+        "rows": [
+          {
+            "id": 1,
+            "design": 2,
+            "range": 0,
+            "loaded": true,
+            "projected": [
+              -0.0036171553022654617,
+              -0.07842251841919601,
+              0.9972963093758982
+            ],
+            "distance": 102.74950948983218,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 151368,
+            "depthPassingDraws": 50,
+            "unresolved": 0
+          },
+          {
+            "id": 34,
+            "design": 5,
+            "range": 76.75092307178025,
+            "loaded": true,
+            "projected": [
+              0.508854069028512,
+              -0.10985624605303393,
+              0.998105605685152
+            ],
+            "distance": 159.20382593545477,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 50,
+            "triangles": 136302,
+            "depthPassingDraws": 48,
+            "unresolved": 0
+          },
+          {
+            "id": 35,
+            "design": 10,
+            "range": 76.07385978361067,
+            "loaded": true,
+            "projected": [
+              -0.5063800576771295,
+              -0.10970050631204,
+              0.9981052914422944
+            ],
+            "distance": 159.05627945402802,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 53,
+            "triangles": 163048,
+            "depthPassingDraws": 53,
+            "unresolved": 0
+          },
+          {
+            "id": 36,
+            "design": 24,
+            "range": 114.00098576680121,
+            "loaded": true,
+            "projected": [
+              0.0867419650471348,
+              -0.5194031932721943,
+              0.998660240571148
+            ],
+            "distance": 212.1662775627325,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 52,
+            "triangles": 172102,
+            "depthPassingDraws": 45,
+            "unresolved": 0
+          },
+          {
+            "id": 37,
+            "design": 2,
+            "range": 408.53071875356676,
+            "loaded": true,
+            "projected": [
+              0.5539226618244517,
+              0.41847200320292366,
+              0.9993899105554576
+            ],
+            "distance": 496.288150320267,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 21,
+            "triangles": 10612,
+            "depthPassingDraws": 21,
+            "unresolved": 0
+          },
+          {
+            "id": 38,
+            "design": 5,
+            "range": 472.57672282483196,
+            "loaded": true,
+            "projected": [
+              -0.5504357334466883,
+              0.42050969573034236,
+              0.9994636304404589
+            ],
+            "distance": 561.1249973142377,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10432,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 39,
+            "design": 10,
+            "range": 408.54760683823673,
+            "loaded": true,
+            "projected": [
+              0.176075435464907,
+              0.4402148576944107,
+              0.9994520778240809
+            ],
+            "distance": 506.16074971125204,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 17,
+            "triangles": 10644,
+            "depthPassingDraws": 17,
+            "unresolved": 0
+          },
+          {
+            "id": 40,
+            "design": 24,
+            "range": 363.3865460995551,
+            "loaded": true,
+            "projected": [
+              -0.18361426561996402,
+              0.4398238707666219,
+              0.9993953362113306
+            ],
+            "distance": 460.83131735885587,
+            "onscreen": true,
+            "sections": 7,
+            "calls": 18,
+            "triangles": 11952,
+            "depthPassingDraws": 18,
+            "unresolved": 0
+          },
+          {
+            "id": 41,
+            "design": 2,
+            "range": 725.641304971417,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 42,
+            "design": 5,
+            "range": 725.295450373831,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 43,
+            "design": 10,
+            "range": 1254.9573670016273,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          },
+          {
+            "id": 44,
+            "design": 24,
+            "range": 1254.6708677482295,
+            "loaded": false,
+            "projected": null,
+            "distance": null,
+            "onscreen": false,
+            "sections": 0,
+            "calls": 0,
+            "triangles": 0,
+            "depthPassingDraws": 0,
+            "unresolved": 0
+          }
+        ],
+        "panels": [
+          [
+            1,
+            "Curtain_Forescythe",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForePort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingForeStarboard",
+            29
+          ],
+          [
+            1,
+            "Curtain_Moonwake",
+            29
+          ],
+          [
+            1,
+            "Curtain_Topsail",
+            29
+          ],
+          [
+            1,
+            "Curtain_Royals",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftPort",
+            29
+          ],
+          [
+            1,
+            "Curtain_WingAftStarboard",
+            29
+          ],
+          [
+            34,
+            "Curtain_Jib",
+            29
+          ],
+          [
+            34,
+            "Curtain_Razor",
+            29
+          ],
+          [
+            34,
+            "Curtain_Scimitar",
+            29
+          ],
+          [
+            34,
+            "Curtain_Stiletto",
+            29
+          ],
+          [
+            35,
+            "Curtain_AmberKnife",
+            29
+          ],
+          [
+            35,
+            "Curtain_SunShred",
+            29
+          ],
+          [
+            36,
+            "Curtain_Violet",
+            29
+          ],
+          [
+            36,
+            "Curtain_Flash",
+            29
+          ],
+          [
+            36,
+            "Curtain_Cache",
+            29
+          ],
+          [
+            36,
+            "Curtain_PixelSkull",
+            29
+          ],
+          [
+            36,
+            "Curtain_StaticCrown",
+            29
+          ],
+          [
+            36,
+            "Curtain_Afterimage",
+            29
+          ]
+        ],
+        "crew": 1,
+        "shots": 32,
+        "liveShots": 32,
+        "glError": 0,
+        "png": null,
+        "verified": {
+          "loaded": 8,
+          "visible": 8,
+          "full": 4,
+          "lod": 4,
+          "near": 3,
+          "far": 4,
+          "issues": []
+        }
+      },
+      "samples": [
+        {
+          "ts": 6975.7,
+          "submit": 4,
+          "calls": 322,
+          "triangles": 762314,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.755456
+        },
+        {
+          "ts": 6984,
+          "submit": 2.2999999998137355,
+          "calls": 322,
+          "triangles": 762302,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.03968
+        },
+        {
+          "ts": 7000.6,
+          "submit": 2.7999999998137355,
+          "calls": 322,
+          "triangles": 762338,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.650688
+        },
+        {
+          "ts": 6992.3,
+          "submit": 2.7000000001862645,
+          "calls": 322,
+          "triangles": 762374,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.938304
+        },
+        {
+          "ts": 7009,
+          "submit": 4.7999999998137355,
+          "calls": 322,
+          "triangles": 762208,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.600832
+        },
+        {
+          "ts": 7017.3,
+          "submit": 2.7000000001862645,
+          "calls": 330,
+          "triangles": 763412,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.92192
+        },
+        {
+          "ts": 7034,
+          "submit": 2.2999999998137355,
+          "calls": 338,
+          "triangles": 764798,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.980288
+        },
+        {
+          "ts": 7025.6,
+          "submit": 3.6999999997206032,
+          "calls": 330,
+          "triangles": 763376,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.027392
+        },
+        {
+          "ts": 7042.3,
+          "submit": 3.2000000001862645,
+          "calls": 338,
+          "triangles": 764762,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.656704
+        },
+        {
+          "ts": 7050.6,
+          "submit": 3.8999999999068677,
+          "calls": 338,
+          "triangles": 764750,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 5.266432
+        },
+        {
+          "ts": 7067.3,
+          "submit": 2.8999999999068677,
+          "calls": 338,
+          "triangles": 764658,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.883008
+        },
+        {
+          "ts": 7059,
+          "submit": 2.7000000001862645,
+          "calls": 338,
+          "triangles": 764726,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.009664
+        },
+        {
+          "ts": 7075.7,
+          "submit": 3.1000000000931323,
+          "calls": 338,
+          "triangles": 764598,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.954112
+        },
+        {
+          "ts": 7084.1,
+          "submit": 2.1000000000931323,
+          "calls": 338,
+          "triangles": 765154,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 3.944448
+        },
+        {
+          "ts": 7100.7,
+          "submit": 3,
+          "calls": 338,
+          "triangles": 765134,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 1.212416
+        },
+        {
+          "ts": 7092.3,
+          "submit": 2.2000000001862645,
+          "calls": 338,
+          "triangles": 765134,
+          "lines": 0,
+          "points": 7400,
+          "gpu": 4.017152
+        }
+      ]
+    }
+  ]
+}

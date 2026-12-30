@@ -1,0 +1,645 @@
+{
+  "checkpoints": 24,
+  "tiers": [
+    "Lean",
+    "High",
+    "Cinema"
+  ],
+  "sequence": [
+    2,
+    0,
+    1,
+    2
+  ],
+  "defaultProfileScalars": [
+    [
+      "HDShadowSettings",
+      "maxShadowDistance",
+      "150"
+    ],
+    [
+      "HDShadowSettings",
+      "cascadeShadowBorder0",
+      "0.13333334"
+    ],
+    [
+      "HDShadowSettings",
+      "cascadeShadowBorder1",
+      "0.06666666"
+    ],
+    [
+      "ContactShadows",
+      "enable",
+      "1"
+    ],
+    [
+      "ScreenSpaceAmbientOcclusion",
+      "intensity",
+      "0.5"
+    ],
+    [
+      "ScreenSpaceAmbientOcclusion",
+      "radius",
+      "1.5"
+    ],
+    [
+      "Tonemapping",
+      "mode",
+      "2"
+    ],
+    [
+      "Bloom",
+      "quality",
+      "1"
+    ],
+    [
+      "Bloom",
+      "intensity",
+      "0.2"
+    ],
+    [
+      "Bloom",
+      "m_Resolution",
+      "2"
+    ],
+    [
+      "Bloom",
+      "m_HighQualityPrefiltering",
+      "0"
+    ],
+    [
+      "Bloom",
+      "m_HighQualityFiltering",
+      "1"
+    ],
+    [
+      "Exposure",
+      "mode",
+      "1"
+    ],
+    [
+      "VisualEnvironment",
+      "skyType",
+      "1"
+    ],
+    [
+      "HDRISky",
+      "exposure",
+      "11"
+    ],
+    [
+      "MotionBlur",
+      "quality",
+      "1"
+    ],
+    [
+      "MotionBlur",
+      "intensity",
+      "0.5"
+    ],
+    [
+      "MotionBlur",
+      "m_SampleCount",
+      "8"
+    ]
+  ],
+  "hdrp": "14.0.11",
+  "installation": {
+    "rows": [
+      "LEVEL,Very Low,0,0,0,0,All,DistanceShadowmask,global",
+      "LEVEL,Low,0,0,0,0,All,DistanceShadowmask,global",
+      "LEVEL,Medium,0,1,0,0,All,DistanceShadowmask,global",
+      "LEVEL,High,0,2,1,0,All,DistanceShadowmask,global",
+      "LEVEL,Very High,2,2,1,0,All,DistanceShadowmask,global",
+      "LEVEL,Ultra,2,2,1,0,All,DistanceShadowmask,global",
+      "PASS complete catalog accepted; missing registration rejected",
+      "PASS missing SolarRendering/UnlitAlphaEmissive -> Installed=False",
+      "PASS missing SolarRendering/UnlitEmissive -> Installed=False"
+    ],
+    "templates": [
+      "Lit",
+      "LitAlpha",
+      "LitMapped",
+      "LitCloth",
+      "LitGlass",
+      "LitEmissive",
+      "LitEarth",
+      "LitClouds",
+      "Unlit",
+      "UnlitAlpha",
+      "UnlitEmissive",
+      "UnlitAlphaEmissive"
+    ],
+    "directLoads": {
+      "SolarRendering/UnlitEmissive": [
+        "Client/Berth.cs:176",
+        "Client/Manometer.cs:21",
+        "Client/Stations.cs:40"
+      ],
+      "SolarRendering/UnlitAlphaEmissive": [
+        "Client/BreachFX.cs:269",
+        "Client/InterceptField.cs:195",
+        "Client/IonWake.cs:164",
+        "Client/Salvos.cs:292",
+        "Client/Slipstream.cs:103",
+        "Client/Wreckage.cs:259"
+      ]
+    }
+  },
+  "testedRenderAssetsSHA256": "406f0f3cc3c8d77bd766e2efde618624845cded5705b8c26ab22ac777dddb6e8",
+  "stripping": {
+    "cases": {
+      "keep": 29,
+      "strip": 8
+    },
+    "trace": [
+      "ensure,Assets/a.cs,domainReload=False,calls=0",
+      "ensure,Assets/a.cs,domainReload=True,calls=1",
+      "ensure,ProjectSettings/GraphicsSettings.asset,domainReload=False,calls=1",
+      "assets,all-inherit,1",
+      "assets,partial-override,2",
+      "assets,all-overridden,1",
+      "assets,restored,1",
+      "case,shader,HDRP/Lit,GBuffer,PROBE_VOLUMES_OFF DECALS_OFF _NORMALMAP _MASKMAP _NORMALMAP_TANGENT_SPACE _DISABLE_SSR_TRANSPARENT,prepared,keep",
+      "case,shader,HDRP/Lit,DepthOnly,_ALPHATEST_ON,prepared,keep",
+      "case,shader,HDRP/Lit,MotionVectors,,prepared,keep",
+      "case,shader,HDRP/Lit,ShadowCaster,,prepared,keep",
+      "case,shader,HDRP/Lit,Forward,USE_CLUSTERED_LIGHTLIST _TRANSPARENT_WRITES_MOTION_VEC _SURFACE_TYPE_TRANSPARENT _ENABLE_FOG_ON_TRANSPARENT SHADOW_MEDIUM AREA_SHADOW_MEDIUM SCREEN_SPACE_SHADOWS_OFF DECALS_OFF PROBE_VOLUMES_OFF,prepared,keep",
+      "case,shader,HDRP/Unlit,ForwardOnly,_EMISSIVE_COLOR_MAP,prepared,keep",
+      "case,shader,HDRP/Unlit,ForwardOnly,_EMISSIVE_COLOR_MAP _SURFACE_TYPE_TRANSPARENT _ENABLE_FOG_ON_TRANSPARENT,prepared,keep",
+      "case,shader,Solar/OrbitalHaze,,,prepared,keep",
+      "case,resource,temporalAntialiasingPS,,LOW_QUALITY ENABLE_MV_REJECTION,prepared,keep",
+      "case,resource,temporalAntialiasingPS,,MEDIUM_QUALITY ENABLE_MV_REJECTION,prepared,keep",
+      "case,resource,temporalAntialiasingPS,,HIGH_QUALITY ANTI_RINGING ENABLE_MV_REJECTION,prepared,keep",
+      "case,resource,cameraMotionVectorsPS,,,prepared,keep",
+      "case,resource,hdriSkyPS,FragRender,SHADOW_MEDIUM AREA_SHADOW_MEDIUM USE_FPTL_LIGHTLIST,prepared,keep",
+      "case,resource,hdriSkyPS,FragBaking,SHADOW_MEDIUM AREA_SHADOW_MEDIUM USE_FPTL_LIGHTLIST,prepared,keep",
+      "case,compute,screenSpaceReflectionsCS,ScreenSpaceReflectionsTracing,SSR_APPROX,prepared,keep",
+      "case,compute,screenSpaceReflectionsCS,ScreenSpaceReflectionsTracing,,prepared,keep",
+      "case,compute,screenSpaceReflectionsCS,ScreenSpaceReflectionsReprojection,,prepared,keep",
+      "case,compute,screenSpaceReflectionsCS,ScreenSpaceReflectionsAccumulateNoWorldSpeedRejectionBoth,,prepared,keep",
+      "case,compute,contactShadowCS,DeferredContactShadow,,prepared,keep",
+      "case,compute,GTAOCS,GTAOMain,HALF_RES TEMPORAL,prepared,keep",
+      "case,compute,GTAOCS,GTAOMain,FULL_RES TEMPORAL,prepared,keep",
+      "case,compute,GTAOTemporalDenoiseCS,TemporalDenoise,HALF_RES,prepared,keep",
+      "case,compute,GTAOTemporalDenoiseCS,TemporalDenoise,FULL_RES,prepared,keep",
+      "case,compute,motionBlurMotionVecPrepCS,MotionVecPreppingCS,CAMERA_DISABLE_CAMERA,prepared,keep",
+      "case,compute,motionBlurCS,MotionBlurCS,,prepared,keep",
+      "case,compute,bloomPrefilterCS,KMain,LOW_QUALITY,prepared,keep",
+      "case,compute,bloomPrefilterCS,KMain,HIGH_QUALITY,prepared,keep",
+      "case,compute,lutBuilder3DCS,KBuild,TONEMAPPING_ACES_APPROX,prepared,keep",
+      "case,compute,deferredCS,Deferred_Direct_Fptl,SHADOW_MEDIUM AREA_SHADOW_MEDIUM SCREEN_SPACE_SHADOWS_OFF PROBE_VOLUMES_OFF,prepared,keep",
+      "case,compute,screenSpaceReflectionsCS,ScreenSpaceReflectionsTracing,,disable-ssr,strip",
+      "case,shader,HDRP/Lit,MotionVectors,,disable-motion,strip",
+      "case,shader,HDRP/Lit,Forward,USE_FPTL_LIGHTLIST SHADOW_MEDIUM AREA_SHADOW_MEDIUM SCREEN_SPACE_SHADOWS_OFF DECALS_OFF PROBE_VOLUMES_OFF,prepared,strip",
+      "case,shader,HDRP/Lit,MotionVectors,_SURFACE_TYPE_TRANSPARENT,prepared,strip",
+      "case,shader,HDRP/Lit,GBuffer,_SURFACE_TYPE_TRANSPARENT,prepared,strip",
+      "case,compute,contactShadowCS,DeferredContactShadow,ENABLE_MSAA,prepared,strip",
+      "case,compute,deferredCS,Deferred_Direct_Fptl,SHADOW_HIGH AREA_SHADOW_MEDIUM SCREEN_SPACE_SHADOWS_OFF PROBE_VOLUMES_OFF,prepared,strip",
+      "case,compute,deferredCS,Deferred_Direct_Fptl,SHADOW_MEDIUM AREA_SHADOW_MEDIUM SCREEN_SPACE_SHADOWS_ON PROBE_VOLUMES_OFF,prepared,strip",
+      "disabled,current=null,strip-screenSpaceReflectionsCS"
+    ],
+    "assets": {
+      "HDRP/Lit": {
+        "path": "Runtime/Material/Lit/Lit.shader",
+        "guid": null,
+        "sha256": "92bc7a7faf452b04eeb0a7ffad19daa133fbe334823707c310b778f2a99b87e5"
+      },
+      "HDRP/Unlit": {
+        "path": "Runtime/Material/Unlit/Unlit.shader",
+        "guid": null,
+        "sha256": "2a8814b5fa51e36cfa990977a6cbfa5305102cde55107febf47bdd0967b516d9"
+      },
+      "Solar/OrbitalHaze": {
+        "path": "Unity/Assets/Resources/OrbitalHaze.shader",
+        "guid": null,
+        "sha256": "ae20dee239a439bc5976fa6c77b1536c6dd51498b71fa8df7c6cf4925ea29251"
+      },
+      "bloomPrefilterCS": {
+        "path": "Runtime/PostProcessing/Shaders/BloomPrefilter.compute",
+        "guid": "243b24008041aaa4a91800690f63c684",
+        "sha256": "aea8f07575ab37111893711f144196b86696a9440be8c2fa104dadd8f007134a"
+      },
+      "lutBuilder3DCS": {
+        "path": "Runtime/PostProcessing/Shaders/LutBuilder3D.compute",
+        "guid": "37f2b1b0ecd6f1c439e4c1b4f2fdb524",
+        "sha256": "552b70658e1a166fc1b70de4573a426e73cb5212394ef85469594484008a753c"
+      },
+      "motionBlurCS": {
+        "path": "Runtime/PostProcessing/Shaders/MotionBlur.compute",
+        "guid": "2af5c49c7865edb4b823826970ec176a",
+        "sha256": "be82e0cecd942e3c40a7970a7c9336a14832b42a776f16f076d0280468d9e317"
+      },
+      "motionBlurMotionVecPrepCS": {
+        "path": "Runtime/PostProcessing/Shaders/MotionBlurMotionVecPrep.compute",
+        "guid": "ed9438fa777911d48933402087203b15",
+        "sha256": "bcdb8c0e2787a727b45e55b66c63d0ad4f4607b6aa62edaf89a6dfe38a15f45f"
+      },
+      "deferredCS": {
+        "path": "Runtime/Lighting/LightLoop/Deferred.compute",
+        "guid": "0b64f79746d2daf4198eaf6eab9af259",
+        "sha256": "d111f43f87c1c570bcf7727ccfc9118f42d69faa9b90970a773f18285ea41d14"
+      },
+      "GTAOCS": {
+        "path": "Runtime/Lighting/ScreenSpaceLighting/GTAO.compute",
+        "guid": "6710b06492bd58c4bb8aec0fdc1fced3",
+        "sha256": "40cb19b8e7d595f2abe56e36d13dfdc6b4f04c947dfb1c11c2b9ac9135f0373a"
+      },
+      "GTAOTemporalDenoiseCS": {
+        "path": "Runtime/Lighting/ScreenSpaceLighting/GTAOTemporalDenoise.compute",
+        "guid": "31e0ca4c210f97c468037d11a5b832bb",
+        "sha256": "b70d43b46f0caa4cbfc1b854f02fd3ed79151888660c9d0295e650fe7fcb677f"
+      },
+      "screenSpaceReflectionsCS": {
+        "path": "Runtime/Lighting/ScreenSpaceLighting/ScreenSpaceReflections.compute",
+        "guid": "d1de9ac7d9016204da289affe9677942",
+        "sha256": "8d92fe0c64f20468b84ec63a9cbb672ac5ebe8ef43e697254d37f99d4716ffdb"
+      },
+      "contactShadowCS": {
+        "path": "Runtime/Lighting/Shadow/ContactShadows.compute",
+        "guid": "3e6900e06dc185a4380af4dacb4db0a4",
+        "sha256": "5b69ee9d3d7734d989726e88e4423db8b375c0391667b2926f3db1aa045a24da"
+      },
+      "hdriSkyPS": {
+        "path": "Runtime/Sky/HDRISky/HDRISky.shader",
+        "guid": "9bd32a6ece529fd4f9408b8d7e00c10d",
+        "sha256": "396637db08de8909e6d03c9ae09bc0e3d4a8d847648b43544b29e4d8ea545cd3"
+      },
+      "cameraMotionVectorsPS": {
+        "path": "Runtime/RenderPipeline/RenderPass/MotionVectors/CameraMotionVectors.shader",
+        "guid": "035941b63024d1943af48811c1db20d9",
+        "sha256": "3f7397295c19fa0a05099275a944d500d2da5f55582c075c438ef06be3f5eb67"
+      },
+      "temporalAntialiasingPS": {
+        "path": "Runtime/PostProcessing/Shaders/TemporalAntiAliasing.shader",
+        "guid": "3dd9fd928fdb83743b1f27d15df22179",
+        "sha256": "6a893f286da89c4d84c33bc7e25e2d3f69bedd78fa96ff09f08ea26eb1072d53"
+      }
+    },
+    "processorSHA256": {
+      "com.unity.render-pipelines.core/Editor/BuildTargetExtensions.cs": "e32efa3799c896e338675827b43c60c38fe68512a29a455a2c4d3df967a1f274",
+      "com.unity.render-pipelines.high-definition/Editor/Material/BaseShaderPreprocessor.cs": "2128ba5f91199fc2ec28e3a59955e29410f2bffee5ab799d22a748e51744f8b4",
+      "com.unity.render-pipelines.high-definition/Editor/Material/Lit/LitShaderPreprocessor.cs": "c973db49d594dcb16875d972a6383f91dcd3c2863d3b3f58b538a571398da687",
+      "com.unity.render-pipelines.high-definition/Editor/RenderPipeline/Raytracing/RayTracingShaderPreprocessor.cs": "75ca1c9bd19277215ad36d01288f760851f32de9d4e924428f5f5b477543692f",
+      "com.unity.render-pipelines.high-definition/Editor/AssetProcessors/HDRenderPipelineGlobalSettingsPostprocessor.cs": "5bd2b0198e6272e5a4005e5262a96936c5d9c005473b1f1477cd7be98a46fc61",
+      "com.unity.render-pipelines.high-definition/Editor/BuildProcessors/ShaderStrippers/HDRPShaderVariantStripper.cs": "f786c6b51e375e2871cb3856cb40c9cdc5c40fb647446bd3bb766115dd10785c",
+      "com.unity.render-pipelines.high-definition/Editor/BuildProcessors/ShaderStrippers/HDRPComputeShaderVariantStripper.cs": "84430cfca301e95fb27c1504a5835a5dee4188a7acf2f536859024d96290e0b4",
+      "com.unity.render-pipelines.high-definition/Editor/BuildProcessors/ShaderStrippers/HDRPDisabledComputeShaderVariantStripper.cs": "5447de160ae1e536010777453297b4e5975d4967a377bf6cd88b7afdf594df32",
+      "com.unity.render-pipelines.high-definition/Editor/BuildProcessors/HDRPPreprocessShaders.cs": "e428d2ea6d81a3b63b2c8c37b52172c635421507ca2ae17fb43c32cc6ed360e4",
+      "com.unity.render-pipelines.core/Runtime/Utilities/HDROutputUtils.cs": "b708904eb4ef1a880c9d75cb821fbe357a86fa26c5ad065105dac0f9dfa4914a"
+    }
+  },
+  "metadata": [
+    "attribute,BuildGame.OnEditorOpen,UnityEditor.InitializeOnLoadMethodAttribute,",
+    "attribute,BuildGame.Prepare,UnityEditor.MenuItem,Solar/Prepare Orbit",
+    "attribute,BuildGame.Validate,UnityEditor.MenuItem,Solar/Validate Rendering",
+    "attribute,BuildGame.Windows,UnityEditor.MenuItem,Solar/Build Windows x64",
+    "IL,BuildGame.OnEditorOpen,EditorApplication.delayCall;BuildGame.OpenFirstScene",
+    "IL,BuildGame.OpenFirstScene,RenderAssets.get_Installed;BuildGame.Prepare;SurfaceImporter.Prepare",
+    "IL,BuildGame.PrepareProject,RenderAssets.Prepare;SurfaceImporter.Prepare;BuildGame.CheckScene",
+    "IL,BuildGame.Validate,BuildGame.PrepareProject;RenderChecks.Run",
+    "IL,BuildGame.Windows,BuildGame.PrepareProject;RenderChecks.CheckMaterials;BuildPipeline.BuildPlayer",
+    "IL,SmokePlayer.Build,BuildGame.Validate;BuildPipeline.BuildPlayer",
+    "IL,RenderChecks.Run,RenderChecks.CheckRig;RenderChecks.CheckMaterials",
+    "IL,RenderAssets.Prepare,GraphicsSettings.set_defaultRenderPipeline;QualitySettings.ForEach;RenderAssets.CheckGlobalSettings;RenderAssets.CreateMaterials;AssetDatabase.SaveAssets",
+    "IL,RenderAssets.CheckGlobalSettings,GraphicsSettings.GetSettingsForRenderPipeline",
+    "type,SurfaceImporter.OnPreprocessTexture,UnityEditor.AssetPostprocessor",
+    "serialized,m_RenderPipelineResources,HDRenderPipelineRuntimeResources",
+    "serialized,m_DefaultVolumeProfile,VolumeProfile",
+    "IL,HDRenderPipelineAsset.Reset,HDRenderPipelineGlobalSettings.Ensure",
+    "IL,HDRenderPipelineGlobalSettings.Ensure,HDRenderPipelineGlobalSettings.UpdateGraphicsSettings",
+    "IL,HDRenderPipelineGlobalSettings.UpdateGraphicsSettings,GraphicsSettings.RegisterRenderPipelineSettings",
+    "IL,HDRenderPipelineGlobalSettings.GetOrCreateDefaultVolume,HDRenderPipelineGlobalSettings.GetOrCreateDefaultVolumeProfile",
+    "IL,QualitySettings.ForEach,QualitySettings.GetQualityLevel;QualitySettings.SetQualityLevel;Action.Invoke",
+    "IL,Material..ctor,Material.CreateWithMaterial",
+    "attribute,LightRig.Reset,UnityEngine.RuntimeInitializeOnLoadMethodAttribute,",
+    "clone,SolarRendering/UnlitEmissive,Solar.Berth..ctor",
+    "clone,SolarRendering/UnlitAlphaEmissive,Solar.BreachFX.Create",
+    "clone,SolarRendering/UnlitAlphaEmissive,Solar.InterceptField..ctor",
+    "clone,SolarRendering/UnlitAlphaEmissive,Solar.IonWake..ctor",
+    "clone,SolarRendering/UnlitEmissive,Solar.Manometer.Enamel",
+    "clone,SolarRendering/UnlitAlphaEmissive,Solar.Salvos..ctor",
+    "clone,SolarRendering/UnlitAlphaEmissive,Solar.Slipstream..ctor",
+    "clone,SolarRendering/UnlitEmissive,Solar.Stations.Enamel",
+    "clone,SolarRendering/UnlitAlphaEmissive,Solar.Wreckage..ctor"
+  ],
+  "policyReplay": {
+    "checkpoints": 288,
+    "voyages": 30,
+    "controls": [
+      {
+        "case": "prepared",
+        "ssr": true,
+        "ssao": true,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      },
+      {
+        "case": "unprepared-stock",
+        "ssr": false,
+        "ssao": true,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      },
+      {
+        "case": "no-ssr",
+        "ssr": false,
+        "ssao": true,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      },
+      {
+        "case": "no-ssao",
+        "ssr": true,
+        "ssao": false,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      },
+      {
+        "case": "no-velocity",
+        "ssr": true,
+        "ssao": true,
+        "motion": false,
+        "opaqueMotion": false,
+        "transparentMotion": false,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      },
+      {
+        "case": "volume-off",
+        "ssr": false,
+        "ssao": false,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      },
+      {
+        "case": "lean",
+        "ssr": false,
+        "ssao": true,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": false,
+        "contactVolume": false,
+        "contactMask": 0
+      },
+      {
+        "case": "restored-cinema",
+        "ssr": true,
+        "ssao": true,
+        "motion": true,
+        "opaqueMotion": true,
+        "transparentMotion": true,
+        "contactFrame": true,
+        "contactVolume": true,
+        "contactMask": 1
+      }
+    ],
+    "startup": {
+      "supportShadowMask": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportSSR": {
+        "stock": false,
+        "prepared": true
+      },
+      "supportSSRTransparent": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportSSAO": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportSSGI": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportSubsurfaceScattering": {
+        "stock": true,
+        "prepared": false
+      },
+      "supportVolumetrics": {
+        "stock": true,
+        "prepared": false
+      },
+      "supportVolumetricClouds": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportLightLayers": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportWater": {
+        "stock": false,
+        "prepared": false
+      },
+      "waterCPUSimulation": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportDistortion": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportTransparentBackface": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportTransparentDepthPrepass": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportTransparentDepthPostpass": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportCustomPass": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportedLitShaderMode": {
+        "stock": "DeferredOnly",
+        "prepared": "DeferredOnly"
+      },
+      "supportDecals": {
+        "stock": true,
+        "prepared": false
+      },
+      "supportDecalLayers": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportSurfaceGradient": {
+        "stock": true,
+        "prepared": true
+      },
+      "decalNormalBufferHP": {
+        "stock": false,
+        "prepared": false
+      },
+      "msaaSampleCount": {
+        "stock": "None",
+        "prepared": "None"
+      },
+      "supportMotionVectors": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportDataDrivenLensFlare": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportRuntimeAOVAPI": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportDitheringCrossFade": {
+        "stock": true,
+        "prepared": true
+      },
+      "supportTerrainHole": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportProbeVolumeStreaming": {
+        "stock": false,
+        "prepared": false
+      },
+      "supportRayTracing": {
+        "stock": false,
+        "prepared": false
+      }
+    }
+  },
+  "sourceSHA256": {
+    "Tools/Build-Unity.cmd": "baafa32bfce79f464892a91d78a33e6583c0fb9f50354f1e8e438248d82f1d39",
+    "Evidence/NativeOptics/required-materials.diff": "6fc014d4b1d0d157210f7ccea5b6a00cd840b2eb1d9e0f2042538d6d2d4855f1",
+    "Unity/Packages/manifest.json": "350f768dc961d4322f241867057f63ce92c32aa8929e48476c2d4ef91e1231b0",
+    "Unity/ProjectSettings/ProjectVersion.txt": "80cc0b70817fe247974646eca5f8df35aea4b78c404358b3a5c7a89ba5f2a591",
+    "Tests/StaticSea/managed.py": "dcfaa1eb6d2d2942ed6cce9bb31d6c178219e7602d2db7e6283a33541753bf35",
+    "Tools/Rendering/verify.py": "afead2e3d4ccbe263e85ad8210af02a3de999dfcf66bea02837ece29b4426ac1",
+    "Unity/Assets/Editor/BuildGame.cs": "bfb0096a661e71716a2b51699baca7d4d31664d93b2f086556bb29f421b0876f",
+    "Unity/Assets/Editor/HullPortraitImporter.cs": "2a1bdb9e76dd7432f475932fc69384e94830df25929c5f5781643d24dbacd7cb",
+    "Unity/Assets/Editor/Insignia/StandaloneIcon.cs": "81f61117116bd0b083d17b750594c4832147e8af98611e14a10e0d602bd3d780",
+    "Unity/Assets/Editor/RenderAssets.cs": "58f161ac643d48638688e45be6381bb1c251d6af58fabe04ab0690ff522ce460",
+    "Unity/Assets/Editor/RenderChecks.cs": "86fa7631611d30ee7993e123edcdda9ec9766eb8ed4d98e8a0ec485122aa463a",
+    "Unity/Assets/Editor/SmokePlayer.cs": "5995aafbebb2d0c6ae7487a1fdc04da8dfdd752554ae33fc7cdfc523f9d3a8c7",
+    "Unity/Assets/Editor/SurfaceImporter.cs": "f881b2758554e8468b8d27f0bf5911655d9c8e469a3b0fad80f9d1972d65d4f7",
+    "Unity/Assets/Scripts/Art/Compartment.cs": "b56593954ad1daf01e91aa528949bbfd2b94880627f21b74c71be7416d25c6b5",
+    "Unity/Assets/Scripts/Art/FleetMesh.cs": "19b5549ac037f4109495e7ea2da1ec649d92994852ab38135b1173616430d9bd",
+    "Unity/Assets/Scripts/Art/Harbor.cs": "9db486cd3dd6961c8c967543686ac5621c54b25d03de91f441d239f9fe2cad94",
+    "Unity/Assets/Scripts/Art/Heraldry.cs": "4f58a877cbdd861c9ec622e080d3f46274bc972afa7b88f7b5fa83e75d1e4aeb",
+    "Unity/Assets/Scripts/Art/Livery.cs": "d24a983cb49e8c10e33145ee84d76540518cd3c7757c0545fc36b22bfb8bf083",
+    "Unity/Assets/Scripts/Art/Lodes.cs": "1f17cd7474302383780e2bab8f0f5d34d59f5405d8a912ca0b299ee8c22565be",
+    "Unity/Assets/Scripts/Art/StallSigns.cs": "eb0ac9bb1cf88ffe3ba9494f9816d0c7f42db29ee3b661229560bc07b327ad11",
+    "Unity/Assets/Scripts/Client/Berth.cs": "f8c5f43c87f6dedb7459fabe0fb99ea256593c22a02bb97539f93987e49a2982",
+    "Unity/Assets/Scripts/Client/BreachFX.cs": "997a0b330f6b9e8a18489386ea5a5022110c21a5a83271155fec40b9883071a1",
+    "Unity/Assets/Scripts/Client/CabinLighting.cs": "f0cbf8a5554fd02975260afce80885f8cb69ed364c5c5ca3582de8f452726b95",
+    "Unity/Assets/Scripts/Client/CanvasHud.cs": "d55c4db0ee8ba69086d3359afe7f7dfda8d053c6f25092636ae6dfdc15b2d341",
+    "Unity/Assets/Scripts/Client/CanvasWind.cs": "717e9c9e01de4cb6a049f5a69e3c3123019b72dbcd4791cfd703ceff04966890",
+    "Unity/Assets/Scripts/Client/CombatArt.cs": "cedee211d6bef43af443677e8d00ae304531199163d8b4d3f296e7564d7ed5cb",
+    "Unity/Assets/Scripts/Client/Cutter.cs": "d1c5bb9d488eb5b5d05af588c556205957b1dd282b7acc3eb1bda6a87f295d49",
+    "Unity/Assets/Scripts/Client/Fencing.cs": "cf6a03eee979f2de8264e7c0b0fb60cfaacc120d23c29fbd92f8ce7c644fe173",
+    "Unity/Assets/Scripts/Client/Flight.cs": "a1251f14d0fcba7ef06d18b72d1f91a39f3eacc4a0ed0b6221650bfb43ec8eb7",
+    "Unity/Assets/Scripts/Client/FrameProbe.cs": "d2ce73618cf7dfa29759e911c231b9f701aec47a283fd6839d86df1daa4fca14",
+    "Unity/Assets/Scripts/Client/GlobePose.cs": "50927a9e7c8deb9661efc2587fbceb654499b9a9aaf8e6c30ef4af2739709dd3",
+    "Unity/Assets/Scripts/Client/Grapnels.cs": "8c3112e12076a22f7b5a719ad21c7ecc8f82ac973c5ee8933870abe54593e5b4",
+    "Unity/Assets/Scripts/Client/InterceptField.cs": "a63d41759e50235ea154a07ee1b71712f401eec00b09b836a5f2d9d04d044f46",
+    "Unity/Assets/Scripts/Client/IonWake.cs": "e5d1ceb2f5d9d3ab97b0c61d3bf5a4250e2726024f6b822e6be178532f150de8",
+    "Unity/Assets/Scripts/Client/Manometer.cs": "b0aa24b9d4d540daa1a4c81d78ae5db9246f3f7e739547466c5b582e09134ab4",
+    "Unity/Assets/Scripts/Client/OrbitalStage.cs": "535399a70b06b424b76f8279f79954e76100eb8d3e9e0917ed242f310ed47e36",
+    "Unity/Assets/Scripts/Client/Placards.cs": "443b7a582334cd868fb16efc1080579acee7bc6b4ca6e7412e23d927d18ae9f4",
+    "Unity/Assets/Scripts/Client/SailDamage.cs": "faeb37b0d042dd5cd42ebaae3c0e65ae02fa9dcc792ad2bd1092b708956611f7",
+    "Unity/Assets/Scripts/Client/Salvos.cs": "afbf75fd93039aa6d8e780e1fa4cf5d7f4f17f5a78b0b14321457a2cbf47b9c7",
+    "Unity/Assets/Scripts/Client/Slipstream.cs": "07e18c38ca22459a147e88de2e6078f05625c35e8de6199519f6deb1cc3e9ae2",
+    "Unity/Assets/Scripts/Client/Soundings.cs": "47327dd42a6b340ba11f39b311a325c46a080a59af89f426ad937f77206caabd",
+    "Unity/Assets/Scripts/Client/StageKit.cs": "4dc10eb7449500e20f317971e816f9c7924e6eb422a3c00e60497cca6e621814",
+    "Unity/Assets/Scripts/Client/Stations.cs": "98442eccd3b5a9bce6df3546e5524e3b54e6069f1137d162f45ef19179aed8be",
+    "Unity/Assets/Scripts/Client/TacticalDisplay.cs": "37b71860248b5e07e926c701d12b846a1bdba258c7ff3488eee67b79b64688c7",
+    "Unity/Assets/Scripts/Client/Wreckage.cs": "b6968b0ac462dbac564a5287b6d8852996adeae2272750d3622143051b7fa17a",
+    "Unity/Assets/Scripts/Network/ProximityVoice.cs": "94c143fc528c9b35fb8686352fc5ce9ae3f5a45457fb668a262e5a06105b92b6",
+    "Unity/Assets/Scripts/Network/VoiceCapture.cs": "aa50beb143641f106f431ff8c0879ebf49471774cdc0d1b57fc79db0435e1981",
+    "Unity/Assets/Scripts/Network/VoicePacket.cs": "514e05a64a75cb05c828785d5fea8242fc63943186194fb3d9e16d0c13d6c5f9",
+    "Unity/Assets/Scripts/Network/Wire.cs": "fe053948ce643460dee64dda2237a40e4023f06edffec21eda4abb9b7ee13565",
+    "Unity/Assets/Scripts/Rendering/Finish.cs": "ab3ec93715915f91f23152f844c61cfba91023aabde0ecb623f13802b929d546",
+    "Unity/Assets/Scripts/Rendering/LightRig.cs": "33ec13ff3e0f4cbb8617ba1d4dde442e2b6412a7090d88ff361722dabb0d68e1",
+    "Unity/Assets/Scripts/Session/Callsigns.cs": "1b755433a8d13f420fce492770b943cdd9f4bdf8f60dc2330551eeddb616812a",
+    "Unity/Assets/Scripts/Session/Codec.cs": "3c06874ce8ab4a026c6d2ae2abdf622e67a8524636280100dc2f1d9f77375365",
+    "Unity/Assets/Scripts/Session/Direct.cs": "633e67ab911ae5a2de75f929c756ff48c9251fde40ab6b6327a91e64c0165f6d",
+    "Unity/Assets/Scripts/Session/Explain.cs": "38157aeabc75de1b043692b1fd22e521f7724c9e7b71947bfcd73bd3cafecf4a",
+    "Unity/Assets/Scripts/Session/FirstWatch.cs": "595c22e0185458073156aa1a62f96b9ee622e92648c16cf25f69f47ff0057284",
+    "Unity/Assets/Scripts/Session/GameSession.cs": "15fdaf1a2889e760c5ccc223c5691cfcc846db5eb2625e43c3cc4b4de27c4871",
+    "Unity/Assets/Scripts/Session/GunDirector.cs": "ee5f33b7e2de019c3ee08cf0f2e1e66378b60b729c7d4c6d2360d15301fb80e4",
+    "Unity/Assets/Scripts/Session/Instruments.cs": "045377433d2d8ad747604685ecbade4c9021d7e63c9b35e8c21fd0dc47343680",
+    "Unity/Assets/Scripts/Session/Panels.cs": "05aac7616ad1d74ce186ae1cd7fb64bf916a98d14937e0e43499c6958c9a18e8",
+    "Unity/Assets/Scripts/Session/ShipLog.cs": "fb9131e53b554c0c448904f18e8b8af936074858934df7905491d1e4a5291f20",
+    "Unity/Assets/Scripts/Session/SoloSlot.cs": "71345bc96cb20c9abee8fba4a38197400a7ca26e33bc9faf2d8803f1096badd2",
+    "Unity/Assets/Scripts/Session/Telemetry.cs": "400218b0295cee70fe1646e2b9e20ad3696dc2ea091b0e718231ba126eab8fa3",
+    "Unity/Assets/Scripts/Session/Triage.cs": "864d9fda890372e5f305056069eb51da7f2f5864aea548b30313e8f6fd04ef96",
+    "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+    "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+    "Unity/Assets/Scripts/Simulation/Damage.cs": "0c5c50765c1e5afb218b588d47a32909eb6631566be7194cdda0548289496cbe",
+    "Unity/Assets/Scripts/Simulation/Exchange.cs": "82b1eba537f50e243af617cc173da7c21a23e2bd46a0eaa5a9afff3a1f55f702",
+    "Unity/Assets/Scripts/Simulation/Fleet.cs": "bca540cfff3f2084e5ec51388ce57b6671f9daf318d5a73d5ad36780f5d83b2a",
+    "Unity/Assets/Scripts/Simulation/Guns.cs": "e70356ee5db282bab4cd6f41a72842866238f5246e5db5fdc32617c2c976642a",
+    "Unity/Assets/Scripts/Simulation/Navigation.cs": "1be177baf7e75f4798750289427d63cbedb878457fcf6790bad56d74c8be8c1e",
+    "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+    "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+    "Unity/Assets/Scripts/Simulation/Prize.cs": "b797bdc7feb2fb28945f5dc3295e27ce3cc217348e8bddad527f5be6f7ec3296",
+    "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+    "Unity/Assets/Scripts/Simulation/WalkUp.cs": "8c52a26b248d0f81770673584065c6154b79d22ef7467351ebd1b87b45da1bd2",
+    "Unity/Assets/Scripts/Simulation/Watch.cs": "dc041572ccd1824caf03c74710c2c19e853c7e54d0f12537519aaf2dae719cf1",
+    "Unity/Assets/Resources/OrbitalHaze.shader": "ae20dee239a439bc5976fa6c77b1536c6dd51498b71fa8df7c6cf4925ea29251",
+    "Tests/Rendering/EditorContract.cs": "2284bfc610a6f9a46dfb67829bf96c595d179fa8b4b4b5b1793b46f67f65fe71",
+    "Tests/Rendering/FlightContract.cs": "5872dd58da4b97a0117512289b4e2e2fe1598b15222a9694973e25bb6d5e6592",
+    "Tests/Rendering/ImportContract.cs": "c16dfd83469e16b5af9db90db39eb90098e8b9440cb50f9e6f1f99865b39633c",
+    "Tests/Rendering/RuntimeContract.cs": "a36c8004d6c073688dffae4a7dc7077053a03063c01b25179d963eec62a90120",
+    "Tests/OpticsPolicy/Boundary.cs": "66d6756fbca65e40081388378b4ec91c26466a37274b3b73cacfb8cb1558ec90",
+    "Tests/OpticsPolicy/Buttons.cs": "eabf37e9d8607a2c8a97fb22196dd0b487d363607b18aba149dbac8e92f2f728",
+    "Tests/OpticsPolicy/Managed.cs": "6fa6c6b44152df64722c82b1e01b796258be784a4ddde26340bb2f093b6584f8",
+    "Tests/OpticsPolicy/Policy.cs": "30a343ced9c1ad4a9bd416ec0df3cb13188fb32d2bc362883624fdc5a2000b6a",
+    "Tests/OpticsPolicy/Scenarios.cs": "54983584da62e425750c62efeaad51568e2b81107abf910b602ef71e1a54ab92",
+    "Tests/OpticsPolicy/Startup.cs": "388f59fa3312afd7b27a2570001bc82cedb78ef409f9a5f2d4063d1c6844a619",
+    "Tests/OpticsPolicy/check.py": "1b4af60a39d363f621d25676b6d860fa44994a3de34af8bf7e65c834de2091f2",
+    "Tests/NativeOptics/Installation.cs": "5c5b4d2c03d2391e81825f7d70ad0bf4b7cca34feffa5b9fb0c3c55632c0cb43",
+    "Tests/NativeOptics/Matrix.cs": "5571977b5620c45c6a1a9759a0f3ebeeb187aece1a8b9ca5bd50688670910c98",
+    "Tests/NativeOptics/Registration.cs": "8529696e2c706f8cfa531a618e15b2a8b65686e3af2b17429c34434b70fbdb6b",
+    "Tests/NativeOptics/Strip.cs": "3725c9d090223e373278a10c49c55361a53da1e013c4bea926ac139ff7916458",
+    "Tests/NativeOptics/audit.py": "da1e5e8a608ff4fc70e684e81129f57042cec1a32bafbdf85f19ed9d5964eab7",
+    "Tests/NativeOptics/check.py": "7ff3a4df6761da6acb8dc2cce936b8008f9945086af1a2f5e3adb6eb08e143b8",
+    "Tests/NativeOptics/stripping.py": "d327b07d9eec2139d490d894b0e342fcc39998c76a8f97058f30a374c38fb998"
+  },
+  "referenceSHA256": {
+    "Resources/PackageManager/ProjectTemplates/com.unity.template.3d-8.1.3.tgz": "53e8147cb93e29e75efbd92c8f6ab3ff9f8193b3602ee904b278b38aca8bd2e8",
+    "Resources/PackageManager/BuiltInPackages/com.unity.render-pipelines.high-definition/Editor/RenderPipelineResources/DefaultSettingsVolumeProfile.asset": "e761aade3248856cca19d18a9a5ad055d996df5bfd8bc12d2a28b03fd68b60be",
+    "Resources/PackageManager/BuiltInPackages/com.unity.render-pipelines.high-definition/Editor/RenderPipelineResources/HDRenderPipelineEditorResources.asset": "5c0eb4f6ac6c1c0ae2feed12a09eb8936639099267d3865368524dba9794f29d",
+    "Resources/PackageManager/BuiltInPackages/com.unity.render-pipelines.high-definition/Runtime/RenderPipelineResources/HDRenderPipelineRuntimeResources.asset": "43ef890d6a472614adfed67ba65ddbfa0f9ddf6daf2c76669df556ab6adc76a5",
+    "Managed/UnityEngine/UnityEngine.CoreModule.dll": "6ca6e90e8eaa402c3cfecd6aea1f215c5a67634e4188e95e4fd7417a854b95a0",
+    "PlaybackEngines/windowsstandalonesupport/Variations/win64_player_nondevelopment_mono/Data/Managed/UnityEngine.CoreModule.dll": "eab9b470e2e2b6e9f4336267af8bacaaff8967889dcf2087137ae5e4455623b6"
+  },
+  "scope": "Managed source replay on isolated Mono with supplied engine boundaries. No Unity, asset import, player build, render or GPU."
+}

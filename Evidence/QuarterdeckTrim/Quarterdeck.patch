@@ -1,0 +1,87 @@
+--- a/Unity/Assets/Scripts/Art/Compartment.cs
++++ b/Unity/Assets/Scripts/Art/Compartment.cs
+@@ -125,20 +125,52 @@
+             return Batched(parts);
+         }
+ 
++        // Recessed twin sheet falls. The 3:4 rake skims the outer shoulder of each socket;
++        // even the pins sit below the boots and projected breach ring.
++        static void Sheet(Rig r, int s, float z) {
++            int f=Math.Sign(z);
++            void Lay(string tag, Tint tint, float u, float v, float y, float w, float h, float d) =>
++                r.Fit(tag,tint,s*(3.16f-.8f*u+.6f*v),y,z+f*(.713f+.6f*u+.8f*v),w,h,d,-s*f*53.13f);
++            Lay("chainplate", Brass,-.25f,0,.0275f,.174f,.055f,.4f);
++            Lay("sheet channel", Iron,.64f,0,.009f,.436f,.018f,1.64f);
++            Lay("lining", Oak,.64f,0,.021f,.344f,.012f,1.59f);
++            for (int e=-1; e<=1; e+=2) {
++                float u=.64f+e*.64f;
++                Lay("sheet fairlead", Brass,u,0,.041f,.434f,.04f,.321f);
++                Lay("mortise", Iron,u,0,.064f,.357f,.016f,.227f);
++                Lay("sheet pin", Steel,u,0,.083f,.113f,.031f,.14f);
++                Lay("keeper", Brass,u-e*.13f,0,.086f,.397f,.026f,.082f);
++                Lay("sheet", Hemp,.64f,e*.096f,.055f,.063f,.058f,1.347f);
++            }
++        }
++
+         static void Sheer(Rig r, int s) {
+-            float Rail(float z) => s*(3.62f - MathF.Max(0,z-7)*.161f);
++            const float taper=.161f;
++            float Rail(float z) => s*(3.62f - MathF.Max(0,z-7)*taper);
++            // Two continuous runs meet at the elbow. No coplanar ends every two metres.
++            for (int k=0; k<2; k++) {
++                bool bow=k!=0;
++                float z=bow ? 11 : -1, span=bow ? 8*MathF.Sqrt(1+taper*taper) : 16;
++                float turn=bow ? -s*MathF.Atan(taper)*180/MathF.PI : 0;
++                r.Fit("waterway", Iron,Rail(z),bow ? .0495f : .048f,z, .37f,.094f,span,turn);
++                // Keep raised pipe bounds outside the tapered walk envelope.
++                int runs=bow ? 8 : 1;
++                for (int j=0; j<runs; j++) {
++                    float midZ=bow ? 7.5f+j : z;
++                    r.Fit("steam line", Brass,Rail(midZ),bow ? .12f : .122f,midZ, .11f,.097f,span/runs,turn);
++                }
++                float lane=s*(bow ? 1.162f : 1.4f), mid=bow ? 13 : .81f, length=bow ? 4 : 19.62f;
++                r.Fit("welt", Iron,lane,.006f,mid, .231f,.012f,length);
++                r.Fit("oak fillet", Oak,lane,.015f,mid, .151f,.01f,length);
++                r.Fit("inlay", Brass,lane,.022f,mid, .043f,.01f,length);
++            }
++            r.Fit("scarf", Iron,s*1.281f,.009f,10.81f,.229f,.018f,.46f,-32*s);
++            r.Fit("scarf key", Brass,s*1.281f,.024f,10.81f,.061f,.014f,.458f,-32*s);
+             for (int k=0; k<12; k++) {
+                 float z=-8+k*2, x=Rail(z), turn=k<8 ? 0 : -s*9.15f;
+-                r.Fit("waterway", Iron,x,.048f,z, .37f,.094f,2.01f,turn);
+-                if (k<8) r.Fit("steam line", Brass,x,.122f,z, .11f,.097f,2.03f);
+-                else for (int j=-1; j<=1; j+=2)
+-                    r.Fit("steam line", Brass,Rail(z+j*.5f),.122f,z+j*.5f, .11f,.097f,.994f,turn);
+                 r.Fit("coupling", Steel,Rail(z-.96f),.137f,z-.96f, .213f,.141f,.174f,turn);
+                 r.Fit("running light", Gas,x-s*.134f,.102f,z, .043f,.02f,k%2==0 ? .47f : 1.21f,turn);
+-                // Dark welt under the brass keeps the inlay distinct on the lightest deck timber.
+                 float lane=s*(k>=10 ? 1.162f : 1.4f);
+-                r.Fit("welt", Iron,lane,.01f,z, .126f,.014f,1.982f);
+-                r.Fit("inlay", Brass,lane,.021f,z, .048f,.012f,1.827f);
+                 r.Fit("fleuron", Brass,lane,.028f,z-.93f, .127f,.015f,.127f,45);
+             }
+             for (int k=0; k<5; k++) {
+@@ -151,6 +183,15 @@
+                 float z=i==0 ? -3.77f : 2.85f+(i-1)*3.81f;
+                 r.Fit("course", Brass,s*.257f,.026f,z,.554f,.023f,.1f,31*s);
+                 r.Fit("feather", Fire,s*.156f,.033f,z-.149f,.277f,.018f,.051f,31*s);
++                // Split quills of a privateer's seal, framing the existing lit course marks.
++                float tip=s*(i==3 ? .942f : 1.028f), rake=s*(i==3 ? 17.8f : 24), span=i==3 ? 1.44f : 1.52f;
++                r.Fit("quill", Iron,tip,.009f,z+.465f,.184f,.018f,span,rake);
++                r.Fit("barb", Iron,s*1.028f,.011f,z-.585f,.178f,.022f,.995f,-40*s);
++                r.Fit("filigree", Brass,tip,.024f,z+.465f,.058f,.013f,span-.045f,rake);
++                r.Fit("filigree", Brass,s*1.028f,.027f,z-.585f,.062f,.013f,.942f,-40*s);
++                r.Fit("vane", Brass,s*1.009f,.014f,z-.098f,.068f,.028f,.58f,67*s);
++                r.Fit("nib", Brass,s*.722f,.036f,z-.22f,.221f,.013f,.221f,45);
++                r.Fit("nib stud", Iron,s*.722f,.045f,z-.22f,.107f,.012f,.107f,45);
+             }
+         }
+ 
+@@ -166,6 +207,7 @@
+         }
+ 
+         static void Socket(Rig r, float x, float z) {
++            Sheet(r,Math.Sign(x),z);
+             r.Drum("socket", Iron,x,.027f,z,1.123f,.05f);
+             r.Drum("guide", Gas,x,.058f,z,.805f,.021f);
+             r.Drum("insert", Steel,x,.075f,z,.664f,.023f);

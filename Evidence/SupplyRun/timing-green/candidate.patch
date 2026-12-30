@@ -1,0 +1,13 @@
+--- a/Unity/Assets/Scripts/Session/ShipLog.cs
++++ b/Unity/Assets/Scripts/Session/ShipLog.cs
+@@ -56,6 +56,10 @@
+                     Service(w,s,h);
+                     Signals(w,s,h,start,incomplete);
+                     Casualties(s,h);
++                }else if(last.lost){
++                    // A crew can relaunch and dock between views. The contract travels, not the wreck's hold.
++                    last.loaded=false;last.cargo=last.gold=0;
++                    Signals(w,s,h,start,incomplete);
+                 }
+             }
+             Remember(w,s,last.player==0?w.events.Count:start,incomplete);

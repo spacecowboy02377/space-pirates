@@ -1,0 +1,211 @@
+{
+  "issues": [
+    "02-low median gain outside bounds",
+    "02-low less than 95% of glass lifted",
+    "02-low poor glass/surround separation",
+    "05-low median gain outside bounds",
+    "05-low less than 95% of glass lifted",
+    "10-low median gain outside bounds",
+    "10-low less than 95% of glass lifted",
+    "10-low poor glass/surround separation",
+    "10-low palette lost"
+  ],
+  "views": {
+    "02-low": {
+      "bbox": [
+        1131,
+        449,
+        1315,
+        611
+      ],
+      "n": 4512,
+      "maskN": 7570,
+      "luma": [
+        57.105999999999995,
+        57.105999999999995
+      ],
+      "trim": [
+        41.1798,
+        41.1798
+      ],
+      "contrast": [
+        15.926199999999994,
+        15.926199999999994
+      ],
+      "rgb": [
+        [
+          22.0,
+          62.0,
+          110.0
+        ],
+        [
+          22.0,
+          62.0,
+          110.0
+        ]
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "totalChanged": 0,
+      "changed8": 0,
+      "outside7Over1": 0,
+      "outside3Over2": 0,
+      "outside7Max": 0,
+      "clipped": 0,
+      "peak": 192,
+      "p95": 66.70599999999999,
+      "meanFrameDelta": 0.0,
+      "maxAbsChannel": 0
+    },
+    "05-low": {
+      "bbox": [
+        1123,
+        498,
+        1297,
+        630
+      ],
+      "n": 1990,
+      "maskN": 3018,
+      "luma": [
+        100.94519999999999,
+        100.94519999999999
+      ],
+      "trim": [
+        17.194200000000002,
+        17.194200000000002
+      ],
+      "contrast": [
+        83.75099999999998,
+        83.75099999999998
+      ],
+      "rgb": [
+        [
+          0.0,
+          126.0,
+          150.0
+        ],
+        [
+          0.0,
+          126.0,
+          150.0
+        ]
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "totalChanged": 0,
+      "changed8": 0,
+      "outside7Over1": 0,
+      "outside3Over2": 0,
+      "outside7Max": 0,
+      "clipped": 0,
+      "peak": 163,
+      "p95": 105.7418,
+      "meanFrameDelta": 0.0,
+      "maxAbsChannel": 0
+    },
+    "10-low": {
+      "bbox": [
+        1121,
+        485,
+        1295,
+        643
+      ],
+      "n": 2049,
+      "maskN": 3520,
+      "luma": [
+        23.735,
+        23.735
+      ],
+      "trim": [
+        17.104799999999997,
+        17.104799999999997
+      ],
+      "contrast": [
+        6.630200000000002,
+        6.630200000000002
+      ],
+      "rgb": [
+        [
+          48.0,
+          17.0,
+          18.0
+        ],
+        [
+          48.0,
+          17.0,
+          18.0
+        ]
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "totalChanged": 0,
+      "changed8": 0,
+      "outside7Over1": 0,
+      "outside3Over2": 0,
+      "outside7Max": 0,
+      "clipped": 0,
+      "peak": 156,
+      "p95": 36.55699999999999,
+      "meanFrameDelta": 0.0,
+      "maxAbsChannel": 0
+    },
+    "24-low": {
+      "bbox": [
+        1084,
+        470,
+        1304,
+        679
+      ],
+      "n": 1808,
+      "maskN": 3438,
+      "luma": [
+        172.255,
+        172.255
+      ],
+      "trim": [
+        15.5028,
+        15.5028
+      ],
+      "contrast": [
+        156.7522,
+        156.7522
+      ],
+      "rgb": [
+        [
+          206.0,
+          167.0,
+          125.0
+        ],
+        [
+          206.0,
+          167.0,
+          125.0
+        ]
+      ],
+      "gain": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "totalChanged": 0,
+      "changed8": 0,
+      "outside7Over1": 0,
+      "outside3Over2": 0,
+      "outside7Max": 0,
+      "clipped": 0,
+      "peak": 231,
+      "p95": 197.137,
+      "meanFrameDelta": 0.0,
+      "maxAbsChannel": 0
+    }
+  }
+}

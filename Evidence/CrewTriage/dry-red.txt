@@ -1,0 +1,10 @@
+SDK 8.0.408 04.3 developer ZIP 26 SHA256 bbb4284b3d8aa36d892e9e6c6cd04c108879da8ca06ceb528849150981597825 mode baseline all inputs 5fd5a972827b89622a589f10a52b52d92236e54aff2332ca2e69f265a10b2db7
+Compiled game source SHA256 d94ac74f025d1faf99f751fd0d2cee9ea6b06702e9a24b68bc439ed756ff341e
+dry 02/3 hp=157.4000/160 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL System.InvalidOperationException: dry installer told to hold still while losing HP despite immediate refill advice
+   at Crew.Need(Boolean ok, String message)
+   at Crew.DryWorker(Int32 hull, Int32 size)
+   at Crew.Main(String[] args)
+Crew exit 1
+Original inputs unchanged.
+Exit 1

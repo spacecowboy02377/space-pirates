@@ -1,0 +1,93 @@
+[
+  {
+    "test": "duplex",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 11,
+    "blocks": 11,
+    "maxAge": 189,
+    "oldTicks": 45,
+    "newFrame": -1,
+    "error": null,
+    "ms": 1611
+  },
+  {
+    "test": "switch",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 12,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 8,
+    "newFrame": 0,
+    "error": null,
+    "ms": 1463
+  },
+  {
+    "test": "reset",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": "read failure",
+    "ms": 27
+  },
+  {
+    "test": "cancel",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": null,
+    "ms": 272
+  },
+  {
+    "test": "close",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": null,
+    "ms": 1026
+  },
+  {
+    "test": "write-error",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 0,
+    "maxAge": 0,
+    "oldTicks": 0,
+    "newFrame": 0,
+    "error": "write failure",
+    "ms": 104
+  },
+  {
+    "test": "voice-error",
+    "passed": true,
+    "peak": 1,
+    "writers": 0,
+    "views": 1,
+    "blocks": 1,
+    "maxAge": 77,
+    "oldTicks": 4,
+    "newFrame": -1,
+    "error": "write failure",
+    "ms": 165
+  }
+]

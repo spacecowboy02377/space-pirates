@@ -1,0 +1,26 @@
+--- a/Tests/Harbour/party.mjs
++++ b/Tests/Harbour/party.mjs
+@@ -74,6 +74,12 @@
+   await p.fill('#address',loopback);await p.fill('#code',code);return p;
+ }
+-async function enter(p,berth,rank,hull){
++async function enter(p,berth,rank,hull,hands){
+   await p.selectOption('#join',String(berth>0?1:berth));
++  assert.equal(await p.isVisible('#stepper'),berth===0);
++  if(hands!==undefined){
++    assert.equal(berth,0);assert.equal(await p.innerText('#count'),'4 / 12');
++    for(let n=4;n!==hands;n+=Math.sign(hands-n))await p.click(`[data-count="${Math.sign(hands-n)}"]`);
++    assert.equal(await p.innerText('#count'),`${hands} / 12`);
++  }
+   if(berth>0)await p.fill('#joinId',String(berth));
+   await p.click('#launch');await p.waitForSelector('#game',{timeout:65000});
+@@ -98,7 +104,7 @@
+   assert.equal(log.refusal,await first.locator('#note').textContent());
+   pass('Default host berth declines with both alternatives and offers retry');
+-  const number=await enter(first,0,/captain.*helm/,/secondhand ghost/);assert(number>0);
++  const number=await enter(first,0,/captain.*helm/,/secondhand ghost/,3);assert(number>0);
+   const officer=await crew('Lark',2);assert.equal(await enter(officer,number,/officer/,/secondhand ghost/),number);
+-  const rival=await crew('Thorn',5);const other=await enter(rival,0,/captain.*helm/,/silk knife/);assert(other>0&&number!==other);
++  const rival=await crew('Thorn',5);const other=await enter(rival,0,/captain.*helm/,/silk knife/,12);assert(other>0&&number!==other);
+   await line(server,/Connected: 3 \/ 32/);log.ships=[number,other];
+   await key(officer,'1');await text(officer,'#toast',/only the captain/);await text(officer,'#berth',/lower deck/);

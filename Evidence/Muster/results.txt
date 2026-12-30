@@ -1,0 +1,42 @@
+Muster | .NET 8.0.21 | GameSession Hello/Run/Frame, in memory; no sockets
+PASS length= 1 'Q' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length= 2 '霧鳥' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length= 3 '波の帆' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length= 4 'Мрак' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length= 5 'Brûlé' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length= 6 '바다의검은돛' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length= 7 'عاصفة٢٩' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length= 8 'Κύμα_404' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length= 9 'Ägir-北海07' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length=10 'Salt Spray' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length=11 '帆船隊_七つの海-９５' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length=12 'Harbour_夜-12' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length=13 'Blackwake-207' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length=14 'Железный Парус' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length=15 'Havsalt_Sølv-04' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length=16 'Corail de Nuit07' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+PASS length=17 'Северный Ветер-07' | #1 host + #2 remote captain + two officer snapshots | chosen #4 -> sent #4 -> captain #4
+PASS length=18 '北海の黒い稲妻と白い帆の海賊船第七号' | #1 host + #2 remote captain + two officer snapshots | chosen #3 -> sent #3 -> captain #3
+Same-named pair (18 voyages): identical J text/sub/tone=0; identical eligible text/sub=0; unchanged Promote text/sub after selection=0
+PASS final-character control: appoint:3:1 [Promote P3 Night… | Give prize] tone=1 -> appoint:4:1 [Promote P4 Night… | Give prize] tone=1
+Host J, 'Rook' + ' Rook ': pick:1 [P1 Moonwake | Captain  240] tone=1; pick:-3 [B3 Cinder • AI | Deckhand  120] tone=0; pick:3 [P3 Rook | Officer  160] tone=0; pick:4 [P4 Rook | Officer  160] tone=0
+Host prize: pick:3 [P3 Rook | Officer  160] tone=1; pick:4 [P4 Rook | Officer  160] tone=0; pick:2 [P2 Driftwood | Deckhand  120] tone=0; pick:-3 [B3 Cinder • AI | Deckhand  120] tone=0; pick:-4 [B4 Vale • AI | Deckhand  120] tone=0; pick:-5 [B5 Latch • AI | Deckhand  120] tone=0; pick:-6 [B6 Cinder • AI | Deckhand  120] tone=0
+PASS host captain, pick #4 -> captain #4
+I from captain:  [Port 1 | P3 潮風] tone=0;  [Starboard 1 | P4 潮風] tone=0. Each officer sees YOU at their own gun.
+J while at different stations: pick:2 [P2 Moonwake | Captain  240] tone=1; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0; pick:3 [P3 潮風 | Officer  160] tone=0; pick:4 [P4 潮風 | Officer  160] tone=0
+--- Changing crew: actual emitted button key unless marked pinned control ---
+BeforeSnapshot [Rook/Rook] cap frame 21->21: chose #4; sent appoint n=1 m=4; Prize; captain=none; notice='Select a living loyal crew member and a captured prize'
+J captain selected: pick:2 [P2 Moonwake | Captain  240] tone=1; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0; pick:3 [P3 Rook | Officer  160] tone=0; pick:4 [P4 Rook | Officer  160] tone=0
+J prize default: pick:3 [P3 Rook | Officer  160] tone=1; pick:4 [P4 Rook | Officer  160] tone=0; pick:1 [P1 Driftwood | Deckhand  120] tone=0; pick:-1 [B1 Vale • AI | Deckhand  120] tone=0; pick:-2 [B2 Latch • AI | Deckhand  120] tone=0; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0
+Click pick:4 rather than pick:3: appoint:3:1 [Promote P3 Rook | Give prize] tone=1 -> appoint:4:1 [Promote P4 Rook | Give prize] tone=1
+AfterSnapshot [Rook/Rook] cap frame 21->24: chose #4; sent none; Prize; captain=none; notice='Crew or prize changed • select a captain again'
+  After drop J picked #0; button hidden; pick:3 [P3 Rook | Officer  160] tone=0; pick:-6 [B6 Watch 6 • Relief | Officer  160] tone=0; pick:1 [P1 Driftwood | Deckhand  120] tone=0; pick:-1 [B1 Vale • AI | Deckhand  120] tone=0; pick:-2 [B2 Latch • AI | Deckhand  120] tone=0; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0
+Redrawn [Rook/Rook] cap frame 21->24: chose #4; sent none; Prize; captain=none; notice='Crew or prize changed • select a captain again'
+AfterSnapshot [波の帆/Brûlé] cap frame 21->24: chose #4; sent none; Prize; captain=none; notice='Crew or prize changed • select a captain again'
+PinnedOrder [Rook/Rook] cap frame 21->24: chose #4; sent appoint n=1 m=4; Prize; captain=none; notice='Select a living loyal crew member and a captured prize'
+  After drop J picked #0; button hidden; pick:3 [P3 Rook | Officer  160] tone=0; pick:-6 [B6 Watch 6 • Relief | Officer  160] tone=0; pick:1 [P1 Driftwood | Deckhand  120] tone=0; pick:-1 [B1 Vale • AI | Deckhand  120] tone=0; pick:-2 [B2 Latch • AI | Deckhand  120] tone=0; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0
+  Rejoined as #4; J picked #0; pick:3 [P3 Rook | Officer  160] tone=0; pick:4 [P4 Rook | Officer  160] tone=0; pick:1 [P1 Driftwood | Deckhand  120] tone=0; pick:-1 [B1 Vale • AI | Deckhand  120] tone=0; pick:-2 [B2 Latch • AI | Deckhand  120] tone=0; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0
+Rejoined [Rook/Rook] cap frame 21->27: chose #4; sent none; Prize; captain=none; notice='Crew or prize changed • select a captain again'
+Host same-frame drop: selected #4, clicked appoint:4:34 [Promote P4 潮風 | Give prize] tone=1, captain=#; notice='Crew or prize changed • select a captain again'
+One human officer #3, default pick:3: appoint:3:1 [Promote P3 Foamw… | Give prize] tone=1; order: pick:3 [P3 Foamwake | Officer  160] tone=1; pick:-4 [B4 Latch • AI | Officer  160] tone=0; pick:1 [P1 Driftwood | Deckhand  120] tone=0; pick:-1 [B1 Vale • AI | Deckhand  120] tone=0; pick:-2 [B2 Latch • AI | Deckhand  120] tone=0; pick:-5 [B5 Cinder • AI | Deckhand  120] tone=0
+Distinct unmet player-facing expectations: 0

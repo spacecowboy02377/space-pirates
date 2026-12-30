@@ -1,0 +1,27 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 4883c7953c19a4bf57815fd222cf5952d80f756e1dd34b56f82f1588b5dba4ba
+
+NativeFocus build exit=0
+PASS controller first, menu and fresh V
+PASS radio first, menu and fresh V
+PASS immediate pause/resume
+PASS immediate mute/unmute
+PASS join and key-down during the same poll
+PASS missing vessel after valid admission
+PASS focus loss, suspend, refocus, then resume
+PASS suspend, focus loss, resume, then refocus
+PASS background guest polls and sends one neutral
+PASS disabled controller closes its radio and helm
+PASS bounded active solo debt survives pause
+PASS host repays hitches and sends menu snapshots
+PASS Esc resume excludes previous paused interval
+PASS no carry-over of a seven-second backlog
+FAIL hull 02 held W+D versus 60 Hz: steering lease expired in catch-up: drift 179.248 m
+FAIL hull 05 held W+D versus 60 Hz: steering lease expired in catch-up: drift 195.710 m
+FAIL hull 10 held W+D versus 60 Hz: steering lease expired in catch-up: drift 154.237 m
+FAIL hull 24 held W+D versus 60 Hz: steering lease expired in catch-up: drift 166.920 m
+FAIL guest movement through host catch-up: guest lease expired while host caught up
+FAIL context E cannot become inherited lift: foot interaction inherited as climb
+FAIL gun order includes hitch-time trim: stale or draw-capped trim: order=0, HUD=0.24
+14 passed; 7 failed
+NativeFocus exit=1

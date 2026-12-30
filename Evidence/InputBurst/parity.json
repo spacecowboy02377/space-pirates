@@ -1,0 +1,960 @@
+{
+  "summary": {
+    "sdk": "8.0.408",
+    "node": "v20.11.0",
+    "controls": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "A",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowUp",
+      "B",
+      "Backspace",
+      "C",
+      "D",
+      "E",
+      "Enter",
+      "Escape",
+      "F",
+      "F1",
+      "F2",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "Right-drag",
+      "S",
+      "Space",
+      "T",
+      "Tab",
+      "U",
+      "V",
+      "W",
+      "Wheel",
+      "X",
+      "Y",
+      "Z"
+    ],
+    "cases": 143,
+    "steps": 1957,
+    "checks": 599,
+    "failed": 25,
+    "divergentWorlds": []
+  },
+  "hashes": {
+    "Unity/Assets/Scripts/Session/Callsigns.cs": "97498e88855bd4531c285063fa30e7706607d066334ac1f0946e38f89614071d",
+    "Unity/Assets/Scripts/Session/Codec.cs": "0b7b0a4d137ae0a18b37ea8d0fe8876eb86577cb74ca5dbbc7031b4b18558f66",
+    "Unity/Assets/Scripts/Session/Direct.cs": "58487d187d50bd852ad7ef836fd47fafc68d229b6e2ececf09f4185e2f20a580",
+    "Unity/Assets/Scripts/Session/Explain.cs": "a9c3a9c67926eeb3a1e4b656058df22adbcd8a03a0cafe4e0df07506c9157c37",
+    "Unity/Assets/Scripts/Session/FirstWatch.cs": "fb804e49adfb274cd7bdba6b88e9d2f056ecc873c664e55dd8b2aee58627b596",
+    "Unity/Assets/Scripts/Session/GameSession.cs": "68f8ea064dd3dfff343054928015845747ff57ac7bed3b2af60017b8020eee4e",
+    "Unity/Assets/Scripts/Session/GunDirector.cs": "cff64dd73e11e8e14ffb7949e7834efd5a63b9f9b2777d249fc699c8f6db4eb4",
+    "Unity/Assets/Scripts/Session/Instruments.cs": "63463b9bbdc37646b8fd98e264e907098df087d34bf5fcff9677f53752fffe58",
+    "Unity/Assets/Scripts/Session/Panels.cs": "a42f1f9e98633e2ead19469b6e9a3d89845074aa6331b7d3a08ad3be89a516f1",
+    "Unity/Assets/Scripts/Session/ShipLog.cs": "700cedf82f872037917d31d86ea25d86484a1c4aa9306227586633e00d71082d",
+    "Unity/Assets/Scripts/Session/SoloSlot.cs": "6bb9d4fcf5c9e1b0efb398915bde2fb7333102a0a1d76d995c2384b8b446dee1",
+    "Unity/Assets/Scripts/Session/Telemetry.cs": "9d3bf1356963bb5505e117ca169827113a3e97722829f3e7a14f39e617808c09",
+    "Unity/Assets/Scripts/Session/Triage.cs": "fd39295babe367cac51d1ed8de7e930188da2c4a279b386ec2a664d2edcef046",
+    "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+    "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+    "Unity/Assets/Scripts/Simulation/Damage.cs": "667c3f89e39ef7238e00fb796c0a54e9c7b28d24844fe962a0719c90badae8f0",
+    "Unity/Assets/Scripts/Simulation/Exchange.cs": "84b08c7d3691551554b090314b78585cf62215a6bafcb167417dd23ed0d956e8",
+    "Unity/Assets/Scripts/Simulation/Fleet.cs": "a01e938869f838d65c8b4cf45bdd055043a473104d26697a1be6c45855dedbc1",
+    "Unity/Assets/Scripts/Simulation/Guns.cs": "b2cad7905cf659c786e637c5fab91a2fc118c2d6784871539c7730b95e79110b",
+    "Unity/Assets/Scripts/Simulation/Navigation.cs": "3e67bc5a67e181b4d67067f31f7a377bbb36de0116a0f2ebe1cc6981814e1d73",
+    "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+    "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+    "Unity/Assets/Scripts/Simulation/Prize.cs": "67412a686e679d2333579ea585acd7350ea27b8c8b6e0051d4a19a223f61a1a2",
+    "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+    "Unity/Assets/Scripts/Simulation/WalkUp.cs": "0730225f0016ef487669f528d1aeda748d71fc9b9372c8b17233ed065bd666bc",
+    "Unity/Assets/Scripts/Simulation/Watch.cs": "6d8d1da69e36547584b4a9bd09757e37b393f87eccc4cc0309ab004efaa45bed",
+    "Unity/Assets/Scripts/Network/ProximityVoice.cs": "94c143fc528c9b35fb8686352fc5ce9ae3f5a45457fb668a262e5a06105b92b6",
+    "Unity/Assets/Scripts/Network/VoiceCapture.cs": "aa50beb143641f106f431ff8c0879ebf49471774cdc0d1b57fc79db0435e1981",
+    "Unity/Assets/Scripts/Network/VoicePacket.cs": "514e05a64a75cb05c828785d5fea8242fc63943186194fb3d9e16d0c13d6c5f9",
+    "Unity/Assets/Scripts/Client/Flight.cs": "35642ca5846e70b8e9b4d7ba8ff2c2952500ce75dd1bb86d3775787e0f5ee26f",
+    "Playtest/Host/Bridge.cs": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118",
+    "Docs/Field-guide.md": "dd76d86587dff635c0974b10edb98f33e0eb865da8d40c125e7e0743076b05dd",
+    "README.md": "f97af70b9bc7ad676d0278e4ea96267c63f1e3c42ef44aba749d526877799040",
+    "Unity/Assets/Scripts/Client/OrbitalStage.cs": "6b4ccb66d2b4e7d90031c838f04532dfdff5fd49e4e892dfe5cae8c2e7ee9f4f",
+    "Unity/Assets/Scripts/Client/CanvasHud.cs": "bb459d5a44f0267f601f46ef1ffc4274c00159c07083d4a055e562b669c7e96f",
+    "Unity/Assets/Scripts/Client/TacticalDisplay.cs": "21ed38ea41ddc3337ca34c861af65d8698e47349bf196d5dffc7d96bc6135f19",
+    "Playtest/src/index.html": "912f48f9935692f1a9ce4ab367b7938bc3c8c1cd2a228b7407be0e0b102a125d",
+    "Playtest/src/flight.js": "c8dc287a316399211e89359496c8cc2614cc6b8a1c1bbb7fbfc3943aedcbf976",
+    "Playtest/src/hud.js": "cf45e018fa40998ca1ecc51fba7a1eb4c312b2bc7d9ffbb3d182c9f63cc76964",
+    "Playtest/src/stage.js": "81cb4c1824cf88ce7fbab772c2f045b057f031fd5f70f9e9d7f2dbe5a35f8b53",
+    "Tests/HelmPause/Program.cs": "bab12a9d0b894d28b0553be58ec1a48ac28b99f47f960b5388b685e292aac61d",
+    "Tests/RadioWatch/Lab.cs": "b8916951edaa5ccff535007f7d38802624c77090c43639365e6b47e53bafa127",
+    "Playtest/src/ships.js": "7a0f29e57b3cb2894e4b73ead8289256ec3290061326f57f5456ffda2fdf85ac",
+    "Playtest/src/globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+    "Playtest/src/assets.js": "b5c60c4483beb451ed9c57779b2bddab89a6514384c370f042874078c8cd8fdf",
+    "Tests/KeyParity/Fixtures.cs": "e7a2d73d44c217c65aa93b86e9bf59a40fdd5b43ac1a382280e7d4428feb4928",
+    "Tests/KeyParity/Replay.cs": "e91f907ee9e59001109ae7413a2229c1f6ec5295f17fc594516d3904425e127b",
+    "Tests/KeyParity/Surface.cs": "f88d426d9c60c517837516cf4182f60a1c00fb6af3bcb8958a57cb03a0e17e96",
+    "Tests/KeyParity/contexts.mjs": "01df899d835cd9e44a8cef5b5396280b05c187d9979e29ddaed4cf8cabbf6e74",
+    "Tests/KeyParity/contracts.mjs": "122e858e383ad23b67d9ae22aaae72c798d6a63d6cfd4ad98a1255e653656750",
+    "Tests/KeyParity/inspect.mjs": "40a2a9b583d6ad33082b0ede920d99add3157f8c0dcb1027b218b3d9c2d99d51",
+    "Tests/KeyParity/repeat.mjs": "a84c684b0bc6135d7d388b89a34284f7069dce026a0470b066d6ea722f3cbf30",
+    "Tests/KeyParity/restrictions.mjs": "aff2a2d061bc6f199bbe23f8245bedf83c7d750438dd9abef516cde1ac810e38",
+    "Tests/KeyParity/run.mjs": "1a7c0c067691fc0551097ec9f335340708f24f5784c301efd48d6c63850df8e1",
+    "Tests/KeyParity/web.mjs": "eb12d49a61e04e6e5eec396dd9aaf12468e158501965e60907ff6cd115812924"
+  },
+  "mismatches": [],
+  "witnesses": {
+    "aim.diagonal": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 1,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0.7071068286895752,
+          0.7071068286895752
+        ],
+        "shot": {
+          "kind": 4,
+          "area": 1,
+          "target": 34,
+          "v": {
+            "x": 196.02959,
+            "y": 25.945189,
+            "z": -100.91207
+          }
+        },
+        "frame": 30
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "primary",
+          "x": 0.7071068286895752,
+          "y": 0.7071068286895752
+        }
+      ]
+    },
+    "fresh.4-Space": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Gun",
+        "kind": 0,
+        "slot": 1,
+        "focus": 0,
+        "ammo": 69,
+        "shots": 1,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": {
+          "kind": 0,
+          "area": 1,
+          "target": 34,
+          "v": {
+            "x": 149.51135,
+            "y": 0.7897345,
+            "z": -21.136003
+          }
+        },
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "primary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.4-Space": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Gun",
+        "kind": 0,
+        "slot": 1,
+        "focus": 0,
+        "ammo": 69,
+        "shots": 1,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": {
+          "kind": 0,
+          "area": 1,
+          "target": 34,
+          "v": {
+            "x": 149.51135,
+            "y": 0.7897345,
+            "z": -21.136003
+          }
+        },
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "primary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.4-4": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Gun",
+        "kind": 0,
+        "slot": 3,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.4-4": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Gun",
+        "kind": 0,
+        "slot": 3,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.N-Enter": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 2,
+        "lock": 2,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "ore",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "course",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.N-Enter": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 2,
+        "lock": 2,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "ore",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "course",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.4-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Gun",
+        "kind": 1,
+        "slot": 1,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 7
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.4-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Gun",
+        "kind": 1,
+        "slot": 1,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 7
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "gun",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.5-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Lookout",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 14,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "look",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.5-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Lookout",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 14,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "look",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.N-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 2,
+        "lock": 2,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "ore",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.N-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 2,
+        "lock": 2,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "ore",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.2-E": {
+      "equal": true,
+      "final": {
+        "order": "move",
+        "press": "",
+        "room": "Deck",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "cabin",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "n": 1
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    "burst.2-E": {
+      "equal": true,
+      "final": {
+        "order": "move",
+        "press": "",
+        "room": "Deck",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "cabin",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "n": 1
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    "fresh.2-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Cabin",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "cabin",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.2-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Cabin",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "cabin",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "fresh.O-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "dock",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "burst.O-F": {
+      "equal": true,
+      "final": {
+        "order": "",
+        "press": "",
+        "room": "Helm",
+        "kind": 0,
+        "slot": 0,
+        "focus": 0,
+        "ammo": 70,
+        "shots": 0,
+        "spot": 0,
+        "nav": 0,
+        "lock": 34,
+        "docked": false,
+        "trim": [
+          0,
+          0
+        ],
+        "shot": null,
+        "frame": 0
+      },
+      "packets": [
+        {
+          "op": "press",
+          "key": "dock",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    }
+  },
+  "localCases": 52,
+  "localChecks": 307,
+  "otherFindings": [
+    [
+      "camera.free",
+      "right drag has the same ship-relative sense"
+    ],
+    [
+      "camera.chart",
+      "canvas wheel follows the same rule with chart open"
+    ],
+    [
+      "combat.order-label",
+      "K should name the same stop action as the command strip"
+    ],
+    [
+      "combat.retarget",
+      "Unity Hold fire must not retask a live broadside"
+    ],
+    [
+      "combat.retarget",
+      "WebGL Hold fire must not retask a live broadside"
+    ],
+    [
+      "crew.advertising-officer",
+      "Chart and Trade must not advertise unusable pilot commands to crew"
+    ],
+    [
+      "crew.helm-officer",
+      "a rejected G should not open Trade at sea"
+    ],
+    [
+      "crew.advertising-deckhand",
+      "Chart and Trade must not advertise unusable pilot commands to crew"
+    ],
+    [
+      "crew.helm-deckhand",
+      "a rejected G should not open Trade at sea"
+    ],
+    [
+      "occupied.gun-busy",
+      "4 can reach a free station rather than retrying the same human-occupied slot"
+    ],
+    [
+      "occupied.gun-cycle-busy",
+      "4 can reach a free station rather than retrying the same human-occupied slot"
+    ],
+    [
+      "occupied.watch-busy",
+      "5 can reach a free station rather than retrying the same human-occupied slot"
+    ],
+    [
+      "occupied.watch-cycle-busy",
+      "5 can reach a free station rather than retrying the same human-occupied slot"
+    ],
+    [
+      "restricted.exiled",
+      "same panel availability while exiled"
+    ],
+    [
+      "restricted.medbay",
+      "same panel availability while medbay"
+    ],
+    [
+      "loss.loss",
+      "same handling of early Space during rescue countdown"
+    ],
+    [
+      "loss.air",
+      "same handling of early Space during rescue countdown"
+    ],
+    [
+      "guest.captain-dock",
+      "Trade opens after acknowledged docking like local captain"
+    ],
+    [
+      "guest.captain-dock",
+      "Trade closes on acknowledged cast-off"
+    ],
+    [
+      "guest.captain-gun-before-ack",
+      "guest 4 then F reaches gun"
+    ],
+    [
+      "guest.officer-gun-before-ack",
+      "guest 4 then F reaches gun"
+    ],
+    [
+      "guest.deckhand-mark-before-ack",
+      "guest 5 then F reaches mark"
+    ],
+    [
+      "guest.captain-primary-before-ack",
+      "guest 4 then Space reaches primary"
+    ],
+    [
+      "guest.captain-cycle-before-ack",
+      "guest 4 then 4 reaches cycle"
+    ],
+    [
+      "guest.captain-hatch-before-ack",
+      "guest 2 then E reaches hatch"
+    ]
+  ]
+}

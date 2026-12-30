@@ -1,0 +1,22 @@
+candidate-Session | shared sources SHA-256 aa3ad3b3a13916bb2a96906ec71ab0556dd058dc4cda16cf8a141b65387cc1eb
+patch SHA-256 58ad7e899abb7f4f5418f54d495e05a452cce01a4e883eb7d2a2dfeb81c742c8
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS Handshake assigns independent identities and distinguishes crew vs rival
+PASS New hand inherits officer berth and sanitized name
+PASS Host rejects noncaptain helm input and explains why
+PASS Snapshots contain authoritative motion
+PASS Proximity: hear nearby crew, reject invalid and exclude distant peer
+PASS Reconnect restores identity and replaces bridge bot
+PASS Malformed command packets cannot corrupt the host
+PASS Breach state is shared
+deflated packet: 2315 bytes
+PASS Bounded roundtrip
+PASS Host-only intent, AI clocks and rescue state never reach a client
+PASS Lost connection leaves the game without erasing the reconnect ticket
+PASS Loadout does not restore live combat state
+exit 0

@@ -1,0 +1,110 @@
+Wake checks / actual locked GLBs in isolated WebGL 2 + offline Unity managed code and D3D11 pass.
+Not a Unity player, editor render, or game server test.
+
+== anchors ==
+Verified D:\space pirates\Art\Anchors\fleet.json 46040 bytes
+02 Keelwing 8 guns / 2 drives / 4 trim / 8 sails
+05 Silk Knife 8 guns / 2 drives / 4 trim / 4 sails
+10 Shearwater 8 guns / 2 drives / 4 trim / 2 sails
+24 Secondhand Ghost 8 guns / 2 drives / 4 trim / 6 sails
+Verified Unity\Assets\Scripts\Client\IonWake.cs from Art\Anchors\fleet.json
+
+== flight ==
+24: real GLB exits, throttle, signed/mixed trim, pulses, shutdown, materials and cleanup OK
+02: real GLB exits, throttle, signed/mixed trim, pulses, shutdown, materials and cleanup OK
+05: real GLB exits, throttle, signed/mixed trim, pulses, shutdown, materials and cleanup OK
+10: real GLB exits, throttle, signed/mixed trim, pulses, shutdown, materials and cleanup OK
+Isolated full Flight Test in-memory bundle bytes: 661854
+
+== unity ==
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.99
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.31
+02: Unity managed positions, axes, slits, size, animation, signed inputs and shutdown OK
+05: Unity managed positions, axes, slits, size, animation, signed inputs and shutdown OK
+10: Unity managed positions, axes, slits, size, animation, signed inputs and shutdown OK
+24: Unity managed positions, axes, slits, size, animation, signed inputs and shutdown OK
+150 real World.Act/Step samples written for frame parity
+
+== shader ==
+{'Vert': 11676, 'Frag': 12080}
+HDRP/Unlit alpha-emissive shader: D3D11 vertex/fragment and texture bindings passed
+
+== screens ==
+{
+  webgl: 'WebGL 2.0 (OpenGL ES 3.0 Chromium)',
+  hdr: true,
+  models: [
+    '10',      '24',
+    'Crew',    'Captain',
+    'Officer', 'Market',
+    'Port',    '05',
+    '02'
+  ]
+}
+24-transom: 374118 triangles / 95 draws / 618134 B
+24-quarter: 319486 triangles / 89 draws / 1447256 B
+24-side: 283072 triangles / 82 draws / 1275053 B
+24-high: 424260 triangles / 85 draws / 2057458 B
+24-trim: 221990 triangles / 68 draws / 1141078 B
+24-trim-off: 221990 triangles / 68 draws / 1133399 B
+24-trim-pulse: 221990 triangles / 68 draws / 1136809 B
+24-sailing: 336658 triangles / 99 draws / 1257654 B
+02-quarter: 289846 triangles / 95 draws / 1621832 B
+05-quarter: 262978 triangles / 91 draws / 1627761 B
+10-quarter: 315502 triangles / 84 draws / 1625024 B
+02-trim: 196158 triangles / 70 draws / 1381468 B
+24-idle: 319406 triangles / 86 draws / 1403987 B
+24-lean: 152278 triangles / 41 draws / 1504521 B
+24: slit (446, 460) RGB 224, 155, 249
+24: slit (446, 405) RGB 223, 154, 249
+24: slit (446, 350) RGB 223, 155, 249
+24: slit (994, 460) RGB 228, 163, 251
+24: slit (994, 405) RGB 228, 162, 251
+24: slit (994, 350) RGB 228, 162, 251
+24: local port bow response to steering reversal and elapsed time OK
+
+== helm ==
+{
+  webgl: 'WebGL 2.0 (OpenGL ES 3.0 Chromium)',
+  hdr: true,
+  models: [
+    '10',      '24',
+    'Crew',    'Captain',
+    'Officer', 'Market',
+    'Port',    '05',
+    '02'
+  ]
+}
+150 frames: 30 Hz World input → Unity and Three.js length, opacity, gain within 0.001
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1",
+            "duration": "5.000000",
+            "nb_read_frames": "150",
+            "side_data_list": [
+                {
+
+                }
+            ]
+        }
+    ]
+}

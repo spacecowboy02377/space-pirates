@@ -1,0 +1,1198 @@
+{
+  "baseline": {
+    "bytes": 23576,
+    "samples": 8,
+    "slots": 225,
+    "sha256": "adfb9a5629dd894615e5fd312789b8f91157c54e2a53cffada943a10682da6fc"
+  },
+  "unityZip": "000ec6c55bc8c52f47e31be61af462ceaae4467d24790bd181f66eae859543a6",
+  "programs": {
+    "GBuffer ": {
+      "Vert": {
+        "bytes": 12480,
+        "samples": 0,
+        "slots": 41,
+        "sha256": "c8fb98d5082fbe0be3631631830fa28dec7b82e08ec258f1f5890861a96983f4"
+      },
+      "Frag": {
+        "bytes": 25976,
+        "samples": 8,
+        "slots": 290,
+        "sha256": "314ddc215fe1734b0e1e540bac079628a3a169f60ad3d6ece0b7ba05b7010aef"
+      }
+    },
+    "GBuffer SHADOWS_SHADOWMASK": {
+      "Vert": {
+        "bytes": 12480,
+        "samples": 0,
+        "slots": 41,
+        "sha256": "c8fb98d5082fbe0be3631631830fa28dec7b82e08ec258f1f5890861a96983f4"
+      },
+      "Frag": {
+        "bytes": 26748,
+        "samples": 9,
+        "slots": 313,
+        "sha256": "880b28a5956424f231b84ae1178a8298d54630681e218aa086988e52bb331425"
+      }
+    },
+    "GBuffer LIGHT_LAYERS": {
+      "Vert": {
+        "bytes": 12480,
+        "samples": 0,
+        "slots": 41,
+        "sha256": "c8fb98d5082fbe0be3631631830fa28dec7b82e08ec258f1f5890861a96983f4"
+      },
+      "Frag": {
+        "bytes": 26092,
+        "samples": 8,
+        "slots": 293,
+        "sha256": "6e046fe06fc48ac2fd3327d447ef4b123a68ba3b3426df224b63351c28bbed14"
+      }
+    },
+    "GBuffer LIGHT_LAYERS SHADOWS_SHADOWMASK": {
+      "Vert": {
+        "bytes": 12480,
+        "samples": 0,
+        "slots": 41,
+        "sha256": "c8fb98d5082fbe0be3631631830fa28dec7b82e08ec258f1f5890861a96983f4"
+      },
+      "Frag": {
+        "bytes": 26864,
+        "samples": 9,
+        "slots": 316,
+        "sha256": "15200c79ce778d32c707c3ba5dcfee3bb8c3e6ab772590b7df741561d97fbaba"
+      }
+    },
+    "DepthOnly": {
+      "Vert": {
+        "bytes": 15804,
+        "samples": 0,
+        "slots": 26,
+        "sha256": "19d20a0a5ec681c5e74e484c2dd272c70f33d4ec176ef88f20bc63d11d408b0d"
+      },
+      "Frag": {
+        "bytes": 408,
+        "samples": 0,
+        "slots": 1,
+        "sha256": "4366d4e9bd0f7b3aaab6c343ac2ada22071e0fab1675e4d61a7c10e7e682ddf0"
+      }
+    },
+    "MotionVectors": {
+      "Vert": {
+        "bytes": 12588,
+        "samples": 0,
+        "slots": 54,
+        "sha256": "4bcfa4b2df3c44bcc6ce6f8dc2e4c46925370f4e7e4603cb13f47484a7c7166e"
+      },
+      "Frag": {
+        "bytes": 11644,
+        "samples": 0,
+        "slots": 15,
+        "sha256": "b0343fe11bcc01ab8c06cafe7ca8d105893c0bd700ba7a52186fa2005da53eaa"
+      }
+    },
+    "ShadowCaster": {
+      "Vert": {
+        "bytes": 11564,
+        "samples": 0,
+        "slots": 22,
+        "sha256": "f124e04d8da456991912f664928e531d0fdfa4605c3d2a0a045f6f38ceb198be"
+      },
+      "Frag": {
+        "bytes": 408,
+        "samples": 0,
+        "slots": 1,
+        "sha256": "4366d4e9bd0f7b3aaab6c343ac2ada22071e0fab1675e4d61a7c10e7e682ddf0"
+      }
+    }
+  },
+  "targets": [
+    {
+      "files": 64,
+      "references": 197,
+      "bytes": 592384,
+      "target": "standalone"
+    },
+    {
+      "files": 64,
+      "references": 216,
+      "bytes": 601600,
+      "target": "editor"
+    }
+  ],
+  "patch": "1f1043481cda5228b8b991ec115a9485103c664282cff9bcd48267d422157655",
+  "shader": "fa3474e9cc1ac59f04c342c02159a65869b10ea478a9cbd4bfb09b465327393a",
+  "stage": "9b9ae0a2b51148633167d416a7be4a26cfa1a8a8469654b045083aff231fe705",
+  "trial": "bc310acfa54f3838a975bacf061643881491afb90ddd85dcbe6ec2ac61ff18db",
+  "hdrp": "14.0.11",
+  "litByteIdentical": {
+    "DepthOnly": [
+      "Frag",
+      "Vert"
+    ],
+    "MotionVectors": [
+      "Frag",
+      "Vert"
+    ],
+    "ShadowCaster": [
+      "Frag",
+      "Vert"
+    ]
+  },
+  "liveStage": "42bef1867a25ded43aa784f28ebedcc8ec15520f82d3dcf85eb3de02dbd885b0",
+  "liveTargets": [
+    {
+      "files": 64,
+      "references": 197,
+      "bytes": 592896,
+      "target": "standalone"
+    },
+    {
+      "files": 64,
+      "references": 216,
+      "bytes": 602112,
+      "target": "editor"
+    }
+  ],
+  "liveSource": {
+    "Unity/Assets/Scripts/Art/Compartment.cs": "b56593954ad1daf01e91aa528949bbfd2b94880627f21b74c71be7416d25c6b5",
+    "Unity/Assets/Scripts/Art/FleetMesh.cs": "19b5549ac037f4109495e7ea2da1ec649d92994852ab38135b1173616430d9bd",
+    "Unity/Assets/Scripts/Art/Harbor.cs": "9db486cd3dd6961c8c967543686ac5621c54b25d03de91f441d239f9fe2cad94",
+    "Unity/Assets/Scripts/Art/Heraldry.cs": "4f58a877cbdd861c9ec622e080d3f46274bc972afa7b88f7b5fa83e75d1e4aeb",
+    "Unity/Assets/Scripts/Art/Livery.cs": "d24a983cb49e8c10e33145ee84d76540518cd3c7757c0545fc36b22bfb8bf083",
+    "Unity/Assets/Scripts/Art/Lodes.cs": "1f17cd7474302383780e2bab8f0f5d34d59f5405d8a912ca0b299ee8c22565be",
+    "Unity/Assets/Scripts/Art/StallSigns.cs": "eb0ac9bb1cf88ffe3ba9494f9816d0c7f42db29ee3b661229560bc07b327ad11",
+    "Unity/Assets/Scripts/Client/Berth.cs": "f8c5f43c87f6dedb7459fabe0fb99ea256593c22a02bb97539f93987e49a2982",
+    "Unity/Assets/Scripts/Client/BreachFX.cs": "997a0b330f6b9e8a18489386ea5a5022110c21a5a83271155fec40b9883071a1",
+    "Unity/Assets/Scripts/Client/CabinLighting.cs": "f0cbf8a5554fd02975260afce80885f8cb69ed364c5c5ca3582de8f452726b95",
+    "Unity/Assets/Scripts/Client/CanvasHud.cs": "9e615f28d01112d4fe8b5232f948eb1f9f8d9a1bf9a6a79affd0cdcb7d57bc69",
+    "Unity/Assets/Scripts/Client/CanvasWind.cs": "717e9c9e01de4cb6a049f5a69e3c3123019b72dbcd4791cfd703ceff04966890",
+    "Unity/Assets/Scripts/Client/CombatArt.cs": "cedee211d6bef43af443677e8d00ae304531199163d8b4d3f296e7564d7ed5cb",
+    "Unity/Assets/Scripts/Client/Cutter.cs": "d1c5bb9d488eb5b5d05af588c556205957b1dd282b7acc3eb1bda6a87f295d49",
+    "Unity/Assets/Scripts/Client/Fencing.cs": "cf6a03eee979f2de8264e7c0b0fb60cfaacc120d23c29fbd92f8ce7c644fe173",
+    "Unity/Assets/Scripts/Client/Flight.cs": "a1251f14d0fcba7ef06d18b72d1f91a39f3eacc4a0ed0b6221650bfb43ec8eb7",
+    "Unity/Assets/Scripts/Client/FrameProbe.cs": "d2ce73618cf7dfa29759e911c231b9f701aec47a283fd6839d86df1daa4fca14",
+    "Unity/Assets/Scripts/Client/GlobePose.cs": "50927a9e7c8deb9661efc2587fbceb654499b9a9aaf8e6c30ef4af2739709dd3",
+    "Unity/Assets/Scripts/Client/Grapnels.cs": "8c3112e12076a22f7b5a719ad21c7ecc8f82ac973c5ee8933870abe54593e5b4",
+    "Unity/Assets/Scripts/Client/InterceptField.cs": "a63d41759e50235ea154a07ee1b71712f401eec00b09b836a5f2d9d04d044f46",
+    "Unity/Assets/Scripts/Client/IonWake.cs": "e5d1ceb2f5d9d3ab97b0c61d3bf5a4250e2726024f6b822e6be178532f150de8",
+    "Unity/Assets/Scripts/Client/Manometer.cs": "b0aa24b9d4d540daa1a4c81d78ae5db9246f3f7e739547466c5b582e09134ab4",
+    "Unity/Assets/Scripts/Client/OrbitalStage.cs": "42bef1867a25ded43aa784f28ebedcc8ec15520f82d3dcf85eb3de02dbd885b0",
+    "Unity/Assets/Scripts/Client/Placards.cs": "443b7a582334cd868fb16efc1080579acee7bc6b4ca6e7412e23d927d18ae9f4",
+    "Unity/Assets/Scripts/Client/SailDamage.cs": "faeb37b0d042dd5cd42ebaae3c0e65ae02fa9dcc792ad2bd1092b708956611f7",
+    "Unity/Assets/Scripts/Client/Salvos.cs": "afbf75fd93039aa6d8e780e1fa4cf5d7f4f17f5a78b0b14321457a2cbf47b9c7",
+    "Unity/Assets/Scripts/Client/Slipstream.cs": "07e18c38ca22459a147e88de2e6078f05625c35e8de6199519f6deb1cc3e9ae2",
+    "Unity/Assets/Scripts/Client/Soundings.cs": "47327dd42a6b340ba11f39b311a325c46a080a59af89f426ad937f77206caabd",
+    "Unity/Assets/Scripts/Client/StageKit.cs": "b5c1c07266eb979b7541716e62bf0cab652862e52f049d10acb1c0101c53b79b",
+    "Unity/Assets/Scripts/Client/Stations.cs": "98442eccd3b5a9bce6df3546e5524e3b54e6069f1137d162f45ef19179aed8be",
+    "Unity/Assets/Scripts/Client/TacticalDisplay.cs": "37b71860248b5e07e926c701d12b846a1bdba258c7ff3488eee67b79b64688c7",
+    "Unity/Assets/Scripts/Client/Wreckage.cs": "b6968b0ac462dbac564a5287b6d8852996adeae2272750d3622143051b7fa17a",
+    "Unity/Assets/Scripts/Network/ProximityVoice.cs": "94c143fc528c9b35fb8686352fc5ce9ae3f5a45457fb668a262e5a06105b92b6",
+    "Unity/Assets/Scripts/Network/VoiceCapture.cs": "aa50beb143641f106f431ff8c0879ebf49471774cdc0d1b57fc79db0435e1981",
+    "Unity/Assets/Scripts/Network/VoicePacket.cs": "514e05a64a75cb05c828785d5fea8242fc63943186194fb3d9e16d0c13d6c5f9",
+    "Unity/Assets/Scripts/Network/Wire.cs": "45e6707012fd316ce4943e59cd3d0e3af67061a50d3d088318d6ffe2c850ff43",
+    "Unity/Assets/Scripts/Rendering/Finish.cs": "ab3ec93715915f91f23152f844c61cfba91023aabde0ecb623f13802b929d546",
+    "Unity/Assets/Scripts/Rendering/LightRig.cs": "cf5ccd6d9b2f702c89f40c75d293b91baed674ece0fc7cd8110a081d2c8899da",
+    "Unity/Assets/Scripts/Session/Callsigns.cs": "1b755433a8d13f420fce492770b943cdd9f4bdf8f60dc2330551eeddb616812a",
+    "Unity/Assets/Scripts/Session/Codec.cs": "3c06874ce8ab4a026c6d2ae2abdf622e67a8524636280100dc2f1d9f77375365",
+    "Unity/Assets/Scripts/Session/Direct.cs": "e6e573785444fe28a067f18817abd3de4bd3641465276b54bb6bc8a82eba7406",
+    "Unity/Assets/Scripts/Session/Explain.cs": "4dc46b33df57c843a42e068b2ecc1aca8247cb06a6a007ea675147e43a06ab00",
+    "Unity/Assets/Scripts/Session/FirstWatch.cs": "595c22e0185458073156aa1a62f96b9ee622e92648c16cf25f69f47ff0057284",
+    "Unity/Assets/Scripts/Session/GameSession.cs": "da580990951bcc8361e3776d335a9855545ef834f4cd73fe6035fd12608260c2",
+    "Unity/Assets/Scripts/Session/GunDirector.cs": "ee5f33b7e2de019c3ee08cf0f2e1e66378b60b729c7d4c6d2360d15301fb80e4",
+    "Unity/Assets/Scripts/Session/Instruments.cs": "045377433d2d8ad747604685ecbade4c9021d7e63c9b35e8c21fd0dc47343680",
+    "Unity/Assets/Scripts/Session/Panels.cs": "05aac7616ad1d74ce186ae1cd7fb64bf916a98d14937e0e43499c6958c9a18e8",
+    "Unity/Assets/Scripts/Session/ShipLog.cs": "fb9131e53b554c0c448904f18e8b8af936074858934df7905491d1e4a5291f20",
+    "Unity/Assets/Scripts/Session/SoloSlot.cs": "71345bc96cb20c9abee8fba4a38197400a7ca26e33bc9faf2d8803f1096badd2",
+    "Unity/Assets/Scripts/Session/Telemetry.cs": "400218b0295cee70fe1646e2b9e20ad3696dc2ea091b0e718231ba126eab8fa3",
+    "Unity/Assets/Scripts/Session/Triage.cs": "864d9fda890372e5f305056069eb51da7f2f5864aea548b30313e8f6fd04ef96",
+    "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+    "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+    "Unity/Assets/Scripts/Simulation/Damage.cs": "0c5c50765c1e5afb218b588d47a32909eb6631566be7194cdda0548289496cbe",
+    "Unity/Assets/Scripts/Simulation/Exchange.cs": "3af7abcc93e6bc2ecc8ed353beeed93d5d23d8ca814cc76b0e0c1295fbce7d4e",
+    "Unity/Assets/Scripts/Simulation/Fleet.cs": "bca540cfff3f2084e5ec51388ce57b6671f9daf318d5a73d5ad36780f5d83b2a",
+    "Unity/Assets/Scripts/Simulation/Guns.cs": "e70356ee5db282bab4cd6f41a72842866238f5246e5db5fdc32617c2c976642a",
+    "Unity/Assets/Scripts/Simulation/Navigation.cs": "1be177baf7e75f4798750289427d63cbedb878457fcf6790bad56d74c8be8c1e",
+    "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+    "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+    "Unity/Assets/Scripts/Simulation/Prize.cs": "b797bdc7feb2fb28945f5dc3295e27ce3cc217348e8bddad527f5be6f7ec3296",
+    "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+    "Unity/Assets/Scripts/Simulation/WalkUp.cs": "8c52a26b248d0f81770673584065c6154b79d22ef7467351ebd1b87b45da1bd2",
+    "Unity/Assets/Scripts/Simulation/Watch.cs": "dc041572ccd1824caf03c74710c2c19e853c7e54d0f12537519aaf2dae719cf1"
+  },
+  "probes": [
+    {
+      "name": "wet-mirror",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.8,
+          0.6,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.4100002646446228,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.41,
+        0.0
+      ]
+    },
+    {
+      "name": "dry-mirror",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.8,
+          0.6,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.21,
+          0.12,
+          0.04
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.7699999809265137,
+        0
+      ],
+      "water": 0,
+      "dx": [
+        0.77,
+        0.0
+      ]
+    },
+    {
+      "name": "city-mirror",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.8,
+          0.6,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0.42,
+        "rough": 0.64
+      },
+      "gl": [
+        0.7699999809265137,
+        0
+      ],
+      "water": 0,
+      "dx": [
+        0.77,
+        0.0
+      ]
+    },
+    {
+      "name": "ice",
+      "input": {
+        "key": [
+          0.6614378277661477,
+          0.75,
+          0
+        ],
+        "eye": [
+          -0.6614378277661477,
+          0.75,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.77,
+          0.84,
+          0.92
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.7699999809265137,
+        0
+      ],
+      "water": 0,
+      "dx": [
+        0.77,
+        0.0
+      ]
+    },
+    {
+      "name": "shelf",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.8,
+          0.6,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0041,
+          0.08,
+          0.13
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.6893087029457092,
+        0
+      ],
+      "water": 0.2241426557302475,
+      "dx": [
+        0.689309,
+        0.0
+      ]
+    },
+    {
+      "name": "mixed",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.8,
+          0.6,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0038,
+          0.023,
+          0.054
+        ],
+        "city": 0.0005,
+        "rough": 0.64
+      },
+      "gl": [
+        0.7058610916137695,
+        0
+      ],
+      "water": 0.17816366255283356,
+      "dx": [
+        0.705861,
+        0.0
+      ]
+    },
+    {
+      "name": "cross",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.7943422813095413,
+          0.6,
+          0.09497547116994795
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.5145663022994995,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.514566,
+        0.0
+      ]
+    },
+    {
+      "name": "outside",
+      "input": {
+        "key": [
+          0.8,
+          0.6,
+          0
+        ],
+        "eye": [
+          -0.14385038213839968,
+          0.6,
+          0.7869606518490213
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.6553523540496826,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.655352,
+        0.0
+      ]
+    },
+    {
+      "name": "nadir",
+      "input": {
+        "key": [
+          0,
+          1,
+          0
+        ],
+        "eye": [
+          0,
+          1,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.4100000262260437,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.41,
+        0.0
+      ]
+    },
+    {
+      "name": "low-key",
+      "input": {
+        "key": [
+          0.9404254356406998,
+          0.34,
+          0
+        ],
+        "eye": [
+          -0.9404254356406998,
+          0.34,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.64
+      },
+      "gl": [
+        0.5520467162132263,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.552047,
+        0.0
+      ]
+    },
+    {
+      "name": "solar--0.96",
+      "input": {
+        "key": [
+          0.28,
+          -0.96,
+          0
+        ],
+        "eye": [
+          -0.28,
+          0.96,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.7039999961853027,
+        1
+      ],
+      "water": 1,
+      "dx": [
+        0.704,
+        1.0
+      ]
+    },
+    {
+      "name": "solar--0.26",
+      "input": {
+        "key": [
+          0.9656086163658649,
+          -0.26,
+          0
+        ],
+        "eye": [
+          -0.9656086163658649,
+          0.26,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.7039999961853027,
+        1
+      ],
+      "water": 1,
+      "dx": [
+        0.704,
+        1.0
+      ]
+    },
+    {
+      "name": "solar--0.23",
+      "input": {
+        "key": [
+          0.9731906288081488,
+          -0.23,
+          0
+        ],
+        "eye": [
+          -0.9731906288081488,
+          0.23,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.7039999961853027,
+        0.98876953125
+      ],
+      "water": 1,
+      "dx": [
+        0.704,
+        0.98877
+      ]
+    },
+    {
+      "name": "solar--0.08",
+      "input": {
+        "key": [
+          0.996794863550169,
+          -0.08,
+          0
+        ],
+        "eye": [
+          -0.996794863550169,
+          0.08,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.7039999961853027,
+        0.68359375
+      ],
+      "water": 1,
+      "dx": [
+        0.704,
+        0.683594
+      ]
+    },
+    {
+      "name": "solar-0",
+      "input": {
+        "key": [
+          1,
+          0,
+          0
+        ],
+        "eye": [
+          -1,
+          0,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.7039999961853027,
+        0.4376446604728699
+      ],
+      "water": 1,
+      "dx": [
+        0.704,
+        0.437645
+      ]
+    },
+    {
+      "name": "solar-0.08",
+      "input": {
+        "key": [
+          0.996794863550169,
+          0.08,
+          0
+        ],
+        "eye": [
+          -0.996794863550169,
+          0.08,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.6962820887565613,
+        0.20558448135852814
+      ],
+      "water": 1,
+      "dx": [
+        0.696282,
+        0.205584
+      ]
+    },
+    {
+      "name": "solar-0.17",
+      "input": {
+        "key": [
+          0.9854440623394105,
+          0.17,
+          0
+        ],
+        "eye": [
+          -0.9854440623394105,
+          0.17,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.6776260733604431,
+        0.030291473492980003
+      ],
+      "water": 1,
+      "dx": [
+        0.677626,
+        0.030291
+      ]
+    },
+    {
+      "name": "solar-0.22",
+      "input": {
+        "key": [
+          0.9754998718605759,
+          0.22,
+          0
+        ],
+        "eye": [
+          -0.9754998718605759,
+          0.22,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.6631163954734802,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.663116,
+        0.0
+      ]
+    },
+    {
+      "name": "solar-0.29",
+      "input": {
+        "key": [
+          0.9570266453970862,
+          0.29,
+          0
+        ],
+        "eye": [
+          -0.9570266453970862,
+          0.29,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.6116461753845215,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.611646,
+        0.0
+      ]
+    },
+    {
+      "name": "solar-0.46",
+      "input": {
+        "key": [
+          0.8879189152169246,
+          0.46,
+          0
+        ],
+        "eye": [
+          -0.8879189152169246,
+          0.46,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.4246297776699066,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.42463,
+        0.0
+      ]
+    },
+    {
+      "name": "solar-0.79",
+      "input": {
+        "key": [
+          0.6131068422387732,
+          0.79,
+          0
+        ],
+        "eye": [
+          -0.6131068422387732,
+          0.79,
+          0
+        ],
+        "normal": [
+          0,
+          1,
+          0
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.704
+      },
+      "gl": [
+        0.4100000262260437,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.41,
+        0.0
+      ]
+    },
+    {
+      "name": "flight-center",
+      "input": {
+        "key": [
+          -0.4078441241530574,
+          0.8355830836306543,
+          -0.3680544535039787
+        ],
+        "eye": [
+          -0.7543654141881261,
+          -0.5369576110494461,
+          0.37763652605759485
+        ],
+        "normal": [
+          -0.968507948617653,
+          0.2488545604843402,
+          0.007985060461346782
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.71
+      },
+      "gl": [
+        0.4100000262260437,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.41,
+        0.0
+      ]
+    },
+    {
+      "name": "flight-left",
+      "input": {
+        "key": [
+          -0.4078441241530574,
+          0.8355830836306543,
+          -0.3680544535039787
+        ],
+        "eye": [
+          -0.7633098845305106,
+          -0.5694412267751016,
+          0.30511425634815204
+        ],
+        "normal": [
+          -0.968507948617653,
+          0.2488545604843402,
+          0.007985060461346782
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.71
+      },
+      "gl": [
+        0.49425947666168213,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.494259,
+        0.0
+      ]
+    },
+    {
+      "name": "flight-right",
+      "input": {
+        "key": [
+          -0.4078441241530574,
+          0.8355830836306543,
+          -0.3680544535039787
+        ],
+        "eye": [
+          -0.7436897807530812,
+          -0.49761700886398524,
+          0.446433446879481
+        ],
+        "normal": [
+          -0.968507948617653,
+          0.2488545604843402,
+          0.007985060461346782
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.71
+      },
+      "gl": [
+        0.49425962567329407,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.49426,
+        0.0
+      ]
+    },
+    {
+      "name": "fallback-center",
+      "input": {
+        "key": [
+          -0.7405143280719029,
+          0.3173046691738248,
+          -0.5924156284575113
+        ],
+        "eye": [
+          -0.43532951504846507,
+          -0.34899100298206287,
+          0.8298755889681549
+        ],
+        "normal": [
+          -0.9798698692669734,
+          -0.02640527817353175,
+          0.19788330042553653
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.71
+      },
+      "gl": [
+        0.4100002646446228,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.410001,
+        0.0
+      ]
+    },
+    {
+      "name": "fallback-left",
+      "input": {
+        "key": [
+          -0.7405143280719029,
+          0.3173046691738248,
+          -0.5924156284575113
+        ],
+        "eye": [
+          -0.4407986272578164,
+          -0.41990810545143553,
+          0.7933307968204759
+        ],
+        "normal": [
+          -0.9798698692669734,
+          -0.02640527817353175,
+          0.19788330042553653
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.71
+      },
+      "gl": [
+        0.4942595958709717,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.49426,
+        0.0
+      ]
+    },
+    {
+      "name": "fallback-right",
+      "input": {
+        "key": [
+          -0.7405143280719029,
+          0.3173046691738248,
+          -0.5924156284575113
+        ],
+        "eye": [
+          -0.4313850557246356,
+          -0.2747451974586329,
+          0.8593148492670599
+        ],
+        "normal": [
+          -0.9798698692669734,
+          -0.02640527817353175,
+          0.19788330042553653
+        ],
+        "base": [
+          0.0027,
+          0.02,
+          0.09
+        ],
+        "city": 0,
+        "rough": 0.71
+      },
+      "gl": [
+        0.49425971508026123,
+        0
+      ],
+      "water": 1,
+      "dx": [
+        0.49426,
+        0.0
+      ]
+    }
+  ],
+  "maxError": 7.353553772015964e-07
+}

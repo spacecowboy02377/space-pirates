@@ -1,0 +1,36 @@
+{
+  "current": {
+    "session": "94af73b3bc68fbc4a91b3db828e1497a0b69a948fa7abe4943b60c19d6de4331",
+    "passes": [
+      "PASS departing captain: queued, pre-notification, same axes after snapshot, release",
+      "PASS captured hull: boarding cabin to free prize helm, same four controls",
+      "PASS delayed snapshots, returning officer and abandoned link",
+      "PASS same rank helm change, pilot, neutral and fresh input",
+      "PASS gun, lookout, deck and crawlway transfers",
+      "PASS immediate market walk, purchase, dockside transfer and cast off",
+      "PASS foreign cabin return and defeated captain's new hull",
+      "PASS legacy sender, caller-owned orders, clamp and local input",
+      "PASS caller-owned orders and station precondition; manual keel sign -1, World.Act remains ship-local",
+      "PASS same remote order object across station acknowledgements",
+      "PASS watch -1 x=2.20 claim=16 install=106",
+      "PASS watch -1 x=-2.20 claim=16 install=106"
+    ]
+  },
+  "reverse-keel": {
+    "session": "7bcb1569050ada42c58d64722e42a291a9c64dffee25338eac8939c09543cc2a",
+    "passes": [
+      "PASS departing captain: queued, pre-notification, same axes after snapshot, release",
+      "PASS captured hull: boarding cabin to free prize helm, same four controls",
+      "PASS delayed snapshots, returning officer and abandoned link",
+      "PASS same rank helm change, pilot, neutral and fresh input",
+      "PASS gun, lookout, deck and crawlway transfers",
+      "PASS immediate market walk, purchase, dockside transfer and cast off",
+      "PASS foreign cabin return and defeated captain's new hull",
+      "PASS legacy sender, caller-owned orders, clamp and local input",
+      "PASS caller-owned orders and station precondition; manual keel sign 1, World.Act remains ship-local",
+      "PASS same remote order object across station acknowledgements",
+      "PASS watch -1 x=2.20 claim=16 install=106",
+      "PASS watch -1 x=-2.20 claim=16 install=106"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "cases": [],
+  "completed": false,
+  "staged_only": {
+    "path": "Playtest/Host/Program.cs",
+    "before": "slots.WaitAsync(150,context.RequestAborted)",
+    "after": "slots.WaitAsync(1250,context.RequestAborted)",
+    "source_sha256": "52cb855b3e4227a72550aa51cc728f20922ed1150276b1585aca3eb641a219e7",
+    "copy_sha256": "47b71d7c3b6788c0af4d095f727aa26ad71cc1b7a12f4691bcbbde6e2fa7e65a"
+  },
+  "different_files": [
+    "Playtest/Host/Program.cs",
+    "Unity/Assets/Scripts/Simulation/Navigation.cs",
+    "Unity/Assets/Scripts/Simulation/Watch.cs"
+  ],
+  "error": "Traceback (most recent call last):\n  File \"D:\\space pirates\\Evidence\\ClockFix\\Review\\compare.py\", line 28, in <module>\n    assert trace['different_files']==['Playtest/Host/Program.cs']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

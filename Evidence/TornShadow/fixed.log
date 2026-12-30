@@ -1,0 +1,75 @@
+node Tests/TornShadow/run.mjs --name=fixed
+{
+  source: 'Playtest/src/ships.js',
+  sha: '451b3426e473f4f33df2c11f1c35e8e7bd5a0f082d76365ebe856ce0d6968f37',
+  managed: {
+    near: { cuts: 57, trianglesRemoved: 21146, min: 48, max: 1646 },
+    far: { cuts: 57, trianglesRemoved: 3142, min: 8, max: 226 }
+  },
+  renderer: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  tests: 45,
+  failures: 0,
+  example: {
+    design: 2,
+    name: 'Curtain_Forescythe',
+    far: false,
+    loss: 9,
+    holes: 4521,
+    blocked: 0,
+    excess: 0,
+    lit: 4520,
+    control: 0,
+    restored: true,
+    center: [ [Object], [Object], [Object] ],
+    alphaHash: '3c0d62559338ca19514f47682a1f6e8db7c701ab941e67b4a63b1137a94d34ea',
+    mapHash: '45ff2fba469d5c4049d7aeb06da4f7f037203ca565d65babd83bb65c1c9cbcfa',
+    ok: true
+  },
+  split: [
+    { range: 40, wrong: 0, holes: 9753, center: 254, ok: true },
+    { range: 320, wrong: 0, holes: 9681, center: 254, ok: true },
+    { range: 40, wrong: 0, holes: 9753, center: 254, ok: true }
+  ],
+  hull: [
+    {
+      quality: 1,
+      size: 1536,
+      holes: 1455,
+      blocked: 0,
+      lit: 1455,
+      restored: true,
+      center: [Array],
+      offset: 8,
+      open: [Array],
+      spar: true,
+      through: true,
+      alphaHash: '41bd9620d21d90eeeed4565ae5d1a063ccb3718e115892cac62976f570bbaac8',
+      mapHash: '0fdc4df1b50a5fce9780e6b16d30d48f1c4bc670be4e598e296934aecd0bd41e',
+      calls: [Array],
+      triangles: [Array],
+      ok: true
+    },
+    {
+      quality: 2,
+      size: 3072,
+      holes: 5791,
+      blocked: 0,
+      lit: 5791,
+      restored: true,
+      center: [Array],
+      offset: 16,
+      open: [Array],
+      spar: true,
+      through: true,
+      alphaHash: 'b23a513c829e1034144749c1f3edc3b639e8cd76b4651e47bb18b4e58274b4a2',
+      mapHash: 'b4028791bae3a77e12e06227639dbd2690916fe68ac6bfe314d9f168ec9d30c7',
+      calls: [Array],
+      triangles: [Array],
+      ok: true
+    }
+  ],
+  depthKeys: [ 'perforated-cloth-depth-v1' ],
+  peak: 1,
+  errors: []
+}
+exit 0

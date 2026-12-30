@@ -1,0 +1,20 @@
+--- a/Playtest/src/optics.js
++++ b/Playtest/src/optics.js
+@@ -1,4 +1,5 @@
+ import * as T from 'three';
+ import {Motion} from './motion.js';
++import {deckShade} from './deck-shade.js';
+ // Accumulate in scene-linear light. Reproject previous samples with depth, reject disocclusions
+ // against a local colour box, then integrate a capped shutter and a quarter-resolution glow.
+@@ -56,8 +57,10 @@
+  gl_FragColor=vec4(s/9.,1.);
+ }`;
+ const resolve=`varying vec2 vUv;uniform sampler2D tex,halo;uniform vec2 px;
++${deckShade}
+ void main(){
+- vec3 a=texture2D(tex,vUv).rgb;vec3 light=vec3(0.);
++ vec4 surface=texture2D(tex,vUv);
++ vec3 a=surface.rgb*deckLight(surface);vec3 light=vec3(0.);
+  for(int k=0;k<10;k++){float z=float(k)*2.39996;vec2 uv=vec2(cos(z),sin(z));light+=texture2D(halo,vUv+uv*px*(2.+float(k)*1.8)).rgb;}
+  vec2 delta=vUv-.5;
+  a=(a+light*.013+texture2D(halo,vUv).rgb*.08)*(1.-.43*dot(delta,delta));

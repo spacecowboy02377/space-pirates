@@ -1,0 +1,2172 @@
+{
+  "source": "Playtest/src/ships.js",
+  "site": "Evidence/Release044/Staging/Flight/Builds/Playtest/Flight",
+  "inputs": {
+    "Playtest/src/firmament.js": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0",
+    "Playtest/src/globe-pose.js": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4",
+    "Playtest/src/earthshine.js": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27",
+    "Playtest/src/eclipse.js": "a832639cd2f9509783ad8d82a160440d9fddebb80b50724a44d00c9ed9847873",
+    "Playtest/src/assets.js": "e7b615efa9d8fdc2aa7e70d4366de6d798e10ce1de2b09647e93fdf905d4ff65",
+    "Playtest/src/cloth-hit.js": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76",
+    "Art/Anchors/fleet.json": "a09974a56aafa023091981f2021c80d50a18cbae3fabe15589145d14915984e8",
+    "Playtest/src/wakes.js": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4",
+    "Playtest/src/crests.js": "956784b8e9bc9bf67bbd800cb88e1ea0c02fd2d87921bd65525529b8c5d1fb3e",
+    "Tools/Heraldry/catalog.mjs": "0477edc2a07477447485f05ffd5a75ac419132b0756474a6243348b89e375617",
+    "Playtest/src/heraldry.js": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59",
+    "Playtest/src/canvas-wind.js": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c",
+    "Playtest/src/wreckage.js": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c",
+    "Playtest/src/ships.js": "451b3426e473f4f33df2c11f1c35e8e7bd5a0f082d76365ebe856ce0d6968f37",
+    "Playtest/src/lodes.js": "63356006e435ab0be118dc3fda40c35d7483fd8151c0d37705d4c0e4d31c710e",
+    "Playtest/src/orrery.js": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4",
+    "Tests/TornShadow/render.mjs": "b13d79829b7249cdaeebff6ab811cd81e4e650b454e61a5cace64055ca59107c"
+  },
+  "bundle": "6c8f906719d75d28d9b5ba73ed8e30e6377937c52d04ccb88c0b4290aa471707",
+  "chrome": "159.0.8154.113",
+  "assets": {
+    "/hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "/hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "/hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "/hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "/hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "/hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "/hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "/hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+    "/hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+    "/hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "/hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "/hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "/hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "/hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+    "/hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+    "/hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "/surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "/surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+    "/surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+    "/surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+    "/surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+    "/surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+    "/surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+    "/surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+    "/surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+    "/surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+    "/surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+    "/surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+    "/surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+    "/surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+    "/surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+    "/surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+    "/surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+    "/surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+    "/surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+    "/surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+    "/surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+    "/surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+    "/surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+  },
+  "errors": [],
+  "managed": {
+    "near": {
+      "cuts": 57,
+      "trianglesRemoved": 21146,
+      "min": 48,
+      "max": 1646
+    },
+    "far": {
+      "cuts": 57,
+      "trianglesRemoved": 3142,
+      "min": 8,
+      "max": 226
+    }
+  },
+  "contacts": "b4768b7d32b99394f01e87d299f06b7e16b98049cc753c606f192f5bfbabad21",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "three": "174",
+  "hull": [
+    {
+      "quality": 1,
+      "size": 1536,
+      "holes": 1455,
+      "blocked": 0,
+      "lit": 1455,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            41,
+            71,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            44,
+            32,
+            0
+          ],
+          "receiver": 196
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            41,
+            71,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "offset": 8,
+      "open": [
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            53,
+            183,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            53,
+            183,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "spar": true,
+      "through": true,
+      "alphaHash": "41bd9620d21d90eeeed4565ae5d1a063ccb3718e115892cac62976f570bbaac8",
+      "mapHash": "0fdc4df1b50a5fce9780e6b16d30d48f1c4bc670be4e598e296934aecd0bd41e",
+      "calls": [
+        86,
+        86,
+        86
+      ],
+      "triangles": [
+        232092,
+        232092,
+        232092
+      ],
+      "ok": true
+    },
+    {
+      "quality": 2,
+      "size": 3072,
+      "holes": 5791,
+      "blocked": 0,
+      "lit": 5791,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            41,
+            152,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            50,
+            143,
+            0
+          ],
+          "receiver": 129
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            41,
+            152,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "offset": 16,
+      "open": [
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            54,
+            99,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            128,
+            54,
+            99,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "spar": true,
+      "through": true,
+      "alphaHash": "b23a513c829e1034144749c1f3edc3b639e8cd76b4651e47bb18b4e58274b4a2",
+      "mapHash": "b4028791bae3a77e12e06227639dbd2690916fe68ac6bfe314d9f168ec9d30c7",
+      "calls": [
+        79,
+        79,
+        79
+      ],
+      "triangles": [
+        224770,
+        224770,
+        224770
+      ],
+      "ok": true
+    }
+  ],
+  "split": [
+    {
+      "range": 40,
+      "wrong": 0,
+      "holes": 9753,
+      "center": 254,
+      "ok": true
+    },
+    {
+      "range": 320,
+      "wrong": 0,
+      "holes": 9681,
+      "center": 254,
+      "ok": true
+    },
+    {
+      "range": 40,
+      "wrong": 0,
+      "holes": 9753,
+      "center": 254,
+      "ok": true
+    }
+  ],
+  "submissions": 129,
+  "depthKeys": [
+    "perforated-cloth-depth-v1"
+  ],
+  "peak": 1,
+  "rows": [
+    {
+      "design": 2,
+      "name": "Curtain_Forescythe",
+      "far": false,
+      "loss": 9,
+      "holes": 4521,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4520,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            199,
+            20,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            199,
+            20,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "3c0d62559338ca19514f47682a1f6e8db7c701ab941e67b4a63b1137a94d34ea",
+      "mapHash": "45ff2fba469d5c4049d7aeb06da4f7f037203ca565d65babd83bb65c1c9cbcfa",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Forescythe",
+      "far": true,
+      "loss": 9,
+      "holes": 4588,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4586,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            191,
+            212,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            191,
+            212,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "44915e6f47163e1c5eadb491c4bfea6e482ca6fee658cba7984f49462758cdca",
+      "mapHash": "4e9d45b39b0153adfd851173a11c0314519c28be168a06b4c0cefb1e9ebd4f44",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingForePort",
+      "far": false,
+      "loss": 9,
+      "holes": 5097,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5097,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            154,
+            25,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            154,
+            25,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "9176c9c4ba2cd33a13cfd7fcdd9b1e648fbda457378356db0638c3187936c1a7",
+      "mapHash": "b22803582660ebe6b9cd76e7ccdacc851b664efbc98d350b1a0a1d8d2cf08c88",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingForePort",
+      "far": true,
+      "loss": 9,
+      "holes": 5147,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5147,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            163,
+            151,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            163,
+            151,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "a9e5646b6b7fbfab612f4d4ed185fa1a398b27fb11fe256c0eec739e4749ed11",
+      "mapHash": "5f8bdf22db26d70f4b33664f1ac6ad4039eb182e9f0c0699a9475d878cf6b325",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingForeStarboard",
+      "far": false,
+      "loss": 9,
+      "holes": 5022,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5022,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            178,
+            66,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            178,
+            66,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "df80f2e2f0502fd5e0f75459c445188c9ed5771ff668af9f862593d8661783a0",
+      "mapHash": "a17e96abcd1ebf23899b8ed3757a7cc41432106c1b0ca04f2abae68d962b9b58",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingForeStarboard",
+      "far": true,
+      "loss": 9,
+      "holes": 4943,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4943,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            167,
+            129,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            167,
+            129,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "0027eb10f30ec2bb18beb16b614f358a6967ca067d51d555e45f8ccf51605e33",
+      "mapHash": "713acbcfd7dd07754aba27011689211878c583232364d1cb73a6521701b1c002",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Moonwake",
+      "far": false,
+      "loss": 9,
+      "holes": 4916,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4916,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            129,
+            165,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            129,
+            165,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "a45a126faa3c27a1626d1bc84020c738445529297d8b3a4ff2ac5d99fcb9b9c0",
+      "mapHash": "b369fd0e354d89f82dc555b1e3c1d891dcc58680426fc423ae8f0007d3a12fc6",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Moonwake",
+      "far": true,
+      "loss": 9,
+      "holes": 4883,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4883,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            153,
+            51,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            153,
+            51,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "55c455584f91c0c47ce5c44e14fbd7f5a9bd0e5dd29a9d7f8fda6c5f32518b9b",
+      "mapHash": "e8dcb5c67defb83e136c97a22b6990e2f70e922134111e72d50a8b5bb9f5d46b",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Topsail",
+      "far": false,
+      "loss": 9,
+      "holes": 4759,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4672,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            138,
+            170,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            138,
+            170,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "691ab191c7e445e06dc14e70b3768b6d274debd99843e58b2a3f5f596c4de622",
+      "mapHash": "32350e384ac295e955ec5bd7986f9bf706ff53ee81a763268c3831ba8f6a1d6e",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Topsail",
+      "far": true,
+      "loss": 9,
+      "holes": 4751,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4751,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            158,
+            54,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            158,
+            54,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "39af8be7b8fbaabbb981f8bfe3d1c4437742c1a639d5abef628cb6eec88019bb",
+      "mapHash": "7b11b06d8659334e0fc79cc7c7b3617f71c6853bcb305c8a15cd90d7595fb383",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Royals",
+      "far": false,
+      "loss": 9,
+      "holes": 4185,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4139,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            140,
+            208,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            140,
+            208,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "fb8ee08f3770ea42a714aaa676a4122285e83d69c9eddbcd27a4d3884aaea109",
+      "mapHash": "30eab33c5da6bada910306dc31e519f169675883360998118af798395eed0922",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_Royals",
+      "far": true,
+      "loss": 9,
+      "holes": 4236,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4236,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            161,
+            207,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            161,
+            207,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "7e5fb3fdd29dcc57e4c7d468271c1c6dfaaf421c91e00947ed0ff5d34b2b0455",
+      "mapHash": "701380f3ab2daf184088235feba8b4651ac7d9a04f85b139c29de82f86e3e22f",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingAftPort",
+      "far": false,
+      "loss": 9,
+      "holes": 5072,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5072,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            154,
+            255,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            154,
+            255,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "81f1563463b633e02abe0249fde4774220d688e43066ebcc47ed45ff63df52ac",
+      "mapHash": "fa963461d8661934841adfe14b2ee2d73f910e86d7dc56e0c93a873255a31717",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingAftPort",
+      "far": true,
+      "loss": 9,
+      "holes": 5042,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5042,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            162,
+            238,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            162,
+            238,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "c11db76886d30cdd768afc3c5b65a66cc89ba447a35c7bd8a44e8969066f25d1",
+      "mapHash": "21621afa3aace4276e18e18b07b6d5dcf6b7458d2d8b4cbe6ea52e35c59bc90c",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingAftStarboard",
+      "far": false,
+      "loss": 9,
+      "holes": 5181,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5181,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            177,
+            0,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            177,
+            0,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "0feff09f1b2cb3b33a9a1ebf78711fef5ed5b47bcd5230389e3546a40c6c1bce",
+      "mapHash": "c5bafda04948a35f82233fdecdbc549bd1b513585d414907247bd2e8f34ce065",
+      "ok": true
+    },
+    {
+      "design": 2,
+      "name": "Curtain_WingAftStarboard",
+      "far": true,
+      "loss": 9,
+      "holes": 5206,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5206,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            167,
+            65,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            167,
+            65,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "234d4a985b0b3c1b27c4006ef0ab68dcb01420a196866a934b982283ecf2af99",
+      "mapHash": "807f95a6bedf132792fea6c577f043f3b2d9943d0e2053d8cabb6df44fd4c1eb",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Jib",
+      "far": false,
+      "loss": 9,
+      "holes": 5117,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5117,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            127,
+            115,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            127,
+            115,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "4f237421df87ea4566fc058293a13e3dc8035e8c5174faf2f307a1ad6c3c8555",
+      "mapHash": "8ce78550c84fa2102792bdbd2db74002543bff860fd5e761014576387be11ab4",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Jib",
+      "far": true,
+      "loss": 9,
+      "holes": 5120,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5120,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            134,
+            135,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            134,
+            135,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "6fb10914eb04c0cc9fe15b53b4a1e68c95027753bf9dc20ee1398136a575fde2",
+      "mapHash": "566f9a7421bb88e223156979dfbdc95821b7f3ee02ecfbadb8f39be077b507f2",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Razor",
+      "far": false,
+      "loss": 9,
+      "holes": 5159,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5159,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            127,
+            239,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            127,
+            239,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "4eaf669d6fcf12b373ecfcb5379785475fe7cc02a629015881e868a51fdb37ee",
+      "mapHash": "7bc3a903028cb7a438aa720852675b3d610dae079f1cd886cb39be4fe50cd09a",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Razor",
+      "far": true,
+      "loss": 9,
+      "holes": 5123,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5123,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            134,
+            68,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            134,
+            68,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "536d0dbe00d0aa66f23080e7577191d3213d1e3b19db4d0f4c181321d3fd22f4",
+      "mapHash": "307b66f13e0afb1c5ab315397f22c41cc18a3a8ee6743c3fbb244a3f22c8fb06",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Scimitar",
+      "far": false,
+      "loss": 9,
+      "holes": 5204,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5204,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            199,
+            130,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            199,
+            130,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "87d7d122f1529323e2d201fd8f1bc5f92c32b103143539639f19693e19785d6c",
+      "mapHash": "2ff076528f97c2b01eaa15d26b17bd561403dc4d056a5a4ef09250c8cbab7b62",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Scimitar",
+      "far": true,
+      "loss": 9,
+      "holes": 5204,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5204,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            193,
+            64,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            193,
+            64,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "87feb6af4cbe209963926ad344f3576ab776267eefff7c4cd720f9a779333d6c",
+      "mapHash": "57bcb64cc789b2f64c98f5e7151c1ad817b057b697da1dfb518d9de8b36a3918",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Stiletto",
+      "far": false,
+      "loss": 9,
+      "holes": 5140,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5140,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            181,
+            116,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            181,
+            116,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "1e46e137254999ff30ab5d74469af111b88040de9e78994d3939645259f4e633",
+      "mapHash": "63696d3f8af059907f948814dc6aa0231778b7571706bcd6f448c99a2ce4a559",
+      "ok": true
+    },
+    {
+      "design": 5,
+      "name": "Curtain_Stiletto",
+      "far": true,
+      "loss": 9,
+      "holes": 5154,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5154,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            177,
+            173,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            177,
+            173,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "66e4aec06b01e8cb7aee63a36f9a4a940c8f877b515db646843395738456edca",
+      "mapHash": "7dab141a78f1cc83c2fdd303185f229ce4b4852e2555401c9f947cb017a8875e",
+      "ok": true
+    },
+    {
+      "design": 10,
+      "name": "Curtain_AmberKnife",
+      "far": false,
+      "loss": 9,
+      "holes": 5051,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5051,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            143,
+            100,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            143,
+            100,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "7e493895d593c6d013dd070c7e74733601501c1fb6f41ac7a316be5bbfd0d584",
+      "mapHash": "90f658210ea5217444170e5ca311d3f46d752bf1bb623d05d5bfc1b353744934",
+      "ok": true
+    },
+    {
+      "design": 10,
+      "name": "Curtain_AmberKnife",
+      "far": true,
+      "loss": 9,
+      "holes": 5062,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5062,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            145,
+            67,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            145,
+            67,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "71f40f4a48a5ec847a698b9f5b39010642dff68ab89d9392278e94cf254e8720",
+      "mapHash": "9af2d4e8db095e914c0810c605649f03ae0869376e0612372d637aa77048bb7e",
+      "ok": true
+    },
+    {
+      "design": 10,
+      "name": "Curtain_SunShred",
+      "far": false,
+      "loss": 9,
+      "holes": 4962,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4962,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            191,
+            99,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            191,
+            99,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "726a0892ead24b236ee75457776ce3b97e7db53035d57ae770ad90908ba94dd0",
+      "mapHash": "67e298ffc851fee9e6e08555f85e74e6e083f5d1e8c41c9a57e75033b74d4016",
+      "ok": true
+    },
+    {
+      "design": 10,
+      "name": "Curtain_SunShred",
+      "far": true,
+      "loss": 9,
+      "holes": 4953,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4953,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            188,
+            224,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            188,
+            224,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "4b0764418d5352aefd9411f713cfbb2e2c5136e390800d261f384f97a9165dc6",
+      "mapHash": "0d2e83475f3277a6268afc27c5b4594f6dd8e2b1d0b2fd9434b94f2cefc16c5d",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Violet",
+      "far": false,
+      "loss": 9,
+      "holes": 4914,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4914,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            119,
+            53,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            119,
+            53,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "23a8e2823cd58df04ef1cb95dd002bb22a7a9629300cce0985d2398de9013ef1",
+      "mapHash": "92da1fa27c96c6ebbff961a5aded1e26537cd1e5621474cbfd6fe137770eb4a3",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Violet",
+      "far": true,
+      "loss": 9,
+      "holes": 4944,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4944,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            160,
+            12,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            160,
+            12,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "996015cc0788a9b8abc185ac9db02a8739ffc7369e12c9d464ef100d10eb75a6",
+      "mapHash": "a1f978fe1212da388703cd9968e84de28d195cd9fb7908360d62028551a3ded0",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Flash",
+      "far": false,
+      "loss": 9,
+      "holes": 4560,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4560,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            126,
+            127,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            126,
+            127,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "39d8dee8d0871f32f28858da1e5222ac24b6b59fa61ed351a74c2fdd2eecb070",
+      "mapHash": "9c9b0be444a4b0c766b1483b649ed433938f76cc754a56134ce89ada4f01026f",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Flash",
+      "far": true,
+      "loss": 9,
+      "holes": 4709,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4709,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            166,
+            129,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            166,
+            129,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "24c6a4e154021bc2282fe47a381ab5e4d5b78a8e3802c60261bb322db061d733",
+      "mapHash": "c1c4e66b0fa2e10144e32cd9565e27ba8a66e68639e45d161aaf3293cb906331",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Cache",
+      "far": false,
+      "loss": 9,
+      "holes": 4763,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4763,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            193,
+            204,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            193,
+            204,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "3c6dd585e92124c558208ae83573ed59f89b929eb4dcf13e0adcd7337ef9023c",
+      "mapHash": "0e8e8b0683882c973b192522760431f0ef1755fd9dba38c83a21eaed5854be12",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Cache",
+      "far": true,
+      "loss": 9,
+      "holes": 4703,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4703,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            200,
+            251,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            200,
+            251,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "6a7f5ef71b82a3898b9ae5eab447a0a4f684bdded2b5c677137e39e0114bf158",
+      "mapHash": "d23b085f13d7c176e913438da656da60a1117feb72a554e07f24ba4605cab78b",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_PixelSkull",
+      "far": false,
+      "loss": 9,
+      "holes": 5023,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 5023,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            121,
+            117,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            121,
+            117,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "15ab8073fde499b84a613f99195a5b688fe3363eede4163c2fb5b9f74a38d4a7",
+      "mapHash": "e6a4bfbf425a71ab6b3f445f363df0e9d317bd23fbf3a0325afac288d47c87f6",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_PixelSkull",
+      "far": true,
+      "loss": 9,
+      "holes": 4997,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4997,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            161,
+            23,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            161,
+            23,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "cf2424d9980d9d21d141a8eeec706a0c55f11ecf4b4746db47bd69409b1fb1b8",
+      "mapHash": "13b0819652ce7ae5162983d9733f61a6e2b0d0fe8741b8ea22a03dfcc3ed502a",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_StaticCrown",
+      "far": false,
+      "loss": 9,
+      "holes": 4543,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4543,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            128,
+            142,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            128,
+            142,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "02e6f4075b2cb5a3f3cce0b9087fddb65f5c2e6b6fbd76c9ae25a4c794af36c7",
+      "mapHash": "06039d16e971f4d8b5ebf2b3e1a0237c1ed8d4716888d32c16041d0f8eaa2caf",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_StaticCrown",
+      "far": true,
+      "loss": 9,
+      "holes": 4730,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4730,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            171,
+            152,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            171,
+            152,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "30ac8c5d3b9ffed2a33c94610b0e840f7167e48a800fb7d58cd91c338bee11eb",
+      "mapHash": "2aa6f7526a47d3929de4febf69ba43bd20feaf910d416099c74fb836bb400758",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Afterimage",
+      "far": false,
+      "loss": 9,
+      "holes": 4434,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4434,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            129,
+            214,
+            0
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            129,
+            214,
+            0
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "d92df1652455c9231ad2df1b2ab38e875cf8f5c62b77a907bf3c6bd4569d9f9e",
+      "mapHash": "407b4ef69ad9433bbc41d322c1f2a8839011a2922888a51b54ac714489a06183",
+      "ok": true
+    },
+    {
+      "design": 24,
+      "name": "Curtain_Afterimage",
+      "far": true,
+      "loss": 9,
+      "holes": 4568,
+      "blocked": 0,
+      "excess": 0,
+      "lit": 4568,
+      "control": 0,
+      "restored": true,
+      "center": [
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            172,
+            82,
+            128
+          ],
+          "receiver": 0
+        },
+        {
+          "alpha": 0,
+          "packed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "receiver": 254
+        },
+        {
+          "alpha": 255,
+          "packed": [
+            125,
+            172,
+            82,
+            128
+          ],
+          "receiver": 0
+        }
+      ],
+      "alphaHash": "55404bb31927a2df7dd4ef08637dd15eaf9e3b88346b5954099dcd352e2075ea",
+      "mapHash": "3306fa20483de277c8dca8fc7336ca43fa40d7d49dcd5b486f10ca1c81533c94",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+RadioWatch | 2026-12-29T10:27:23.652Z | Node v20.11.0 | .NET SDK 8.0.408
+Synthetic in-memory devices and transport; no Unity player, live browser, audio device, network listener or saves.
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.24
+PASS 32 worklet detachments; no orphan keep-alives
+PASS mute-held
+PASS mute-queue
+PASS mute-between-updates
+PASS listener-pause
+PASS app-pause
+PASS focus
+PASS market-x6
+PASS board-yield-accept
+PASS board-yield-exile
+PASS 12-hands-rejoin
+PASS host-loss
+PASS 12-hands-boarding
+PASS playtest-bridge
+PASS berth-expiry
+PASS bridge-loss-order
+PASS bridge-queue-expiry
+PASS keyup-duplex
+PASS quick-repress
+PASS stalled-partial
+PASS controller-menu
+PASS controller-join
+PASS Flight JS: real Bridge snapshots, worklet + WebCodecs, key-up, delayed grant, mute, focus, pause
+PASS Flight JS: 11 simultaneous remote voices; all expired
+PASS no capture or scheduled remote speech past 310 ms
+ACCEPTED

@@ -1,0 +1,33 @@
+.NET SDK 8.0.408 | net8.0 Release | identical replay x2
+PASS weapons: ships=52.50m; 14m helm, 4m deck. Captain 49.60/66.65, officer 32/43, hand -/43 (pistol/blade); recovery 21/25 ticks
+PASS solo-first: terms 81t; boarding HP 40.05, defending HP 0.00; landed 4 blade + 0 pistol vs 3 replies; prize=105
+PASS solo-second: repelled 81t; boarding HP 0.00, defending HP 40.05; landed 3 blade + 0 pistol vs 4 replies
+PASS officer-alone: repelled 54t; boarding HP 0.00, defending HP 141.96; landed 2 blade + 0 pistol vs 3 replies
+PASS pair-staggered: repelled 144t; boarding HP 0.00/0.00, defending HP 43.92; landed 4 blade + 0 pistol vs 6 replies
+PASS pair-stock: terms 84t; boarding HP 0.00/93.35, defending HP 0.00; landed 6 blade + 0 pistol vs 4 replies; prize=105
+PASS pair-equipped: terms 57t; boarding HP 0.00/160.00, defending HP 0.00; landed 5 blade + 0 pistol vs 3 replies; prize=105
+PASS guard-solo: repelled 54t; boarding HP 0.00, defending HP 106.70/160.00; landed 2 blade + 0 pistol vs 5 replies
+PASS guard-pair: repelled 81t; boarding HP 0.00/0.00, defending HP 43.92/160.00; landed 4 blade + 0 pistol vs 7 replies
+PASS guard-trio: terms 57t; boarding HP 0.00/7.35/120.00, defending HP 0.00/160.00; landed 6 blade + 0 pistol vs 6 replies; prize=105
+PASS guard-split: repelled 135t; boarding HP 0.00/0.00/0.00, defending HP 25.00/0.00; landed 9 blade + 0 pistol vs 9 replies
+PASS helm-pair: terms 66t; boarding HP 0.00/160.00, defending HP 0.00; landed 1 blade + 6 pistol vs 4 replies; prize=105
+PASS helm-guard-solo: repelled 42t; boarding HP 0.00, defending HP 140.80/160.00; landed 0 blade + 2 pistol vs 6 replies
+PASS helm-guard-pair: repelled 63t; boarding HP 0.00/0.00, defending HP 94.08/160.00; landed 0 blade + 4 pistol vs 8 replies
+PASS helm-trio: terms 102t; boarding HP 0.00/0.00/21.35, defending HP 0.00/160.00; landed 3 blade + 4 pistol vs 10 replies; prize=105
+PASS helm-command-stock: terms 45t; boarding HP 0.00/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 7 pistol vs 6 replies; captain recovered 327t later; prize=105
+PASS helm-command: terms 24t; boarding HP 76.80/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 6 pistol vs 4 replies; prize=105
+PASS reach: lookout hand 32 only on own exposed deck; bulkhead blocked both ways, blade 5.0m denied / 4.6m landed; pistol after 25t
+PASS terms: captain yielded at 197 HP; attacks blocked, home captain accepted; UI MISMATCH: officer J offered [sword,sidearm]
+PASS watch-hold: Shearwater Drifting 126t after boarding, 240 HP, full hull/air; 3.07m, skipper hits=0, watch hits=4, passive Captain HP=90.00
+PASS watch-yield: Silk Knife Surrendered 87t after boarding, 240 HP, full hull/air; 3.07m, skipper hits=0, watch hits=2, passive Captain HP=165.00
+PASS watch-hand: Silk Knife Surrendered 87t after boarding, 240 HP, full hull/air; 3.07m, skipper hits=0, watch hits=2, passive Deckhand HP=45.00; captured without striking
+PASS battery-lock: same 4m landing: fresh officer cut at 0t, shot at 25t; missile officer blocked on both, first cut at 185t
+PASS breach-cabin: 0 kPa, reserve 17.06%; after 3s below: 30.00s tank, 160.00 HP; above: 0.00s, 82.00 HP; surrendered hull lost after 206t of 900t terms
+PASS breach-steel: boarded after 855t EVA; 4 cuts, 3 replies, defending captain 0 HP in 81t; Surrendered, kills=1; Prize, cargo=105
+PASS breach-vacuum: boarded after 880t EVA; 3 cuts, 3 replies, defending captain 0 HP in 67t; Drifting, kills=0; Suffocated, cargo=26
+PASS late-solo: repelled 42t; boarding HP 0.00, defending HP 140.80/160.00; landed 0 blade + 2 pistol vs 6 replies
+PASS late-pair: repelled 63t; boarding HP 0.00/0.00, defending HP 94.08/160.00; landed 0 blade + 4 pistol vs 8 replies
+PASS late-trio: terms 102t; boarding HP 0.00/0.00/21.35, defending HP 0.00/160.00; landed 3 blade + 4 pistol vs 10 replies; prize=105
+PASS late-command-stock: terms 45t; boarding HP 0.00/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 7 pistol vs 6 replies; suffocated 215t later, captain still down, salvage=26
+PASS late-command: terms 24t; boarding HP 76.80/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 6 pistol vs 4 replies; prize=105
+31/31 passed

@@ -1,0 +1,93 @@
+{
+  "run": "20261229T085810.600584Z",
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-leases-20261229T085810.600584Z/Saves",
+      "dll_sha256": "1e427475f5e649c025b482a94bbd935719896f5d8a40e3e6b13fd740f90da12b"
+    },
+    {
+      "event": "boot",
+      "pid": 55236,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:58943"
+    },
+    {
+      "event": "PASS simultaneous starts: one owner, seven explicit refusals",
+      "owners": 1,
+      "messages": [
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship.",
+        "",
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship.",
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship.",
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship.",
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship.",
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship.",
+        "Solo design 02 is already in use. Leave the other voyage or choose another ship."
+      ]
+    },
+    {
+      "event": "PASS pause retains lease even against a retry",
+      "status": "Solo design 02 is already in use. Leave the other voyage or choose another ship."
+    },
+    {
+      "event": "PASS other hull saves while original remains paused in space"
+    },
+    {
+      "event": "boot",
+      "pid": 26680,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:58952"
+    },
+    {
+      "event": "PASS independent process cannot bypass lease with fresh",
+      "status": "Solo design 02 is already in use. Leave the other voyage or choose another ship."
+    },
+    {
+      "event": "child exited",
+      "pid": 26680,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "PASS killed owner releases lease with purchase intact",
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS start on another hull releases prior lease"
+    },
+    {
+      "event": "PASS acknowledged close releases design for immediate reuse"
+    },
+    {
+      "event": "child exited",
+      "pid": 55236,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

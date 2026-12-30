@@ -1,0 +1,75 @@
+TAP version 13
+# Subtest: all seven inherit Wreckage momentum: impact
+ok 1 - all seven inherit Wreckage momentum: impact
+  ---
+  duration_ms: 119.7561
+  ...
+# Subtest: all seven inherit Wreckage momentum: missed impact
+ok 2 - all seven inherit Wreckage momentum: missed impact
+  ---
+  duration_ms: 35.749
+  ...
+# Subtest: all seven inherit Wreckage momentum: evicted signal
+ok 3 - all seven inherit Wreckage momentum: evicted signal
+  ---
+  duration_ms: 29.8506
+  ...
+# Subtest: all seven inherit Wreckage momentum: rotated trajectory
+ok 4 - all seven inherit Wreckage momentum: rotated trajectory
+  ---
+  duration_ms: 39.2319
+  ...
+# Subtest: all seven inherit Wreckage momentum: true stop
+ok 5 - all seven inherit Wreckage momentum: true stop
+  ---
+  duration_ms: 23.1866
+  ...
+# Subtest: hit: keep only witnessed cosmetic tears through near/far; relaunch clean
+ok 6 - hit: keep only witnessed cosmetic tears through near/far; relaunch clean
+  ---
+  duration_ms: 16.0881
+  ...
+# Subtest: air: keep only witnessed cosmetic tears through near/far; relaunch clean
+ok 7 - air: keep only witnessed cosmetic tears through near/far; relaunch clean
+  ---
+  duration_ms: 12.5549
+  ...
+# Subtest: first submitted tool uses the post-swap anchor even on repeated draws, not the deck socket
+ok 8 - first submitted tool uses the post-swap anchor even on repeated draws, not the deck socket
+  ---
+  duration_ms: 5.7381
+  ...
+# Subtest: hidden split releases wind, keeps static damage, then clears all state on timeout
+ok 9 - hidden split releases wind, keeps static damage, then clears all state on timeout
+  ---
+  duration_ms: 8.8124
+  ...
+# Subtest: a completed repair is not replayed; contacts are private to a ship and a sail
+ok 10 - a completed repair is not replayed; contacts are private to a ship and a sail
+  ---
+  duration_ms: 7.6919
+  ...
+# Subtest: a held packet cannot extrapolate away indefinitely or restart a blast
+ok 11 - a held packet cannot extrapolate away indefinitely or restart a blast
+  ---
+  duration_ms: 3.1311
+  ...
+# Subtest: coast: destroy the entire culled rig, re-enter after plate expiry, reset cold
+ok 12 - coast: destroy the entire culled rig, re-enter after plate expiry, reset cold
+  ---
+  duration_ms: 18.6552
+  ...
+# Subtest: air: destroy the entire culled rig, re-enter after plate expiry, reset cold
+ok 13 - air: destroy the entire culled rig, re-enter after plate expiry, reset cold
+  ---
+  duration_ms: 20.2165
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 704.9049

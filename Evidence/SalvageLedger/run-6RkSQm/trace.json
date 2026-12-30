@@ -1,0 +1,992 @@
+{
+  "started": "2026-12-29T11:13:12.827Z",
+  "url": "http://127.0.0.1:39469",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "stage": "D:\\space pirates\\Evidence\\Builds\\Stage-L",
+  "build": {
+    "SolarCutthroats.exe": "c717b84df5be8d245b96c8cad14affe1019aa057b707de31a3870b93aebceee4",
+    "SolarCutthroats.dll": "04e4fd5bc47ee893a31d131c0b89ad32993d33707c757403cbe871db4b9c7624",
+    "Flight/flight.js": "d79d6c4c5d42334aead7dfdc858964bd4f518b1df8daf41fde5acff01ee329aa",
+    "Flight/index.html": "4ac64bdc11b2fd20f8cb6f7e057d311f769482eeb13da6afc0c00568f4011671",
+    "Flight/style.css": "b847f8e8e50bf6919418d49d9eb820b4a36da3904f35937f774d2f731f743b09"
+  },
+  "hosts": [
+    {
+      "pid": 34508,
+      "started": "2026-12-29T11:13:12.951Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-OJARfG\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:14:19.803Z",
+      "reason": "Abrupt process loss: iron collected, not delivered"
+    },
+    {
+      "pid": 14784,
+      "started": "2026-12-29T11:14:20.974Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-OJARfG\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:15:47.136Z",
+      "reason": "Abrupt process loss with unresolved port save"
+    },
+    {
+      "pid": 46904,
+      "started": "2026-12-29T11:15:47.468Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-OJARfG\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:16:33.213Z",
+      "reason": "Corrupt primary while stopped"
+    },
+    {
+      "pid": 49792,
+      "started": "2026-12-29T11:16:34.203Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-OJARfG\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:17:33.179Z",
+      "reason": "Corrupt both copies while stopped"
+    },
+    {
+      "pid": 56844,
+      "started": "2026-12-29T11:17:34.470Z",
+      "args": [
+        "--no-browser",
+        "--port",
+        "39469",
+        "--saves",
+        "D:\\space pirates\\Tests\\SalvageLedger\\work-OJARfG\\saves",
+        "--site",
+        "D:\\space pirates\\Evidence\\Builds\\Stage-L\\Flight"
+      ],
+      "ended": "2026-12-29T11:17:55.898Z",
+      "reason": "cleanup"
+    }
+  ],
+  "screens": [
+    "01-empty-menu.jpg",
+    "02-new-helm.jpg",
+    "03-banked.jpg",
+    "04-before-crash.jpg",
+    "05-interrupted.jpg",
+    "06-reloaded-defaults.jpg",
+    "07-same-hull.jpg",
+    "08-primary.jpg",
+    "09-other-captain.jpg",
+    "10-stale-other-captain.jpg",
+    "11-other-hull.jpg",
+    "12-released-lease.jpg",
+    "13-unsaved-purchase.jpg",
+    "14-after-toast.jpg",
+    "15-unsaved-pause.jpg",
+    "16-unsaved-interruption.jpg",
+    "17-last-successful.jpg",
+    "18-retry-before.jpg",
+    "19-retry-ok.jpg",
+    "20-retried-continue.jpg",
+    "21-pre-backup.jpg",
+    "22-backup-frame-0.jpg",
+    "22-backup-frame-1.jpg",
+    "22-backup-frame-2.jpg",
+    "22-backup-frame-3.jpg",
+    "22-backup-frame-4.jpg",
+    "23-backup-trade.jpg",
+    "24-recovered-and-paid.jpg",
+    "25-paid-raid.jpg",
+    "26-pre-refusal.jpg",
+    "27-both-broken.jpg",
+    "28-different-ship.jpg",
+    "29-safe-alternative.jpg",
+    "30-still-protected.jpg"
+  ],
+  "events": [
+    {
+      "pid": 34508,
+      "time": "2026-12-29T11:13:12.951Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "action": "SET SAIL",
+      "note": "Solo equipment saves at port. F1 opens the field guide.",
+      "controls": [
+        "SOUND OFF",
+        "GRAPHICS · LEAN",
+        "⛶",
+        "SOLO",
+        "HOST MATCH",
+        "JOIN CREW",
+        "CALLSIGN",
+        "CREW · 4+ ADVISED − 4 / 12 +",
+        "−",
+        "+",
+        "RAID Rival captains",
+        "FREE SAIL No raiders",
+        "SET SAIL ❖ ⟶",
+        "02 / 44 M/S Keelwing",
+        "05 / 48 M/S Silk Knife",
+        "10 / 38 M/S Shearwater",
+        "24 / 41 M/S Secondhand Ghost"
+      ],
+      "time": "2026-12-29T11:13:13.870Z",
+      "name": "No save menu"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Solo equipment saves at port. F1 opens the field guide."
+      },
+      "time": "2026-12-29T11:13:13.873Z",
+      "name": "01-empty-menu"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "suit": "30.0 S EVA TANK",
+        "advice": "O to dock at Anchorage for your first iron contract.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "250 CR / 0 IN HOLD No contract Dock at Anchorage O Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:13:22.619Z",
+      "name": "02-new-helm"
+    },
+    {
+      "current": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:13:49.485Z",
+      "name": "Banked at factor"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / ANCHORAGE",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "O to cast off. Your next stop is an iron deposit.",
+        "log": "Contract signed",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Cast off O WALK FORWARD TO A STALL • A / D TO CROSS LEFT / SHIPWRIGHT • CENTRE / ARMOURER • RIGHT / FACTOR Signed • Iron run +175 CR",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:13:49.924Z",
+      "name": "03-banked"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "165 CR · 84 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "P to sail back to Anchorage.",
+        "log": "Iron secured • dock for 84 cr",
+        "target": "Iron · 2",
+        "dist": "37 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 84 IN HOLD Iron run • dock to collect Dock at Anchorage O Anchorage / ETA ~5s / headwind Nearest deposit N Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:14:17.215Z",
+      "name": "04-before-crash"
+    },
+    {
+      "pid": 34508,
+      "reason": "Abrupt process loss: iron collected, not delivered",
+      "time": "2026-12-29T11:14:19.804Z",
+      "name": "Stopped only Stage-L child"
+    },
+    {
+      "hud": {
+        "note": "Local flight deck disconnected.",
+        "recoveryInfo": "Choose hull 05 after reloading. The last successful port save, if any, keeps credits, equipment and any accepted contract, not cargo, contract progress or position.",
+        "reloadFlight": "RELOAD FLIGHT DECK"
+      },
+      "time": "2026-12-29T11:14:20.492Z",
+      "name": "05-interrupted"
+    },
+    {
+      "pid": 14784,
+      "time": "2026-12-29T11:14:20.974Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "defaults": {
+        "design": "2",
+        "raid": "1",
+        "name": "Marlin"
+      },
+      "time": "2026-12-29T11:14:21.242Z",
+      "name": "Reloaded menu defaults"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Solo equipment saves at port. F1 opens the field guide."
+      },
+      "time": "2026-12-29T11:14:21.244Z",
+      "name": "06-reloaded-defaults"
+    },
+    {
+      "action": "SET SAIL",
+      "note": "Solo equipment saves at port. F1 opens the field guide.",
+      "controls": [
+        "SOUND OFF",
+        "GRAPHICS · LEAN",
+        "⛶",
+        "SOLO",
+        "HOST MATCH",
+        "JOIN CREW",
+        "CALLSIGN",
+        "CREW · 4+ ADVISED − 4 / 12 +",
+        "−",
+        "+",
+        "RAID Rival captains",
+        "FREE SAIL No raiders",
+        "SET SAIL ❖ ⟶",
+        "02 / 44 M/S Keelwing",
+        "05 / 48 M/S Silk Knife",
+        "10 / 38 M/S Shearwater",
+        "24 / 41 M/S Secondhand Ghost"
+      ],
+      "time": "2026-12-29T11:14:21.545Z",
+      "name": "Existing save menu"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Solo equipment saves at port. F1 opens the field guide."
+      },
+      "time": "2026-12-29T11:14:21.547Z",
+      "name": "07-same-hull"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "Enter to set a course for the selected iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Dock at Anchorage O Iron #2 / ETA ~3s / tailwind / 10s cut Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:14:32.434Z",
+      "name": "08-primary"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Solo design 05 is already in use. Leave the other voyage or choose another ship."
+      },
+      "time": "2026-12-29T11:14:44.072Z",
+      "name": "09-other-captain"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "Enter to set a course for the selected iron deposit.",
+        "log": "Clear of Anchorage",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Dock at Anchorage O Iron #2 / ETA ~3s / tailwind / 10s cut Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:14:47.144Z",
+      "name": "Original captain can still cast off"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Solo design 05 is already in use. Leave the other voyage or choose another ship."
+      },
+      "time": "2026-12-29T11:14:47.879Z",
+      "name": "10-stale-other-captain"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 02 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "suit": "30.0 S EVA TANK",
+        "advice": "O to dock at Anchorage for your first iron contract.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "250 CR / 0 IN HOLD No contract Dock at Anchorage O Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:15:08.629Z",
+      "name": "11-other-hull"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "Enter to set a course for the selected iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Dock at Anchorage O Iron #2 / ETA ~3s / tailwind / 10s cut Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:15:16.517Z",
+      "name": "12-released-lease"
+    },
+    {
+      "pid": 40900,
+      "time": "2026-12-29T11:15:28.271Z",
+      "name": "Held primary read-only; replacement denied"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / ANCHORAGE",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "O to cast off. Your next stop is an iron deposit.",
+        "toast": "Unable to save loadout at port",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Cast off O WALK FORWARD TO A STALL • A / D TO CROSS LEFT / SHIPWRIGHT • CENTRE / ARMOURER • RIGHT / FACTOR Pressure suit 1 85 CR Arc cutlass 0 100 CR Officer sidearm 0 120 CR",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:15:33.331Z",
+      "name": "13-unsaved-purchase"
+    },
+    {
+      "current": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:15:41.373Z",
+      "name": "Unsaved tier 2: on disk"
+    },
+    {
+      "changes": [
+        {
+          "ms": 55316,
+          "at": 1798542933325,
+          "text": "Unable to save loadout at port",
+          "displayed": true
+        },
+        {
+          "ms": 59077,
+          "at": 1798542937086,
+          "text": "",
+          "displayed": false
+        }
+      ],
+      "observedMs": 3761,
+      "time": "2026-12-29T11:15:42.789Z",
+      "name": "Failure toast expired with lock still held"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / ANCHORAGE",
+        "wallet": "80 CR · 0 HOLD",
+        "suit": "40.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "O to cast off. Your next stop is an iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "80 CR / 0 IN HOLD Iron run • pending Cast off O WALK FORWARD TO A STALL • A / D TO CROSS LEFT / SHIPWRIGHT • CENTRE / ARMOURER • RIGHT / FACTOR Pressure suit 2 NEED 85 CR Arc cutlass 0 NEED 100 CR Officer sidearm 0 NEED 120 CR",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:15:43.234Z",
+      "name": "14-after-toast"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / ANCHORAGE",
+        "wallet": "80 CR · 0 HOLD",
+        "suit": "40.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "O to cast off. Your next stop is an iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "80 CR / 0 IN HOLD Iron run • pending Cast off O WALK FORWARD TO A STALL • A / D TO CROSS LEFT / SHIPWRIGHT • CENTRE / ARMOURER • RIGHT / FACTOR Pressure suit 2 NEED 85 CR Arc cutlass 0 NEED 100 CR Officer sidearm 0 NEED 120 CR",
+        "pauseTip": "Solo simulation paused. Loadouts save at Anchorage.",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:15:46.981Z",
+      "name": "15-unsaved-pause"
+    },
+    {
+      "pid": 14784,
+      "reason": "Abrupt process loss with unresolved port save",
+      "time": "2026-12-29T11:15:47.137Z",
+      "name": "Stopped only Stage-L child"
+    },
+    {
+      "hud": {
+        "note": "Local flight deck disconnected.",
+        "recoveryInfo": "Choose hull 05 after reloading. The last successful port save, if any, keeps credits, equipment and any accepted contract, not cargo, contract progress or position.",
+        "reloadFlight": "RELOAD FLIGHT DECK"
+      },
+      "time": "2026-12-29T11:15:47.150Z",
+      "name": "16-unsaved-interruption"
+    },
+    {
+      "pid": 40900,
+      "time": "2026-12-29T11:15:47.327Z",
+      "name": "Released reader"
+    },
+    {
+      "pid": 46904,
+      "time": "2026-12-29T11:15:47.468Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "defaults": {
+        "design": "2",
+        "raid": "1",
+        "name": "Petrel"
+      },
+      "time": "2026-12-29T11:15:47.692Z",
+      "name": "Reloaded menu defaults"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "Enter to set a course for the selected iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Dock at Anchorage O Iron #2 / ETA ~3s / tailwind / 10s cut Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:15:59.898Z",
+      "name": "17-last-successful"
+    },
+    {
+      "pid": 53584,
+      "time": "2026-12-29T11:16:10.663Z",
+      "name": "Held primary read-only; replacement denied"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / ANCHORAGE",
+        "wallet": "80 CR · 0 HOLD",
+        "suit": "40.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "O to cast off. Your next stop is an iron deposit.",
+        "toast": "Unable to save loadout at port",
+        "log": "Pressure suit fitted",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "80 CR / 0 IN HOLD Iron run • pending Cast off O WALK FORWARD TO A STALL • A / D TO CROSS LEFT / SHIPWRIGHT • CENTRE / ARMOURER • RIGHT / FACTOR Pressure suit 2 NEED 85 CR Arc cutlass 0 NEED 100 CR Officer sidearm 0 NEED 120 CR",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:16:16.225Z",
+      "name": "18-retry-before"
+    },
+    {
+      "current": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:16:24.318Z",
+      "name": "Unsaved tier 2: on disk"
+    },
+    {
+      "pid": 53584,
+      "time": "2026-12-29T11:16:24.336Z",
+      "name": "Released reader"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / ANCHORAGE",
+        "wallet": "80 CR · 0 HOLD",
+        "suit": "40.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "O to cast off. Your next stop is an iron deposit.",
+        "toast": "Loadout saved at port",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:16:27.400Z",
+      "name": "19-retry-ok"
+    },
+    {
+      "current": {
+        "credits": 80,
+        "kit": 2,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:16:28.763Z",
+      "name": "Tier 2 retry banked"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "80 CR · 0 HOLD",
+        "suit": "40.0 S EVA TANK",
+        "advice": "Enter to set a course for the selected iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "80 CR / 0 IN HOLD Iron run • pending Dock at Anchorage O Iron #2 / ETA ~3s / tailwind / 10s cut Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:16:32.143Z",
+      "name": "20-retried-continue"
+    },
+    {
+      "pid": 46904,
+      "reason": "Corrupt primary while stopped",
+      "time": "2026-12-29T11:16:33.214Z",
+      "name": "Stopped only Stage-L child"
+    },
+    {
+      "hud": {
+        "note": "Local flight deck disconnected.",
+        "recoveryInfo": "Choose hull 05 after reloading. The last successful port save, if any, keeps credits, equipment and any accepted contract, not cargo, contract progress or position.",
+        "reloadFlight": "RELOAD FLIGHT DECK"
+      },
+      "time": "2026-12-29T11:16:33.912Z",
+      "name": "21-pre-backup"
+    },
+    {
+      "before": [
+        "7ed1153263ad6f92a4b9932ad4b299b9c0b008a01f95affaf91df0a046fb7611",
+        "a8022c10c62ace35bf42fd0fdb467ca70849d5cc81c079539602b4b9a8c050f8"
+      ],
+      "after": [
+        "f38cff43033eb6af0d288a1b7c98b025e5bab45eabfdd582631d745574cb0dff",
+        "a8022c10c62ace35bf42fd0fdb467ca70849d5cc81c079539602b4b9a8c050f8"
+      ],
+      "time": "2026-12-29T11:16:34.070Z",
+      "name": "Truncated private primary only"
+    },
+    {
+      "pid": 49792,
+      "time": "2026-12-29T11:16:34.203Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "defaults": {
+        "design": "2",
+        "raid": "1",
+        "name": "Petrel"
+      },
+      "time": "2026-12-29T11:16:34.394Z",
+      "name": "Reloaded menu defaults"
+    },
+    {
+      "current": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:16:47.746Z",
+      "name": "Fallback repaired primary"
+    },
+    {
+      "messages": [
+        {
+          "ms": 4369,
+          "at": 1798542998606,
+          "text": "Recovered solo design 05 from backup.",
+          "displayed": true
+        },
+        {
+          "ms": 6360,
+          "at": 1798543000597,
+          "text": "",
+          "displayed": false
+        }
+      ],
+      "time": "2026-12-29T11:16:48.787Z",
+      "name": "Backup HUD transitions"
+    },
+    {
+      "selected": [
+        {
+          "file": "22-backup-frame-0.jpg",
+          "at": 1798543000545
+        },
+        {
+          "file": "22-backup-frame-1.jpg",
+          "at": 1798543000562
+        },
+        {
+          "file": "22-backup-frame-2.jpg",
+          "at": 1798543000579
+        },
+        {
+          "file": "22-backup-frame-3.jpg",
+          "at": 1798543000595
+        },
+        {
+          "file": "22-backup-frame-4.jpg",
+          "at": 1798543000612
+        }
+      ],
+      "time": "2026-12-29T11:16:49.134Z",
+      "name": "Composited frames near backup notice"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "165 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "Enter to set a course for the selected iron deposit.",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "165 CR / 0 IN HOLD Iron run • pending Dock at Anchorage O Iron #2 / ETA ~3s / tailwind / 10s cut Nearest deposit N Chart course ENTER Close to 54 m • Enter to set course Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:16:49.481Z",
+      "name": "23-backup-trade"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "424 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "Iron run paid. O to cast off whenever you're ready.",
+        "log": "Anchorage • repairs and supplies • +84 cr Contract paid • 175 cr",
+        "target": "Anchorage",
+        "dist": "76 M",
+        "sheet": "TRADE",
+        "choices": "424 CR / 0 IN HOLD No contract Cast off O Enter market G",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:17:23.814Z",
+      "name": "24-recovered-and-paid"
+    },
+    {
+      "current": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      },
+      "time": "2026-12-29T11:17:26.718Z",
+      "name": "Real delivery after backup recovery"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 05 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "424 CR · 0 HOLD",
+        "suit": "35.0 S EVA TANK",
+        "advice": "K for Gunnery. Target the Ion drive to disable the ship.",
+        "target": "Shearwater",
+        "dist": "161 M",
+        "sheet": "TRADE",
+        "choices": "424 CR / 0 IN HOLD No contract Dock at Anchorage O Nearest deposit N Chart course ENTER Sail to Anchorage P",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:17:31.178Z",
+      "name": "25-paid-raid"
+    },
+    {
+      "pid": 49792,
+      "reason": "Corrupt both copies while stopped",
+      "time": "2026-12-29T11:17:33.181Z",
+      "name": "Stopped only Stage-L child"
+    },
+    {
+      "hud": {
+        "note": "Local flight deck disconnected.",
+        "recoveryInfo": "Choose hull 05 after reloading. The last successful port save, if any, keeps credits, equipment and any accepted contract, not cargo, contract progress or position.",
+        "reloadFlight": "RELOAD FLIGHT DECK"
+      },
+      "time": "2026-12-29T11:17:34.158Z",
+      "name": "26-pre-refusal"
+    },
+    {
+      "before": [
+        "795023069639a17505aa346667e3f635f121e0ab6ffe3e9825d758fa763379ea",
+        "a8022c10c62ace35bf42fd0fdb467ca70849d5cc81c079539602b4b9a8c050f8"
+      ],
+      "after": [
+        "5633cd7dcb77145a6b59cd028b046c2f0abb2ee339148c1ceb3511cde2f41f34",
+        "2beb37e251bf5e1b687cc098e6ca833e29db1516f657a73d64cec5a9d000ca2d"
+      ],
+      "time": "2026-12-29T11:17:34.334Z",
+      "name": "Truncated both private copies"
+    },
+    {
+      "pid": 56844,
+      "time": "2026-12-29T11:17:34.470Z",
+      "name": "Stage-L listening"
+    },
+    {
+      "defaults": {
+        "design": "2",
+        "raid": "1",
+        "name": "Petrel"
+      },
+      "time": "2026-12-29T11:17:34.678Z",
+      "name": "Reloaded menu defaults"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Cannot recover the solo save for design 05. Check Captain-05.json and its .bak before retrying."
+      },
+      "time": "2026-12-29T11:17:36.492Z",
+      "name": "27-both-broken"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Cannot recover the solo save for design 05. Check Captain-05.json and its .bak before retrying."
+      },
+      "time": "2026-12-29T11:17:36.691Z",
+      "name": "28-different-ship"
+    },
+    {
+      "stale": true,
+      "time": "2026-12-29T11:17:36.833Z",
+      "name": "Refusal still visible after changing design"
+    },
+    {
+      "hud": {
+        "ownCode": "HULL 24 / #1",
+        "berth": "CAPTAIN / HELM",
+        "wallet": "250 CR · 0 HOLD",
+        "suit": "30.0 S EVA TANK",
+        "alarm": "ANCHORAGE • SERVICED",
+        "advice": "G to enter the market and meet the factor.",
+        "log": "Anchorage • repairs and supplies • +0 cr",
+        "target": "Iron · 2",
+        "dist": "137 M",
+        "sheet": "TRADE",
+        "choices": "250 CR / 0 IN HOLD No contract Cast off O Enter market G",
+        "radio": "SOLO"
+      },
+      "time": "2026-12-29T11:17:52.356Z",
+      "name": "29-safe-alternative"
+    },
+    {
+      "hud": {
+        "action": "SET SAIL",
+        "note": "Cannot recover the solo save for design 05. Check Captain-05.json and its .bak before retrying."
+      },
+      "time": "2026-12-29T11:17:55.620Z",
+      "name": "30-still-protected"
+    },
+    {
+      "pid": 56844,
+      "reason": "cleanup",
+      "time": "2026-12-29T11:17:55.899Z",
+      "name": "Stopped only Stage-L child"
+    }
+  ],
+  "diagnostics": [
+    "Solo design 05 is already in use. Leave the other voyage or choose another ship.",
+    "Cannot recover the solo save for design 05. Check Captain-05.json and its .bak before retrying.",
+    "Cannot recover the solo save for design 05. Check Captain-05.json and its .bak before retrying."
+  ],
+  "errors": [],
+  "findings": [
+    {
+      "code": "implicit-load",
+      "problem": "No first-visit vs continue distinction or confirmation of an ordinary port load."
+    },
+    {
+      "code": "stale-refusal",
+      "problem": "Choosing another ship leaves the previous hull’s refusal attached to Set sail."
+    },
+    {
+      "code": "no-dirty-state",
+      "problem": "Save failure expires while the unsaved equipment and wallet still look final. Pause offers no warning or retry."
+    },
+    {
+      "code": "backup-context",
+      "problem": "Backup toast names the hull but not the possible rollback, and Trade has no recovery record."
+    },
+    {
+      "code": "broken-guidance",
+      "problem": "Both-broken notice points to two file names but omits the available alternate-hull route."
+    }
+  ],
+  "passed": true,
+  "saves": "D:\\space pirates\\Tests\\SalvageLedger\\work-OJARfG\\saves",
+  "browser": "159.0.8154.113",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "behaviorPassed": true,
+  "strictUX": false,
+  "workRemoved": true,
+  "finished": "2026-12-29T11:17:55.944Z"
+}

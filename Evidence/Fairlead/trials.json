@@ -1,0 +1,72 @@
+{
+  "before": {
+    "shots": 2392,
+    "impacts": 2096,
+    "grid": 476,
+    "sight_lines": 1001,
+    "repairs": 7,
+    "outlets": 1439,
+    "timed_jobs": 54,
+    "repair_envelopes": 2,
+    "scanner_contacts": 23,
+    "contacts": {
+      "station_crossings": 15,
+      "lance_crossings": 13,
+      "packet_contacts": 40,
+      "scanner_contacts": 23
+    },
+    "launch_candidates": 24,
+    "width_only": 12,
+    "first": {
+      "station_crossings": 0,
+      "lance_crossings": 0,
+      "incoming_crossings": 0,
+      "raking": 19
+    },
+    "deliberate_grid_crossings": 33,
+    "deliberate_grid_first_no_sim_hit": 16
+  },
+  "after": {
+    "shots": 2392,
+    "impacts": 2096,
+    "grid": 476,
+    "sight_lines": 1001,
+    "repairs": 7,
+    "outlets": 1439,
+    "timed_jobs": 54,
+    "repair_envelopes": 0,
+    "scanner_contacts": 0,
+    "contacts": {},
+    "launch_candidates": 0,
+    "width_only": 0,
+    "first": {
+      "station_crossings": 0,
+      "lance_crossings": 0,
+      "incoming_crossings": 0,
+      "raking": 16
+    },
+    "deliberate_grid_crossings": 23,
+    "deliberate_grid_first_no_sim_hit": 16
+  },
+  "sha256": "79fe56e1c0f007adcce95f163684064b32df3f233783b917bab0c0f5a350c297",
+  "new_cases": {
+    "gun_crossings": 0,
+    "station_crossings": 0,
+    "lance_crossings": 0,
+    "packet_contacts": 0,
+    "incoming_crossings": 0,
+    "behind_base": 0,
+    "raking": 4,
+    "width_only": 0
+  },
+  "cleared_cases": {
+    "gun_crossings": 0,
+    "station_crossings": 15,
+    "lance_crossings": 13,
+    "packet_contacts": 40,
+    "incoming_crossings": 0,
+    "behind_base": 0,
+    "raking": 14,
+    "width_only": 12
+  }
+}

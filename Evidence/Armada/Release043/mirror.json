@@ -1,0 +1,1939 @@
+{
+  "summary": {
+    "wallMs": 26001.235,
+    "cpuMs": 2703.125,
+    "oneCorePct": 10.396,
+    "hostHz": 29.999,
+    "snapshots": 8038,
+    "gapMs": [
+      80.772,
+      99.996,
+      99.38,
+      103.922,
+      106.485,
+      119.013
+    ],
+    "appliedMoves": 8297,
+    "transportCommands": 8077,
+    "startsOverOneTickLate": 0
+  },
+  "mirror": true,
+  "idle": {
+    "wallMs": 2000.145,
+    "cpuMs": 109.375,
+    "tickSpacingMs": [
+      20.764,
+      33.328,
+      33.191,
+      33.651,
+      46.299,
+      46.299
+    ]
+  },
+  "drainMs": 26.204,
+  "walkToHelm": {
+    "packets": [
+      {
+        "id": 15,
+        "clientFrame": 300,
+        "sentFrom": "Cabin",
+        "rank": 1,
+        "hostFrame": 303,
+        "appliedAt": "Helm",
+        "armed": false,
+        "x": 0.26099998,
+        "z": 0.65,
+        "ticksLeft": -303,
+        "throttleBefore": 0
+      }
+    ],
+    "throttleAt306": 0
+  },
+  "distribution": "min mean p50 p95 p99 max (nearest rank); durations in milliseconds",
+  "pacing": {
+    "ticks": 780,
+    "targetHz": 30,
+    "first": 3,
+    "final": 783,
+    "hostTickMs": [
+      0.006,
+      0.112,
+      0.012,
+      0.315,
+      0.555,
+      2.244
+    ],
+    "spacingMs": [
+      22.198,
+      33.329,
+      33.389,
+      33.805,
+      35.518,
+      44.936
+    ],
+    "lateMs": [
+      0.246,
+      0.901,
+      0.788,
+      1.327,
+      4.424,
+      17.314
+    ],
+    "serverPollMs": [
+      0.037,
+      0.424,
+      0.377,
+      0.72,
+      1.098,
+      3.405
+    ],
+    "allClientsPollMs": [
+      0.024,
+      0.857,
+      0.104,
+      4.541,
+      6.178,
+      14.781
+    ],
+    "scriptsMs": [
+      0.001,
+      0.042,
+      0.018,
+      0.093,
+      0.207,
+      4.567
+    ],
+    "wholePumpMs": [
+      0.066,
+      1.381,
+      0.522,
+      5.291,
+      6.979,
+      15.993
+    ],
+    "pumpOverBudget": 0,
+    "tickOverBudget": 0,
+    "orderedMs": [
+      8.808,
+      16.897,
+      16.779,
+      17.353,
+      19.779,
+      26.446
+    ],
+    "snapshotAgeFrames": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "snapshotDeliveryMs": [
+      14.108,
+      19,
+      18.858,
+      21.287,
+      24.686,
+      37.267
+    ],
+    "gapsOver150ms": 0,
+    "gapsOver200ms": 0,
+    "peakPending": 1,
+    "maxPayload": 4210,
+    "regularPayloadBytes": 27983599,
+    "allocatedBytes": 1316173568,
+    "collections": [
+      70,
+      3,
+      1
+    ]
+  },
+  "commands": {
+    "submitted": 8338,
+    "received": 8338,
+    "remote": 8077,
+    "hostMoves": 260,
+    "remoteMoves": 8037
+  },
+  "shots": {
+    "fired": 21,
+    "damagedShips": [
+      1,
+      34,
+      47
+    ],
+    "firedBy": [
+      {
+        "frame": 192,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 70
+      },
+      {
+        "frame": 192,
+        "origin": 47,
+        "target": 1,
+        "who": 17,
+        "id": 72
+      },
+      {
+        "frame": 192,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 74
+      },
+      {
+        "frame": 255,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 85
+      },
+      {
+        "frame": 255,
+        "origin": 47,
+        "target": 1,
+        "who": 17,
+        "id": 87
+      },
+      {
+        "frame": 255,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 89
+      },
+      {
+        "frame": 357,
+        "origin": 47,
+        "target": 1,
+        "who": 33,
+        "id": 103
+      },
+      {
+        "frame": 357,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 105
+      },
+      {
+        "frame": 357,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 107
+      },
+      {
+        "frame": 423,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 118
+      },
+      {
+        "frame": 423,
+        "origin": 47,
+        "target": 1,
+        "who": 17,
+        "id": 120
+      },
+      {
+        "frame": 423,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 122
+      },
+      {
+        "frame": 561,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 137
+      },
+      {
+        "frame": 561,
+        "origin": 47,
+        "target": 1,
+        "who": 17,
+        "id": 139
+      },
+      {
+        "frame": 561,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 141
+      },
+      {
+        "frame": 687,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 156
+      },
+      {
+        "frame": 687,
+        "origin": 47,
+        "target": 1,
+        "who": 17,
+        "id": 158
+      },
+      {
+        "frame": 687,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 160
+      },
+      {
+        "frame": 753,
+        "origin": 1,
+        "target": 34,
+        "who": 24,
+        "id": 171
+      },
+      {
+        "frame": 753,
+        "origin": 47,
+        "target": 1,
+        "who": 17,
+        "id": 173
+      },
+      {
+        "frame": 753,
+        "origin": 34,
+        "target": 47,
+        "who": 5,
+        "id": 175
+      }
+    ],
+    "final": [
+      {
+        "id": 1,
+        "hull": 37,
+        "air": 38.829033,
+        "ammo": 63,
+        "breaches": 7
+      },
+      {
+        "id": 34,
+        "hull": 37,
+        "air": 39.0227,
+        "ammo": 63,
+        "breaches": 7
+      },
+      {
+        "id": 47,
+        "hull": 37,
+        "air": 39.410038,
+        "ammo": 63,
+        "breaches": 7
+      }
+    ]
+  },
+  "voice": {
+    "submitted": 5150,
+    "remote": 4980,
+    "routed": 5150,
+    "expected": 54379,
+    "heard": 54379,
+    "local": 1940,
+    "crossShip": 2939,
+    "far": 104881,
+    "latencyMs": [
+      0.276,
+      24.689,
+      20.196,
+      36.208,
+      38.283,
+      49
+    ]
+  },
+  "clients": [
+    {
+      "peer": 1,
+      "name": "B0",
+      "id": 2,
+      "slot": 12,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 155,
+      "heard": 1810,
+      "gapMs": [
+        81.564,
+        99.993,
+        99.397,
+        103.789,
+        105.785,
+        118.966
+      ],
+      "enqueueToAppliedMs": [
+        16.451,
+        19.039,
+        18.934,
+        21.225,
+        22.84,
+        35.192
+      ],
+      "orderToHostMs": [
+        9.092,
+        17.033,
+        16.874,
+        17.478,
+        20.076,
+        26.446
+      ]
+    },
+    {
+      "peer": 2,
+      "name": "B1",
+      "id": 3,
+      "slot": 13,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1814,
+      "gapMs": [
+        81.667,
+        99.993,
+        99.397,
+        103.907,
+        105.68,
+        118.985
+      ],
+      "enqueueToAppliedMs": [
+        16.288,
+        18.981,
+        18.832,
+        21.124,
+        22.614,
+        34.963
+      ],
+      "orderToHostMs": [
+        9.089,
+        17.029,
+        16.858,
+        17.47,
+        20.076,
+        26.425
+      ]
+    },
+    {
+      "peer": 3,
+      "name": "B2",
+      "id": 4,
+      "slot": 14,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1870,
+      "gapMs": [
+        81.752,
+        99.993,
+        99.402,
+        104.312,
+        108.94,
+        114.575
+      ],
+      "enqueueToAppliedMs": [
+        16.366,
+        19.059,
+        18.856,
+        21.527,
+        26.47,
+        34.739
+      ],
+      "orderToHostMs": [
+        9.086,
+        17.023,
+        16.856,
+        17.463,
+        19.964,
+        26.405
+      ]
+    },
+    {
+      "peer": 4,
+      "name": "B3",
+      "id": 5,
+      "slot": 15,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1799,
+      "gapMs": [
+        81.841,
+        99.993,
+        99.401,
+        104.152,
+        109.655,
+        114.421
+      ],
+      "enqueueToAppliedMs": [
+        16.215,
+        19.008,
+        18.803,
+        21.417,
+        26.298,
+        34.517
+      ],
+      "orderToHostMs": [
+        9.076,
+        17.022,
+        16.851,
+        17.491,
+        19.962,
+        26.384
+      ]
+    },
+    {
+      "peer": 5,
+      "name": "B4",
+      "id": 6,
+      "slot": 16,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 170,
+      "heard": 1845,
+      "gapMs": [
+        81.915,
+        99.994,
+        99.396,
+        103.984,
+        109.594,
+        114.297
+      ],
+      "enqueueToAppliedMs": [
+        16.278,
+        19.037,
+        18.76,
+        21.296,
+        27.465,
+        34.304
+      ],
+      "orderToHostMs": [
+        9.065,
+        17.01,
+        16.844,
+        17.489,
+        19.961,
+        26.364
+      ]
+    },
+    {
+      "peer": 6,
+      "name": "B5",
+      "id": 7,
+      "slot": 17,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 165,
+      "heard": 1825,
+      "gapMs": [
+        81.989,
+        99.994,
+        99.4,
+        103.976,
+        109.546,
+        114.148
+      ],
+      "enqueueToAppliedMs": [
+        16.119,
+        19.022,
+        18.743,
+        21.353,
+        27.296,
+        34.095
+      ],
+      "orderToHostMs": [
+        9.054,
+        17,
+        16.836,
+        17.437,
+        19.948,
+        26.343
+      ]
+    },
+    {
+      "peer": 7,
+      "name": "B6",
+      "id": 8,
+      "slot": 18,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1859,
+      "gapMs": [
+        82.056,
+        99.994,
+        99.4,
+        103.869,
+        109.507,
+        113.78
+      ],
+      "enqueueToAppliedMs": [
+        16.412,
+        19.037,
+        18.754,
+        21.274,
+        27.126,
+        33.887
+      ],
+      "orderToHostMs": [
+        8.974,
+        16.99,
+        16.826,
+        17.428,
+        19.936,
+        26.322
+      ]
+    },
+    {
+      "peer": 8,
+      "name": "B7",
+      "id": 9,
+      "slot": 19,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1810,
+      "gapMs": [
+        82.141,
+        99.994,
+        99.398,
+        103.789,
+        109.486,
+        113.747
+      ],
+      "enqueueToAppliedMs": [
+        16.427,
+        19.016,
+        18.757,
+        21.141,
+        26.95,
+        33.675
+      ],
+      "orderToHostMs": [
+        8.962,
+        16.978,
+        16.816,
+        17.418,
+        19.925,
+        26.302
+      ]
+    },
+    {
+      "peer": 9,
+      "name": "B8",
+      "id": 10,
+      "slot": 20,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 155,
+      "heard": 1878,
+      "gapMs": [
+        82.238,
+        99.994,
+        99.388,
+        103.751,
+        106.772,
+        111.443
+      ],
+      "enqueueToAppliedMs": [
+        16.318,
+        19.058,
+        18.828,
+        21.222,
+        26.773,
+        33.452
+      ],
+      "orderToHostMs": [
+        8.948,
+        16.965,
+        16.805,
+        17.409,
+        19.913,
+        26.28
+      ]
+    },
+    {
+      "peer": 10,
+      "name": "B9",
+      "id": 11,
+      "slot": 21,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1829,
+      "gapMs": [
+        82.315,
+        99.994,
+        99.373,
+        103.936,
+        106.661,
+        111.449
+      ],
+      "enqueueToAppliedMs": [
+        16.208,
+        19.005,
+        18.764,
+        21.168,
+        26.605,
+        33.247
+      ],
+      "orderToHostMs": [
+        8.937,
+        16.951,
+        16.795,
+        17.397,
+        19.901,
+        26.249
+      ]
+    },
+    {
+      "peer": 11,
+      "name": "B10",
+      "id": 12,
+      "slot": 22,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1881,
+      "gapMs": [
+        82.425,
+        99.994,
+        99.368,
+        104.085,
+        106.569,
+        108.772
+      ],
+      "enqueueToAppliedMs": [
+        16.098,
+        19.002,
+        18.744,
+        21.17,
+        26.428,
+        33.01
+      ],
+      "orderToHostMs": [
+        8.925,
+        16.937,
+        16.785,
+        17.335,
+        19.89,
+        26.216
+      ]
+    },
+    {
+      "peer": 12,
+      "name": "B11",
+      "id": 13,
+      "slot": 23,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1842,
+      "gapMs": [
+        82.505,
+        99.994,
+        99.359,
+        104.088,
+        107.21,
+        108.462
+      ],
+      "enqueueToAppliedMs": [
+        15.988,
+        19.003,
+        18.777,
+        21.086,
+        26.236,
+        32.789
+      ],
+      "orderToHostMs": [
+        8.904,
+        16.923,
+        16.775,
+        17.326,
+        19.878,
+        26.183
+      ]
+    },
+    {
+      "peer": 13,
+      "name": "C0",
+      "id": 14,
+      "slot": 24,
+      "start": 3,
+      "end": 302,
+      "moves": 100,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 99,
+      "shots": 6,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 70,
+      "heard": 495,
+      "gapMs": [
+        91.059,
+        99.988,
+        99.366,
+        105.913,
+        107.628,
+        107.628
+      ],
+      "enqueueToAppliedMs": [
+        15.873,
+        18.972,
+        18.788,
+        22.541,
+        25.996,
+        25.996
+      ],
+      "orderToHostMs": [
+        15.341,
+        17.111,
+        16.814,
+        18.035,
+        22.528,
+        26.177
+      ]
+    },
+    {
+      "peer": 14,
+      "name": "C1",
+      "id": 15,
+      "slot": 25,
+      "start": 3,
+      "end": 783,
+      "moves": 259,
+      "staleWalksIgnored": 1,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 165,
+      "heard": 1215,
+      "gapMs": [
+        82.593,
+        99.995,
+        99.344,
+        104.117,
+        106.952,
+        108.348
+      ],
+      "enqueueToAppliedMs": [
+        15.739,
+        18.989,
+        18.859,
+        21.006,
+        25.728,
+        32.562
+      ],
+      "orderToHostMs": [
+        8.902,
+        16.916,
+        16.769,
+        17.327,
+        19.864,
+        26.172
+      ]
+    },
+    {
+      "peer": 15,
+      "name": "C2",
+      "id": 16,
+      "slot": 26,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1172,
+      "gapMs": [
+        82.69,
+        99.995,
+        99.354,
+        104.058,
+        107.374,
+        108.314
+      ],
+      "enqueueToAppliedMs": [
+        15.881,
+        18.991,
+        18.823,
+        21.341,
+        25.499,
+        32.313
+      ],
+      "orderToHostMs": [
+        8.901,
+        16.911,
+        16.767,
+        17.319,
+        19.851,
+        26.168
+      ]
+    },
+    {
+      "peer": 16,
+      "name": "C3",
+      "id": 17,
+      "slot": 27,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1220,
+      "gapMs": [
+        83.733,
+        99.995,
+        99.348,
+        104.217,
+        107.271,
+        108.229
+      ],
+      "enqueueToAppliedMs": [
+        15.636,
+        19.029,
+        18.816,
+        21.755,
+        25.26,
+        31.102
+      ],
+      "orderToHostMs": [
+        8.899,
+        16.91,
+        16.758,
+        17.352,
+        19.833,
+        26.163
+      ]
+    },
+    {
+      "peer": 17,
+      "name": "C4",
+      "id": 18,
+      "slot": 28,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 155,
+      "heard": 1208,
+      "gapMs": [
+        87.9,
+        99.995,
+        99.333,
+        104.102,
+        107.193,
+        108.128
+      ],
+      "enqueueToAppliedMs": [
+        15.402,
+        18.996,
+        18.834,
+        21.529,
+        25.019,
+        30.895
+      ],
+      "orderToHostMs": [
+        8.897,
+        16.897,
+        16.751,
+        17.328,
+        19.799,
+        26.157
+      ]
+    },
+    {
+      "peer": 18,
+      "name": "C5",
+      "id": 19,
+      "slot": 29,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1213,
+      "gapMs": [
+        87.997,
+        99.995,
+        99.333,
+        104.081,
+        106.551,
+        107.982
+      ],
+      "enqueueToAppliedMs": [
+        15.175,
+        18.96,
+        18.741,
+        21.392,
+        24.769,
+        30.672
+      ],
+      "orderToHostMs": [
+        8.895,
+        16.888,
+        16.727,
+        17.297,
+        19.788,
+        26.136
+      ]
+    },
+    {
+      "peer": 19,
+      "name": "C6",
+      "id": 20,
+      "slot": 30,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1195,
+      "gapMs": [
+        88.11,
+        99.995,
+        99.324,
+        104.12,
+        106.286,
+        107.435
+      ],
+      "enqueueToAppliedMs": [
+        14.924,
+        18.999,
+        18.809,
+        21.518,
+        24.512,
+        30.423
+      ],
+      "orderToHostMs": [
+        8.893,
+        16.879,
+        16.718,
+        17.288,
+        19.779,
+        26.109
+      ]
+    },
+    {
+      "peer": 20,
+      "name": "C7",
+      "id": 21,
+      "slot": 31,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1220,
+      "gapMs": [
+        88.214,
+        99.995,
+        99.324,
+        104.149,
+        106.147,
+        107.328
+      ],
+      "enqueueToAppliedMs": [
+        14.665,
+        18.986,
+        18.774,
+        21.612,
+        24.258,
+        30.193
+      ],
+      "orderToHostMs": [
+        8.882,
+        16.867,
+        16.707,
+        17.278,
+        19.762,
+        26.075
+      ]
+    },
+    {
+      "peer": 21,
+      "name": "A1",
+      "id": 22,
+      "slot": 1,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 165,
+      "heard": 1901,
+      "gapMs": [
+        88.362,
+        99.995,
+        99.332,
+        104.151,
+        105.622,
+        106.798
+      ],
+      "enqueueToAppliedMs": [
+        14.384,
+        18.968,
+        18.796,
+        21.442,
+        23.993,
+        29.922
+      ],
+      "orderToHostMs": [
+        8.882,
+        16.862,
+        16.707,
+        17.278,
+        19.764,
+        26.072
+      ]
+    },
+    {
+      "peer": 22,
+      "name": "A2",
+      "id": 23,
+      "slot": 2,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1885,
+      "gapMs": [
+        88.502,
+        100.012,
+        99.377,
+        103.815,
+        105.686,
+        106.593
+      ],
+      "enqueueToAppliedMs": [
+        14.108,
+        19.008,
+        18.925,
+        21.338,
+        23.734,
+        29.658
+      ],
+      "orderToHostMs": [
+        8.879,
+        16.856,
+        16.7,
+        17.278,
+        19.763,
+        26.066
+      ]
+    },
+    {
+      "peer": 23,
+      "name": "A3",
+      "id": 24,
+      "slot": 3,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1901,
+      "gapMs": [
+        80.772,
+        100.012,
+        99.382,
+        103.772,
+        105.536,
+        116.728
+      ],
+      "enqueueToAppliedMs": [
+        15.874,
+        18.987,
+        18.853,
+        21.259,
+        22.798,
+        37.267
+      ],
+      "orderToHostMs": [
+        8.878,
+        16.845,
+        16.694,
+        17.274,
+        19.762,
+        25.956
+      ]
+    },
+    {
+      "peer": 24,
+      "name": "A4",
+      "id": 25,
+      "slot": 4,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 155,
+      "heard": 1899,
+      "gapMs": [
+        80.88,
+        100.013,
+        99.386,
+        103.828,
+        105.313,
+        117.07
+      ],
+      "enqueueToAppliedMs": [
+        15.739,
+        18.96,
+        18.848,
+        21.189,
+        22.469,
+        37.036
+      ],
+      "orderToHostMs": [
+        8.877,
+        16.826,
+        16.683,
+        17.217,
+        19.761,
+        25.951
+      ]
+    },
+    {
+      "peer": 25,
+      "name": "A5",
+      "id": 26,
+      "slot": 5,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1905,
+      "gapMs": [
+        80.982,
+        99.993,
+        99.394,
+        103.713,
+        104.987,
+        117.287
+      ],
+      "enqueueToAppliedMs": [
+        16.082,
+        18.983,
+        18.963,
+        21.101,
+        22.145,
+        36.811
+      ],
+      "orderToHostMs": [
+        8.875,
+        16.821,
+        16.671,
+        17.21,
+        19.76,
+        25.933
+      ]
+    },
+    {
+      "peer": 26,
+      "name": "A6",
+      "id": 27,
+      "slot": 6,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1879,
+      "gapMs": [
+        81.043,
+        99.993,
+        99.395,
+        103.754,
+        106.762,
+        117.363
+      ],
+      "enqueueToAppliedMs": [
+        16.119,
+        19.002,
+        18.987,
+        21.145,
+        22.586,
+        36.596
+      ],
+      "orderToHostMs": [
+        8.873,
+        16.81,
+        16.661,
+        17.199,
+        19.756,
+        25.842
+      ]
+    },
+    {
+      "peer": 27,
+      "name": "A7",
+      "id": 28,
+      "slot": 7,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1914,
+      "gapMs": [
+        81.126,
+        99.993,
+        99.39,
+        103.882,
+        106.644,
+        117.436
+      ],
+      "enqueueToAppliedMs": [
+        15.969,
+        18.996,
+        19,
+        21.323,
+        22.314,
+        36.374
+      ],
+      "orderToHostMs": [
+        8.862,
+        16.798,
+        16.651,
+        17.186,
+        19.76,
+        25.82
+      ]
+    },
+    {
+      "peer": 28,
+      "name": "A8",
+      "id": 29,
+      "slot": 8,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 170,
+      "heard": 1873,
+      "gapMs": [
+        81.208,
+        99.993,
+        99.392,
+        103.724,
+        106.531,
+        117.505
+      ],
+      "enqueueToAppliedMs": [
+        15.812,
+        19.025,
+        19.042,
+        21.24,
+        22.042,
+        36.156
+      ],
+      "orderToHostMs": [
+        8.851,
+        16.785,
+        16.637,
+        17.176,
+        19.756,
+        25.798
+      ]
+    },
+    {
+      "peer": 29,
+      "name": "A9",
+      "id": 30,
+      "slot": 9,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 165,
+      "heard": 1912,
+      "gapMs": [
+        81.301,
+        99.993,
+        99.387,
+        103.92,
+        105.676,
+        118.625
+      ],
+      "enqueueToAppliedMs": [
+        15.672,
+        18.99,
+        18.924,
+        21.208,
+        23.199,
+        35.937
+      ],
+      "orderToHostMs": [
+        8.84,
+        16.77,
+        16.627,
+        17.157,
+        19.728,
+        25.771
+      ]
+    },
+    {
+      "peer": 30,
+      "name": "A10",
+      "id": 31,
+      "slot": 10,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1863,
+      "gapMs": [
+        81.401,
+        99.993,
+        99.391,
+        103.92,
+        106.378,
+        118.924
+      ],
+      "enqueueToAppliedMs": [
+        15.518,
+        18.948,
+        18.83,
+        21.106,
+        23.065,
+        35.715
+      ],
+      "orderToHostMs": [
+        8.827,
+        16.754,
+        16.609,
+        17.146,
+        19.713,
+        25.744
+      ]
+    },
+    {
+      "peer": 31,
+      "name": "A11",
+      "id": 32,
+      "slot": 11,
+      "start": 3,
+      "end": 783,
+      "moves": 260,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 260,
+      "shots": 21,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 160,
+      "heard": 1902,
+      "gapMs": [
+        81.528,
+        99.993,
+        99.395,
+        103.923,
+        106.319,
+        119.013
+      ],
+      "enqueueToAppliedMs": [
+        16.489,
+        18.966,
+        18.86,
+        21.179,
+        22.841,
+        35.465
+      ],
+      "orderToHostMs": [
+        8.808,
+        16.708,
+        16.577,
+        17.103,
+        19.645,
+        25.669
+      ]
+    },
+    {
+      "peer": 33,
+      "name": "Relief",
+      "id": 33,
+      "slot": 24,
+      "start": 334,
+      "end": 512,
+      "moves": 59,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 59,
+      "shots": 6,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 40,
+      "heard": 255,
+      "gapMs": [
+        96.869,
+        99.987,
+        99.381,
+        103.724,
+        104.298,
+        104.298
+      ],
+      "enqueueToAppliedMs": [
+        16.572,
+        18.864,
+        18.919,
+        21.122,
+        21.353,
+        21.353
+      ],
+      "orderToHostMs": [
+        16.408,
+        16.677,
+        16.558,
+        17.05,
+        17.071,
+        17.071
+      ]
+    },
+    {
+      "peer": 35,
+      "name": "C0",
+      "id": 14,
+      "slot": 24,
+      "start": 544,
+      "end": 783,
+      "moves": 79,
+      "staleWalksIgnored": 0,
+      "walked": true,
+      "snapshots": 80,
+      "shots": 9,
+      "damagedShips": [
+        1,
+        34,
+        47
+      ],
+      "talk": 50,
+      "heard": 350,
+      "gapMs": [
+        97.522,
+        99.985,
+        99.365,
+        103.922,
+        104.97,
+        104.97
+      ],
+      "enqueueToAppliedMs": [
+        16.676,
+        19.018,
+        19.066,
+        21.1,
+        22.586,
+        22.586
+      ],
+      "orderToHostMs": [
+        16.172,
+        16.606,
+        16.521,
+        17.044,
+        17.113,
+        17.113
+      ]
+    }
+  ],
+  "bind": "127.0.0.1:58187",
+  "wireJoins": 35,
+  "wireLeaves": 4,
+  "unexpectedLeaves": 0,
+  "peakWirePeers": 32,
+  "peakRemoteSeats": 31,
+  "rosters": [
+    {
+      "at": 3,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 0,
+      "ships": [
+        1,
+        34,
+        47
+      ],
+      "captains": [
+        1,
+        2,
+        14
+      ]
+    },
+    {
+      "at": 348,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 1,
+      "ships": [
+        1,
+        34,
+        47
+      ],
+      "captains": [
+        1,
+        2,
+        15
+      ]
+    },
+    {
+      "at": 573,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 1,
+      "ships": [
+        1,
+        34,
+        47
+      ],
+      "captains": [
+        1,
+        2,
+        15
+      ]
+    },
+    {
+      "at": 783,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 1,
+      "ships": [
+        1,
+        34,
+        47
+      ],
+      "captains": [
+        1,
+        2,
+        15
+      ]
+    }
+  ],
+  "status": "PASS",
+  "runtime": ".NET 8.0.21",
+  "handover": {
+    "old": 14,
+    "oldWire": 13,
+    "left": 302,
+    "successor": 15,
+    "promotionChecked": 318,
+    "fresh": 33,
+    "freshWire": 33,
+    "joined": 334,
+    "release": 512,
+    "resumed": 14,
+    "resumedWire": 35,
+    "returned": 544,
+    "officer": true,
+    "rotated": true,
+    "helmRefusal": "Only the captain steers",
+    "finalCaptain": 15
+  },
+  "rejections": [
+    {
+      "peer": 32,
+      "id": 0,
+      "notice": "Too many connections",
+      "frames": 0,
+      "heard": 0,
+      "at": 199,
+      "left": 270
+    },
+    {
+      "peer": 34,
+      "id": 0,
+      "notice": "Too many connections",
+      "frames": 0,
+      "heard": 0,
+      "at": 406,
+      "left": 435
+    }
+  ]
+}

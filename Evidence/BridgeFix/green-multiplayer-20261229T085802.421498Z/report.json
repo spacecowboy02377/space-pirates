@@ -1,0 +1,88 @@
+{
+  "run": "20261229T085802.421498Z",
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-multiplayer-20261229T085802.421498Z/Saves",
+      "dll_sha256": "1e427475f5e649c025b482a94bbd935719896f5d8a40e3e6b13fd740f90da12b"
+    },
+    {
+      "event": "boot",
+      "pid": 45472,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:59522"
+    },
+    {
+      "event": "test peer",
+      "pid": 55260,
+      "address": "127.0.0.1",
+      "port": 59524
+    },
+    {
+      "event": "PASS private multiplayer joins on occupied solo design with independent loadout",
+      "remote": {
+        "credits": 250,
+        "kit": 0,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "solo": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS solo guide enabled only in solo Instruments"
+    },
+    {
+      "event": "remote captain reached Anchorage",
+      "distance": 80.47438
+    },
+    {
+      "event": "PASS multiplayer shopping leaves solo primary and backup untouched",
+      "remote": {
+        "credits": 150,
+        "kit": 0,
+        "blade": 1,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS leaving multiplayer does not release the solo owner"
+    },
+    {
+      "event": "test peer exited",
+      "pid": 55260,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "child exited",
+      "pid": 45472,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

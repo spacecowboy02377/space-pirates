@@ -1,0 +1,42 @@
+--- a/Tests/Parallax/NativeHud.cs
++++ b/Tests/Parallax/NativeHud.cs
+@@ -27,6 +27,8 @@
+     NativeHud f=>this;
+     NativeHud Stage=>this;
+     NativeHud Lens=>this;
++    NativeHud transform=>this;
++    V position=>Session.Vessel.At(0,Session.Vessel.design==2?3.9f:6.1f,72);
+     GameSession Session;
+     Vector2 Trim=>default;
+     float fieldOfView=>52;
+@@ -33,7 +35,7 @@
+     V Tracked(Readout u,bool precision)=>precision?u.aimPoint:u.point;
+     V WorldToViewportPoint(V aim){
+         var s=Session.Vessel;
+-        var d=aim-s.p-s.f*72-s.Up()*(s.design==2?3.9f:6.1f);
++        var d=aim-position;
+         float x=-V.Dot(d,s.Right()),y=V.Dot(d,s.Up()),z=-V.Dot(d,s.f);
+         float dy=2*z*Tan(fieldOfView*Deg2Rad*.5f);
+         return new V(.5f+x*h/(dy*w),.5f+y/dy,z);
+@@ -54,6 +56,6 @@
+         sink.Radar(game.State,game.Vessel,ui);
+         V loc=sink.WorldToViewportPoint(ui.point);
+         if(game.Self.room==Room.Helm) sink.Tag(ui);
+-        return new {sink.pins,sink.caption,sink.marker,loc};
++        return new {sink.pins,sink.caption,sink.marker,loc,clear=World.Sight(sink.position,ui.point)};
+     }
+ }
+--- a/Tests/Parallax/verify.mjs
++++ b/Tests/Parallax/verify.mjs
+@@ -89,7 +89,9 @@
+   }
+-  if(hand.room===1&&native.loc.z<-.1&&Math.abs(x)>1){
++  const projected=hand.room===1&&p.visible&&native.clear;
++  if(hand.room===1)check('Native diamond requires hull and camera sight',!!native.marker===projected,info);
++  if(projected&&native.marker&&native.loc.z<-.1&&Math.abs(x)>1){
+    check('Native behind-camera tag',side(native.marker.x-800)===-side(x),{...info,depth:fix(native.loc.z),screenX:native.marker.x,expectedSide:-side(x)});
+   }
+-  if(hand.room===1&&native.loc.z>.1&&Math.abs(x)>1)check('Native in-front projection',side(native.marker.x-800)===-side(x),info);
++  if(projected&&native.marker&&native.loc.z>.1&&Math.abs(x)>1)check('Native in-front projection',side(native.marker.x-800)===-side(x),info);
+   const holder=lens.load(p,home,hand);
+   check('camera follows occupied ship',holder===(hand.aboard||hand.ship),info);

@@ -1,0 +1,49 @@
+{
+  "tier": "deep",
+  "started_utc": "20261229T094947Z",
+  "seconds": 39.79,
+  "passed": 2,
+  "failed": 1,
+  "timeout": 300,
+  "results": [
+    {
+      "name": "PrizeAudit",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.97,
+      "log": "PrizeAudit.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "TradeAudit",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 4.43,
+      "log": "TradeAudit.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "OpenWorld",
+      "args": [
+        "all",
+        "orders.tsv"
+      ],
+      "status": "FAIL",
+      "phase": "run",
+      "exit_code": 1,
+      "seconds": 31.38,
+      "log": "OpenWorld.log",
+      "diagnostics": [
+        "FAIL Human desertion restores a visible opponent | opponents=5",
+        "FAIL Factor avoids a blocked prize slot | offered=True, peak rivals=0 over 900s, contract=3, progress=0, switch to iron=False, gold=False"
+      ],
+      "scenarios": {}
+    }
+  ]
+}

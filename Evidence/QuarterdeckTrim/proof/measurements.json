@@ -1,0 +1,235 @@
+{
+  "after": {
+    "bufferBytes": 692160,
+    "gzip9Bytes": 7828,
+    "jsonBytes": 108612,
+    "meshes": 7,
+    "parts": 677,
+    "triangles": 10464,
+    "vertices": 19668
+  },
+  "before": {
+    "bufferBytes": 656880,
+    "gzip9Bytes": 6898,
+    "jsonBytes": 101048,
+    "meshes": 7,
+    "parts": 635,
+    "triangles": 9960,
+    "vertices": 18660
+  },
+  "deckViews": [
+    "Aft",
+    "Bow",
+    "Rigging",
+    "Repair",
+    "Entry05",
+    "Entry10",
+    "AtSocket",
+    "Robot",
+    "Entry24",
+    "Deck"
+  ],
+  "delta": {
+    "bufferBytes": 35280,
+    "gzip9Bytes": 930,
+    "jsonBytes": 7564,
+    "meshes": 0,
+    "parts": 42,
+    "triangles": 504,
+    "vertices": 1008
+  },
+  "filesServedPerArm": 47,
+  "frames": {
+    "Aft": {
+      "calls": 134,
+      "design": 5,
+      "markerPixels": {
+        "station": 28612
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 33361,
+      "submittedTriangles": [
+        434287,
+        435295
+      ]
+    },
+    "AtSocket": {
+      "calls": 146,
+      "design": 10,
+      "markerPixels": {
+        "ring": 2057
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 37393,
+      "submittedTriangles": [
+        438644,
+        439652
+      ]
+    },
+    "Bow": {
+      "calls": 135,
+      "design": 10,
+      "markerPixels": {
+        "station": 2790
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 36713,
+      "submittedTriangles": [
+        426015,
+        427023
+      ]
+    },
+    "Deck": {
+      "calls": 137,
+      "design": 2,
+      "markerPixels": {
+        "station": 15955
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 32985,
+      "submittedTriangles": [
+        471489,
+        472497
+      ]
+    },
+    "Entry05": {
+      "calls": 137,
+      "design": 5,
+      "markerPixels": {
+        "station": 15955
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 33298,
+      "submittedTriangles": [
+        448205,
+        449213
+      ]
+    },
+    "Entry10": {
+      "calls": 140,
+      "design": 10,
+      "markerPixels": {
+        "station": 15955
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 33065,
+      "submittedTriangles": [
+        510961,
+        511969
+      ]
+    },
+    "Entry24": {
+      "calls": 134,
+      "design": 24,
+      "markerPixels": {
+        "station": 15955
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 33619,
+      "submittedTriangles": [
+        490945,
+        491953
+      ]
+    },
+    "Hull02": {
+      "calls": 162,
+      "design": 2,
+      "markerPixels": {},
+      "pixelsMaxRgbDeltaAtLeast16": 0,
+      "submittedTriangles": [
+        584930,
+        584930
+      ]
+    },
+    "Hull05": {
+      "calls": 156,
+      "design": 5,
+      "markerPixels": {},
+      "pixelsMaxRgbDeltaAtLeast16": 0,
+      "submittedTriangles": [
+        554798,
+        554798
+      ]
+    },
+    "Hull10": {
+      "calls": 162,
+      "design": 10,
+      "markerPixels": {},
+      "pixelsMaxRgbDeltaAtLeast16": 0,
+      "submittedTriangles": [
+        608290,
+        608290
+      ]
+    },
+    "Hull24": {
+      "calls": 160,
+      "design": 24,
+      "markerPixels": {},
+      "pixelsMaxRgbDeltaAtLeast16": 0,
+      "submittedTriangles": [
+        626334,
+        626334
+      ]
+    },
+    "Repair": {
+      "calls": 159,
+      "design": 24,
+      "markerPixels": {
+        "ring": 2087,
+        "robot": 8355
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 33110,
+      "submittedTriangles": [
+        494184,
+        495192
+      ]
+    },
+    "Rigging": {
+      "calls": 137,
+      "design": 24,
+      "markerPixels": {
+        "station": 22931
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 33524,
+      "submittedTriangles": [
+        499201,
+        500209
+      ]
+    },
+    "Robot": {
+      "calls": 153,
+      "design": 10,
+      "markerPixels": {
+        "robot": 6347,
+        "station": 2075
+      },
+      "pixelsMaxRgbDeltaAtLeast16": 34100,
+      "submittedTriangles": [
+        441479,
+        442487
+      ]
+    }
+  },
+  "headroom": 36,
+  "identicalHelm": [
+    "Hull02",
+    "Hull05",
+    "Hull10",
+    "Hull24"
+  ],
+  "patchBytes": 5191,
+  "timing": {
+    "AA": {
+      "blocks": 32,
+      "medianAbsDeltaMs": 1.284096,
+      "medianDeltaMs": -0.593664,
+      "rangeMs": [
+        -3.350528,
+        3.783168
+      ]
+    },
+    "AB": {
+      "blocks": 32,
+      "medianAbsDeltaMs": 1.396224,
+      "medianDeltaMs": -0.448,
+      "rangeMs": [
+        -3.0208,
+        3.863552
+      ]
+    },
+    "pass": "Held hatch RGB + shadow; no temporal/post or HUD"
+  }
+}

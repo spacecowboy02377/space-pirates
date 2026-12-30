@@ -1,0 +1,120 @@
+TAP version 13
+# Subtest: Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+ok 1 - Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+  ---
+  duration_ms: 1245.0148
+  ...
+# Subtest: trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+ok 2 - trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+  ---
+  duration_ms: 603.9973
+  ...
+# Subtest: lift edges stay distinct from renewals across delayed room updates
+ok 3 - lift edges stay distinct from renewals across delayed room updates
+  ---
+  duration_ms: 282.8351
+  ...
+# Subtest: trim integrates short holds up to key-up or fire even between draws
+ok 4 - trim integrates short holds up to key-up or fire even between draws
+  ---
+  duration_ms: 304.896
+  ...
+# Subtest: blur followed by hide and late key-up sends only one emergency neutral
+ok 5 - blur followed by hide and late key-up sends only one emergency neutral
+  ---
+  duration_ms: 298.6234
+  ...
+# Subtest: hidden clears controls without waiting for paint; repeat cannot rearm
+ok 6 - hidden clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 325.8519
+  ...
+# Subtest: blur clears controls without waiting for paint; repeat cannot rearm
+ok 7 - blur clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 267.9656
+  ...
+# Subtest: focus check clears controls without waiting for paint; repeat cannot rearm
+ok 8 - focus check clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 269.29
+  ...
+# Subtest: pause releases even a pending capture; normal pointerup does not cancel independent steering
+ok 9 - pause releases even a pending capture; normal pointerup does not cancel independent steering
+  ---
+  duration_ms: 310.3918
+  ...
+# Subtest: orbit cancel cancels the drag and all held input
+ok 10 - orbit cancel cancels the drag and all held input
+  ---
+  duration_ms: 285.6429
+  ...
+# Subtest: orbit capture lost cancels the drag and all held input
+ok 11 - orbit capture lost cancels the drag and all held input
+  ---
+  duration_ms: 271.1808
+  ...
+# Subtest: orbit blur cancels the drag and all held input
+ok 12 - orbit blur cancels the drag and all held input
+  ---
+  duration_ms: 276.6669
+  ...
+# Subtest: Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+ok 13 - Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+  ---
+  duration_ms: 357.8088
+  ...
+# Subtest: medbay stops live controls, shows recovery over F2 and returns without held input
+ok 14 - medbay stops live controls, shows recovery over F2 and returns without held input
+  ---
+  duration_ms: 309.3909
+  ...
+# Subtest: skiff stops live controls, shows recovery over F2 and returns without held input
+ok 15 - skiff stops live controls, shows recovery over F2 and returns without held input
+  ---
+  duration_ms: 283.7337
+  ...
+# Subtest: online hull loss during Options respects the active dialog and overrides F2 until relaunch
+ok 16 - online hull loss during Options respects the active dialog and overrides F2 until relaunch
+  ---
+  duration_ms: 256.3591
+  ...
+# Subtest: ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+ok 17 - ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+  ---
+  duration_ms: 363.079
+  ...
+# Subtest: captain: stop immediately, ignore late snapshots and require manual start
+ok 18 - captain: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 331.3009
+  ...
+# Subtest: ended session: stop immediately, ignore late snapshots and require manual start
+ok 19 - ended session: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 309.6204
+  ...
+# Subtest: removed seat: stop immediately, ignore late snapshots and require manual start
+ok 20 - removed seat: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 306.3534
+  ...
+# Subtest: missing controls: stop immediately, ignore late snapshots and require manual start
+ok 21 - missing controls: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 329.7835
+  ...
+# Subtest: a closing socket cannot accept new controls or voice, nor auto-recover after late events
+ok 22 - a closing socket cannot accept new controls or voice, nor auto-recover after late events
+  ---
+  duration_ms: 327.0625
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8116.7566

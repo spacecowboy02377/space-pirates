@@ -1,0 +1,845 @@
+{
+  "run": "20261229T085754.685350Z",
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-recovery-20261229T085754.685350Z/Saves",
+      "dll_sha256": "1e427475f5e649c025b482a94bbd935719896f5d8a40e3e6b13fd740f90da12b"
+    },
+    {
+      "event": "boot",
+      "pid": 51376,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:55932"
+    },
+    {
+      "event": "reload",
+      "path": "/",
+      "status": 200,
+      "sha256": "ca78cddf0e1af9babe4718acbd33a60bc28d726fd51860dca6e9c4c0810b92db"
+    },
+    {
+      "event": "reload",
+      "path": "/flight.js",
+      "status": 200,
+      "sha256": "f7997a953c1e50b8b50597c7ac28d807c3dd55295dfbcb6c1a8ee82820320d40"
+    },
+    {
+      "event": "suit and Iron run banked at port",
+      "saved": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "RST during held D+E+W",
+      "state": {
+        "frame": 66,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 3,
+        "hand": {
+          "name": "Kit",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 0,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 0.0027195187,
+            "y": 1250.3179,
+            "z": 0.04060739
+          },
+          "f": {
+            "x": 0.098838374,
+            "y": -3.2533604e-05,
+            "z": 0.99510354
+          },
+          "pitch": 0.27100003,
+          "yaw": 0.488,
+          "throttle": 0.087000005,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      }
+    },
+    {
+      "event": "immediate reconnect to first playable frame",
+      "ms": 45.6
+    },
+    {
+      "event": "PASS transport reset clears movement and tab, retains bank",
+      "first_frame": 1,
+      "observed": {
+        "frame": 25,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Back",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 0,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 0,
+            "y": 1250,
+            "z": 0
+          },
+          "f": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS stop while paused resets keys and pause on same socket",
+      "first_frame": 1,
+      "observed": {
+        "frame": 25,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "New",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 0,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 0,
+            "y": 1250,
+            "z": 0
+          },
+          "f": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS normal WebSocket close acknowledged",
+      "sent": 1000,
+      "observed": 1000,
+      "reason": "",
+      "close_frame_received": true
+    },
+    {
+      "event": "reload",
+      "path": "/",
+      "status": 200,
+      "sha256": "ca78cddf0e1af9babe4718acbd33a60bc28d726fd51860dca6e9c4c0810b92db"
+    },
+    {
+      "event": "reload",
+      "path": "/flight.js",
+      "status": 200,
+      "sha256": "f7997a953c1e50b8b50597c7ac28d807c3dd55295dfbcb6c1a8ee82820320d40"
+    },
+    {
+      "event": "PASS normal HTTP and socket reload allows fresh flight",
+      "first_frame": 1,
+      "observed": {
+        "frame": 25,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Reload",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 0,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 0,
+            "y": 1250,
+            "z": 0
+          },
+          "f": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "eight tabs admitted; ninth refused",
+      "status": 403
+    },
+    {
+      "event": "PASS immediate eighth-slot reuse without retry",
+      "attempts": [
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 16.0
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.4
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.1
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.2
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.4
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 31.8
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 15.3
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 32.0
+        },
+        {
+          "drop": "RST",
+          "refused": 0,
+          "ms": 14.8
+        },
+        {
+          "drop": "close",
+          "refused": 0,
+          "ms": 30.8
+        }
+      ]
+    },
+    {
+      "event": "PASS all eight slots reusable after churn"
+    },
+    {
+      "event": "A buys suit; B only docks before first reload",
+      "before": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "design": 5,
+      "second_status": "Solo design 05 is already in use. Leave the other voyage or choose another ship.",
+      "after_stop": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "A buys suit; B buys cutlass from existing save",
+      "before": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "design": 10,
+      "second_status": "Solo design 10 is already in use. Leave the other voyage or choose another ship.",
+      "after_stop": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "kill in space: nonempty hold and unbanked Iron run; 24 paused at shipwright",
+      "live": {
+        "frame": 400,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Miner",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 1,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 33.39054,
+            "y": 1244.5533,
+            "z": 115.20149
+          },
+          "f": {
+            "x": 0.47793844,
+            "y": -0.09366723,
+            "z": 0.8733849
+          },
+          "pitch": 0.27100003,
+          "yaw": 0.488,
+          "throttle": 0.087000005,
+          "nav": 0,
+          "cargo": 84,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 5
+        }
+      },
+      "docked": {
+        "frame": 55,
+        "paused": true,
+        "status": "",
+        "notice": "",
+        "room": 5,
+        "tab": 6,
+        "hand": {
+          "name": "Ghost",
+          "credits": 95,
+          "kit": 0,
+          "blade": 0,
+          "contract": 0,
+          "progress": 0,
+          "tank": 30,
+          "x": -6.599998,
+          "z": 2.6000004
+        },
+        "ship": {
+          "design": 24,
+          "p": {
+            "x": 0,
+            "y": 1250,
+            "z": 0
+          },
+          "f": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": true,
+          "crawl": true,
+          "flares": 6
+        }
+      },
+      "bank": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 1,
+        "crawl": false
+      }
+    },
+    {
+      "event": "child exited",
+      "pid": 51376,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "PASS forced player exit drops live sockets",
+      "codes": [
+        1006,
+        1006
+      ]
+    },
+    {
+      "event": "boot",
+      "pid": 52916,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:59118"
+    },
+    {
+      "event": "reload",
+      "path": "/",
+      "status": 200,
+      "sha256": "ca78cddf0e1af9babe4718acbd33a60bc28d726fd51860dca6e9c4c0810b92db"
+    },
+    {
+      "event": "reload",
+      "path": "/flight.js",
+      "status": 200,
+      "sha256": "f7997a953c1e50b8b50597c7ac28d807c3dd55295dfbcb6c1a8ee82820320d40"
+    },
+    {
+      "event": "PASS stale same-design dock cannot erase a committed suit",
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      },
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 5,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS second purchase cannot undo a suit on an existing save",
+      "accepted": [
+        {
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "gun": 0,
+          "design": 10,
+          "plates": 0,
+          "rig": 0,
+          "level": 0,
+          "contract": 0,
+          "crawl": false
+        },
+        {
+          "credits": 65,
+          "kit": 1,
+          "blade": 1,
+          "gun": 0,
+          "design": 10,
+          "plates": 0,
+          "rig": 0,
+          "level": 0,
+          "contract": 0,
+          "crawl": false
+        }
+      ],
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 10,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS shipwright upgrade survives crash and does not cross designs",
+      "first_frame": 0,
+      "observed": {
+        "frame": 24,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "CheckGhost",
+          "credits": 95,
+          "kit": 0,
+          "blade": 0,
+          "contract": 0,
+          "progress": 0,
+          "tank": 30,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 24,
+          "p": {
+            "x": 0,
+            "y": 1250,
+            "z": 0
+          },
+          "f": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": false,
+          "crawl": true,
+          "flares": 6
+        }
+      },
+      "expected": {
+        "credits": 95,
+        "kit": 0,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 24,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": true
+      }
+    },
+    {
+      "event": "PASS crash reload retains suit and contract but resets hold, progress, pose and keys",
+      "first_frame": 1,
+      "observed": {
+        "frame": 25,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 0,
+        "hand": {
+          "name": "Return",
+          "credits": 165,
+          "kit": 1,
+          "blade": 0,
+          "contract": 1,
+          "progress": 0,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 0,
+            "y": 1250,
+            "z": 0
+          },
+          "f": {
+            "x": 0,
+            "y": 0,
+            "z": 1
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": false,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 1,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS consumable reset; pressure suit remains functional",
+      "flares": 6,
+      "tank": 35
+    },
+    {
+      "event": "kill after docking acknowledgement",
+      "state": {
+        "frame": 588,
+        "paused": false,
+        "status": "",
+        "notice": "",
+        "room": 1,
+        "tab": 6,
+        "hand": {
+          "name": "Return",
+          "credits": 424,
+          "kit": 1,
+          "blade": 0,
+          "contract": 0,
+          "progress": 0,
+          "tank": 35,
+          "x": 0,
+          "z": -10
+        },
+        "ship": {
+          "design": 2,
+          "p": {
+            "x": 28.53787,
+            "y": 1310.4249,
+            "z": 12.236938
+          },
+          "f": {
+            "x": -0.33868626,
+            "y": 0.016160721,
+            "z": -0.9407606
+          },
+          "pitch": 0,
+          "yaw": 0,
+          "throttle": 0,
+          "nav": 0,
+          "cargo": 0,
+          "gold": 0,
+          "docked": true,
+          "crawl": false,
+          "flares": 6
+        }
+      },
+      "saved": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "child exited",
+      "pid": 52916,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "PASS forced player exit drops live sockets",
+      "codes": [
+        1006
+      ]
+    },
+    {
+      "event": "boot",
+      "pid": 54504,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:54616"
+    },
+    {
+      "event": "reload",
+      "path": "/",
+      "status": 200,
+      "sha256": "ca78cddf0e1af9babe4718acbd33a60bc28d726fd51860dca6e9c4c0810b92db"
+    },
+    {
+      "event": "reload",
+      "path": "/flight.js",
+      "status": 200,
+      "sha256": "f7997a953c1e50b8b50597c7ac28d807c3dd55295dfbcb6c1a8ee82820320d40"
+    },
+    {
+      "event": "PASS docked sale and contract payout persist exactly once",
+      "expected": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "loaded": {
+        "credits": 424,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "child exited",
+      "pid": 54504,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

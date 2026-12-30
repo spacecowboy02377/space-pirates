@@ -1,0 +1,20 @@
+Exit 0 | .NET 8.0.408 | identical replay x2
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS Handshake assigns independent identities and distinguishes crew vs rival
+PASS New hand inherits officer berth and sanitized name
+PASS Host rejects noncaptain helm input and explains why
+PASS Snapshots contain authoritative motion
+PASS Proximity: hear nearby crew, reject invalid and exclude distant peer
+PASS Reconnect restores identity and replaces bridge bot
+PASS Malformed command packets cannot corrupt the host
+PASS Breach state is shared
+deflated packet: 2334 bytes
+PASS Bounded roundtrip
+PASS Host-only intent, AI clocks and rescue state never reach a client
+PASS Lost connection leaves the game without erasing the reconnect ticket
+PASS Loadout does not restore live combat state

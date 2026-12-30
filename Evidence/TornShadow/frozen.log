@@ -1,0 +1,92 @@
+node Tests/TornShadow/run.mjs --baseline --name=frozen
+{
+  source: 'Builds/Milestones/Solar-Cutthroats-04-4-developer.zip!Playtest/src/ships.js',
+  sha: '0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b',
+  managed: {
+    near: { cuts: 57, trianglesRemoved: 21146, min: 48, max: 1646 },
+    far: { cuts: 57, trianglesRemoved: 3142, min: 8, max: 226 }
+  },
+  renderer: 'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)',
+  tests: 45,
+  failures: 45,
+  example: {
+    design: 2,
+    name: 'Curtain_Forescythe',
+    far: false,
+    loss: 9,
+    holes: 4521,
+    blocked: 4521,
+    excess: 0,
+    lit: 0,
+    control: 0,
+    restored: true,
+    center: [ [Object], [Object], [Object] ],
+    alphaHash: '3c0d62559338ca19514f47682a1f6e8db7c701ab941e67b4a63b1137a94d34ea',
+    mapHash: 'f58d115eba59d7d9d29c69cc3ed7b627ec5481c7a02f4b673a222fe79c90df5e',
+    ok: false
+  },
+  split: [
+    { range: 40, wrong: 5027, holes: 9753, center: 0, ok: false },
+    { range: 320, wrong: 4989, holes: 9681, center: 0, ok: false },
+    { range: 40, wrong: 5027, holes: 9753, center: 0, ok: false }
+  ],
+  hull: [
+    {
+      quality: 1,
+      size: 1536,
+      holes: 1455,
+      blocked: 1455,
+      lit: 0,
+      restored: true,
+      center: [Array],
+      offset: 8,
+      open: [Array],
+      spar: true,
+      through: false,
+      alphaHash: '41bd9620d21d90eeeed4565ae5d1a063ccb3718e115892cac62976f570bbaac8',
+      mapHash: '4585da57e739b5a3c447c72db4531912695966007f75f95a58ee08a525126a7e',
+      calls: [Array],
+      triangles: [Array],
+      ok: false
+    },
+    {
+      quality: 2,
+      size: 3072,
+      holes: 5791,
+      blocked: 5791,
+      lit: 0,
+      restored: true,
+      center: [Array],
+      offset: 16,
+      open: [Array],
+      spar: true,
+      through: false,
+      alphaHash: 'b23a513c829e1034144749c1f3edc3b639e8cd76b4651e47bb18b4e58274b4a2',
+      mapHash: '21d7546c45c058a2f7f87e1c2a881b2fa80baff02a64a7396e11e514e890e543',
+      calls: [Array],
+      triangles: [Array],
+      ok: false
+    }
+  ],
+  depthKeys: [],
+  peak: 0,
+  errors: []
+}
+node:internal/process/esm_loader:34
+      internalBinding('errors').triggerUncaughtException(
+                                ^
+
+AssertionError [ERR_ASSERTION]: visible sail holes must transmit directional light and close on repair
+    at file:///D:/space%20pirates/Tests/TornShadow/run.mjs:66:9
+    at runNextTicks (node:internal/process/task_queues:60:5)
+    at process.processImmediate (node:internal/timers:449:9)
+    at process.callbackTrampoline (node:internal/async_hooks:130:17) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 45,
+  expected: 0,
+  operator: 'strictEqual'
+}
+
+Node.js v20.11.0
+exit 1

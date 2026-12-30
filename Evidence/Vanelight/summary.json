@@ -1,0 +1,53 @@
+{
+  "current": "current",
+  "candidate": "candidate",
+  "current_failures": 17,
+  "candidate_failures": 0,
+  "webgl_captures": [
+    21,
+    23
+  ],
+  "matched_inputs": 86,
+  "asset_count": 46,
+  "matched_trials": 2,
+  "by_eye_nudges": {
+    "aft-48": 5,
+    "aft-53": 5
+  },
+  "patch_sha256": "417f3eb6f02638ce603d797cf886f62701a0b9a2a342993e829ca00ff82167f3",
+  "crossing_sha256": "346e5f9a4ee18b136ec573dfce138b438ded414b25dd7b0172ad5acdff7ca27d",
+  "plate_sha256": "d858ab58395c3529e1accc5832394bb1e359e5d56f7ab0cd40c5f8fad3e56fd7",
+  "pairs": 2480,
+  "formations": 248,
+  "turns": 496,
+  "shots": 4960,
+  "by_flow": {
+    "south-starboard": 640,
+    "north-port": 640,
+    "north-starboard": 600,
+    "south-port": 600
+  },
+  "opposite_bow_and_sight": 640,
+  "late_guided_returns": 48,
+  "late_return_ranges": [
+    375,
+    380
+  ],
+  "contacts": {
+    "all": {
+      "zero": 2015,
+      "trim": 2363,
+      "pairs": 2480
+    },
+    "guided": {
+      "zero": 370,
+      "trim": 380,
+      "pairs": 496
+    },
+    "other": {
+      "zero": 1645,
+      "trim": 1983,
+      "pairs": 1984
+    }
+  }
+}

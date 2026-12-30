@@ -1,0 +1,94 @@
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -200,2 +200,37 @@
+ }
++// The helm owns plain Tab. Shift+Tab enters a visible panel; Left gives it back.
++function panelKey(e){
++ const k=e.code,active=document.activeElement,inside=active?.closest?.('#tray');
++ const page=['PageUp','PageDown','Home','End'].includes(k);
++ if(!inside&&!page&&!(k==='Tab'&&e.shiftKey))return false;
++ const tray=$('tray');
++ if(tray.hidden||tray.closest('[inert]')||!tray.getClientRects().length)return false;
++ if(page){
++  e.preventDefault();
++  if(inside)tray.focus({preventScroll:true});
++  const list=$('choices'),step=Math.max(1,list.clientHeight-32);
++  list.scrollTop=k==='Home'?0:k==='End'?list.scrollHeight:list.scrollTop+(k==='PageUp'?-step:step);
++  return true;
++ }
++ // Native buttons click on Enter down or Space up. Never also dispatch a helm action.
++ if(k==='Enter'||k==='NumpadEnter'||k==='Space'){
++  if(e.repeat||active.localName!=='button')e.preventDefault();
++  return true;
++ }
++ if(k==='Tab'||k==='ArrowDown'||k==='ArrowUp'){
++  e.preventDefault();
++  const rows=[...all('#choices button:enabled'),tray.querySelector('.cap button')]
++   .filter(b=>!b.disabled&&!b.closest('[inert]')&&b.getClientRects().length);
++  const i=rows.indexOf(active),step=k==='ArrowUp'||k==='Tab'&&e.shiftKey?-1:1;
++  rows[i<0?0:(i+step+rows.length)%rows.length]?.focus();
++  return true;
++ }
++ if(k==='ArrowLeft'||k==='ArrowRight'){
++  e.preventDefault();
++  if(k==='ArrowLeft')$('sky').focus();
++  return true;
++ }
++ if(k==='F2')$('sky').focus();
++ return false;
++}
+ function doUi(id){
+@@ -223,3 +258,3 @@
+  if(d.raid){raid=+d.raid===1;all('[data-raid]').forEach(t=>t.classList.toggle('chosen',t===b));}
+- if(d.ui)doUi(d.ui);if(d.key){press(d.key);if(inGame&&!pause&&!signalLost())b.blur();}
++ if(d.ui)doUi(d.ui);if(d.key){press(d.key);if(inGame&&!pause&&!signalLost()&&(e.detail!==0||!b.closest('#tray')))b.blur();}
+ });
+@@ -234,2 +269,3 @@
+  }
++ if(panelKey(e))return;
+  if(bindings[e.code]||e.code.startsWith('Arrow')||['F2','Backspace','KeyV'].includes(e.code))e.preventDefault();
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -57,3 +57,3 @@
+   const clock=u.readiness||'Ready',aim=trim.x||trim.y?`  /  AIM ${Math.round(trim.x*100)}, ${Math.round(trim.y*100)}`:'';
+-  say('readiness',(hand.room===5?'Walk to a stall • click the trade menu':`${clock}   /   ${ship.ammo} rounds   /   ${ship.flares} flare${ship.flares===1?'':'s'}   /   ${Math.round(ship.throttle*100)}% sail${aim}`));
++  say('readiness',(hand.room===5?'Walk to a stall • U Trade • Shift+Tab for rows':`${clock}   /   ${ship.ammo} rounds   /   ${ship.flares} flare${ship.flares===1?'':'s'}   /   ${Math.round(ship.throttle*100)}% sail${aim}`));
+   label($('primary'),'Space',u.primary);label($('secondary'),'F',u.secondary);$('secondary').classList.toggle('on',!!ship.focus&&ship.focus===u.locked&&u.secondaryKey==='volley');label($('sector'),'Z',u.zoneName);
+@@ -73,3 +73,5 @@
+  showPanel(u){
+-  $('tray').hidden=u.tab===0;if(!u.tab){this.tab=0;return;}
++  const tray=$('tray'),active=document.activeElement,inside=active?.closest?.('#tray');
++  if(!u.tab){if(inside)$('sky').focus();tray.hidden=true;this.tab=0;return;}
++  tray.hidden=false;
+   say('sheet',u.heading);let choices=$('choices');
+@@ -81,4 +83,9 @@
+    });copy.slice(u.items.length).forEach(e=>e.remove());
++   // Orders can move as ranges change. Never arm the replacement at the old index.
++   if(inside&&this.tab===u.tab&&!active.isConnected){
++    const same=Array.from(choices.children).find(b=>b.dataset.key===active.dataset.key);
++    (same||tray).focus();
++   }
+   }
+-  if(this.tab!==u.tab){choices.scrollTop=0;this.tab=u.tab;}
++  if(this.tab!==u.tab){choices.scrollTop=0;this.tab=u.tab;if(inside)tray.focus();}
+  }
+--- a/Playtest/src/index.html
++++ b/Playtest/src/index.html
+@@ -23,3 +23,3 @@
+ <div id="game" hidden>
+-  <canvas id="sky" tabindex="0" aria-label="3D orbit and decks"></canvas><canvas id="scope"></canvas>
++  <canvas id="sky" tabindex="0" aria-label="3D orbit and decks" aria-description="Tab opens Chart. Shift+Tab enters open panel rows. Left arrow returns to flight."></canvas><canvas id="scope"></canvas>
+   <div id="hud">
+@@ -32,3 +32,3 @@
+     <div id="dockbar"><div id="guide"></div><div class="cluster"><div id="readiness"></div><div id="trigger"><button data-key="primary" class="gold" id="primary"></button><button data-key="secondary" id="secondary"></button><button data-key="sector" id="sector"></button></div><div id="stations"></div></div></div>
+-    <div id="navigation" role="group" aria-label="Ship panels"></div><div class="slab" id="tray" role="region" aria-labelledby="sheet" hidden><div class="cap"><h2 id="sheet"></h2><button data-key="tab:0" aria-label="Close panel" title="Close panel">✕</button></div><div id="choices"></div></div>
++    <div id="navigation" role="group" aria-label="Ship panels"></div><div class="slab" id="tray" role="region" aria-labelledby="sheet" aria-describedby="panelKeys" tabindex="-1" hidden><div class="cap"><h2 id="sheet"></h2><button data-key="tab:0" aria-label="Close panel" title="Close panel">✕</button></div><div id="choices"></div><div id="panelKeys">Shift+Tab: rows · PgUp/PgDn: read<br>↑↓ / Tab: move · Enter / Space: use · ←: helm</div></div>
+     <button id="pauseToggle" data-ui="pause"><kbd>Esc</kbd>Options</button>
+--- a/Playtest/src/style.css
++++ b/Playtest/src/style.css
+@@ -131,2 +131,5 @@
+ #game button:focus-visible {outline:2px solid var(--cyan);outline-offset:-3px}
++#menu button:focus-visible,#loading button:focus-visible,#tray:focus-visible,#tray button:focus-visible {outline:2px solid white;outline-offset:-3px}
++#menu .gold:focus-visible {outline-color:#08192b}
++#panelKeys {flex:none;font-size:max(12px,.88em);line-height:1.24;color:var(--cyan);text-align:center}
+ #loading .launch-keys {font-size:clamp(12px,.86em,16px);line-height:1.8;color:var(--cream)}

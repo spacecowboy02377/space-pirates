@@ -1,0 +1,59 @@
+bash Tests/ClaimRace/run.sh Shipmate Approach Controls
+0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.76
+Shipmate
+  Own crew could join; first stop retained claim, last released it, rival N/M reacquired
+  PASS
+Approach
+  A to #2, B via #7 -> #2, A presses M at f783
+  Incoming ship 44.4m/s; nav at payout=2, next snapshot=0, stopped; N/Enter -> #6
+  PASS
+Controls
+  Enter cancelled nav; after 2s throttle=0.73 speed=39.7m/s
+  Replot to Anchorage, change lock, C and manual helm override worked
+  PASS
+3 cases, 51 checks, 0 failures
+
+Full suite, same build (dotnet Tests/ClaimRace/bin/Release/net8.0/ClaimRace.dll)
+ThreeWay
+  f180 Iron · 2 40.9m 0.00m/s | Iron · 2 36.8m 0.01m/s | Iron · 2 38.9m 0.00m/s
+  Post-snapshot Trade click: 'Stop within 54 m of an unclaimed deposit'
+  M/Space denial: 'Stop within 54 m of an unclaimed deposit' / 'Stop within 54 m of an unclaimed deposit'; helm=Mine, Trade mine=True, Chart='Iron · 2 / 10s 37 m'
+  FAIL busy denial must explain the rival claim and give an executable alternative
+  FAIL confirmed rival claim still offers a dead Mine on helm/Trade
+  FAIL no claim indication on helm or selectable chart row
+  FAIL N selected unavailable #2 again (owner ship #1)
+  Chart -> #3, Enter, M, M worked; original cargo A/B/C=84/0/0
+Release
+  FAIL host busy denial: 'Stop within 54 m of an unclaimed deposit'
+  Released via Space on another lock; takeover started at 0.1s. Spent M='Stop within 54 m of an unclaimed deposit', Enter='Deposit recharging • N for fresh ore'
+  FAIL M at depleted rock does not explain recharge and recovery
+  f3282: original lock reactivated after natural recharge, M started and stopped again
+StaleLock
+  Host f481 spent, guest f480 at helm: Enter='Take the helm and check the destination'
+  FAIL stale Enter should explain recharge and offer a new target, not blame the helm
+EmptyLock
+  FAIL M without an ore lock gives no selection control: 'Stop within 54 m of an unclaimed deposit'
+  N/M acquired from non-ore lock; M stopped after switching back to port
+Shipmate
+  Own crew could join; first stop retained claim, last released it, rival N/M reacquired
+  PASS
+Approach
+  A to #2, B via #7 -> #2, A presses M at f783
+  Incoming ship 44.4m/s; nav at payout=2, next snapshot=0, stopped; N/Enter -> #6
+  PASS
+PayoutEnter
+  f1083 Enter spent #2, client/host nav=2/2, '(none)'; payout+3s throttle=1.00 speed=45.1m/s
+  f1084 Enter spent #2, client/host nav=2/0, '(none)'; payout+3s throttle=0.00 speed=0.0m/s
+  f1085 Enter spent #2, client/host nav=2/0, '(none)'; payout+3s throttle=0.00 speed=0.0m/s
+  f1086 Enter spent #2, client/host nav=0/0, 'Deposit recharging • N for fresh ore'; payout+3s throttle=0.00 speed=0.0m/s
+  FAIL Enter on a spent lock defeated the automatic depletion stop
+  FAIL spent lock has no visible course action but Enter silently consumed a stale pilot order
+Controls
+  Enter cancelled nav; after 2s throttle=0.73 speed=39.7m/s
+  Replot to Anchorage, change lock, C and manual helm override worked
+  PASS
+8 cases, 193 checks, 10 failures
+Exit: 1

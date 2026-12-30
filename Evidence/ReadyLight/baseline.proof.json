@@ -1,0 +1,51 @@
+{
+  "sha256": [
+    "222d9aa52177de9b8f29eedf5ddc3200e355e79598d5243fdb04f3d4723b8e8f",
+    "222d9aa52177de9b8f29eedf5ddc3200e355e79598d5243fdb04f3d4723b8e8f"
+  ],
+  "table": "87f7277d502a2ef7af8cedc54012f5a197b06ffe6ed4ffa756be2bf78c5d95f6",
+  "summary": {
+    "samples": 189,
+    "actions": 104,
+    "checks": 2422,
+    "failedChecks": 266,
+    "failedSamples": 111,
+    "failedByContract": {
+      "Flight.duration": 1,
+      "Flight.pending": 22,
+      "Flight.port": 3,
+      "Flight.reload": 66,
+      "Flight.stale": 11,
+      "Unity.duration": 1,
+      "Unity.pending": 22,
+      "Unity.port": 3,
+      "Unity.reload": 64,
+      "Unity.stale": 11,
+      "authority.early": 38,
+      "notice.cleared": 11,
+      "notice.duel": 2,
+      "notice.lookoutLog": 2,
+      "notice.reason": 3,
+      "presenter.distinguishesMount": 4,
+      "presenter.lookoutRound": 2
+    }
+  },
+  "cadence": {
+    "0": 109,
+    "1": 205,
+    "2": 33,
+    "3": 94,
+    "4": 540,
+    "5": 33,
+    "6": 21
+  },
+  "readoutDifferences": {
+    "twin/1/hot": [],
+    "twin/2/hot": [],
+    "late/1/hot": [],
+    "deckhand/1/hot": []
+  },
+  "runtime": "8.0.21",
+  "sdk": "8.0.408",
+  "node": "v20.11.0"
+}

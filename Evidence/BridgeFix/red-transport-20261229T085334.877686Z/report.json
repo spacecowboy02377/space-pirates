@@ -1,0 +1,73 @@
+{
+  "run": "20261229T085334.877686Z",
+  "completed": true,
+  "failures": [
+    "concurrent upgrades respect eight-tab limit",
+    "parallel close echoes code and reason",
+    "purchase sent immediately before close is banked before acknowledgement"
+  ],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/red/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/red-transport-20261229T085334.877686Z/Saves",
+      "dll_sha256": "fab466030a033fabfacb4faa74efd15868cda335c667349d6a8fbacf1a63b9ef"
+    },
+    {
+      "event": "boot",
+      "pid": 6160,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:55416"
+    },
+    {
+      "event": "FAIL concurrent upgrades respect eight-tab limit",
+      "admitted": 16,
+      "refused": []
+    },
+    {
+      "event": "FAIL parallel close echoes code and reason",
+      "replies": [
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006,
+        1006
+      ]
+    },
+    {
+      "event": "FAIL purchase sent immediately before close is banked before acknowledgement",
+      "ledger": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS existing Flight loopback contract",
+      "output": "PASS bridge rejects foreign origins and does not serve game saves or source code\r\nPASS real loopback client walks into shop, spends credits, reloads equipment, pauses\r\nPASS timed flight: shots landed, live contacts = 1 at tick 22\r\n"
+    },
+    {
+      "event": "child exited",
+      "pid": 6160,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

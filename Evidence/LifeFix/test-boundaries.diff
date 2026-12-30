@@ -1,0 +1,43 @@
+--- a/Art/Shipyard/Tests/LoaderContract.cs
++++ b/Art/Shipyard/Tests/LoaderContract.cs
+@@ -8,5 +8,9 @@
+ namespace UnityEngine.Rendering { public enum IndexFormat {UInt16, UInt32} }
+ namespace UnityEngine {
+-    public class Object { public string name; }
++    public enum RuntimeInitializeLoadType { SubsystemRegistration }
++    public class RuntimeInitializeOnLoadMethodAttribute : Attribute {
++        public RuntimeInitializeOnLoadMethodAttribute(RuntimeInitializeLoadType type) {}
++    }
++    public class Object { public string name; public static void Destroy(Object item) => throw new InvalidOperationException("Unexpected template release"); }
+     public struct Vector3 { public float x,y,z; public Vector3(float a,float b,float c){x=a;y=b;z=c;} }
+     public struct Vector4 { public float x,y,z,w; public Vector4(float a,float b,float c,float d){x=a;y=b;z=c;w=d;} }
+--- a/Art/Harbor/Testing/LoaderCheck.cs
++++ b/Art/Harbor/Testing/LoaderCheck.cs
+@@ -13,4 +13,5 @@
+     public struct Vector2 { public float x,y; public Vector2(float a,float b){x=a;y=b;} }
+     public struct Vector3 { public float x,y,z; public Vector3(float a,float b,float c){x=a;y=b;z=c;} }
++    public static class Object { public static void Destroy(Asset item) => throw new InvalidOperationException("Unexpected template release"); }
+     public class Asset { public static implicit operator bool(Asset a) {return a!=null;} }
+     public class TextAsset : Asset { public byte[] bytes; }
+--- a/Tests/StallSigns/Contract.cs
++++ b/Tests/StallSigns/Contract.cs
+@@ -6,5 +6,5 @@
+ 
+ namespace UnityEngine {
+-    public class Object { public string name; public static implicit operator bool(Object o)=>o!=null; }
++    public class Object { public static void Destroy(Object item) => throw new InvalidOperationException("Unexpected template release"); public string name; public static implicit operator bool(Object o)=>o!=null; }
+     public class GameObject:Object {
+         public Transform transform;
+--- a/Tests/FarTears/StaticScene.cs
++++ b/Tests/FarTears/StaticScene.cs
+@@ -12,5 +12,10 @@
+ }
+ namespace UnityEngine {
++    public enum RuntimeInitializeLoadType { SubsystemRegistration }
++    public class RuntimeInitializeOnLoadMethodAttribute : Attribute {
++        public RuntimeInitializeOnLoadMethodAttribute(RuntimeInitializeLoadType type) {}
++    }
+     public class Object {
++        public static void Destroy(Object item) => throw new InvalidOperationException("Unexpected template release");
+         public string name;
+         public static int live;

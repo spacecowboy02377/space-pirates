@@ -1,0 +1,603 @@
+{
+  "archive": "Builds\\Milestones\\Flight-04-3.zip",
+  "zipSha256": "24f68a8a809380a32a1a1386c321b6e1ccfe064f2f1e4af1f352508efe5d5cbe",
+  "patchSha256": "6f52dc478accc49da326a07c3c4418afa6ebb3a4abc7c437f091dc865ec60580",
+  "commonPreimages": {
+    "Playtest/src/hud.js": "81970b2af04071ced59e5f800f1943d508c4d0ebbaa7f323d737a3c3f346db82",
+    "Unity/Assets/Scripts/Session/FirstWatch.cs": "595c22e0185458073156aa1a62f96b9ee622e92648c16cf25f69f47ff0057284",
+    "Unity/Assets/Scripts/Session/Panels.cs": "05aac7616ad1d74ce186ae1cd7fb64bf916a98d14937e0e43499c6958c9a18e8"
+  },
+  "origin": "http://127.0.0.1:39783",
+  "rehearsals": 15,
+  "versions": {
+    "release": 3,
+    "current": 7,
+    "candidate": 5
+  },
+  "screenshots": 335,
+  "browserErrors": 0,
+  "runs": [
+    {
+      "id": "release-free-mkuq3_91",
+      "host": "release-free-mkuq3_91/host.json",
+      "ui": "release-free-mkuq3_91/ui.json",
+      "version": "release",
+      "route": "free",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 19,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "16-too-early": "O to dock at Anchorage for your first iron contract.",
+        "18-stopped": "P to sail back to Anchorage.",
+        "20-cancelled": "P to sail back to Anchorage.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "release-iron-4xu9vmyb",
+      "host": "release-iron-4xu9vmyb/host.json",
+      "ui": "release-iron-4xu9vmyb/ui.json",
+      "version": "release",
+      "route": "iron",
+      "start": {
+        "mode": "solo",
+        "crew": 4,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 810
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "13-chart-enter": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "Iron run paid. O to cast off whenever you're ready.",
+        "26-offer": "Iron run paid. O to cast off whenever you're ready."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "509 CR · 0 HOLD",
+      "reloaded": "399 CR · 0 HOLD",
+      "upgrade": "Hull plating 1 110 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "release-detour-re940i72",
+      "host": "release-detour-re940i72/host.json",
+      "ui": "release-detour-re940i72/ui.json",
+      "version": "release",
+      "route": "detour",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 23,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "07-empty-stop": "P to sail back to Anchorage.",
+        "16-too-early": "O to dock at Anchorage for your first iron contract.",
+        "18-stopped": "P to sail back to Anchorage.",
+        "20-cancelled": "P to sail back to Anchorage.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "emptyBank": {
+        "wallet": "250 CR · 0 HOLD",
+        "log": "Base 0 cr · see Voyage log"
+      }
+    },
+    {
+      "id": "current-free-yw8vj_nh",
+      "host": "current-free-yw8vj_nh/host.json",
+      "ui": "current-free-yw8vj_nh/ui.json",
+      "version": "current",
+      "route": "free",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 19,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "16-too-early": "O to dock at Anchorage for your first iron contract.",
+        "18-stopped": "P to sail back to Anchorage.",
+        "20-cancelled": "P to sail back to Anchorage.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "current-iron-569x4gyk",
+      "host": "current-iron-569x4gyk/host.json",
+      "ui": "current-iron-569x4gyk/ui.json",
+      "version": "current",
+      "route": "iron",
+      "start": {
+        "mode": "solo",
+        "crew": 4,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 810
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "13-chart-enter": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "Iron run paid. O to cast off whenever you're ready.",
+        "26-offer": "Iron run paid. O to cast off whenever you're ready."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "509 CR · 0 HOLD",
+      "reloaded": "399 CR · 0 HOLD",
+      "upgrade": "Hull plating 1 110 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "current-detour-ld29faaz",
+      "host": "current-detour-ld29faaz/host.json",
+      "ui": "current-detour-ld29faaz/ui.json",
+      "version": "current",
+      "route": "detour",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 23,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "07-empty-stop": "P to sail back to Anchorage.",
+        "16-too-early": "O to dock at Anchorage for your first iron contract.",
+        "18-stopped": "P to sail back to Anchorage.",
+        "20-cancelled": "P to sail back to Anchorage.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "emptyBank": {
+        "wallet": "250 CR · 0 HOLD",
+        "log": "Base 0 cr · see Voyage log"
+      }
+    },
+    {
+      "id": "current-free-t3pq0tef",
+      "host": "current-free-t3pq0tef/host.json",
+      "ui": "current-free-t3pq0tef/ui.json",
+      "version": "current",
+      "route": "free",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 19,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "16-too-early": "O to dock at Anchorage for your first iron contract.",
+        "18-stopped": "P to sail back to Anchorage.",
+        "20-cancelled": "P to sail back to Anchorage.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "current-iron-nyjy4sx4",
+      "host": "current-iron-nyjy4sx4/host.json",
+      "ui": "current-iron-nyjy4sx4/ui.json",
+      "version": "current",
+      "route": "iron",
+      "start": {
+        "mode": "solo",
+        "crew": 4,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 810
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "13-chart-enter": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "Iron run paid. O to cast off whenever you're ready.",
+        "26-offer": "Iron run paid. O to cast off whenever you're ready."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "509 CR · 0 HOLD",
+      "reloaded": "399 CR · 0 HOLD",
+      "upgrade": "Hull plating 1 110 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "candidate-iron-65fsg1xu",
+      "host": "candidate-iron-65fsg1xu/host.json",
+      "ui": "candidate-iron-65fsg1xu/ui.json",
+      "version": "candidate",
+      "route": "iron",
+      "start": {
+        "mode": "solo",
+        "crew": 4,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 810
+      },
+      "guide": [
+        "TRADE • N selects ore. At the helm, Enter sets course. Within 54 m at 8 m/s or less, tap M once. M again cancels. Stay still until secured.",
+        "PORT • P sails home. O docks within 99 m out of combat and sells cargo. G for market; W forward, A/D across. O casts off."
+      ],
+      "advice": {
+        "13-chart-enter": "← to helm, then Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "Iron run paid. G for upgrades or O to cast off.",
+        "26-offer": "Iron run paid. Upgrades: shipwright left, armourer centre."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "509 CR · 0 HOLD",
+      "reloaded": "399 CR · 0 HOLD",
+      "upgrade": "Hull plating 1 110 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "identicalInputControls": [
+        "current-detour-ld29faaz"
+      ]
+    },
+    {
+      "id": "candidate-free-dmow1vcw",
+      "host": "candidate-free-dmow1vcw/host.json",
+      "ui": "candidate-free-dmow1vcw/ui.json",
+      "version": "candidate",
+      "route": "free",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 19,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore. At the helm, Enter sets course. Within 54 m at 8 m/s or less, tap M once. M again cancels. Stay still until secured.",
+        "PORT • P sails home. O docks within 99 m out of combat and sells cargo. G for market; W forward, A/D across. O casts off."
+      ],
+      "advice": {
+        "16-too-early": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "20-cancelled": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "identicalInputControls": [
+        "current-detour-ld29faaz"
+      ]
+    },
+    {
+      "id": "candidate-detour-vd12zjpg",
+      "host": "candidate-detour-vd12zjpg/host.json",
+      "ui": "candidate-detour-vd12zjpg/ui.json",
+      "version": "candidate",
+      "route": "detour",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 23,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore. At the helm, Enter sets course. Within 54 m at 8 m/s or less, tap M once. M again cancels. Stay still until secured.",
+        "PORT • P sails home. O docks within 99 m out of combat and sells cargo. G for market; W forward, A/D across. O casts off."
+      ],
+      "advice": {
+        "07-empty-stop": "M to mine iron. Keep the ship still.",
+        "16-too-early": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "20-cancelled": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "emptyBank": {
+        "wallet": "250 CR · 0 HOLD",
+        "log": "Base 0 cr · see Voyage log"
+      },
+      "identicalInputControls": [
+        "current-free-t3pq0tef",
+        "current-iron-nyjy4sx4"
+      ]
+    },
+    {
+      "id": "current-iron-tszsp12d",
+      "host": "current-iron-tszsp12d/host.json",
+      "ui": "current-iron-tszsp12d/ui.json",
+      "version": "current",
+      "route": "iron",
+      "start": {
+        "mode": "solo",
+        "crew": 4,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 810
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "13-chart-enter": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "Iron run paid. O to cast off whenever you're ready.",
+        "26-offer": "Iron run paid. O to cast off whenever you're ready."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "509 CR · 0 HOLD",
+      "reloaded": "399 CR · 0 HOLD",
+      "upgrade": "Hull plating 1 110 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true
+    },
+    {
+      "id": "candidate-iron-88o0g7c6",
+      "host": "candidate-iron-88o0g7c6/host.json",
+      "ui": "candidate-iron-88o0g7c6/ui.json",
+      "version": "candidate",
+      "route": "iron",
+      "start": {
+        "mode": "solo",
+        "crew": 4,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 24,
+      "viewport": {
+        "width": 1440,
+        "height": 810
+      },
+      "guide": [
+        "TRADE • N selects ore. At the helm, Enter sets course. Within 54 m at 8 m/s or less, tap M once. M again cancels. Stay still until secured.",
+        "PORT • P sails home. O docks within 99 m out of combat and sells cargo. G for market; W forward, A/D across. O casts off."
+      ],
+      "advice": {
+        "13-chart-enter": "← to helm, then Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "Iron run paid. G for upgrades or O to cast off.",
+        "26-offer": "Iron run paid. Upgrades: shipwright left, armourer centre."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "509 CR · 0 HOLD",
+      "reloaded": "399 CR · 0 HOLD",
+      "upgrade": "Hull plating 1 110 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "identicalInputControls": [
+        "current-iron-tszsp12d",
+        "current-detour-b_d33zou"
+      ]
+    },
+    {
+      "id": "current-detour-b_d33zou",
+      "host": "current-detour-b_d33zou/host.json",
+      "ui": "current-detour-b_d33zou/ui.json",
+      "version": "current",
+      "route": "detour",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 23,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls."
+      ],
+      "advice": {
+        "07-empty-stop": "P to sail back to Anchorage.",
+        "16-too-early": "O to dock at Anchorage for your first iron contract.",
+        "18-stopped": "P to sail back to Anchorage.",
+        "20-cancelled": "P to sail back to Anchorage.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "emptyBank": {
+        "wallet": "250 CR · 0 HOLD",
+        "log": "Base 0 cr · see Voyage log"
+      }
+    },
+    {
+      "id": "candidate-detour-a7665rwt",
+      "host": "candidate-detour-a7665rwt/host.json",
+      "ui": "candidate-detour-a7665rwt/ui.json",
+      "version": "candidate",
+      "route": "detour",
+      "start": {
+        "mode": "solo",
+        "crew": 3,
+        "design": 2,
+        "raid": false
+      },
+      "screenshots": 23,
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "guide": [
+        "TRADE • N selects ore. At the helm, Enter sets course. Within 54 m at 8 m/s or less, tap M once. M again cancels. Stay still until secured.",
+        "PORT • P sails home. O docks within 99 m out of combat and sells cargo. G for market; W forward, A/D across. O casts off."
+      ],
+      "advice": {
+        "07-empty-stop": "M to mine iron. Keep the ship still.",
+        "16-too-early": "Enter to set a course for the selected iron deposit.",
+        "18-stopped": "M to mine iron. Keep the ship still.",
+        "20-cancelled": "M to mine iron. Keep the ship still.",
+        "22-secured": "P to sail back to Anchorage.",
+        "24-bank": "G to enter the market and meet the factor.",
+        "26-offer": "D to move right to the factor."
+      },
+      "secured": "250 CR · 84 HOLD",
+      "docked": "334 CR · 0 HOLD",
+      "reloaded": "249 CR · 0 HOLD",
+      "upgrade": "Pressure suit 1 85 CR",
+      "browserErrors": [],
+      "portReleased": true,
+      "privateTreeRemoved": true,
+      "emptyBank": {
+        "wallet": "250 CR · 0 HOLD",
+        "log": "Base 0 cr · see Voyage log"
+      },
+      "identicalInputControls": [
+        "current-iron-tszsp12d",
+        "current-detour-b_d33zou"
+      ]
+    }
+  ]
+}

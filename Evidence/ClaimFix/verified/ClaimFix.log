@@ -1,0 +1,15 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\ClaimFix\\ClaimFix.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-k7743m_6\\b", "-o", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-k7743m_6\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.79
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-k7743m_6\\out\\ClaimFix.dll"]
+f300 winner nav=0 order=0 throttle=0.00, runner-up nav=0 order=0 throttle=0.00, escort nav=0 order=0 throttle=0.00, other nav=6 order=0 throttle=1.00
+PASS atomic depletion, scoped braking and handoff
+PASS last-tick stop preserves approach and a fresh takeover
+
+[run: PASS, exit 0]

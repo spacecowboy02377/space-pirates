@@ -1,0 +1,37 @@
+--- a/Tests/FinishFix/run.mjs
++++ b/Tests/FinishFix/run.mjs
+@@ -20,5 +20,5 @@
+ assert.equal(sha(ref),locked.sourceSHA);
+ const src=local(root,'Playtest/src');
+-const inputs=new Map(readdirSync(src).filter(k=>k.endsWith('.js')).map(k=>[k,readFileSync(join(src,k))]));
++const inputs=new Map(readdirSync(src).filter(k=>k.endsWith('.js')||k==='index.html'||k==='style.css').map(k=>[k,readFileSync(join(src,k))]));
+ if(red)assert.equal(sha(inputs.get('assets.js')),locked.sourceSHA,'--red is for the original loader only');
+ const temp=mkdtempSync(join(out,'.render-'));
+@@ -34,5 +34,5 @@
+  for(const [file,bytes] of inputs)writeFileSync(join(path,file),name==='before'&&file==='assets.js'?ref:bytes);
+  const site=await prepare(stage,path);
+- const mute=/\b[\w$]+\.begin\(\)(?=;if\()/g;
++ const mute=/(?<=\.prepare\([\w$]+\),)[\w$]+\.begin\(\)(?=\]\))/g;
+  assert.equal(site.probe.match(mute)?.length,1,'Flight audio startup changed');
+  site.probe=site.probe.replace(mute,'Promise.resolve()');
+@@ -77,5 +77,6 @@
+   assert.deepEqual(row.orders,plan.map(k=>data[k].key).filter(Boolean));
+   row.hashes=hashes;
+-  for(const [file,digest] of Object.entries(hashes))assert.equal(digest,manifest[file],file);
++  for(const file of ['index.html','style.css'])assert.equal(hashes[file],report.inputs[file],file);
++  for(const [file,digest] of Object.entries(hashes))if(file!=='index.html'&&file!=='style.css')assert.equal(digest,manifest[file],file);
+   assert.deepEqual(Object.keys(hashes).filter(k=>/^(surface|hull)\//.test(k)).sort(),Object.keys(manifest).filter(k=>/^(surface|hull)\//.test(k)).sort());
+  }finally{await context.close();write('result.json',report);}
+--- a/Tests/FinishFix/verify.mjs
++++ b/Tests/FinishFix/verify.mjs
+@@ -99,5 +99,9 @@
+  assert.notEqual(before.loader,after.loader);assert.notEqual(before.sourceBundle,after.sourceBundle);
+  assert.deepEqual(before.browser,after.browser);assert.deepEqual(before.hashes,after.hashes);
+- for(const [k,v] of Object.entries(before.hashes))assert.equal(manifest[k],v,k);
++ for(const k of ['index.html','style.css']){
++  assert.equal(report.inputs[k],sha(read(root,'Playtest/src',k)),k);
++  assert.equal(before.hashes[k],report.inputs[k],k);
++ }
++ for(const [k,v] of Object.entries(before.hashes))if(k!=='index.html'&&k!=='style.css')assert.equal(manifest[k],v,k);
+  assert.deepEqual(before.far,after.far);assert.deepEqual(before.orders,after.orders);
+  assert.equal(new Set(before.decodes).size,22);assert.deepEqual(before.decodes,after.decodes);

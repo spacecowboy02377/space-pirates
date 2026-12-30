@@ -1,0 +1,431 @@
+{
+  "changedPrivateArtifacts": {
+    "Art/FittedFleet/Far/05.glb": [
+      "cbcc7bc4a1545ab48a29fde71c5673cfc9ee0af5ef5c1094dc14bebcc4b3f745",
+      "f71817d991140e83caf662614fca9014d91e20e2f584a974b3515de07c28404a"
+    ],
+    "Art/FittedFleet/Far/24.glb": [
+      "867daca697c578ba653fa036dc6638d6c993e23630d277574432d81b5b294152",
+      "c390089780c23eb2020627e45d228888043af167bc18165af6b5490dd910b87d"
+    ],
+    "Art/ShipLOD/Fleet/05.bytes": [
+      "3f56560dd78edc32f7026b182ab10f5ceef3c6dbe7566709593049a1f38ed0e0",
+      "e07b2298011b3512c2c6d16e1227820f595fe8ec6d55bb4896908267816839e2"
+    ],
+    "Art/ShipLOD/Fleet/24.bytes": [
+      "2ea674943a9f4c9256c2fb055a386f88e71d9c0278edff1b292a83c0a131c134",
+      "8f96ca668f9df6c36e2333ed923bb7e8782c911f78e86c06a34d69aef3447c47"
+    ],
+    "Art/ShipLOD/Web/05.glb": [
+      "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "070caaba2e62f03486846340f0ec9fcb0931df54b0819735b3c043b2d4c4d709"
+    ],
+    "Art/ShipLOD/Web/24.glb": [
+      "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "86a1c21798fc6abae47118528790a4b42bfb3dbc415ceb88fa70b43564241b68"
+    ],
+    "Unity/Assets/Resources/FleetLOD/05.bytes": [
+      "3f56560dd78edc32f7026b182ab10f5ceef3c6dbe7566709593049a1f38ed0e0",
+      "e07b2298011b3512c2c6d16e1227820f595fe8ec6d55bb4896908267816839e2"
+    ],
+    "Unity/Assets/Resources/FleetLOD/24.bytes": [
+      "2ea674943a9f4c9256c2fb055a386f88e71d9c0278edff1b292a83c0a131c134",
+      "8f96ca668f9df6c36e2333ed923bb7e8782c911f78e86c06a34d69aef3447c47"
+    ]
+  },
+  "currentSlots": {
+    "_BaseColorMap": 322,
+    "_MaskMap": 322,
+    "_NormalMap": 322
+  },
+  "gainedValidity": 189,
+  "geometryPaintMatched": 8,
+  "grid": [
+    {
+      "probes": 676134,
+      "strong": 511545,
+      "strongInverted": 485,
+      "weakNegative": 47656
+    },
+    {
+      "probes": 676134,
+      "strong": 542603,
+      "strongInverted": 0,
+      "weakNegative": 714
+    }
+  ],
+  "harborPrimitives": 56,
+  "harborTriangles": 96896,
+  "harborVertices": 178394,
+  "legacyDouble": "Optional emission patch requires GetLinear and SetFloat in geometry-only doubles; unmodified gate passes for current + seam-only.",
+  "lostValidity": 1,
+  "lostValidityCases": [
+    [
+      {
+        "flightAxisCos": [
+          0.7489377765614879,
+          0.9503067932492562
+        ],
+        "id": "lod/05",
+        "mesh": "Stern_laminate",
+        "slot": 2,
+        "sourceGreen": -0.14664605188996105,
+        "triangle": 627,
+        "unityAxisCos": [
+          0.7489377831291055,
+          0.6181795989038193
+        ],
+        "uvErrorPx": 0.0,
+        "valid": true
+      },
+      {
+        "flightAxisCos": [
+          0.9327422600257914,
+          0.5010274363789391
+        ],
+        "id": "lod/05",
+        "mesh": "Stern_laminate",
+        "slot": 2,
+        "sourceGreen": -0.14664605188996105,
+        "triangle": 627,
+        "unityAxisCos": [
+          0.9327422606627798,
+          0.3523727394321388
+        ],
+        "uvErrorPx": 0.0,
+        "valid": false
+      }
+    ]
+  ],
+  "maskPixels": 6291456,
+  "measuredAssignmentSignatures": {
+    "mapped": 176,
+    "other": 1,
+    "plain-lit": 9,
+    "unlit": 13
+  },
+  "mixedW": [
+    716,
+    0
+  ],
+  "modeledEmissiveFailures": [
+    1356,
+    0
+  ],
+  "negativeDotAtProbe": [
+    212,
+    8
+  ],
+  "offcentreBow24": [
+    {
+      "dots": [
+        -0.6064659704502467,
+        0.5280955836029204,
+        -0.6064659655348006,
+        0.8440690271337815
+      ],
+      "facing": 0.8223659402440384,
+      "fileUV": [
+        0.29270834028720855,
+        0.9629242420196533
+      ],
+      "normalSignal": [
+        -0.012395631805354745,
+        0.057660317520300985,
+        0.9963484221813723
+      ],
+      "weights": [
+        0.05,
+        0.7,
+        0.25
+      ]
+    },
+    {
+      "dots": [
+        0.9161468663279408,
+        0.5698091472504785,
+        0.9161468632030401,
+        0.92578544530225
+      ],
+      "facing": 0.8223659402440384,
+      "fileUV": [
+        0.29270834028720855,
+        0.9629242420196533
+      ],
+      "normalSignal": [
+        -0.012395631805354745,
+        0.057660317520300985,
+        0.9963484221813723
+      ],
+      "weights": [
+        0.05,
+        0.7,
+        0.25
+      ]
+    }
+  ],
+  "order": [
+    "current",
+    "private"
+  ],
+  "otherFaces": [
+    {
+      "faces": 641342,
+      "gridFaces": 34452,
+      "positiveByBound": 606890,
+      "probes": 5891292,
+      "strong": 4079224,
+      "strongInverted": 1,
+      "weakNegative": 35102
+    },
+    {
+      "faces": 641342,
+      "gridFaces": 34452,
+      "positiveByBound": 606890,
+      "probes": 5891292,
+      "strong": 4079231,
+      "strongInverted": 0,
+      "weakNegative": 34932
+    }
+  ],
+  "peakTrialEmissionError": 8.649169771501874e-07,
+  "releaseMaterialScriptDrift": [],
+  "sameFaceRetest": [
+    {
+      "flightAxisCos": [
+        0.9110609952831606,
+        0.9085943688575786
+      ],
+      "id": "lod/05",
+      "mesh": "Bow_laminate",
+      "slot": 1,
+      "sourceGreen": 0.11099965493879571,
+      "triangle": 99,
+      "unityAxisCos": [
+        0.9110609950595012,
+        0.7804424188834624
+      ],
+      "uvErrorPx": 0.0,
+      "valid": true
+    },
+    {
+      "flightAxisCos": [
+        0.9578203379161704,
+        0.8981971001083631
+      ],
+      "id": "lod/05",
+      "mesh": "Bow_laminate",
+      "slot": 1,
+      "sourceGreen": -0.14694010971100346,
+      "triangle": 139,
+      "unityAxisCos": [
+        0.9578203387135411,
+        0.7777803612124422
+      ],
+      "uvErrorPx": 0.0,
+      "valid": true
+    },
+    {
+      "flightAxisCos": [
+        0.9334117677925056,
+        0.8805579608230264
+      ],
+      "id": "lod/05",
+      "mesh": "Bow_laminate",
+      "slot": 1,
+      "sourceGreen": -0.04484316217735862,
+      "triangle": 275,
+      "unityAxisCos": [
+        0.9334117641161263,
+        0.8952372867886366
+      ],
+      "uvErrorPx": 0.0,
+      "valid": true
+    },
+    {
+      "flightAxisCos": [
+        0.9320422449870144,
+        0.8813158539413696
+      ],
+      "id": "lod/05",
+      "mesh": "Bow_laminate",
+      "slot": 1,
+      "sourceGreen": -0.029475977856154523,
+      "triangle": 315,
+      "unityAxisCos": [
+        0.93204224478403,
+        0.8562658022977727
+      ],
+      "uvErrorPx": 0.0,
+      "valid": true
+    },
+    {
+      "flightAxisCos": [
+        0.9658267668310336,
+        0.8560818881081388
+      ],
+      "id": "lod/05",
+      "mesh": "Stern_laminate",
+      "slot": 2,
+      "sourceGreen": -0.16532099773153175,
+      "triangle": 628,
+      "unityAxisCos": [
+        0.9658267675212346,
+        0.7020786137675623
+      ],
+      "uvErrorPx": 0.0,
+      "valid": true
+    }
+  ],
+  "untestedOrWeak": [
+    {
+      "flightAxisCos": [
+        -0.06463049362118356,
+        0.9256212574114872
+      ],
+      "id": "lod/02",
+      "mesh": "Stern_laminate",
+      "slot": 2,
+      "sourceGreen": 0.04612056242767726,
+      "triangle": 1001,
+      "unityAxisCos": [
+        -0.06463049362351334,
+        0.8199711669420303
+      ],
+      "uvErrorPx": 1.9073486328125e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.06463049362118356,
+        0.9256212574114872
+      ],
+      "id": "lod/02",
+      "mesh": "Stern_laminate",
+      "slot": 2,
+      "sourceGreen": 0.04612056242767726,
+      "triangle": 1247,
+      "unityAxisCos": [
+        -0.06463049362351334,
+        0.8199711669420303
+      ],
+      "uvErrorPx": 1.9073486328125e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.022135711395227704,
+        0.9991329250274829
+      ],
+      "id": "lod/02",
+      "mesh": "AftSail_laminate",
+      "slot": 8,
+      "sourceGreen": 0.05165621810113352,
+      "triangle": 2032,
+      "unityAxisCos": [
+        -0.022135723524083564,
+        0.9985924823879583
+      ],
+      "uvErrorPx": 4.76837158203125e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.023006047455896572,
+        0.999007732334858
+      ],
+      "id": "lod/02",
+      "mesh": "AftSail_laminate",
+      "slot": 8,
+      "sourceGreen": 0.05165621810113352,
+      "triangle": 2146,
+      "unityAxisCos": [
+        -0.023006051186173437,
+        0.9978649227338774
+      ],
+      "uvErrorPx": 4.76837158203125e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.06171670927294459,
+        0.9080755479501933
+      ],
+      "id": "lod/24",
+      "mesh": "Bow_laminate",
+      "slot": 1,
+      "sourceGreen": 0.019030374482128076,
+      "triangle": 1455,
+      "unityAxisCos": [
+        -0.06171668175986525,
+        0.766365942306454
+      ],
+      "uvErrorPx": 5.7220458984375e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.20468123588503234,
+        0.7686141227172465
+      ],
+      "id": "lod/24",
+      "mesh": "Bow_laminate",
+      "slot": 1,
+      "sourceGreen": 0.07329020756570737,
+      "triangle": 1457,
+      "unityAxisCos": [
+        -0.20468122860256313,
+        0.3991409259954257
+      ],
+      "uvErrorPx": 5.7220458984375e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.0646219060420784,
+        0.9256236862965052
+      ],
+      "id": "lod/24",
+      "mesh": "Stern_laminate",
+      "slot": 2,
+      "sourceGreen": 0.04688358100806833,
+      "triangle": 1069,
+      "unityAxisCos": [
+        -0.06462191077559845,
+        0.8199755805442207
+      ],
+      "uvErrorPx": 5.7220458984375e-06,
+      "valid": false
+    },
+    {
+      "flightAxisCos": [
+        -0.06458508476749888,
+        0.9256231019607796
+      ],
+      "id": "lod/24",
+      "mesh": "Stern_laminate",
+      "slot": 2,
+      "sourceGreen": 0.04688358100806833,
+      "triangle": 1333,
+      "unityAxisCos": [
+        -0.06458508039110938,
+        0.8199843180986586
+      ],
+      "uvErrorPx": 5.7220458984375e-06,
+      "valid": false
+    }
+  ],
+  "validBoth": 2722,
+  "vertexCount": [
+    538297,
+    538838
+  ],
+  "wrongCorners": [
+    913,
+    0
+  ],
+  "wrongFaces": [
+    717,
+    0
+  ]
+}

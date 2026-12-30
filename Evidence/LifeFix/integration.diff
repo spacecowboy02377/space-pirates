@@ -1,0 +1,68 @@
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -32,4 +32,5 @@
+         int lastRoom=-1,lastHolder,lastSlot=-1;bool lastFocus,wasParked,wasDefending,wasInTray;
+         public OrbitalStage(Camera camera){
++            try {
+             this.camera=camera;fencing=new Fencing(kit);var sphere=kit.Globe(224);
+             planet=Body(sphere,"Earth",Orbit.Earth,.36f);cloud=Body(sphere,"Clouds",GlobePose.CloudRadius,.09f);
+@@ -47,4 +48,5 @@
+             cabin=kit.Fittings();weather=kit.Fittings(true);stations=new Stations(kit,cabin,weather);
+             market=Harbor.Create("Market");market.transform.SetParent(kit.root.transform,false);StallSigns.Attach(market);market.SetActive(false);
++            } catch { berth?.Dispose();kit.Dispose();throw; }
+         }
+         Transform FleetRoot(int id)=>fleet.TryGetValue(id,out var craft)?craft.root:null;
+@@ -83,5 +85,5 @@
+                 float eye=a==s?0:lastHolder==s.id&&lastRoom==(int)self.room?Vector3.Distance(camera.transform.position,P(a.p)):metres;
+                 if(!fleet.TryGetValue(a.id,out var craft)||craft.design!=a.design){
+-                    craft?.Dispose();fleet[a.id]=craft=new Craft(kit,a,eye>290);
++                    var next=new Craft(kit,a,eye>290);craft?.Dispose();fleet[a.id]=craft=next;
+                 }
+                 bool deck=a==s&&(ui.defending||self.room==Room.Deck||self.room==Room.Boarding);
+@@ -115,9 +117,9 @@
+                     if(item!=null)Obj.Destroy(item);people[p.id]=item=Harbor.Create(name);item.name=name;
+                 }
+-                Livery.Fit(item,p,w.Find(p.ship));
+                 var parent=port?market.transform:inside?cabin.transform:fleet[s.id].root;
+                 var local=new Vector3(p.x,inside||port?0:p.room==Room.Underbelly?-5:2.1f,p.z);
+                 var actor=item.transform;bool changed=actor.parent!=parent;
+                 if(changed)actor.SetParent(parent,false);
++                Livery.Fit(item,p,w.Find(p.ship));
+                 // Keep footsteps and weapon sockets in deck space, not in the orbiting world.
+                 actor.localPosition=changed||(actor.localPosition-local).sqrMagnitude>25?local:Vector3.Lerp(actor.localPosition,local,1-Exp(-dt*25));
+@@ -191,6 +193,9 @@
+         }
+         public void Dispose(){
+-            stations.Dispose();berth.Dispose();field.Reset();breach.Reset();cutter.Reset();fencing.Reset();
+-            grapnels.Reset();salvos.Reset();wreckage.Reset();slipstream.Dispose();
++            berth.Dispose();fencing.Reset();
++            if(kit.root!=null){
++                stations.Dispose();field.Reset();breach.Reset();cutter.Reset();
++                grapnels.Reset();salvos.Reset();wreckage.Reset();slipstream.Dispose();
++            }
+             foreach(var c in fleet.Values)c.Dispose();kit.Dispose();Livery.ClearCache();
+         }
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -25,10 +25,12 @@
+             public Craft(StageKit kit,Ship s,bool far){
+                 root=kit.Group(s.name+" / "+s.id).transform;design=s.design;
+-                Rig(far);wake=new IonWake(kit,model,s);
++                try { Rig(far);wake=new IonWake(kit,model,s); }
++                catch { Obj.Destroy(root.gameObject);throw; }
+             }
+             // Preserve the pose, repair sockets and actors when only the hull mesh changes.
+             void Rig(bool far){
+                 var vessel=FleetMesh.Create(design,far);
+-                if(!far)Heraldry.Attach(vessel,design);
++                try { if(!far)Heraldry.Attach(vessel,design); }
++                catch { Obj.Destroy(vessel);throw; }
+                 vessel.transform.SetParent(root,false);
+                 if(model!=null){
+@@ -61,5 +63,5 @@
+                 wake.Draw(s,dt);
+             }
+-            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}
++            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();if(root!=null){root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}}
+         }
+         GameObject droneTemplate;

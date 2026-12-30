@@ -1,0 +1,116 @@
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -120,13 +120,14 @@
+  if(bindings[e.code]||e.code.startsWith('Arrow')||['F2','Backspace','KeyV'].includes(e.code))e.preventDefault();
+  if(e.repeat)return;
+  if(e.code==='KeyE'&&state.ui.room!==1){e.preventDefault();press('use');return;}
+- held.add(e.code);
++ held.add(e.code);if(axes.has(e.code))sendMovement(performance.now());
+  if(bindings[e.code])press(bindings[e.code]);else if(e.code==='KeyY')mouseTrack=!mouseTrack;
+  else if(e.code==='KeyV'&&state.online)sound.push();else if(e.code==='F2'){$('hud').hidden=!$('hud').hidden;$('scope').hidden=$('hud').hidden;}
+  else if(e.code==='Backspace')trim.x=trim.y=0;
+ });
+-window.addEventListener('keyup',e=>{held.delete(e.code);if(e.code==='KeyV')sound.release();});
++window.addEventListener('keyup',e=>{if(held.delete(e.code)&&axes.has(e.code))sendMovement(performance.now());if(e.code==='KeyV')sound.release();});
+ window.addEventListener('blur',resetInput);
++document.addEventListener('visibilitychange',()=>{if(document.hidden)resetInput();});
+ window.addEventListener('pagehide',({persisted})=>{
+  const socket=ws;if(!socket)return;
+  // A cached page may return, but its old bridge and match cannot.
+@@ -136,13 +137,20 @@
+ $('join').onchange=()=>modeSelect(mode);$('commission').onsubmit=launch;
+ $('launch').disabled=true;$('callsign').value=localStorage.getItem('sc-client')||'Rook';
+ const axis=(a,b)=>Number(held.has(b))-Number(held.has(a));
++const axes=new Set(['KeyA','KeyD','KeyS','KeyW','KeyQ','KeyE']);
++function sendMovement(now){
++  if(!inGame||pause||document.hidden||!state?.ui)return;
++  const x=axis('KeyA','KeyD'),z=axis('KeyS','KeyW'),y=state.ui.room===1?axis('KeyQ','KeyE'):0,code=`${x}/${y}/${z}`;
++  if(fixed!==code||now>=moveAt&&(x||y||z)){send({op:'move',x,y,z});moveAt=now+78;fixed=code;}
++}
++// Renew the 12-tick helm lease even when rendering is throttled. Never renew a hidden page.
++setInterval(()=>{if(held.size)sendMovement(performance.now());},80);
+ function frame(now){
+  requestAnimationFrame(frame);delta=Math.min(.14,(now-lastTime)/1000);lastTime=now;
+  if(!inGame||!scene||!state?.ui)return;
+  if(!pause){
+   trim.x=Math.max(-1,Math.min(1,trim.x+delta*axis('ArrowLeft','ArrowRight')));trim.y=Math.max(-1,Math.min(1,trim.y+delta*axis('ArrowDown','ArrowUp')));
+-  const x=axis('KeyA','KeyD'),z=axis('KeyS','KeyW'),y=state.ui.room===1?axis('KeyQ','KeyE'):0,code=`${x}/${y}/${z}`;
+-  if(fixed!==code||now>=moveAt&&(x||y||z)){send({op:'move',x,y,z});moveAt=now+78;fixed=code;}
++  sendMovement(now);
+   if(uiRefresh||now-hudTime>80){readout.paint(state,ship,hand,sound.status,fps,trim);uiRefresh=false;hudTime=now;}
+  }
+  if(!pause||state.online){
+--- a/Unity/Assets/Scripts/Simulation/Damage.cs
++++ b/Unity/Assets/Scripts/Simulation/Damage.cs
+@@ -91,8 +91,9 @@
+                 p.delay=Max(0,p.delay-Dt);
+                 if(p.hp<=0){RespawnTick(p);continue;}
+                 if(p.Outside()){
+-                    p.tank=Max(0,p.tank-Dt);
+-                    if(p.tank==0){p.hp=Max(0,p.hp-26*Dt);if(p.hp==0)Fallen(p,null);}
++                    // Spend a whole tick of air before damaging the first uncovered tick.
++                    if(p.tank>0)p.tank=Max(0,Round(p.tank*30)-1)/30f;
++                    else{p.hp=Max(0,p.hp-26*Dt);if(p.hp==0)Fallen(p,null);}
+                 }else if(Find(On(p))?.air>0)p.tank=Min(p.TankSize(),p.tank+Dt*10);
+             }
+             for(int i=holes.Count-1;i>=0;i--){
+--- a/Playtest/Host/Bridge.cs
++++ b/Playtest/Host/Bridge.cs
+@@ -183,30 +183,42 @@
+             }
+         }catch(JsonException){Note("Invalid control message");}
+     }
+-    async Task Frame(CancellationToken ct){
++    Task Frame(CancellationToken ct){
+         var data=new {ui=panel?.View(),world=game?.State,id=game?.Id??0,online=game!=null&&!solo,host=game?.Hosting??false,channels=game?.Connections??0,
+             status,version,notice=game?.Notice??"",signal=game?.NoticeId??0,paused};
+-        await ws.SendAsync(Encoding.UTF8.GetBytes(Codec.Print(data)),WebSocketMessageType.Text,true,ct);dirty=0;
++        dirty=0;
++        return ws.SendAsync(Encoding.UTF8.GetBytes(Codec.Print(data)),WebSocketMessageType.Text,true,ct);
+     }
+     public async Task Serve(CancellationToken cancelled){
+         using var cancel=CancellationTokenSource.CreateLinkedTokenSource(cancelled);var ct=cancel.Token;
++        Task pending=Task.CompletedTask;
+         var receiving=Read(ct);using var timer=new PeriodicTimer(TimeSpan.FromMilliseconds(10));
+         var watch=Stopwatch.StartNew();double at=0,owed=0,frame=-1;int sent=-1,notice=-1;
+         try{
+             while(await timer.WaitForNextTickAsync(ct)&&!receiving.IsCompleted&&ws.State==WebSocketState.Open){
++                var previous=game;bool wasPaused=paused;
+                 for(int i=0;i<60&&input.Reader.TryRead(out var packet);i++)Dispatch(packet);
+ #if DIRECT
+                 net?.Poll();
+                 if(net!=null&&net.Error!=""&&net.Error!=lastError){lastError=net.Error;Note(lastError);}
+ #endif
+-                var now=watch.Elapsed.TotalSeconds;owed+=Math.Min(.24,now-at);at=now;
+-                while(owed>=World.Dt){if(game!=null&&!paused)game.Tick();owed-=World.Dt;}
++                var now=watch.Elapsed.TotalSeconds;
++                if(game!=previous)owed=0;
++                else if(game?.Hosting==true&&!wasPaused)owed+=now-at;
++                at=now;
++                // Limit CPU per pump, not elapsed time. Pause retains only active debt.
++                for(int step=0;!paused&&step<8&&owed>=World.Dt;step++){game.Tick();owed-=World.Dt;}
+                 if(game!=null&&game.NoticeId!=notice){notice=game.NoticeId;dirty=1;}
+                 if(game?.Self!=null&&status=="Joining the crew…")Note("");
++                // Only one send may be active; coalesce unsent views, never queue a world per tick.
++                if(!pending.IsCompleted)continue;
++                await pending;
+                 if((dirty==1||game?.State!=null&&sent!=game.State.frame||now-frame>1)&&now-frame>.025){
+-                    await Frame(ct);sent=game?.State?.frame??-1;frame=now;
++                    pending=Frame(ct);sent=game?.State?.frame??-1;frame=now;
+                 }
+-                while(voice.TryDequeue(out var b))await ws.SendAsync(b,WebSocketMessageType.Binary,true,ct);
++                while(pending.IsCompleted&&voice.Count!=0){
++                    await pending;pending=ws.SendAsync(voice.Dequeue(),WebSocketMessageType.Binary,true,ct);
++                }
+             }
+             // Complete commands queued before an orderly close, never after a transport reset.
+             if(ws.State==WebSocketState.CloseReceived){
+@@ -214,7 +226,7 @@
+                 while(input.Reader.TryRead(out var packet))Dispatch(packet);
+             }
+         }finally{
+-            cancel.Cancel();Close();try{await receiving;}catch(OperationCanceledException){}
++            cancel.Cancel();Close();try{await Task.WhenAll(receiving,pending);}catch(OperationCanceledException){}
+         }
+     }
+ }

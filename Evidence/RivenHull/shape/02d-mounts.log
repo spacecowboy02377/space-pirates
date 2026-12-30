@@ -1,0 +1,53 @@
+2 {
+  vertices: 5376,
+  triangles: 2688,
+  maxMetres: 0.000008821487426757812,
+  maxUV: 0.000001430511474609375,
+  minimumArea: 0.003136012002754833
+} seated [ 18, 18, 18, 18 ] bytes 1273224 released 40
+5 {
+  vertices: 5312,
+  triangles: 2656,
+  maxMetres: 0.000008369307193025638,
+  maxUV: 0.0000014901161193847656,
+  minimumArea: 0.002941798287362714
+} seated [ 17, 18, 18, 18 ] bytes 1421056 released 40
+10 {
+  vertices: 5568,
+  triangles: 2784,
+  maxMetres: 0.000009834630921904723,
+  maxUV: 0.0000012516975402832031,
+  minimumArea: 0.003016237503213031
+} seated [ 18, 18, 17, 18 ] bytes 1653912 released 40
+24 {
+  vertices: 5824,
+  triangles: 2912,
+  maxMetres: 0.000011466421753321694,
+  maxUV: 0.0000015497207641601562,
+  minimumArea: 0.0029378522785290114
+} seated [ 12, 13, 12, 12 ] bytes 1297508 released 40
+node:internal/process/esm_loader:34
+      internalBinding('errors').triggerUncaughtException(
+                                ^
+
+AssertionError [ERR_ASSERTION]: No free-floating braces or redundant static buffers
+    at file:///D:/space%20pirates/Tests/RivenHull/register.mjs:119:8 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    '02: duplicated 903036 B of immutable iron attributes',
+    'unseated at 7, n -1: 19',
+    '05: duplicated 1017576 B of immutable iron attributes',
+    'unseated at -7, n -1: 19',
+    '10: duplicated 1197840 B of immutable iron attributes',
+    'unseated at 7, n -1: 2,5,7,9,13,19',
+    'unseated at 7, n 1: 2,5,7,9,13',
+    'unseated at -7, n -1: 2,5,7,9,13,15',
+    'unseated at -7, n 1: 2,5,7,9,13,15',
+    '24: duplicated 910632 B of immutable iron attributes'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual'
+}
+
+Node.js v20.11.0

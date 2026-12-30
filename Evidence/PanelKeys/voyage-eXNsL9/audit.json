@@ -1,0 +1,119 @@
+{
+  "mode": "voyage",
+  "origin": "http://127.0.0.1:39492",
+  "keys": [
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Space",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Enter",
+      0
+    ],
+    [
+      "Enter",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Enter",
+      0
+    ],
+    [
+      "Tab",
+      0
+    ],
+    [
+      "Enter",
+      0
+    ],
+    [
+      "i",
+      0
+    ],
+    [
+      "Shift+Tab",
+      0
+    ]
+  ],
+  "commands": [
+    {
+      "op": "start",
+      "mode": "solo",
+      "raid": false
+    },
+    {
+      "op": "move",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "op": "press",
+      "key": "tab:2",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "op": "press",
+      "key": "tab:1",
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "checks": [],
+  "errors": [],
+  "sha256": {
+    "/": "912f48f9935692f1a9ce4ab367b7938bc3c8c1cd2a228b7407be0e0b102a125d",
+    "/style.css": "3ca8ee5395645f68d2f288672e1b96d6b4de6f88eab340e34c6cd1a15d3e47dd",
+    "/flight.js": "6060ad929f1268b7f2a4467d9b7f0dd8db1ea4ea81793863d6b7a94f6d8a8e0f",
+    "/pcm.js": "aa43b583cb218f619e2f30e7154ea8f6af54273bf721e641946a09d259539146",
+    "dll": "37448499d024f00db23f93d308be66122bff1f6487f6f3557e58563868a1b016"
+  },
+  "chrome": "159.0.8154.113",
+  "failure": "AssertionError [ERR_ASSERTION]: Shift+Tab must enter the open Stations tray, not chart a course",
+  "released": true
+}

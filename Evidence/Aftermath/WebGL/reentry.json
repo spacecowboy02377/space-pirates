@@ -1,0 +1,2800 @@
+{
+ "managed": {
+  "stage": "Evidence/Builds/Stage-P",
+  "dll": "d10e90dd3c9f0ed2e0c763b70b35e6ee7aa8f5588d986fc58dec5a020959617c",
+  "js": "9fcab9d22f70ebb74521d30b8d0d3379d459346a2dfb3302669dd2f4233f1482",
+  "fixture": "a8e613d138543e625cb4f3c146fcda6b92bf51adaa12d60e2df2eb2debd659b6",
+  "gzip": "10a58448203c69b01b4a9770f72aad3adcbbc584c7781d98ea5d456971ba5778",
+  "rows": 300
+ },
+ "client": "995947264ea521fcb2e2c7277919485e4e370fded14a131f65a9d17096748819",
+ "records": [
+  {
+   "name": "hit",
+   "view": "eye",
+   "tag": "age153",
+   "id": 1,
+   "frame": 453,
+   "mode": 3,
+   "air": 91.83828,
+   "hull": 0,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1252.1237,
+    2.53363
+   ],
+   "screen": [
+    338.67,
+    242.87,
+    true
+   ],
+   "range": 206.82201493376618,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": true,
+   "oldDraws": 46,
+   "subjectDraws": 46,
+   "hulls": [
+    1
+   ],
+   "panels": 0,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 0,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1246.95929,
+      17.92298
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      3.83607,
+      1249.59496,
+      25.10155
+     ],
+     "screen": [
+      270.8,
+      253.81,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      5.73322,
+      1246.99046,
+      2.52325
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      10.00393,
+      1245.3483,
+      -4.73871
+     ],
+     "screen": [
+      363.21,
+      262.38,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      8.64457,
+      1247.01123,
+      -7.74324
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      12.65282,
+      1247.73371,
+      -27.95503
+     ],
+     "screen": [
+      431.11,
+      252.21,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      7.3011,
+      1246.99046,
+      2.52325
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      3.97726,
+      1249.99713,
+      -17.34748
+     ],
+     "screen": [
+      396.71,
+      246.46,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      2.36407,
+      1247.02162,
+      -12.87649
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      1.36414,
+      1251.80546,
+      -32.23491
+     ],
+     "screen": [
+      435.64,
+      239.38,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -3.73655,
+      1263.899,
+      17.95726
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      -3.69964,
+      1262.80784,
+      26.94085
+     ],
+     "screen": [
+      263.89,
+      215.09,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -7.99806,
+      1263.95094,
+      -7.70897
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      -9.34529,
+      1267.04344,
+      -10.11499
+     ],
+     "screen": [
+      369.78,
+      200.79,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "hit",
+   "view": "eye",
+   "tag": "returned",
+   "id": 69,
+   "frame": 454,
+   "mode": 0,
+   "air": 100,
+   "hull": 100,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": true,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    69
+   ],
+   "panels": 6,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 0,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1248.55556,
+      6.99647
+     ],
+     "screen": [
+      326.67,
+      254.16,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1245.66,
+      -7
+     ],
+     "screen": [
+      367.63,
+      259.93,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1248.78572,
+      -19.99429
+     ],
+     "screen": [
+      404.64,
+      249.56,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1246.145,
+      -20
+     ],
+     "screen": [
+      402.73,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1248.32,
+      -19.895
+     ],
+     "screen": [
+      402.26,
+      250.37,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      8.76661
+     ],
+     "screen": [
+      320.45,
+      243.67,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      -3.48196
+     ],
+     "screen": [
+      356.12,
+      242.04,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "hit",
+   "view": "eye",
+   "tag": "fresh",
+   "id": 69,
+   "frame": 820,
+   "mode": 0,
+   "air": 100,
+   "hull": 100,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    69
+   ],
+   "panels": 6,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 0,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1248.55556,
+      6.99647
+     ],
+     "screen": [
+      326.67,
+      254.16,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1245.66,
+      -7
+     ],
+     "screen": [
+      367.63,
+      259.93,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1248.78572,
+      -19.99429
+     ],
+     "screen": [
+      404.64,
+      249.56,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1246.145,
+      -20
+     ],
+     "screen": [
+      402.73,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1248.32,
+      -19.895
+     ],
+     "screen": [
+      402.26,
+      250.37,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      8.76661
+     ],
+     "screen": [
+      320.45,
+      243.67,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      -3.48196
+     ],
+     "screen": [
+      356.12,
+      242.04,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "hit",
+   "view": "eye",
+   "tag": "fresh-hit",
+   "id": 69,
+   "frame": 831,
+   "mode": 0,
+   "air": 99.944664,
+   "hull": 38,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 66,
+   "hulls": [
+    69
+   ],
+   "panels": 6,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [
+    {
+     "hole": 75,
+     "zone": 1,
+     "worker": 0,
+     "point": [
+      -5,
+      1249.80127,
+      -0.89776
+     ],
+     "submitted": 10,
+     "anchorError": null
+    },
+    {
+     "hole": 78,
+     "zone": 1,
+     "worker": 0,
+     "point": [
+      -5,
+      1249.81016,
+      -0.21778
+     ],
+     "submitted": 10,
+     "anchorError": null
+    }
+   ],
+   "scarMap": 2,
+   "scarDraws": 20,
+   "breach": 1,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 36,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1248.55556,
+      6.99647
+     ],
+     "screen": [
+      326.67,
+      254.16,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1245.66,
+      -7
+     ],
+     "screen": [
+      367.63,
+      259.93,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1248.78572,
+      -19.99429
+     ],
+     "screen": [
+      404.64,
+      249.56,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1246.145,
+      -20
+     ],
+     "screen": [
+      402.73,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1248.32,
+      -19.895
+     ],
+     "screen": [
+      402.26,
+      250.37,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      8.76661
+     ],
+     "screen": [
+      320.45,
+      243.67,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      -3.48196
+     ],
+     "screen": [
+      356.12,
+      242.04,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "hit",
+   "view": "eye",
+   "tag": "again",
+   "id": 69,
+   "frame": 838,
+   "mode": 3,
+   "air": 99.61265,
+   "hull": 0,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    69
+   ],
+   "panels": 0,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 152,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1249.96667,
+      0.1
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.71617,
+      1248.54927,
+      7.0959
+     ],
+     "screen": [
+      326.38,
+      254.2,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.03723,
+      1249.96667,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.46787,
+      1245.64056,
+      -7.00346
+     ],
+     "screen": [
+      367.66,
+      259.99,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.05613,
+      1249.96667,
+      -0.06667
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.93742,
+      1248.76352,
+      -20.06241
+     ],
+     "screen": [
+      404.86,
+      249.62,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.04741,
+      1249.96667,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.24675,
+      1246.14544,
+      -20.00614
+     ],
+     "screen": [
+      402.75,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.01535,
+      1249.96667,
+      -0.1
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0.0084,
+      1248.32647,
+      -19.99832
+     ],
+     "screen": [
+      402.55,
+      250.34,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.02426,
+      1250.07667,
+      0.1
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.62072,
+      1252.20678,
+      8.87174
+     ],
+     "screen": [
+      320.13,
+      243.52,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.05194,
+      1250.07667,
+      -0.06667
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.58382,
+      1252.24031,
+      -3.54259
+     ],
+     "screen": [
+      356.27,
+      241.77,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [
+    69
+   ],
+   "fragmentIndices": 2064,
+   "plateCenter": [
+    -0.02309,
+    1249.5625,
+    -0.14586
+   ],
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "hit",
+   "view": "eye",
+   "tag": "again3",
+   "id": 69,
+   "frame": 841,
+   "mode": 3,
+   "air": 99.61265,
+   "hull": 0,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    69
+   ],
+   "panels": 0,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 151,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1249.86667,
+      0.39999
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.7422,
+      1248.53074,
+      7.39433
+     ],
+     "screen": [
+      325.48,
+      254.3,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.14891,
+      1249.86667,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.62389,
+      1245.58256,
+      -7.01374
+     ],
+     "screen": [
+      367.74,
+      260.18,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.22453,
+      1249.86667,
+      -0.26666
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      5.09597,
+      1248.69695,
+      -20.2668
+     ],
+     "screen": [
+      405.51,
+      249.79,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.18964,
+      1249.86667,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.17695,
+      1246.14773,
+      -20.02421
+     ],
+     "screen": [
+      402.83,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.0614,
+      1249.86667,
+      -0.39999
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0.03359,
+      1248.34611,
+      -20.30779
+     ],
+     "screen": [
+      403.4,
+      250.24,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.09705,
+      1250.30666,
+      0.39999
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.53633,
+      1252.37701,
+      9.18688
+     ],
+     "screen": [
+      319.16,
+      243.07,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.20774,
+      1250.30666,
+      -0.26666
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.38862,
+      1252.51067,
+      -3.72416
+     ],
+     "screen": [
+      356.7,
+      240.98,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [
+    69
+   ],
+   "fragmentIndices": 2064,
+   "plateCenter": [
+    -0.02098,
+    1249.559,
+    -0.14265
+   ],
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "air",
+   "view": "eye",
+   "tag": "age153",
+   "id": 1,
+   "frame": 1559,
+   "mode": 4,
+   "air": 0,
+   "hull": 14,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1252.1237,
+    2.53414
+   ],
+   "screen": [
+    338.67,
+    242.87,
+    true
+   ],
+   "range": 206.82199042528265,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": true,
+   "oldDraws": 46,
+   "subjectDraws": 46,
+   "hulls": [
+    1
+   ],
+   "panels": 0,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 0,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1250.66511,
+      9.52767
+     ],
+     "screen": [
+      318.67,
+      248.41,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1247.79788,
+      -4.47463
+     ],
+     "screen": [
+      360.08,
+      254.31,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1250.94989,
+      -17.46257
+     ],
+     "screen": [
+      397.27,
+      243.85,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1248.30919,
+      -17.47362
+     ],
+     "screen": [
+      395.55,
+      250.71,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1250.48397,
+      -17.36422
+     ],
+     "screen": [
+      395.05,
+      244.79,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1254.25595,
+      11.30508
+     ],
+     "screen": [
+      312.52,
+      237.97,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1252.1237,
+      2.53414
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1254.28074,
+      -0.94347
+     ],
+     "screen": [
+      348.49,
+      236.36,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "air",
+   "view": "eye",
+   "tag": "returned",
+   "id": 65,
+   "frame": 1560,
+   "mode": 0,
+   "air": 100,
+   "hull": 100,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": true,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    65
+   ],
+   "panels": 6,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 0,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1248.55556,
+      6.99647
+     ],
+     "screen": [
+      326.67,
+      254.16,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1245.66,
+      -7
+     ],
+     "screen": [
+      367.63,
+      259.93,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1248.78572,
+      -19.99429
+     ],
+     "screen": [
+      404.64,
+      249.56,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1246.145,
+      -20
+     ],
+     "screen": [
+      402.73,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1248.32,
+      -19.895
+     ],
+     "screen": [
+      402.26,
+      250.37,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      8.76661
+     ],
+     "screen": [
+      320.45,
+      243.67,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      -3.48196
+     ],
+     "screen": [
+      356.12,
+      242.04,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "air",
+   "view": "eye",
+   "tag": "fresh",
+   "id": 65,
+   "frame": 1926,
+   "mode": 0,
+   "air": 100,
+   "hull": 100,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    65
+   ],
+   "panels": 6,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 0,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1248.55556,
+      6.99647
+     ],
+     "screen": [
+      326.67,
+      254.16,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1245.66,
+      -7
+     ],
+     "screen": [
+      367.63,
+      259.93,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1248.78572,
+      -19.99429
+     ],
+     "screen": [
+      404.64,
+      249.56,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1246.145,
+      -20
+     ],
+     "screen": [
+      402.73,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1248.32,
+      -19.895
+     ],
+     "screen": [
+      402.26,
+      250.37,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      8.76661
+     ],
+     "screen": [
+      320.45,
+      243.67,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      -3.48196
+     ],
+     "screen": [
+      356.12,
+      242.04,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "air",
+   "view": "eye",
+   "tag": "fresh-hit",
+   "id": 65,
+   "frame": 1937,
+   "mode": 0,
+   "air": 99.944664,
+   "hull": 38,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 66,
+   "hulls": [
+    65
+   ],
+   "panels": 6,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [
+    {
+     "hole": 71,
+     "zone": 1,
+     "worker": 0,
+     "point": [
+      -5,
+      1250.18128,
+      -0.55452
+     ],
+     "submitted": 10,
+     "anchorError": null
+    },
+    {
+     "hole": 74,
+     "zone": 1,
+     "worker": 0,
+     "point": [
+      -5,
+      1250.17826,
+      0.05898
+     ],
+     "submitted": 10,
+     "anchorError": null
+    }
+   ],
+   "scarMap": 2,
+   "scarDraws": 20,
+   "breach": 1,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 36,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.70712,
+      1248.55556,
+      6.99647
+     ],
+     "screen": [
+      326.67,
+      254.16,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.4158,
+      1245.66,
+      -7
+     ],
+     "screen": [
+      367.63,
+      259.93,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.88451,
+      1248.78572,
+      -19.99429
+     ],
+     "screen": [
+      404.64,
+      249.56,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.27,
+      1246.145,
+      -20
+     ],
+     "screen": [
+      402.73,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0,
+      1248.32,
+      -19.895
+     ],
+     "screen": [
+      402.26,
+      250.37,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      8.76661
+     ],
+     "screen": [
+      320.45,
+      243.67,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0,
+      1250,
+      0
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.64885,
+      1252.15,
+      -3.48196
+     ],
+     "screen": [
+      356.12,
+      242.04,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [],
+   "fragmentIndices": 0,
+   "plateCenter": null,
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "air",
+   "view": "eye",
+   "tag": "again",
+   "id": 65,
+   "frame": 1944,
+   "mode": 3,
+   "air": 99.61265,
+   "hull": 0,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    65
+   ],
+   "panels": 0,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 152,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1249.96667,
+      0.1
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.71617,
+      1248.54927,
+      7.0959
+     ],
+     "screen": [
+      326.38,
+      254.2,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.03723,
+      1249.96667,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.46787,
+      1245.64056,
+      -7.00346
+     ],
+     "screen": [
+      367.66,
+      259.99,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.05613,
+      1249.96667,
+      -0.06667
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      4.93742,
+      1248.76352,
+      -20.06241
+     ],
+     "screen": [
+      404.86,
+      249.62,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.04741,
+      1249.96667,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.24675,
+      1246.14544,
+      -20.00614
+     ],
+     "screen": [
+      402.75,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.01535,
+      1249.96667,
+      -0.1
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0.0084,
+      1248.32647,
+      -19.99832
+     ],
+     "screen": [
+      402.55,
+      250.34,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.02426,
+      1250.07667,
+      0.1
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.62072,
+      1252.20678,
+      8.87174
+     ],
+     "screen": [
+      320.13,
+      243.52,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.05194,
+      1250.07667,
+      -0.06667
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.58382,
+      1252.24031,
+      -3.54259
+     ],
+     "screen": [
+      356.27,
+      241.77,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [
+    65
+   ],
+   "fragmentIndices": 2064,
+   "plateCenter": [
+    -0.03882,
+    1249.51956,
+    -0.14726
+   ],
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  },
+  {
+   "name": "air",
+   "view": "eye",
+   "tag": "again3",
+   "id": 65,
+   "frame": 1947,
+   "mode": 3,
+   "air": 99.61265,
+   "hull": 0,
+   "velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "room": 1,
+   "aboard": 0,
+   "stray": {
+    "scars": 0,
+    "people": 0,
+    "jets": 0
+   },
+   "subject": [
+    0,
+    1250,
+    0
+   ],
+   "screen": [
+    346.34,
+    248.5,
+    true
+   ],
+   "range": 207.0275053935103,
+   "model": "full",
+   "far": false,
+   "changed": false,
+   "oldModelVisible": false,
+   "oldAttached": false,
+   "oldDraws": 0,
+   "subjectDraws": 46,
+   "hulls": [
+    65
+   ],
+   "panels": 0,
+   "cut": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "scars": [],
+   "scarMap": 0,
+   "scarDraws": 0,
+   "breach": 0,
+   "crew": [
+    {
+     "who": 2,
+     "owner": 34,
+     "point": [
+      164.27318,
+      1252.08216,
+      -10
+     ],
+     "screen": [
+      594.61,
+      283.82,
+      true
+     ],
+     "error": 0,
+     "attached": true,
+     "submitted": 12
+    }
+   ],
+   "jets": [],
+   "looseJets": 0,
+   "grapple": 0,
+   "weather": 0,
+   "sparkCount": 151,
+   "sections": [
+    {
+     "pivot": [
+      0,
+      1249.86667,
+      0.39999
+     ],
+     "mesh": "Bow_brass",
+     "vertex": [
+      4.7422,
+      1248.53074,
+      7.39433
+     ],
+     "screen": [
+      325.48,
+      254.3,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.14891,
+      1249.86667,
+      0
+     ],
+     "mesh": "Hull_iron",
+     "vertex": [
+      2.62389,
+      1245.58256,
+      -7.01374
+     ],
+     "screen": [
+      367.74,
+      260.18,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.22453,
+      1249.86667,
+      -0.26666
+     ],
+     "mesh": "Stern_brass",
+     "vertex": [
+      5.09597,
+      1248.69695,
+      -20.2668
+     ],
+     "screen": [
+      405.51,
+      249.79,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.18964,
+      1249.86667,
+      0
+     ],
+     "mesh": "Keel_iron",
+     "vertex": [
+      -0.17695,
+      1246.14773,
+      -20.02421
+     ],
+     "screen": [
+      402.83,
+      256.25,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      0.0614,
+      1249.86667,
+      -0.39999
+     ],
+     "mesh": "Drive_iron",
+     "vertex": [
+      0.03359,
+      1248.34611,
+      -20.30779
+     ],
+     "screen": [
+      403.4,
+      250.24,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.09705,
+      1250.30666,
+      0.39999
+     ],
+     "mesh": "ForeSail_brass",
+     "vertex": [
+      0.53633,
+      1252.37701,
+      9.18688
+     ],
+     "screen": [
+      319.16,
+      243.07,
+      true
+     ]
+    },
+    {
+     "pivot": [
+      -0.20774,
+      1250.30666,
+      -0.26666
+     ],
+     "mesh": "AftSail_brass",
+     "vertex": [
+      0.38862,
+      1252.51067,
+      -3.72416
+     ],
+     "screen": [
+      356.7,
+      240.98,
+      true
+     ]
+    }
+   ],
+   "fragmentIds": [
+    65
+   ],
+   "fragmentIndices": 2064,
+   "plateCenter": [
+    -0.03691,
+    1249.51613,
+    -0.1441
+   ],
+   "camera": [
+    206.50556,
+    1257.58321,
+    12.58324
+   ],
+   "look": [
+    -0.95451,
+    -0.08446,
+    -0.28598
+   ],
+   "tracking": false,
+   "lock": 38,
+   "gunFocus": 0,
+   "focus": "sky",
+   "rescue": false,
+   "canReturn": false,
+   "returnPress": 0
+  }
+ ],
+ "errors": []
+}

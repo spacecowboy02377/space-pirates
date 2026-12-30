@@ -1,0 +1,420 @@
+SDK 8.0.408
+Fleet.cs sha256 fd6f0c29e39bb34c918ad0fd9db8c5d0256857bb303ff82b9dd997f6610567d7
+Guns.cs sha256 49725059469e50eab75fbca83d8b7c6f5f895471de0bc8ad3b1a594d2a005a1f
+== MountLock ==
+PASS gun:0 round 0: no relay at 0t or 107t; second shot at 108t
+PASS gun:2 round 1: no relay at 0t or 203t; second shot at 204t
+PASS gun:4 round 2: no relay at 0t or 32t; second shot at 33t
+PASS gun:6 round 3: no relay at 0t or 92t; second shot at 93t
+PASS look:0 round 2: no relay at 0t or 32t; second shot at 33t
+PASS radial trim: lance, four gun types and lookout; diagonal, asymmetric, axial and partial input
+PASS impact: gunner #2 after relief by #3, hull 76
+PASS flare: gunner #2 after relief by #3, hull 100
+PASS miss: gunner #2 after relief by #3, hull 100
+PASS watch → human → human → watch: launch at +0/108/312t; watch installed and robot sealed in combat
+PASS fresh relief fired pistol and blade at a hot post; revived gunner waited for second missile until +408t
+PASS reconnect, longer of hand/post, independent lookout/mark/field/lance, dock denial, restock and cast off; ledger unchanged
+PASS capture: inherited missile lock until +204t; same post on the rescue hull independently usable
+PASS split and relaunch before old missile lock elapsed: fresh hull and gunner fired immediately
+PASS 457.9m: wrong arc denied, repeater and laser in flight from same post after +33t, two distinct receipts
+== PayAudit ==
+lookout denied, mark+batteries allowed at 213.1m; 70 rounds, empty blocked, lance independent, dock restocked; gun+lance denied at 568.4m
+PASS range
+  guarded one muzzle at frame 186: 1 cannons, 69 ammo; same hand switching guns denied
+PASS rotation
+  n=12 bots=0 helm/gun/look=0/8/4 first(lance/port/look)=0/4/4 arc-denied=4 ammo-used=8 split=9t dock=961t ship=48.70cr/min avg=4.06/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=none
+PASS posts
+  last hand alone mined twice: first=[16,16,16,16,16,15,15,15,15,15,15,15] second=[16,16,16,16,16,15,15,15,15,15,15,15] cumulative=[32,32,32,32,32,30,30,30,30,30,30,30]
+PASS repeat
+  guarded via Instruments only: 1 cannons on Port 1 over 33t before first reload; screened, no salvage
+PASS relay
+  relaunch requested by #1; old wallets/equipment retained; next sale=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS first-relaunch
+  relaunch requested by #12; old wallets/equipment retained; next sale=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS last-relaunch
+  n=3 bots=9 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1069t ship=43.78cr/min avg=14.59/hand shares=[9,9,8] medbay=none
+PASS hired
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=1516t ship=30.87cr/min avg=2.57/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=only captain revived
+PASS medbay
+  AI-only fire: 5 rounds, 9 hired hands, human shares=[9,9,8]
+PASS watch
+  rejoin before service, one miner, relief contract progress=1; 12 human shares=[16,16,16,16,16,15,15,15,15,15,15,15]
+PASS resume-before
+  rejoin after service, one miner, relief contract progress=1; 11 human shares=[17,17,17,17,17,17,17,17,17,16,16]
+  absent at sale: zero cargo, empty redock paid resumed contract=175 cr
+PASS resume-after
+  n=3 bots=0 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1069t ship=43.78cr/min avg=14.59/hand shares=[9,9,8] medbay=none
+PASS helm3
+  n=3 bots=0 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1532t ship=30.55cr/min avg=10.18/hand shares=[9,9,8] medbay=second revived, last down
+PASS early3
+  n=3 bots=0 helm/gun/look=1/2/0 first(lance/port/look)=1/2/0 arc-denied=0 ammo-used=4 split=117t dock=1532t ship=30.55cr/min avg=10.18/hand shares=[9,9,8] medbay=last revived, second down
+PASS late3
+  gold n=3 miners=3 cut=600t trip=1113t shares=[62,62,61] contracts=525 earned=710 hull=1140/1385 gear=240 cash=[22,32,26]
+PASS gold3
+  raid n=3 lance-to-dock=1137t shares=[69,68,68] hold=55+105+45 contracts=525 earned=730 avg=243.33/hand
+PASS raid3
+  n=4 bots=0 helm/gun/look=1/3/0 first(lance/port/look)=1/3/0 arc-denied=0 ammo-used=3 split=9t dock=961t ship=48.70cr/min avg=12.17/hand shares=[7,7,6,6] medbay=none
+PASS helm4
+  n=4 bots=0 helm/gun/look=1/3/0 first(lance/port/look)=1/3/0 arc-denied=0 ammo-used=3 split=9t dock=1424t ship=32.87cr/min avg=8.22/hand shares=[7,7,6,6] medbay=second revived, last down
+PASS early4
+  n=4 bots=0 helm/gun/look=1/3/0 first(lance/port/look)=1/3/0 arc-denied=0 ammo-used=3 split=9t dock=1378t ship=33.96cr/min avg=8.49/hand shares=[7,7,6,6] medbay=last revived, second down
+PASS late4
+  gold n=4 miners=4 cut=600t trip=1113t shares=[47,46,46,46] contracts=700 earned=885 hull=1275/1385 gear=325 cash=[7,16,11,251]
+PASS gold4
+  raid n=4 lance-to-dock=1137t shares=[52,51,51,51] hold=55+105+45 contracts=700 earned=905 avg=226.25/hand
+PASS raid4
+  n=6 bots=0 helm/gun/look=1/5/0 first(lance/port/look)=1/4/0 arc-denied=1 ammo-used=4 split=9t dock=961t ship=48.70cr/min avg=8.12/hand shares=[5,5,4,4,4,4] medbay=none
+PASS helm6
+  n=6 bots=0 helm/gun/look=1/5/0 first(lance/port/look)=1/4/0 arc-denied=1 ammo-used=4 split=9t dock=1424t ship=32.87cr/min avg=5.48/hand shares=[5,5,4,4,4,4] medbay=second revived, last down
+PASS early6
+  n=6 bots=0 helm/gun/look=1/5/0 first(lance/port/look)=1/4/0 arc-denied=1 ammo-used=4 split=9t dock=1378t ship=33.96cr/min avg=5.66/hand shares=[5,5,4,4,4,4] medbay=last revived, second down
+PASS late6
+  gold n=6 miners=6 cut=600t trip=1113t shares=[31,31,31,31,31,30] contracts=1050 earned=1235 hull=1385/1385 gear=325 cash=[21,26,51,236,346,345]
+PASS gold6
+  raid n=6 lance-to-dock=1137t shares=[35,34,34,34,34,34] hold=55+105+45 contracts=1050 earned=1255 avg=209.17/hand
+PASS raid6
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=961t ship=48.70cr/min avg=4.06/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=none
+PASS helm12
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=1424t ship=32.87cr/min avg=2.74/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=second revived, last down
+PASS early12
+  n=12 bots=0 helm/gun/look=1/8/3 first(lance/port/look)=1/4/3 arc-denied=4 ammo-used=7 split=9t dock=1378t ship=33.96cr/min avg=2.83/hand shares=[3,3,2,2,2,2,2,2,2,2,2,2] medbay=last revived, second down
+PASS late12
+  gold n=12 miners=12 cut=600t trip=1113t shares=[16,16,16,16,16,15,15,15,15,15,15,15] contracts=2100 earned=2285 hull=1385/1385 gear=325 cash=[6,11,36,221,331,330,440,440,440,440,440,440]
+PASS gold12
+  raid n=12 lance-to-dock=1137t shares=[18,17,17,17,17,17,17,17,17,17,17,17] hold=55+105+45 contracts=2100 earned=2305 avg=192.08/hand
+PASS raid12
+32 cases: 32 passed, 0 failed
+== ArcSafety ==
+Actual muzzle velocities: 512 fired, 1024 refused, 0 outside .12, 0 refusals with side effects; minimum outward dot 0.120619.
+Crossing targets: 4 neutral launches, 12 rejected lead solutions retried with outward trim.
+Followed 8 alternate station recommendations at the edge of traverse.
+PASS ArcSafety
+== GunDirector ==
+PASS measured ranges and flight times: 144 live launches
+PASS 265 live traverse/range probes
+0: 235m ~1.6s · Wind L12m U4m · Lead L12m | measured miss 1.1, 4.2m
+1: 235m ~2.0s · Wind L7m U2m · Lead L17m | measured miss 10.5, 2.7m
+2: 235m ~0.8s · Wind L6m U2m · Lead L6m | measured miss 0.6, 2.0m
+3: 235m ~0.5s · Wind L5m U1m · Lead L4m | measured miss -0.2, 1.4m
+4: 235m ~1.1s · Wind L4m U1m · Lead L8m · Guns: starboard | measured miss 5.0, 1.6m
+PASS 60 crosswind flights (56 contacts), worst transverse error 1.21m
+PASS 144 helm turns followed by live fire (crossing targets, full/damaged rigs)
+PASS eligibility, visibility, snapshot parity and read-only orders
+PASS 40 live sightlines including fields and nonblocking allies
+PASS changing solar wind, range rate, close drift and shield
+PASS vertical sights, shot life and locked helm
+== RigTrial ==
+# Rig Trial · measured shared C# rules
+
+CPU only, 30 Hz World.Step. No Unity, renderer or network. [Protocol and interpretation](../../Tests/RigTrial/README.md).
+
+## Sailing from rest
+
+540 paired port/starboard runs. Same +X heading, throttle input and 3 frame seeds per wind class on every hull. Speed = mean m/s in second 6, turn = actual degrees in second 7 at full helm. No AI, upgrades or artificial wind. [Frame-level pairs](courses.csv).
+
+|Hull|Clean head / cross / tail|Tail vs head|Tail gain m/s: clean / F24 / FA48|Clean turn °/s|Worst repaired Δ m/s / °/s|
+|---|---:|---:|---:|---:|---:|
+|02 Keelwing|37.80 / 43.71 / 49.44|+30.8%|11.64 / 9.46 / 2.06|56.72|0.000 / 0.000|
+|05 Silk Knife|41.31 / 47.68 / 53.77|+30.2%|12.46 / 10.20 / 2.24|56.72|0.000 / 0.000|
+|10 Shearwater|32.57 / 37.75 / 42.88|+31.7%|10.31 / 8.30 / 1.78|45.26|0.000 / 0.000|
+|24 Secondhand Ghost|35.18 / 40.73 / 46.17|+31.2%|10.99 / 8.89 / 1.92|56.72|0.000 / 0.000|
+
+F/A = fore/aft loss per curtain; FA = both. 24 is one measured cannon tear; 48 is two. D = controlled drive loss. R rows in CSV walked to each socket, deployed each tool, waited for all robots and retraced both turns from the identical start frame. All losses vs same hull/phase clean, averaged over paired runs.
+
+|Damage|Speed loss|Turn loss|Rigging left|
+|---|---:|---:|---:|
+|F24|21.75%|13.09%|78.2%|
+|A24|21.75%|13.09%|78.2%|
+|FA24|43.55%|26.18%|56.4%|
+|F48|41.91%|25.20%|58.0%|
+|A48|41.91%|25.20%|58.0%|
+|FA48|83.96%|50.40%|16.0%|
+|D24|23.93%|0.00%|100.0%|
+|D35|34.91%|0.00%|100.0%|
+|D37|34.91%|0.00%|100.0%|
+|D38|100.00%|100.00%|100.0%|
+
+## Same muzzle angle, opposite solar gusts
+
+Signed +X displacement (m), head / tail phases **3570 / 5670**. Mean of 02/05/10/24, port slot 4, same +Z bore. Direction verified within 1e-6 by legal trim, not a bolt edit. Interpolated crossings, 420 m stationary lock; missile guidance stays on. [Per hull](curves.csv).
+
+|Weapon|100 m|200 m|300 m|
+|---|---:|---:|---:|
+|Cannon|-2.90 / +2.76|-11.31 / +10.74|-25.16 / +23.75|
+|Missile|-3.25 / +3.09|-9.40 / +8.94|-14.92 / +14.08|
+|Bullet|-1.53 / +1.46|-5.83 / +5.53|-12.85 / +12.14|
+|Laser|-1.18 / +1.12|-4.36 / +4.13|-9.50 / +8.98|
+
+## Proximity: chance of any damage, not an assumed damage multiplier
+
+24,576 fresh-world shots. 256 per cell (64 seeds × 4 matched hulls). Hull-centre lock, default aim, both sides, varying orbital positions and headings. Moving targets cross at 19.4–33.8 m/s. [Per-hull ranges, zones and damage](range.csv). Percentages are for this grid, not live-player odds.
+
+|Weapon|Still 65 → 450 m|Crossing 65 / 150 / 300 / 450 m|450 m marked crossing|Near-only / far-only¹|Loss per hit|
+|---|---:|---:|---:|---:|---:|
+|Cannon|100.0% → 11.3%|100.0% / 97.3% / 29.3% / 10.5%|49.2%|229 / 0|24|
+|Missile|100.0% → 77.3%|100.0% / 100.0% / 100.0% / 4.7%|4.3%|244 / 0|31|
+|Bullet|100.0% → 41.0%|100.0% / 100.0% / 85.9% / 27.0%|82.4%|187 / 0|9|
+|Laser|100.0% → 71.9%|100.0% / 100.0% / 93.4% / 54.3%|93.0%|117 / 0|17|
+
+¹ Same crossing, unmarked: 65 m hit and 450 m miss / the reverse. Combined 1024/1024 (100.0%) → 247/1024 (24.1%); marked far 586/1024 (57.2%). Loss is the struck section’s value, not necessarily hull HP. No per-hit falloff observed.
+
+Missile hits out of 256 at **300 / 350 / 400 / 450 m**: stationary 256 / 221 / 213 / 198; crossing 256 / 40 / 25 / 12; marked crossing 256 / 58 / 27 / 11. Spotting is not a guaranteed improvement for a given weapon or course.
+
+## Broadside limits: target lock vs actual launch
+
+1152 neutral-trim checks across all eight mounts, four hulls and four rounds: 384 accepted, 768 refused. Outward target dot .119 refused / .121 accepted near bow and stern. Opposite side and dead ahead/astern refused; 509.9 m admitted / 510.1 m refused. Refusals cost no ammo, cooldown or combat timer.
+
+**PASS — inward-launch guard:** 0/8 inward launches, 0 hits on the opposite-side ship; 0/8 with neutral trim. Direct locks on that ship were denied. [Per-shot evidence](trim.csv).
+
+Repro: frame 0, aft slots 6/7, cannon, legal 180 m hull lock at +.121 outward dot toward the bow. Place a second hostile 115 m ahead and 7 m opposite the mount. Set horizontal trim +1 port / −1 starboard. This checks the direction **at launch**, not later wind drift, and does not claim self-damage.
+== BatteryDrill ==
+{
+  "runtime": "8.0.21",
+  "ticks": 65046,
+  "auditedLaunches": 804,
+  "auditedRefusals": 89089,
+  "checks": 128761,
+  "maxMuzzleErrorM": 0,
+  "cases": {
+    "stations": {
+      "walked": 32,
+      "releases": 8,
+      "blockedGun": 0,
+      "blockedLook": 0,
+      "sameFrameBotToCaptain": 0,
+      "sameFrameCaptainToCrew": 0
+    },
+    "battery": {
+      "cells": 128,
+      "wrongSide": 128,
+      "swaps": 128,
+      "nominalTicks": [
+        108,
+        204,
+        33,
+        93
+      ],
+      "firstAcceptedTicks": [
+        108,
+        204,
+        33,
+        93
+      ]
+    },
+    "cadence": {
+      "runs": 23,
+      "commands": 70197,
+      "singlePressShots": 1,
+      "hostTapsPerTick": [
+        1,
+        32
+      ],
+      "crewTapsPerTick": 3,
+      "firstRepeatTicks": [
+        108,
+        204,
+        33,
+        93,
+        540,
+        33
+      ]
+    },
+    "axes": {
+      "framesPerHull": 90,
+      "actions": 11640,
+      "renewalTicks": 3,
+      "expiryTicks": 12
+    },
+    "lookouts": {
+      "cells": 64,
+      "wrongArmed": 48,
+      "batteryLabels": 0,
+      "releases": 4,
+      "outside": 4,
+      "minInside": 109.043434,
+      "maxOutside": 110.360344
+    },
+    "salvoes": {
+      "full": 20,
+      "partial": 4,
+      "spent": 280,
+      "screens": 24,
+      "intercepts": 48,
+      "services": 4,
+      "lastDenied": [
+        "1,0",
+        "4,3",
+        "7,6",
+        "10,9"
+      ],
+      "shieldTicks": [
+        109
+      ],
+      "rearmTicks": [
+        181
+      ],
+      "spotTicks": [
+        420
+      ],
+      "dockTicks": [
+        961
+      ]
+    },
+    "mixed": {
+      "pairs": 48,
+      "repeatTicks": [
+        108,
+        204,
+        33,
+        93
+      ]
+    },
+    "relay": {
+      "taps": 12,
+      "soloMissiles": 1,
+      "soloHullRemaining": 69,
+      "sameMuzzleMissiles": 1,
+      "exposedHullRemaining": 69,
+      "exposedLost": false,
+      "stopped": 1,
+      "screenedHullRemaining": 100,
+      "elapsedTicks": 18
+    },
+    "marks": {
+      "singleShowsLaunch": true,
+      "after23": true,
+      "after24": false,
+      "taps": 32,
+      "rapidMarks": 24,
+      "rapidShowsLaunch": false
+    }
+  },
+  "findings": {
+    "watchRound": "Gunnery marks the selected battery ammunition ARMED at a lookout, but point defence always fires a repeater.",
+    "shipClock": "At least one ship countdown lasts one tick beyond its nominal duration.",
+    "repeatedMark": "Repeated marks in one tick displaced the crew's launch signal before the next snapshot; the missile itself remained live."
+  },
+  "errors": {}
+}
+== WatchAudit ==
+PASS critical: 40 hull/crew combinations
+PASS priority: 40 hull/crew combinations
+PASS duel: 40 hull/crew combinations
+== BoardBalance ==
+PASS weapons: ships=52.50m; 14m helm, 4m deck. Captain 49.60/66.65, officer 32/43, hand -/43 (pistol/blade); recovery 21/25 ticks
+PASS solo-first: terms 81t; boarding HP 40.05, defending HP 0.00; landed 4 blade + 0 pistol vs 3 replies; prize=105
+PASS solo-second: repelled 81t; boarding HP 0.00, defending HP 40.05; landed 3 blade + 0 pistol vs 4 replies
+PASS officer-alone: repelled 54t; boarding HP 0.00, defending HP 141.96; landed 2 blade + 0 pistol vs 3 replies
+PASS pair-staggered: repelled 144t; boarding HP 0.00/0.00, defending HP 43.92; landed 4 blade + 0 pistol vs 6 replies
+PASS pair-stock: terms 84t; boarding HP 0.00/93.35, defending HP 0.00; landed 6 blade + 0 pistol vs 4 replies; prize=105
+PASS pair-equipped: terms 57t; boarding HP 0.00/160.00, defending HP 0.00; landed 5 blade + 0 pistol vs 3 replies; prize=105
+PASS guard-solo: repelled 54t; boarding HP 0.00, defending HP 106.70/160.00; landed 2 blade + 0 pistol vs 5 replies
+PASS guard-pair: repelled 81t; boarding HP 0.00/0.00, defending HP 43.92/160.00; landed 4 blade + 0 pistol vs 7 replies
+PASS guard-trio: terms 57t; boarding HP 0.00/7.35/120.00, defending HP 0.00/160.00; landed 6 blade + 0 pistol vs 6 replies; prize=105
+PASS guard-split: repelled 135t; boarding HP 0.00/0.00/0.00, defending HP 25.00/0.00; landed 9 blade + 0 pistol vs 9 replies
+PASS helm-pair: terms 66t; boarding HP 0.00/160.00, defending HP 0.00; landed 1 blade + 6 pistol vs 4 replies; prize=105
+PASS helm-guard-solo: repelled 42t; boarding HP 0.00, defending HP 140.80/160.00; landed 0 blade + 2 pistol vs 6 replies
+PASS helm-guard-pair: repelled 63t; boarding HP 0.00/0.00, defending HP 94.08/160.00; landed 0 blade + 4 pistol vs 8 replies
+PASS helm-trio: terms 102t; boarding HP 0.00/0.00/21.35, defending HP 0.00/160.00; landed 3 blade + 4 pistol vs 10 replies; prize=105
+PASS helm-command-stock: terms 45t; boarding HP 0.00/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 7 pistol vs 6 replies; captain recovered 327t later; prize=105
+PASS helm-command: terms 24t; boarding HP 76.80/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 6 pistol vs 4 replies; prize=105
+PASS reach: lookout hand 32 only on own exposed deck; bulkhead blocked both ways, blade 5.0m denied / 4.6m landed; pistol after 25t
+PASS terms: captain yielded at 197 HP; attacks blocked, home captain accepted; no post-yield attack buttons
+PASS watch-hold: Shearwater Drifting 126t after boarding, 240 HP, full hull/air; 3.07m, skipper hits=0, watch hits=4, passive Captain HP=90.00
+PASS watch-yield: Silk Knife Surrendered 87t after boarding, 240 HP, full hull/air; 3.07m, skipper hits=0, watch hits=2, passive Captain HP=165.00
+PASS watch-hand: Silk Knife Surrendered 87t after boarding, 240 HP, full hull/air; 3.07m, skipper hits=0, watch hits=2, passive Deckhand HP=45.00; captured without striking
+PASS battery-lock: same 4m landing: fresh officer cut at 0t, shot at 25t; missile officer blocked on both, first cut at 184t
+PASS breach-cabin: 0 kPa, reserve 17.06%; after 3s below: 30.00s tank, 160.00 HP; above: 0.00s, 82.00 HP; surrendered hull lost after 206t of 900t terms
+PASS breach-steel: boarded after 855t EVA; 4 cuts, 3 replies, defending captain 0 HP in 81t; Surrendered, kills=1; Prize, cargo=105
+PASS breach-vacuum: boarded after 880t EVA; 3 cuts, 3 replies, defending captain 0 HP in 67t; Drifting, kills=0; Suffocated, cargo=26
+PASS late-solo: repelled 42t; boarding HP 0.00, defending HP 140.80/160.00; landed 0 blade + 2 pistol vs 6 replies
+PASS late-pair: repelled 63t; boarding HP 0.00/0.00, defending HP 94.08/160.00; landed 0 blade + 4 pistol vs 8 replies
+PASS late-trio: terms 102t; boarding HP 0.00/0.00/21.35, defending HP 0.00/160.00; landed 3 blade + 4 pistol vs 10 replies; prize=105
+PASS late-command-stock: terms 45t; boarding HP 0.00/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 7 pistol vs 6 replies; suffocated 215t later, captain still down, salvage=26
+PASS late-command: terms 24t; boarding HP 76.80/160.00/160.00, defending HP 0.00/160.00; landed 0 blade + 6 pistol vs 4 replies; prize=105
+31/31 passed
+== Simulation ==
+PASS  Four distinct fleets: 3-12 crew, 2 officers, 2:1 captain health & 3:2 officer ratio
+PASS  Breach leaks for 18s; three-second placement then robot independent of position
+PASS  Keel needs crawl access inside, exposed vents need suit, interruptions release patch
+PASS  Suit lasts 30s, cabin refills, one leak is eventually fatal, structural split is immediate
+PASS  Helm belongs to captain, crews walk, yaw & climb are bounded, helm returns stop stale axis
+PASS  A powered orbit takes 2-5 min across all designs; sail tear slows ship and turn
+PASS  Boarding windows require a disabled engine, a healthy engine can recover
+PASS  Captain can fire one special but cannot operate remote cannons; aimed shots wound real sectors
+PASS  All projectile types curve, lookout can mark and intercept but is supply limited
+PASS  Combat docking denial, walk to proper vendor & spend only owned credits
+PASS  Surveyable gold deposits take real extraction time, pay at dock not in flight, then refresh
+PASS  Navigator crosses horizon, stops inside mining reach and returns to port
+PASS  Board, accept, demote rival then appoint officer and break fealty with morale loss
+PASS  Mutiny requires explicit hostile choice; promotion by captain kill, no third officer
+PASS  Scuttle yields less, lookout can repel a boarder, sword not available from another ship
+PASS  Raid spawns four hulls · crew hold, man separate ports and fire on order
+PASS  AI watch helps with real nanites and obeys captain standby
+PASS  AI opens fire after grace period; defeated human crew return together, retaining gear
+PASS  Repeated defeats recycle fleet slots without duplicating crew
+PASS  Prize captains obey a live flagship course until they desert
+PASS  A bounty removes defenders but they relaunch as one party, without an extra prize
+PASS  Disconnect releases tools, passes captaincy to a human and preserves combat lockout
+PASS  Open leak drops cabin pressure, interior sealing repressurises without creating new air
+PASS  Cannon operators face the breech, never stand inside it
+PASS  Market remains in docking range but clears the launch plane and inbound pilot
+PASS  The Moon goes around Earth's centre at constant radius rather than tracing a polar small circle
+PASS  Bulkheads block strikes; boarders can take a hatch, not an enemy station or remote repair
+PASS  Ship's watch leaves hidden gun stations to fight a boarding party and returns once safe
+PASS  Boarding does not allow a hand to halt their own captain's helm or interfere with another raider's yields
+PASS  Top-deck bounds keep a pirate inside the cutwater and out of the stern galleries on all 4 hulls
+PASS  Small manoeuvring ducts spool with commanded yaw and coast to idle without applying thrust
+31 scenarios complete
+== Session ==
+PASS walk-up interactions: hatches, exact batteries, watches, return point, local damage
+PASS both clients receive measured shot anchors: 32 batteries, 16 watches
+PASS instrumentation: cycle, battle stations, repair access and robot deployment
+PASS instrumentation: walk to market, buy, sail, mine, sell
+PASS friendly prize, command destination, recall and stand down
+PASS boarding context selects defending captain, requires a choice and offers an officer
+PASS Handshake assigns independent identities and distinguishes crew vs rival
+PASS New hand inherits officer berth and sanitized name
+PASS Host rejects noncaptain helm input and explains why
+PASS Snapshots contain authoritative motion
+PASS Proximity: hear nearby crew, reject invalid and exclude distant peer
+PASS Reconnect restores identity and replaces bridge bot
+PASS Malformed command packets cannot corrupt the host
+PASS Breach state is shared
+deflated packet: 2334 bytes
+PASS Bounded roundtrip
+PASS Host-only intent, AI clocks and rescue state never reach a client
+PASS Lost connection leaves the game without erasing the reconnect ticket
+PASS Loadout does not restore live combat state
+== ShipLog ==
+PASS shared delivery, credit split, individual purchases and contracts
+PASS confirmed deployments, fire, boarding and personal takedowns
+PASS surrender, capture, bounty, salvage, recapture and rank changes
+PASS suit, respawn, split, relaunch, air loss and joining a wreck
+PASS exile, rescue and mutiny distinguish loss from being downed
+PASS same-frame replays, late snapshots, new identity and reset
+PASS rapid dock, contract-only payment and evicted receipt
+PASS no snapshot mutation; 10000 unchanged views allocated 0 bytes
+PASS compact crew rows and stable prior summaries
+PASS remote readout waits for host settlement and serializes crew entries
+PASS personal takedown spans a rapid promotion without inherited claims
+== LongWire ==
+Testing RTT 0 ms
+Testing RTT 60 ms
+Testing RTT 140 ms
+Testing RTT 300 ms
+PASS 150 host/peer runs; 46,352 packets; 44,102 snapshots compared; 800 remote shots confirmed; 200 expected refusals.
+  0 ms: visible ACK p95 100.000 ms; Unity / Flight release 60.664 / 19.593 m
+ 60 ms: visible ACK p95 166.667 ms; Unity / Flight release 55.15 / 17.653 m
+140 ms: visible ACK p95 233.333 ms; Unity / Flight release 55.15 / 17.653 m
+300 ms: visible ACK p95 416.667 ms; Unity / Flight release 55.143 / 17.652 m
+== Trials ==
+Lap Keelwing: 161.3s, altitude 285.0
+Lap Silk Knife: 148.6s, altitude 285.0
+Lap Shearwater: 185.3s, altitude 285.0
+Lap Secondhand Ghost: 171.0s, altitude 285.0
+Drive drill Keelwing vs Silk Knife: Drifting • Drive → Sailing, range 47, fleet 2, hold 160 / 
+Drive drill Silk Knife vs Shearwater: Drifting • Drive → Sailing, range 46, fleet 2, hold 160 / 
+Drive drill Shearwater vs Secondhand Ghost: Drifting • Drive → Sailing, range 50, fleet 2, hold 160 / 
+Drive drill Secondhand Ghost vs Keelwing: Drifting • Drive → Sailing, range 48, fleet 2, hold 160 / 
+Soak: 108000 ticks • 60 game minutes • 22 max simultaneous breaches • avg snapshot 4026 B / worst 5180 B • wall 3.60s

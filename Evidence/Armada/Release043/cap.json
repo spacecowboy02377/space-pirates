@@ -1,0 +1,120 @@
+{
+  "summary": {
+    "frame": 27,
+    "humans": 32,
+    "denials": [
+      "Too many connections",
+      "Too many connections"
+    ],
+    "fresh": 33,
+    "successor": 26
+  },
+  "bind": "127.0.0.1:52052",
+  "wireJoins": 35,
+  "wireLeaves": 4,
+  "unexpectedLeaves": 0,
+  "peakWirePeers": 32,
+  "peakRemoteSeats": 31,
+  "rosters": [
+    {
+      "at": 3,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 0,
+      "ships": [
+        1,
+        45,
+        58
+      ],
+      "captains": [
+        1,
+        13,
+        25
+      ]
+    },
+    {
+      "at": 15,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 1,
+      "ships": [
+        1,
+        45,
+        58
+      ],
+      "captains": [
+        1,
+        13,
+        26
+      ]
+    },
+    {
+      "at": 24,
+      "humans": [
+        12,
+        12,
+        8
+      ],
+      "remotes": 31,
+      "reserved": 1,
+      "ships": [
+        1,
+        45,
+        58
+      ],
+      "captains": [
+        1,
+        13,
+        26
+      ]
+    }
+  ],
+  "status": "PASS",
+  "runtime": ".NET 8.0.21",
+  "handover": {
+    "old": 25,
+    "oldWire": 24,
+    "left": 6,
+    "successor": 26,
+    "promotionChecked": 9,
+    "fresh": 33,
+    "freshWire": 33,
+    "joined": 12,
+    "release": 21,
+    "resumed": 25,
+    "resumedWire": 35,
+    "returned": 21,
+    "officer": true,
+    "rotated": true,
+    "helmRefusal": "Only the captain steers",
+    "finalCaptain": 26
+  },
+  "rejections": [
+    {
+      "peer": 32,
+      "id": 0,
+      "notice": "Too many connections",
+      "frames": 0,
+      "heard": 0,
+      "at": 3,
+      "left": 6
+    },
+    {
+      "peer": 34,
+      "id": 0,
+      "notice": "Too many connections",
+      "frames": 0,
+      "heard": 0,
+      "at": 18,
+      "left": 21
+    }
+  ]
+}

@@ -1,0 +1,2575 @@
+{
+  "02": {
+    "production": {
+      "glb_sha256": "da0b547688205d902254a763146b39a58485f07eafe400257b972d44380a9df9",
+      "hcr1_sha256": "3c235597b80638b763c596a25236c6def3f331b4d4e588c59e5b18c11e29d3ca",
+      "seat_mesh": {
+        "Bow": "Bow_brass"
+      }
+    },
+    "segments": [
+      {
+        "field": "station_crossings",
+        "index": 0,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.09768074670144418,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 1,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.5250497619517748,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 2,
+        "old_first": false,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.6376537598740345,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 3,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.989128,
+          "part": "Bow_KeelwingMeridian/Blue black champleve",
+          "point": [
+            1.253638,
+            -0.475358,
+            18.370439
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 4,
+        "old_first": false,
+        "old_tick": 2,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.067969,
+          "part": "Bow_KeelwingMeridian/Blue black champleve",
+          "point": [
+            1.133606,
+            -0.24271,
+            18.611666
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 0,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.7552947402044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 1,
+        "old_first": true,
+        "old_tick": 6,
+        "current_segment_hit": null,
+        "clearance_m": 0.8002777102044678,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 2,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.7832868102044678,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 3,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.8045558952044678,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 4,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.9869307752044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 5,
+        "old_first": true,
+        "old_tick": 6,
+        "current_segment_hit": null,
+        "clearance_m": 1.1235898152044679,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 6,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.9227573852044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 7,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 1.0018434552044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 8,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 1.1496258352044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 9,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 1.0017212752044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 10,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 1.1204115752044679,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 11,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": null,
+        "clearance_m": 1.0177491813701744,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 12,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": null,
+        "clearance_m": 1.0179252131796857,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 13,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.9719878131505232,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 14,
+        "old_first": true,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.9775826189843899,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 15,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.9714830775296559,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 16,
+        "old_first": true,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.9770841299013012,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 17,
+        "old_first": true,
+        "old_tick": 7,
+        "current_segment_hit": null,
+        "clearance_m": 0.9242831917901043,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 18,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.9690841452044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 19,
+        "old_first": true,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.9771521052044678,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 20,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.9766994629858229,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 21,
+        "old_first": true,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.9821052545234499,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 22,
+        "old_first": true,
+        "old_tick": 7,
+        "current_segment_hit": null,
+        "clearance_m": 0.9231278694485123,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 23,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.9682288152044677,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 24,
+        "old_first": true,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.9767854252044676,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 25,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.9759521701601777,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 26,
+        "old_first": true,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.9816062271633473,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 27,
+        "old_first": true,
+        "old_tick": 7,
+        "current_segment_hit": null,
+        "clearance_m": 1.0162121140639682,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 28,
+        "old_first": true,
+        "old_tick": 10,
+        "current_segment_hit": null,
+        "clearance_m": 0.9902757237519215,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 29,
+        "old_first": true,
+        "old_tick": 7,
+        "current_segment_hit": null,
+        "clearance_m": 1.017049338680868,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 30,
+        "old_first": true,
+        "old_tick": 10,
+        "current_segment_hit": null,
+        "clearance_m": 0.9903528890664822,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 0,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": null,
+        "clearance_m": 0.7013936574694285,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 1,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": null,
+        "clearance_m": 0.08819946993362965,
+        "old_original_checked": false
+      }
+    ],
+    "packets": [
+      {
+        "index": 0,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 1,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 2,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 3,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 4,
+        "original_launch": false,
+        "current_launch": []
+      }
+    ]
+  },
+  "05": {
+    "production": {
+      "glb_sha256": "1cef822c02d91a0326d32aeca26d950f741c80a33fd42d7514949375a7542fec",
+      "hcr1_sha256": "a2b526ab0609b05580d15c342c8b04fedfa4f5fd06a0368be9d10879bdef7918",
+      "seat_mesh": {
+        "Bow": "Bow_iron"
+      }
+    },
+    "segments": [
+      {
+        "field": "station_crossings",
+        "index": 0,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.10782369838742537,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 1,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.12854616588753728,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 2,
+        "old_first": false,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.13901958009029158,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 3,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.12297003697839712,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 4,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.13444651555750445,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 5,
+        "old_first": false,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.14387964582961438,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 6,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.12542930652476025,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 7,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.1502810078452382,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 8,
+        "old_first": false,
+        "old_tick": 2,
+        "current_segment_hit": null,
+        "clearance_m": 0.10953806970429528,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 9,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.151344700056238,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 10,
+        "old_first": false,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.10366694535579539,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 11,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.13806622999710108,
+        "old_original_checked": false
+      },
+      {
+        "field": "lance_crossings",
+        "index": 0,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.4100403500243126,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 1,
+        "old_first": true,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.3854091567058034,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 2,
+        "old_first": true,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.3473162811161732,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 3,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.4222918967087811,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 4,
+        "old_first": true,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.4222918967087811,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 5,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.40983386638846064,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 6,
+        "old_first": true,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.38541253400058606,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 7,
+        "old_first": true,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.34732585429721086,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 8,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.4215987813425538,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 9,
+        "old_first": true,
+        "old_tick": 0,
+        "current_segment_hit": null,
+        "clearance_m": 0.4222857312026886,
+        "old_original_checked": true
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 0,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": null,
+        "clearance_m": 0.0454475782938885,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 1,
+        "old_first": true,
+        "old_tick": 5,
+        "current_segment_hit": null,
+        "clearance_m": 0.07968021039772313,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 2,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.10278235654828054,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 3,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": null,
+        "clearance_m": 0.09022399185982516,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 4,
+        "old_first": true,
+        "old_tick": 5,
+        "current_segment_hit": null,
+        "clearance_m": 0.03313175332335432,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 5,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.10960914000557345,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 6,
+        "old_first": true,
+        "old_tick": 3,
+        "current_segment_hit": null,
+        "clearance_m": 0.0935751040002415,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 7,
+        "old_first": true,
+        "old_tick": 7,
+        "current_segment_hit": null,
+        "clearance_m": 0.1319674200488195,
+        "old_original_checked": false
+      },
+      {
+        "field": "incoming_crossings",
+        "index": 8,
+        "old_first": true,
+        "old_tick": 7,
+        "current_segment_hit": null,
+        "clearance_m": 0.08447218893431606,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 0,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.0006891232985996841,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 1,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.116737,
+          "part": "Bow_SilkKnife_AntiqueGold/AntiqueGold",
+          "point": [
+            -0.483272,
+            1.096033,
+            21.383914
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 2,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.230023,
+          "part": "Bow_SilkKnife_BurnishedGilt/BurnishedGilt",
+          "point": [
+            -0.484537,
+            4.096813,
+            21.170245
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 3,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.068607,
+          "part": "Bow_SilkKnife_CyanSilk/CyanSilk",
+          "point": [
+            -0.471046,
+            6.053269,
+            23.73825
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 4,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.0533,
+          "part": "Bow_SilkKnife_AntiqueGold/AntiqueGold",
+          "point": [
+            0.017299,
+            0.104019,
+            21.508731
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 5,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.16013312134504934,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 6,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 0.851176,
+          "part": "Bow_SilkKnife_AntiqueGold/AntiqueGold",
+          "point": [
+            0.017134,
+            2.105362,
+            21.599751
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 7,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.034620907136153956,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 8,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.47256812465838616,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 9,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": null,
+        "clearance_m": 0.025134907004254813,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 10,
+        "old_first": false,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.165845,
+          "part": "Bow_SilkKnife_BlackenedBronze/BlackenedBronze",
+          "point": [
+            0.518502,
+            6.103348,
+            21.241732
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      }
+    ],
+    "packets": [
+      {
+        "index": 0,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 1,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 2,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 3,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 4,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 5,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 6,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 7,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 8,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 9,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 10,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 11,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 12,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 13,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 14,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 15,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 16,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 17,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 18,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 19,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 20,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 21,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 22,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 23,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 24,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 25,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 26,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 27,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 28,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 29,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 30,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 31,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 32,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 33,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 34,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 35,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 36,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 37,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 38,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 39,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 40,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 41,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 42,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 43,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 44,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 45,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 46,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 47,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 48,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 49,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 50,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 51,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 52,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 53,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 54,
+        "original_launch": true,
+        "current_launch": []
+      },
+      {
+        "index": 55,
+        "original_launch": true,
+        "current_launch": []
+      }
+    ]
+  },
+  "10": {
+    "production": {
+      "glb_sha256": "90af0fe8dcccf8ebff9ae2f147a8cdfeb98644a15f7724835b3888d7b2f55ec1",
+      "hcr1_sha256": "e01187cb15090018efc3eb6c3e31f0ee05ea9bce00b65e1949add79c372f0385",
+      "seat_mesh": {
+        "Bow": "Bow_brass",
+        "Stern": "Stern_brass"
+      }
+    },
+    "segments": [
+      {
+        "field": "station_crossings",
+        "index": 0,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.816995,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.739806,
+            1.886942,
+            17.655209
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 1,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.676333,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.913071,
+            1.910368,
+            17.240849
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 2,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.495735,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -3.017075,
+            1.936252,
+            16.764471
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 3,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.424233,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -3.114502,
+            1.911753,
+            16.420373
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 4,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.616664,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.562602,
+            2.489062,
+            17.504825
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 5,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.465986,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.884972,
+            2.445409,
+            16.868584
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 6,
+        "old_first": false,
+        "old_tick": 1,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 8.221512,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.642881,
+            1.545433,
+            17.998031
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 7,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.503207,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            0.690744,
+            3.399773,
+            22.339048
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 8,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.38163,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -0.863843,
+            3.745283,
+            22.120128
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 9,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.816958,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.73985,
+            1.886943,
+            17.65511
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 10,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.676325,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.913084,
+            1.910368,
+            17.240821
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 11,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.49574,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            3.017075,
+            1.936252,
+            16.764482
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 12,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.452501,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            3.174568,
+            1.90511,
+            16.353838
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 13,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.533811,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.706856,
+            2.414161,
+            17.233657
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "station_crossings",
+        "index": 14,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.542487,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.776132,
+            2.535716,
+            17.134318
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "lance_crossings",
+        "index": 0,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.068584,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.350608,
+            2.951204,
+            21.742934
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 1,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.207463,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.306941,
+            2.939043,
+            21.531042
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 2,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.555583,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.930107,
+            2.89114,
+            20.32486
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 3,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.478752,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.464616,
+            2.848055,
+            21.314988
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 4,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.392831,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.681955,
+            2.864557,
+            20.36552
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 5,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.533831,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.501897,
+            3.281886,
+            21.28781
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 6,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.474302,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.493758,
+            3.199182,
+            21.346542
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 7,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.421757,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.581273,
+            2.942873,
+            21.475623
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 8,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.713378,
+          "part": "Bow_Firewake_Amber/Firewake_Amber",
+          "point": [
+            2.198683,
+            2.897458,
+            20.318258
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 9,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.555391,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.930198,
+            2.891146,
+            20.325146
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 10,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.328984,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.734281,
+            2.863482,
+            20.470717
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 11,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.585607,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.69925,
+            3.255486,
+            21.376982
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "lance_crossings",
+        "index": 12,
+        "old_first": false,
+        "old_tick": 0,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.208244,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.72573,
+            3.289913,
+            20.620001
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": true
+      },
+      {
+        "field": "raking",
+        "index": 0,
+        "old_first": false,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 0.475191,
+          "part": "Bow_Firewake_ChasedGold/Firewake_ChasedGold",
+          "point": [
+            -2.015594,
+            2.035455,
+            20.057929
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 1,
+        "old_first": false,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.946632,
+          "part": "Bow_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            -1.995818,
+            3.081126,
+            20.948115
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 2,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 0.615058,
+          "part": "Bow_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            -2.020143,
+            4.074707,
+            19.858001
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 3,
+        "old_first": false,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 5.913188,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.475314,
+            2.120145,
+            22.007969
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 4,
+        "old_first": false,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.466101,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -1.485131,
+            3.09455,
+            21.418586
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 5,
+        "old_first": true,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 4.311412,
+          "part": "Stern_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.193594,
+            10.196733,
+            -20.725544
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 6,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 5.769197,
+          "part": "Bow_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            -0.977634,
+            4.103137,
+            22.086584
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 7,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 4.294918,
+          "part": "Stern_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -0.713656,
+            10.196572,
+            -20.725456
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 8,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 4.447709,
+          "part": "Stern_Firewake_Umber/Firewake_Umber",
+          "point": [
+            0.026329,
+            10.204373,
+            -20.879999
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 9,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 4.287128,
+          "part": "Stern_Firewake_Umber/Firewake_Umber",
+          "point": [
+            0.766245,
+            10.196175,
+            -20.717376
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 10,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 5.792158,
+          "part": "Bow_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            1.008411,
+            4.102841,
+            22.063968
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 11,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.455746,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.516034,
+            3.094842,
+            21.429473
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 12,
+        "old_first": false,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.00544,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.508651,
+            5.093618,
+            21.851168
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 13,
+        "old_first": true,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 4.279614,
+          "part": "Stern_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.245703,
+            10.195302,
+            -20.692897
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 14,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 0.491508,
+          "part": "Bow_Firewake_ChasedGold/Firewake_ChasedGold",
+          "point": [
+            2.048157,
+            2.034792,
+            20.042366
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 15,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.998816,
+          "part": "Bow_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            2.028459,
+            3.079656,
+            20.896665
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 16,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 0.455237,
+          "part": "Bow_Firewake_ChasedGold/Firewake_ChasedGold",
+          "point": [
+            2.048623,
+            4.076949,
+            20.018508
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 17,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 0.366524,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.939902,
+            3.680076,
+            16.879999
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 18,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.202052,
+          "part": "Stern_Firewake_Amber/Firewake_Amber",
+          "point": [
+            -2.04545,
+            10.07566,
+            -20.856945
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 19,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 2.409907,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -2.271469,
+            3.65954,
+            18.937266
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 20,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.205034,
+          "part": "Stern_Firewake_Amber/Firewake_Amber",
+          "point": [
+            -1.547358,
+            10.076864,
+            -20.844031
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 21,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.113746,
+          "part": "Stern_Firewake_Amber/Firewake_Amber",
+          "point": [
+            -1.047914,
+            10.070303,
+            -20.927842
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 22,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 5.623897,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            -0.860563,
+            3.627164,
+            22.168222
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 23,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.891177,
+          "part": "Stern_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            -0.548467,
+            10.053474,
+            -21.145329
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 24,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.856413,
+          "part": "Stern_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            -0.051704,
+            10.050911,
+            -21.178317
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 25,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 6.903439,
+          "part": "Stern_Firewake_Bronze/Firewake_Bronze",
+          "point": [
+            0.445007,
+            10.054421,
+            -21.132531
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 26,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 4.596112,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            1.334964,
+            5.259288,
+            21.145268
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 27,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.105733,
+          "part": "Stern_Firewake_Amber/Firewake_Amber",
+          "point": [
+            0.943678,
+            10.069684,
+            -20.934669
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 28,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 3.047745,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.041009,
+            3.653328,
+            19.578962
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 29,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.195909,
+          "part": "Stern_Firewake_Amber/Firewake_Amber",
+          "point": [
+            1.442798,
+            10.076281,
+            -20.851388
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 30,
+        "old_first": false,
+        "old_tick": 14,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.546809,
+          "part": "Bow_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.731194,
+            3.668477,
+            18.065116
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 31,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.216612,
+          "part": "Stern_Firewake_Amber/Firewake_Amber",
+          "point": [
+            1.941343,
+            10.077392,
+            -20.840121
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 32,
+        "old_first": true,
+        "old_tick": 8,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 7.355492,
+          "part": "Stern_Firewake_Umber/Firewake_Umber",
+          "point": [
+            2.443017,
+            10.087018,
+            -20.713834
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      }
+    ],
+    "packets": [
+      {
+        "index": 0,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 1,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 2,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 3,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 4,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 5,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 6,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 7,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 8,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 9,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 10,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 11,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 12,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 13,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 14,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 15,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 16,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 17,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 18,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 19,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 20,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 21,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 22,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 23,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 24,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 25,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 26,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 27,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 28,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 29,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 30,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 31,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 32,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 33,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 34,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 35,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 36,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 37,
+        "original_launch": false,
+        "current_launch": []
+      },
+      {
+        "index": 38,
+        "original_launch": true,
+        "current_launch": [
+          "wide",
+          "slim"
+        ]
+      },
+      {
+        "index": 39,
+        "original_launch": false,
+        "current_launch": []
+      }
+    ]
+  },
+  "24": {
+    "production": {
+      "glb_sha256": "52e9a926583d7ff620d8d431eec0c028d17ac49a6a45ca21fd7a3f3b006ab044",
+      "hcr1_sha256": "a35ee4d22b661caa339f690b5ef9ebfdd0eb4ce44e389148976ab81af9cf6356",
+      "seat_mesh": {
+        "Stern": "Stern_brass"
+      }
+    },
+    "segments": [
+      {
+        "field": "incoming_crossings",
+        "index": 0,
+        "old_first": true,
+        "old_tick": 4,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 5.564758,
+          "part": "Stern_Hour_ChasedEdge/ChasedEdge",
+          "point": [
+            0.224268,
+            5.581807,
+            -20.821802
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 0,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.232611,
+          "part": "Stern_Hour_VioletLight/VioletLight",
+          "point": [
+            -0.553438,
+            6.097194,
+            -20.798846
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      },
+      {
+        "field": "raking",
+        "index": 1,
+        "old_first": true,
+        "old_tick": 9,
+        "current_segment_hit": {
+          "tick": 0,
+          "metre": 1.197752,
+          "part": "Stern_Hour_FuneraryLead/FuneraryLead",
+          "point": [
+            -0.054841,
+            6.09651,
+            -20.832001
+          ]
+        },
+        "clearance_m": 0.0,
+        "old_original_checked": false
+      }
+    ],
+    "packets": []
+  }
+}

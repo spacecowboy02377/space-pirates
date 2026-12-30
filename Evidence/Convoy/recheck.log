@@ -1,0 +1,14 @@
+all: exit 0; trace identical to original excluding build output: True
+0 Warning(s)
+    0 Error(s)
+f 3594 | PROMPT Dune (Officer, Helm only) U: 'Close to 54 m • Enter to set course'; Enter: 'Flagship course • desert in Crew to break away'; J offers desert: False
+PASS Rotating crews
+PASS Dedicated guard
+f 3594 | PROMPT Dune (Officer, Helm only) U: 'Close to 54 m • Enter to set course'; Enter: 'Flagship course • desert in Crew to break away'; J offers desert: False
+PASS Matched hold fire
+f 3594 | PROMPT Dune (Officer, Helm only) U: 'Close to 54 m • Enter to set course'; Enter: 'Flagship course • desert in Crew to break away'; J offers desert: False
+PASS Matched one field
+PASS same #3 cut, miner hull at completion: hold 74.40 | one escort field 94.24 | active 100.00. Single L spared 19.84 hull.
+--strict: exit 1; trace identical to original excluding build output: True
+f 3594 | PROMPT Dune (Officer, Helm only) U: 'Close to 54 m • Enter to set course'; Enter: 'Flagship course • desert in Crew to break away'; J offers desert: False
+FAIL System.InvalidOperationException: Trade recommended a blocked command; see PROMPT rows

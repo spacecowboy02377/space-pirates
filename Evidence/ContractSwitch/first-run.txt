@@ -1,0 +1,25 @@
+D:/space pirates/Tests/ContractSwitch
+$ DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=true dotnet run -c Release --disable-build-servers
+Raid banked {"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false}
+  Free factor: 55 CR   /   0 IN HOLD  | Take a prize • pending  | Cast off O | WALK FORWARD TO A STALL • A / D TO CROSS  | LEFT  /  SHIPWRIGHT     •     CENTRE  /  ARMOURER     •     RIGHT  /  FACTOR  | Signed • Take a prize +175 cr
+  1: rule=True offered=[] after={"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false} notice='Visit the factor with no active contract'
+FAIL Raid -> Free -> Iron: pending prize blocks the ore contract at the Free sail factor
+  Free banked {"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false}
+  Free factor: 55 CR   /   0 IN HOLD  | Take a prize • pending  | Cast off O | WALK FORWARD TO A STALL • A / D TO CROSS  | LEFT  /  SHIPWRIGHT     •     CENTRE  /  ARMOURER     •     RIGHT  /  FACTOR  | Signed • Take a prize +175 cr
+  2: rule=True offered=[] after={"credits":55,"kit":1,"blade":0,"gun":0,"design":2,"plates":1,"rig":0,"level":0,"contract":3,"crawl":false} notice='Visit the factor with no active contract'
+FAIL Free -> Free -> Gold: pending prize blocks the ore contract at the Free sail factor
+0/2 passed
+exit=1
+
+$ sha256sum ../../Unity/Assets/Scripts/{Simulation/{Exchange,Population,Prize,Watch},Session/{Panels,GameSession,Instruments,Codec,SoloSlot,VoyageFile,Explain}}.cs
+442821e5266f60f3b2cf006730d827052acbb9aa0d193a42c2952d3904875e16 *../../Unity/Assets/Scripts/Simulation/Exchange.cs
+359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082 *../../Unity/Assets/Scripts/Simulation/Population.cs
+67412a686e679d2333579ea585acd7350ea27b8c8b6e0051d4a19a223f61a1a2 *../../Unity/Assets/Scripts/Simulation/Prize.cs
+16971c76ff6d5c0282def620d8bcb25573a28ac93b9836e829bd4ee5515865db *../../Unity/Assets/Scripts/Simulation/Watch.cs
+a4d53a0b5a1466cdef0ff586832399dbdd94bdd37ba0bec26e238682a0ebf3f4 *../../Unity/Assets/Scripts/Session/Panels.cs
+68f8ea064dd3dfff343054928015845747ff57ac7bed3b2af60017b8020eee4e *../../Unity/Assets/Scripts/Session/GameSession.cs
+63463b9bbdc37646b8fd98e264e907098df087d34bf5fcff9677f53752fffe58 *../../Unity/Assets/Scripts/Session/Instruments.cs
+0b7b0a4d137ae0a18b37ea8d0fe8876eb86577cb74ca5dbbc7031b4b18558f66 *../../Unity/Assets/Scripts/Session/Codec.cs
+6bb9d4fcf5c9e1b0efb398915bde2fb7333102a0a1d76d995c2384b8b446dee1 *../../Unity/Assets/Scripts/Session/SoloSlot.cs
+20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29 *../../Unity/Assets/Scripts/Session/VoyageFile.cs
+c3f8b50df83c7e6f96d496e723f648f5d3ba288614ffea6ce40bde0c16c10c2a *../../Unity/Assets/Scripts/Session/Explain.cs

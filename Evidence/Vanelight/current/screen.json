@@ -1,0 +1,5409 @@
+{
+  "mode": "proof",
+  "adapter": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "bundle": "a04051eccc11c4e06d58223af0c3ac64cd4d9a5e2ac03e0ac3ec61e099be64e5",
+  "assets": {
+    "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+    "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+    "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+    "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+    "cards/05.jpg": "7599419e66135d99b0ee0f97aa9cacbf9a128bb0ab88fd65a1f8abd05dc0f7a7",
+    "cards/10.jpg": "167bdbe13349929181b8041db9204f5ab68ca348efe87585a04f3268e99d2b89",
+    "cards/24.jpg": "1e2d437952722d026f0077a3b5e278500df606d8eca72f5b3707c4b4abf7967f",
+    "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+    "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+    "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+    "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+    "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+    "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+    "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+    "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+    "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+    "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+    "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+    "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+    "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+    "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+    "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+    "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+    "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+    "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+    "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+    "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+    "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+    "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+    "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+    "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+    "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+    "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+  },
+  "shots": {
+    "north-helm": "7c006f756d75d961947834bb73f1eb355d7fbc6797adbe20dce22a9c626111b0",
+    "north-turn-2": "fb751797da8ecb4deb1aa5c455be192a7ba5ba3bd71804a273b10bd2b2aadd25",
+    "south-helm": "d071cc5fd7debf356953fe1547aa8d4bfa59320912de70f8553adbf3b8b1023a",
+    "south-turn-2": "368c605bd669da6c52ea9acd6559f016290f145bf811d4bb05878d5aca87de41",
+    "north-K": "43eb521fe8e86737a30fa56cd12d447e67994a6dfc8f3c60fbde9ebf78d4095f",
+    "north-centre": "a20b7f76670f5eaccea257c7c8970c0a3d8abcefa2aa7c05874dc744f8f27252",
+    "north-aim": "cb45df471e43ee604f672b45e7dfc33ba60ab574df4f64ee51432db430bb146a",
+    "south-K": "4e7decf460a9207ee06f906b44e9fcaa26dff0e7c9eb29658878f38b654e65af",
+    "south-centre": "6c4029da8deb9aab1ba8bd535cdf52ad8c9157ca5d749069fce05800563c0a2a",
+    "south-aim": "1a81ed56d172f37c2c1e3608e033bed2ba889072b93e22e680d7b3e51787f169",
+    "aft-48-zero": "487bf327f3223152c09e1f519cec8c6a7b599948e4221bc9c19338ede00cf19b",
+    "aft-53-zero": "cc314a127e8e89863546053f90bc5d7807d6b27bc5729f82d035a284967d0bb8",
+    "compact-800-helm": "bc9d54b2d9f44957e19067dba225b0f28ff46f18404f075fbabf405bae5a0b6a",
+    "compact-800-aim": "f53429ab56210bd192c70eb396757876012443f19b1f64825db3051d56c06af4",
+    "zone-aim": "085520a2e1b55e158f99c99c8182bb0086862626eb69cdb9798ab07e88689509",
+    "first-watch": "088746057f12473d1c4d56358662f48218671c7f19e377a55a916568b8cd0487",
+    "first-watch-K": "9a0212345bbee5f9460a9659f7089230fc33f5fe03637ea7bb762d40103a22b7",
+    "guide": "85489200a060dc197534862b0014df95ee44f9e1858ba08383fd328184d11d89",
+    "guide-down": "d0c69078dc85d276b0b50592e0025e238c6657686d7d594f510698e2b395b5ce",
+    "guide-trim": "563b1a91f0e952f6e094d2b3638687599ace27ef7a4d31557b4f44359f4579e0",
+    "guided": "8d53d9a0e64ab03e6f85bc07cf9ca2078b30150b499f38bda1ca3f5e0bda0878",
+    "card": "c87680d0eff2f0760337f87da6b29cbc19a8f5f596995748c9a7605e471e96e9"
+  },
+  "errors": [],
+  "failures": [
+    "north: strong crosswind has no named flow side: SOL -2 / ALT 285 m / 18.9 m/s",
+    "south: strong crosswind has no named flow side: SOL +1 / ALT 285 m / 19.1 m/s",
+    "north: no correction rule on the live battery: E Leave station / X round · Arrows trim",
+    "north: arrows not labelled in sight metres (wanted R27m D10m): READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 47, -17",
+    "south: no correction rule on the live battery: E Leave station / X round · Arrows trim",
+    "south: arrows not labelled in sight metres (wanted L26m U10m): READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -43, 17",
+    "aft-48: cannot follow K by eye: AIM has no labelled metre scale",
+    "aft-53: cannot follow K by eye: AIM has no labelled metre scale",
+    "selected Stern: no single-axis metre scale",
+    "unlocked trim not explicitly labelled as a percentage",
+    "First Watch masks the sight and the battery tip does not point to K",
+    "F1 does not tie manual steering to radar flow and SOL",
+    "F1 missing sight direction or reset",
+    "F1 does not distinguish aft views from the radar",
+    "F1 trim instructions not in the visible page",
+    "Field guide lacks SOL, radar or signed drift instructions",
+    "long guided crossing offered no range caution"
+  ],
+  "trace": [
+    {
+      "label": "north-helm",
+      "frame": 867,
+      "ship": {
+        "x": 662.74005,
+        "y": -516.3368,
+        "z": 925.565
+      },
+      "target": {
+        "x": 908.8226,
+        "y": -464.84277,
+        "z": 785.7298
+      },
+      "room": 1,
+      "windX": -0.8880462,
+      "windZ": -0.021270532,
+      "speed": "SOL -2 / ALT 285 m / 18.9 m/s",
+      "advice": "266m ~1.2s · Wind L4m U3m · Lead R10m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -57.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.3125,
+          51.34375,
+          781.6875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 145,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-turn-0",
+      "frame": 870,
+      "ship": {
+        "x": 664.1455,
+        "y": -515.1092,
+        "z": 925.24133
+      },
+      "target": {
+        "x": 908.95123,
+        "y": -462.5748,
+        "z": 786.9182
+      },
+      "room": 1,
+      "windX": -0.88137746,
+      "windZ": 0.06773692,
+      "speed": "SOL +7 / ALT 285 m / 19.0 m/s",
+      "advice": "263m ~1.2s · Wind L4m U3m · Lead R10m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -57.5,
+        -5.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.3125,
+          51.34375,
+          781.6875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 147,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-turn-1",
+      "frame": 873,
+      "ship": {
+        "x": 665.57904,
+        "y": -513.91223,
+        "z": 924.8768
+      },
+      "target": {
+        "x": 909.0768,
+        "y": -460.29724,
+        "z": 788.1075
+      },
+      "room": 1,
+      "windX": -0.865811,
+      "windZ": 0.15508372,
+      "speed": "SOL +16 / ALT 285 m / 19.1 m/s",
+      "advice": "260m ~1.2s · Wind L3m U3m · Lead R10m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -56.5,
+        -10.5
+      ],
+      "boxes": {
+        "speeds": [
+          514.109375,
+          16.625,
+          765.875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.3125,
+          51.34375,
+          781.6875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 144,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-turn-2",
+      "frame": 876,
+      "ship": {
+        "x": 667.0512,
+        "y": -512.769,
+        "z": 924.4503
+      },
+      "target": {
+        "x": 909.19916,
+        "y": -458.01147,
+        "z": 789.2972
+      },
+      "room": 1,
+      "windX": -0.8416167,
+      "windZ": 0.23986885,
+      "speed": "SOL +24 / ALT 285 m / 19.2 m/s",
+      "advice": "258m ~1.2s · Wind L3m U3m · Lead R10m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -54.5,
+        -16.5
+      ],
+      "boxes": {
+        "speeds": [
+          514.109375,
+          16.625,
+          765.875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.3125,
+          51.34375,
+          781.6875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 144,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-helm",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 1,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "266m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.640625,
+          51.34375,
+          795.359375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 142,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-turn-0",
+      "frame": 3081,
+      "ship": {
+        "x": -666.58704,
+        "y": 946.82605,
+        "z": -470.83096
+      },
+      "target": {
+        "x": -901.69226,
+        "y": 856.3107,
+        "z": -336.29587
+      },
+      "room": 1,
+      "windX": 0.8517113,
+      "windZ": 0.09371404,
+      "speed": "SOL +9 / ALT 285 m / 19.1 m/s",
+      "advice": "263m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        -7.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.640625,
+          51.34375,
+          795.359375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 144,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-turn-1",
+      "frame": 3084,
+      "ship": {
+        "x": -668.15295,
+        "y": 945.72003,
+        "z": -470.8338
+      },
+      "target": {
+        "x": -902.28784,
+        "y": 854.84875,
+        "z": -338.41092
+      },
+      "room": 1,
+      "windX": 0.83672196,
+      "windZ": 0.17153578,
+      "speed": "SOL +17 / ALT 285 m / 19.2 m/s",
+      "advice": "260m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        54.5,
+        -11.5
+      ],
+      "boxes": {
+        "speeds": [
+          514.109375,
+          16.625,
+          765.875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.640625,
+          51.34375,
+          795.359375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 145,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-turn-2",
+      "frame": 3087,
+      "ship": {
+        "x": -669.741,
+        "y": 944.6372,
+        "z": -470.75195
+      },
+      "target": {
+        "x": -902.881,
+        "y": 853.3806,
+        "z": -340.52866
+      },
+      "room": 1,
+      "windX": 0.81466556,
+      "windZ": 0.2472853,
+      "speed": "SOL +25 / ALT 285 m / 19.3 m/s",
+      "advice": "257m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        52.5,
+        -16.5
+      ],
+      "boxes": {
+        "speeds": [
+          514.109375,
+          16.625,
+          765.875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.640625,
+          51.34375,
+          795.359375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 148,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-entry",
+      "frame": 867,
+      "ship": {
+        "x": 662.74005,
+        "y": -516.3368,
+        "z": 925.565
+      },
+      "target": {
+        "x": 908.8226,
+        "y": -464.84277,
+        "z": 785.7298
+      },
+      "room": 1,
+      "windX": -0.8880462,
+      "windZ": -0.021270532,
+      "speed": "SOL -2 / ALT 285 m / 18.9 m/s",
+      "advice": "266m ~1.2s · Wind L4m U3m · Lead R10m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -57.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.3125,
+          51.34375,
+          781.6875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 145,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-K",
+      "frame": 867,
+      "ship": {
+        "x": 662.74005,
+        "y": -516.3368,
+        "z": 925.565
+      },
+      "target": {
+        "x": 908.8226,
+        "y": -464.84277,
+        "z": 785.7298
+      },
+      "room": 3,
+      "windX": -0.8880462,
+      "windZ": -0.021270532,
+      "speed": "SOL -2 / ALT 285 m / 18.9 m/s",
+      "advice": "277m ~1.8s · Wind L13m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [
+        "277m ~1.8s · Wind L13m U10m · Lead R15m",
+        "Cannon\nSPACE",
+        "Next round\nF",
+        "Next target\nT",
+        "Take lookout\n5",
+        "LOOKOUT / Mark targets and intercept fire",
+        "FOCUS / Z",
+        "Bow",
+        "Hull\nLOCKED",
+        "Stern",
+        "Keel",
+        "Ion drive",
+        "Fore curtain",
+        "Aft curtain",
+        "AMMUNITION / X",
+        "Cannon\nARMED",
+        "Missile",
+        "Repeater",
+        "Solar laser"
+      ],
+      "vane": [
+        -57.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          824.1875,
+          186.859375,
+          1133.78125,
+          557.5,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-centre",
+      "frame": 867,
+      "ship": {
+        "x": 662.74005,
+        "y": -516.3368,
+        "z": 925.565
+      },
+      "target": {
+        "x": 908.8226,
+        "y": -464.84277,
+        "z": 785.7298
+      },
+      "room": 3,
+      "windX": -0.8880462,
+      "windZ": -0.021270532,
+      "speed": "SOL -2 / ALT 285 m / 18.9 m/s",
+      "advice": "277m ~1.8s · Wind L13m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        -57.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-t3",
+      "frame": 870,
+      "ship": {
+        "x": 664.1368,
+        "y": -515.0993,
+        "z": 925.253
+      },
+      "target": {
+        "x": 908.95123,
+        "y": -462.5748,
+        "z": 786.9182
+      },
+      "room": 3,
+      "windX": -0.8837663,
+      "windZ": -0.019696366,
+      "speed": "SOL -2 / ALT 285 m / 18.9 m/s",
+      "advice": "275m ~1.8s · Wind L13m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 10, -10",
+      "reticle": [
+        666.64,
+        385.58588235294116,
+        425
+      ],
+      "rows": [],
+      "vane": [
+        -57.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-t5",
+      "frame": 872,
+      "ship": {
+        "x": 665.0688,
+        "y": -514.2723,
+        "z": 925.0436
+      },
+      "target": {
+        "x": 909.0353,
+        "y": -461.05737,
+        "z": 787.711
+      },
+      "room": 3,
+      "windX": -0.8808934,
+      "windZ": -0.01868822,
+      "speed": "SOL -2 / ALT 285 m / 18.9 m/s",
+      "advice": "275m ~1.8s · Wind L13m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 10, -10",
+      "reticle": [
+        684.7529411764706,
+        403.0164705882353,
+        425
+      ],
+      "rows": [],
+      "vane": [
+        -57.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 101,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-t8",
+      "frame": 875,
+      "ship": {
+        "x": 666.4675,
+        "y": -513.029,
+        "z": 924.7273
+      },
+      "target": {
+        "x": 909.1587,
+        "y": -458.77423,
+        "z": 788.90063
+      },
+      "room": 3,
+      "windX": -0.87655693,
+      "windZ": -0.0172371,
+      "speed": "SOL -2 / ALT 285 m / 19.0 m/s",
+      "advice": "272m ~1.8s · Wind L12m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 27, -17",
+      "reticle": [
+        710.4749403341289,
+        402.79236276849645,
+        419
+      ],
+      "rows": [],
+      "vane": [
+        -56.5,
+        2.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-t11",
+      "frame": 878,
+      "ship": {
+        "x": 667.8665,
+        "y": -511.7827,
+        "z": 924.40826
+      },
+      "target": {
+        "x": 909.2789,
+        "y": -456.48358,
+        "z": 790.09015
+      },
+      "room": 3,
+      "windX": -0.8721922,
+      "windZ": -0.01585802,
+      "speed": "SOL -2 / ALT 285 m / 19.0 m/s",
+      "advice": "271m ~1.8s · Wind L12m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 37, -17",
+      "reticle": [
+        736.6198547215496,
+        402.7820823244552,
+        413
+      ],
+      "rows": [],
+      "vane": [
+        -56.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-t14",
+      "frame": 881,
+      "ship": {
+        "x": 669.2656,
+        "y": -510.53394,
+        "z": 924.0869
+      },
+      "target": {
+        "x": 909.39557,
+        "y": -454.18628,
+        "z": 791.2789
+      },
+      "room": 3,
+      "windX": -0.86780256,
+      "windZ": -0.01455057,
+      "speed": "SOL -1 / ALT 285 m / 19.0 m/s",
+      "advice": "269m ~1.8s · Wind L12m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 47, -17",
+      "reticle": [
+        762.5693779904307,
+        402.7129186602871,
+        418
+      ],
+      "rows": [],
+      "vane": [
+        -56.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-aim",
+      "frame": 884,
+      "ship": {
+        "x": 670.66437,
+        "y": -509.28284,
+        "z": 923.76306
+      },
+      "target": {
+        "x": 909.5087,
+        "y": -451.88297,
+        "z": 792.46655
+      },
+      "room": 3,
+      "windX": -0.86339164,
+      "windZ": -0.013313755,
+      "speed": "SOL -1 / ALT 285 m / 19.0 m/s",
+      "advice": "268m ~1.8s · Wind L12m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 47, -17",
+      "reticle": [
+        762.5096153846154,
+        402.72596153846155,
+        416
+      ],
+      "rows": [],
+      "vane": [
+        -56.5,
+        -0.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "north-reset",
+      "frame": 884,
+      "ship": {
+        "x": 670.66437,
+        "y": -509.28284,
+        "z": 923.76306
+      },
+      "target": {
+        "x": 909.5087,
+        "y": -451.88297,
+        "z": 792.46655
+      },
+      "room": 3,
+      "windX": -0.86339164,
+      "windZ": -0.013313755,
+      "speed": "SOL -1 / ALT 285 m / 19.0 m/s",
+      "advice": "268m ~1.8s · Wind L12m U10m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        640.2627906976744,
+        359.29767441860463,
+        430
+      ],
+      "rows": [],
+      "vane": [
+        -56.5,
+        -0.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 56,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-entry",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 1,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "266m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.640625,
+          51.34375,
+          795.359375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 142,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-K",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 3,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "276m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [
+        "276m ~1.8s · Wind R12m D11m · Lead L15m",
+        "Cannon\nSPACE",
+        "Next round\nF",
+        "Next target\nT",
+        "Take lookout\n5",
+        "LOOKOUT / Mark targets and intercept fire",
+        "FOCUS / Z",
+        "Bow",
+        "Hull\nLOCKED",
+        "Stern",
+        "Keel",
+        "Ion drive",
+        "Fore curtain",
+        "Aft curtain",
+        "AMMUNITION / X",
+        "Cannon\nARMED",
+        "Missile",
+        "Repeater",
+        "Solar laser"
+      ],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          824.1875,
+          186.859375,
+          1133.78125,
+          557.5,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-centre",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 3,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "276m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-t3",
+      "frame": 3081,
+      "ship": {
+        "x": -666.5811,
+        "y": 946.8221,
+        "z": -470.84726
+      },
+      "target": {
+        "x": -901.69226,
+        "y": 856.3107,
+        "z": -336.29587
+      },
+      "room": 3,
+      "windX": 0.8568097,
+      "windZ": 0.00909327,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "275m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -10, 10",
+      "reticle": [
+        612.1563981042653,
+        333.8696682464455,
+        422
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-t5",
+      "frame": 3083,
+      "ship": {
+        "x": -667.6098,
+        "y": 946.07294,
+        "z": -470.89578
+      },
+      "target": {
+        "x": -902.0897,
+        "y": 855.33685,
+        "z": -337.70557
+      },
+      "room": 3,
+      "windX": 0.85504055,
+      "windZ": 0.0054942444,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "275m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -10, 10",
+      "reticle": [
+        594.1912442396314,
+        316.4769585253456,
+        434
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 99,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-t8",
+      "frame": 3086,
+      "ship": {
+        "x": -669.1522,
+        "y": 944.94684,
+        "z": -470.96768
+      },
+      "target": {
+        "x": -902.68353,
+        "y": 853.8706,
+        "z": -339.8225
+      },
+      "room": 3,
+      "windX": 0.8523624,
+      "windZ": 0.000125207,
+      "speed": "SOL 0 / ALT 285 m / 19.1 m/s",
+      "advice": "272m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -27, 17",
+      "reticle": [
+        568.3418013856813,
+        316.35103926096997,
+        433
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          521.28125,
+          16.625,
+          758.703125,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-t11",
+      "frame": 3089,
+      "ship": {
+        "x": -670.69354,
+        "y": 943.8182,
+        "z": -471.0386
+      },
+      "target": {
+        "x": -903.27484,
+        "y": 852.39856,
+        "z": -341.94144
+      },
+      "room": 3,
+      "windX": 0.8496566,
+      "windZ": -0.005207058,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "270m ~1.8s · Wind R12m D10m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -37, 17",
+      "reticle": [
+        542.5488372093023,
+        316.51162790697674,
+        430
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-t13",
+      "frame": 3091,
+      "ship": {
+        "x": -671.72015,
+        "y": 943.06445,
+        "z": -471.08517
+      },
+      "target": {
+        "x": -903.6673,
+        "y": 851.41406,
+        "z": -343.35468
+      },
+      "room": 3,
+      "windX": 0.8478387,
+      "windZ": -0.008739818,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "270m ~1.8s · Wind R12m D10m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -37, 17",
+      "reticle": [
+        524.6203703703703,
+        316.31944444444446,
+        432
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 99,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-aim",
+      "frame": 3094,
+      "ship": {
+        "x": -673.2587,
+        "y": 941.93243,
+        "z": -471.1542
+      },
+      "target": {
+        "x": -904.25305,
+        "y": 849.93317,
+        "z": -345.475
+      },
+      "room": 3,
+      "windX": 0.84509134,
+      "windZ": -0.01400692,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "268m ~1.8s · Wind R11m D10m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -43, 17",
+      "reticle": [
+        525,
+        316.3939393939394,
+        462
+      ],
+      "rows": [],
+      "vane": [
+        54.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "south-reset",
+      "frame": 3094,
+      "ship": {
+        "x": -673.2587,
+        "y": 941.93243,
+        "z": -471.1542
+      },
+      "target": {
+        "x": -904.25305,
+        "y": 849.93317,
+        "z": -345.475
+      },
+      "room": 3,
+      "windX": 0.84509134,
+      "windZ": -0.01400692,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "268m ~1.8s · Wind R11m D10m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        638.8909512761021,
+        359.38283062645013,
+        431
+      ],
+      "rows": [],
+      "vane": [
+        54.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "aft-48-entry",
+      "frame": 10113,
+      "ship": {
+        "x": 624.7327,
+        "y": 1082.6858,
+        "z": 0.543834
+      },
+      "target": {
+        "x": 865.12195,
+        "y": 938.6551,
+        "z": 33.676746
+      },
+      "room": 1,
+      "windX": 0.93815416,
+      "windZ": -0.0037563443,
+      "speed": "SOL 0 / ALT 285 m / 18.8 m/s",
+      "advice": "305m ~1.4s · Wind L6m U2m · Lead R11m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        60.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          521.28125,
+          16.625,
+          758.703125,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.3125,
+          51.34375,
+          781.6875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 148,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "aft-48-zero",
+      "frame": 10113,
+      "ship": {
+        "x": 624.7327,
+        "y": 1082.6858,
+        "z": 0.543834
+      },
+      "target": {
+        "x": 865.12195,
+        "y": 938.6551,
+        "z": 33.676746
+      },
+      "room": 3,
+      "windX": 0.93815416,
+      "windZ": -0.0037563443,
+      "speed": "SOL 0 / ALT 285 m / 18.8 m/s",
+      "advice": "289m ~1.9s · Wind L16m U5m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        60.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          521.28125,
+          16.625,
+          758.703125,
+          47.53125,
+          0
+        ],
+        "advice": [
+          524.265625,
+          51.34375,
+          755.734375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "aft-48-nudge-0",
+      "frame": 10116,
+      "ship": {
+        "x": 623.4435,
+        "y": 1083.4286,
+        "z": -0.6174441
+      },
+      "target": {
+        "x": 865.3199,
+        "y": 938.55695,
+        "z": 31.234138
+      },
+      "room": 3,
+      "windX": 0.94043195,
+      "windZ": 0.008197755,
+      "speed": "SOL +1 / ALT 285 m / 18.9 m/s",
+      "advice": "290m ~1.9s · Wind L16m U5m · Lead R15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 10, -10",
+      "reticle": [
+        666.3785714285714,
+        385.68809523809523,
+        420
+      ],
+      "rows": [],
+      "vane": [
+        61.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          524.265625,
+          51.34375,
+          755.734375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "aft-53-entry",
+      "frame": 11118,
+      "ship": {
+        "x": -655.77673,
+        "y": -172.22336,
+        "z": -1050.14
+      },
+      "target": {
+        "x": -656.13477,
+        "y": 107.66974,
+        "z": -1091.4482
+      },
+      "room": 1,
+      "windX": 0.8245733,
+      "windZ": 0.0031230599,
+      "speed": "SOL 0 / ALT 285 m / 19.0 m/s",
+      "advice": "305m ~1.4s · Wind L5m U4m · Lead R11m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        53.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          521.28125,
+          16.625,
+          758.703125,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.59375,
+          51.34375,
+          795.390625,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 136,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "aft-53-zero",
+      "frame": 11118,
+      "ship": {
+        "x": -655.77673,
+        "y": -172.22336,
+        "z": -1050.14
+      },
+      "target": {
+        "x": -656.13477,
+        "y": 107.66974,
+        "z": -1091.4482
+      },
+      "room": 3,
+      "windX": 0.8245733,
+      "windZ": 0.0031230599,
+      "speed": "SOL 0 / ALT 285 m / 19.0 m/s",
+      "advice": "289m ~1.9s · Wind L14m U10m · Lead R16m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        53.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          521.28125,
+          16.625,
+          758.703125,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "aft-53-nudge-0",
+      "frame": 11121,
+      "ship": {
+        "x": -656.685,
+        "y": -173.68199,
+        "z": -1049.3317
+      },
+      "target": {
+        "x": -653.989,
+        "y": 107.39793,
+        "z": -1092.7622
+      },
+      "room": 3,
+      "windX": 0.8217453,
+      "windZ": 0.0047672763,
+      "speed": "SOL 0 / ALT 285 m / 19.0 m/s",
+      "advice": "291m ~1.9s · Wind L15m U10m · Lead R16m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM 10, -10",
+      "reticle": [
+        666.4600938967136,
+        385.6666666666667,
+        426
+      ],
+      "rows": [],
+      "vane": [
+        53.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          521.28125,
+          16.625,
+          758.703125,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.015625,
+          51.34375,
+          758.984375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "compact-800-helm",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 1,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "266m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          287.359375,
+          8.5,
+          512.640625,
+          37.375,
+          0
+        ],
+        "advice": [
+          252.203125,
+          40.375,
+          547.78125,
+          66.625,
+          0
+        ],
+        "guide": [
+          269.4375,
+          367.25,
+          530.546875,
+          392.453125,
+          0
+        ],
+        "readiness": [
+          214,
+          402.453125,
+          586,
+          421.6875,
+          0
+        ],
+        "lock": [
+          569.5,
+          8.5,
+          791.5,
+          113.453125,
+          0
+        ],
+        "vessel": [
+          8.5,
+          8.5,
+          230.5,
+          150.578125,
+          0
+        ],
+        "dockbar": [
+          207,
+          367.25,
+          593,
+          491.5,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 142,
+      "size": [
+        800,
+        500
+      ]
+    },
+    {
+      "label": "compact-800-zero",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 3,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "276m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        399.5295508274232,
+        249.77304964539007,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          287.359375,
+          8.5,
+          512.640625,
+          37.375,
+          0
+        ],
+        "advice": [
+          286.828125,
+          40.375,
+          513.15625,
+          66.625,
+          0
+        ],
+        "guide": [
+          294.8125,
+          367.25,
+          505.1875,
+          392.453125,
+          0
+        ],
+        "readiness": [
+          214,
+          402.453125,
+          586,
+          421.6875,
+          0
+        ],
+        "lock": [
+          569.5,
+          8.5,
+          791.5,
+          113.453125,
+          0
+        ],
+        "vessel": [
+          8.5,
+          8.5,
+          230.5,
+          150.578125,
+          0
+        ],
+        "dockbar": [
+          207,
+          367.25,
+          593,
+          491.5,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        800,
+        500
+      ]
+    },
+    {
+      "label": "compact-800-aim",
+      "frame": 3084,
+      "ship": {
+        "x": -668.124,
+        "y": 945.6979,
+        "z": -470.9199
+      },
+      "target": {
+        "x": -902.28784,
+        "y": 854.84875,
+        "z": -338.41092
+      },
+      "room": 3,
+      "windX": 0.8541511,
+      "windZ": 0.0037008561,
+      "speed": "SOL 0 / ALT 285 m / 19.1 m/s",
+      "advice": "273m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -20, 20",
+      "reticle": [
+        362.4704491725768,
+        213.77304964539007,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          290.65625,
+          8.5,
+          509.34375,
+          37.375,
+          0
+        ],
+        "advice": [
+          286.828125,
+          40.375,
+          513.15625,
+          66.625,
+          0
+        ],
+        "guide": [
+          294.8125,
+          367.25,
+          505.1875,
+          392.453125,
+          0
+        ],
+        "readiness": [
+          214,
+          402.453125,
+          586,
+          421.6875,
+          0
+        ],
+        "lock": [
+          569.5,
+          8.5,
+          791.5,
+          113.453125,
+          0
+        ],
+        "vessel": [
+          8.5,
+          8.5,
+          230.5,
+          150.578125,
+          0
+        ],
+        "dockbar": [
+          207,
+          367.25,
+          593,
+          491.5,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        800,
+        500
+      ]
+    },
+    {
+      "label": "compact-1024-helm",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 1,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "266m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          399.34375,
+          14.59375,
+          624.625,
+          43.46875,
+          0
+        ],
+        "advice": [
+          364.203125,
+          47.53125,
+          659.78125,
+          73.78125,
+          0
+        ],
+        "guide": [
+          381.4375,
+          608.875,
+          642.546875,
+          634.078125,
+          0
+        ],
+        "readiness": [
+          295.390625,
+          646.8125,
+          728.59375,
+          666.046875,
+          0
+        ],
+        "lock": [
+          773.890625,
+          14.59375,
+          1009.40625,
+          135.578125,
+          0
+        ],
+        "vessel": [
+          14.59375,
+          14.59375,
+          250.109375,
+          166.515625,
+          0
+        ],
+        "dockbar": [
+          286.71875,
+          608.875,
+          737.265625,
+          753.40625,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 139,
+      "size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "label": "compact-1024-zero",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 3,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "276m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        511.5295508274232,
+        383.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          399.34375,
+          14.59375,
+          624.625,
+          43.46875,
+          0
+        ],
+        "advice": [
+          398.828125,
+          47.53125,
+          625.15625,
+          73.78125,
+          0
+        ],
+        "guide": [
+          406.796875,
+          608.875,
+          617.171875,
+          634.078125,
+          0
+        ],
+        "readiness": [
+          295.390625,
+          646.8125,
+          728.59375,
+          666.046875,
+          0
+        ],
+        "lock": [
+          773.890625,
+          14.59375,
+          1009.40625,
+          135.578125,
+          0
+        ],
+        "vessel": [
+          14.59375,
+          14.59375,
+          250.109375,
+          166.515625,
+          0
+        ],
+        "dockbar": [
+          286.71875,
+          608.875,
+          737.265625,
+          753.40625,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "label": "compact-1024-aim",
+      "frame": 3084,
+      "ship": {
+        "x": -668.124,
+        "y": 945.6979,
+        "z": -470.9199
+      },
+      "target": {
+        "x": -902.28784,
+        "y": 854.84875,
+        "z": -338.41092
+      },
+      "room": 3,
+      "windX": 0.8541511,
+      "windZ": 0.0037008561,
+      "speed": "SOL 0 / ALT 285 m / 19.1 m/s",
+      "advice": "273m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -20, 20",
+      "reticle": [
+        454.824355971897,
+        328.37236533957844,
+        427
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          402.640625,
+          14.59375,
+          621.328125,
+          43.46875,
+          0
+        ],
+        "advice": [
+          398.828125,
+          47.53125,
+          625.15625,
+          73.78125,
+          0
+        ],
+        "guide": [
+          406.796875,
+          608.875,
+          617.171875,
+          634.078125,
+          0
+        ],
+        "readiness": [
+          295.390625,
+          646.8125,
+          728.59375,
+          666.046875,
+          0
+        ],
+        "lock": [
+          773.890625,
+          14.59375,
+          1009.40625,
+          135.578125,
+          0
+        ],
+        "vessel": [
+          14.59375,
+          14.59375,
+          250.109375,
+          166.515625,
+          0
+        ],
+        "dockbar": [
+          286.71875,
+          608.875,
+          737.265625,
+          753.40625,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1024,
+        768
+      ]
+    },
+    {
+      "label": "zone-helm",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 1,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "266m ~1.2s · Wind R3m D3m · Lead L10m · Guns: starboard",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          484.640625,
+          51.34375,
+          795.359375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 142,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "zone-acquired",
+      "frame": 3078,
+      "ship": {
+        "x": -665.03815,
+        "y": 947.9431,
+        "z": -470.77362
+      },
+      "target": {
+        "x": -901.0943,
+        "y": 857.76544,
+        "z": -334.18472
+      },
+      "room": 3,
+      "windX": 0.8594372,
+      "windZ": 0.014519863,
+      "speed": "SOL +1 / ALT 285 m / 19.1 m/s",
+      "advice": "277m ~1.8s · Wind R12m D11m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        -1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "zone-aim",
+      "frame": 3090,
+      "ship": {
+        "x": -671.2069,
+        "y": 943.4414,
+        "z": -471.06195
+      },
+      "target": {
+        "x": -903.47125,
+        "y": 851.9066,
+        "z": -342.648
+      },
+      "room": 3,
+      "windX": 0.84874904,
+      "windZ": -0.0069754347,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "270m ~1.8s · Wind R11m D10m · Lead L15m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -40, 0",
+      "reticle": [
+        532.982683982684,
+        359.3030303030303,
+        462
+      ],
+      "rows": [],
+      "vane": [
+        55.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          521.046875,
+          51.34375,
+          758.9375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 55,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "zone-away",
+      "frame": 3090,
+      "ship": {
+        "x": -671.2069,
+        "y": 943.4414,
+        "z": -471.06195
+      },
+      "target": {
+        "x": -903.47125,
+        "y": 851.9066,
+        "z": -342.648
+      },
+      "room": 0,
+      "windX": 0.84874904,
+      "windZ": -0.0069754347,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "",
+      "guide": "E Climb to deck / WASD move · H repairs",
+      "ready": "ON FOOT / 70 ROUNDS / 6 FLARES / 44% SAIL / AIM -40, 0",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          371.203125,
+          47.53125,
+          908.796875,
+          47.53125,
+          0
+        ],
+        "guide": [
+          532,
+          564.71875,
+          747.984375,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 117,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "zone-reset",
+      "frame": 3090,
+      "ship": {
+        "x": -671.2069,
+        "y": 943.4414,
+        "z": -471.06195
+      },
+      "target": {
+        "x": -903.47125,
+        "y": 851.9066,
+        "z": -342.648
+      },
+      "room": 0,
+      "windX": 0.84874904,
+      "windZ": -0.0069754347,
+      "speed": "SOL -1 / ALT 285 m / 19.1 m/s",
+      "advice": "",
+      "guide": "E Climb to deck / WASD move · H repairs",
+      "ready": "ON FOOT / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        55.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          371.203125,
+          47.53125,
+          908.796875,
+          47.53125,
+          0
+        ],
+        "guide": [
+          532,
+          564.71875,
+          747.984375,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 117,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "raid",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 1,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "K for Gunnery. Target the Ion drive to disable the ship.",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.890625,
+          51.34375,
+          781.09375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 210,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "first-watch",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 3,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "1 to take the helm for the boarding run.",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          533.9375,
+          51.34375,
+          746.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 68,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "first-watch-K",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 3,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "1 to take the helm for the boarding run.",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [
+        "153m ~1.0s · Wind L5m U2m · Lead 0m",
+        "Cannon\nSPACE",
+        "Next round\nF",
+        "Next target\nT",
+        "Take lookout\n5",
+        "LOOKOUT / Mark targets and intercept fire",
+        "FOCUS / Z",
+        "Bow",
+        "Hull\nLOCKED",
+        "Stern",
+        "Keel",
+        "Ion drive",
+        "Fore curtain",
+        "Aft curtain",
+        "AMMUNITION / X",
+        "Cannon\nARMED",
+        "Missile",
+        "Repeater",
+        "Solar laser"
+      ],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          533.9375,
+          51.34375,
+          746.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          824.1875,
+          186.859375,
+          1133.78125,
+          557.5,
+          0
+        ]
+      },
+      "calls": 68,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "guide",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 3,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "1 to take the helm for the boarding run.",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [
+        "Voyage log\nTHIS VOYAGE",
+        "First Watch\nON",
+        "PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.",
+        "FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.",
+        "VOLLEY • Hired gunners fire when able. At a gun or lookout, open K and choose Match to copy the target and section. Close K, then fire with Space.",
+        "BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.",
+        "SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.",
+        "BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.",
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls.",
+        "VOICE • Hold V to talk to nearby pirates in a networked voyage. Do not share crew codes publicly."
+      ],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          533.9375,
+          51.34375,
+          746.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          824.1875,
+          186.859375,
+          1133.78125,
+          557.5,
+          0
+        ]
+      },
+      "calls": 68,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "guide-down",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 3,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "1 to take the helm for the boarding run.",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [
+        "Voyage log\nTHIS VOYAGE",
+        "First Watch\nON",
+        "PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.",
+        "FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.",
+        "VOLLEY • Hired gunners fire when able. At a gun or lookout, open K and choose Match to copy the target and section. Close K, then fire with Space.",
+        "BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.",
+        "SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.",
+        "BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.",
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls.",
+        "VOICE • Hold V to talk to nearby pirates in a networked voyage. Do not share crew codes publicly."
+      ],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          533.9375,
+          51.34375,
+          746.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          824.1875,
+          186.859375,
+          1133.78125,
+          557.5,
+          0
+        ]
+      },
+      "calls": 68,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "guide-trim",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 3,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "1 to take the helm for the boarding run.",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [
+        "Voyage log\nTHIS VOYAGE",
+        "First Watch\nON",
+        "PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.",
+        "FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.",
+        "VOLLEY • Hired gunners fire when able. At a gun or lookout, open K and choose Match to copy the target and section. Close K, then fire with Space.",
+        "BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.",
+        "SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.",
+        "BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.",
+        "TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls.",
+        "VOICE • Hold V to talk to nearby pirates in a networked voyage. Do not share crew codes publicly."
+      ],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          533.9375,
+          51.34375,
+          746.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          824.1875,
+          186.859375,
+          1133.78125,
+          557.5,
+          0
+        ]
+      },
+      "calls": 68,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "guided-helm",
+      "frame": 3681,
+      "ship": {
+        "x": 631.4693,
+        "y": -720.4627,
+        "z": 802.91925
+      },
+      "target": {
+        "x": 343.71115,
+        "y": -979.455,
+        "z": 808.6968
+      },
+      "room": 1,
+      "windX": 0.6291523,
+      "windZ": -0.0074679665,
+      "speed": "SOL -1 / ALT 285 m / 19.0 m/s",
+      "advice": "365m ~1.6s · Wind R7m U6m · Lead R17m · Guns: port",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        40.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          497.984375,
+          51.34375,
+          782,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 136,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "guided",
+      "frame": 3681,
+      "ship": {
+        "x": 631.4693,
+        "y": -720.4627,
+        "z": 802.91925
+      },
+      "target": {
+        "x": 343.71115,
+        "y": -979.455,
+        "z": 808.6968
+      },
+      "room": 3,
+      "windX": 0.6291523,
+      "windZ": -0.0074679665,
+      "speed": "SOL -1 / ALT 285 m / 19.0 m/s",
+      "advice": "376m ~3.2s · Wind R11m U7m · Lead R39m",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 44% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        40.5,
+        1.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          523.9375,
+          51.34375,
+          756.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 22,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "near-raid",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 1,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "K for Gunnery. Target the Ion drive to disable the ship.",
+      "guide": "W / S throttle · A / D steer · Q / E descend / climb",
+      "ready": "LANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": null,
+      "rows": [],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          498.890625,
+          51.34375,
+          781.09375,
+          78.96875,
+          0
+        ],
+        "guide": [
+          509.4375,
+          564.71875,
+          770.546875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 210,
+      "size": [
+        1280,
+        720
+      ]
+    },
+    {
+      "label": "near-missile",
+      "frame": 0,
+      "ship": {
+        "x": 0,
+        "y": 1250,
+        "z": 0
+      },
+      "target": {
+        "x": 147.15794,
+        "y": 1239.6936,
+        "z": 63.279243
+      },
+      "room": 3,
+      "windX": -0.06729404,
+      "windZ": 0.9556551,
+      "speed": "SOL +96 / ALT 285 m / 0.0 m/s",
+      "advice": "1 to take the helm for the boarding run.",
+      "guide": "E Leave station / X round · Arrows trim",
+      "ready": "READY / 70 ROUNDS / 6 FLARES / 0% SAIL",
+      "reticle": [
+        639.5295508274231,
+        359.7730496453901,
+        423
+      ],
+      "rows": [],
+      "vane": [
+        -5.5,
+        -62.5
+      ],
+      "boxes": {
+        "speeds": [
+          517.703125,
+          16.625,
+          762.296875,
+          47.53125,
+          0
+        ],
+        "advice": [
+          533.9375,
+          51.34375,
+          746.046875,
+          78.96875,
+          0
+        ],
+        "guide": [
+          534.8125,
+          564.71875,
+          745.1875,
+          589.921875,
+          0
+        ],
+        "readiness": [
+          366.59375,
+          601.921875,
+          913.40625,
+          621.15625,
+          0
+        ],
+        "lock": [
+          975.375,
+          16.625,
+          1263.375,
+          142.0625,
+          0
+        ],
+        "vessel": [
+          16.625,
+          16.625,
+          304.625,
+          179.671875,
+          0
+        ],
+        "dockbar": [
+          358.40625,
+          564.71875,
+          921.59375,
+          703.375,
+          0
+        ],
+        "tray": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "calls": 68,
+      "size": [
+        1280,
+        720
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "label": "north",
+      "seed": 2,
+      "arrows": [
+        "ArrowRight",
+        "ArrowDown"
+      ],
+      "holds": [
+        14,
+        5
+      ],
+      "planned": {
+        "m": 277,
+        "x": 28,
+        "y": -10
+      },
+      "live": {
+        "m": 268,
+        "x": 27,
+        "y": -10
+      },
+      "order": {
+        "op": "press",
+        "key": "primary",
+        "x": 0.46666666865348816,
+        "y": -0.1666666716337204
+      },
+      "trimmed": {
+        "contact": true,
+        "across": -1.3837326,
+        "rise": 2.2363844,
+        "gap": 5.2882967,
+        "ticks": 54,
+        "windSide": -0.7304101,
+        "velocity": {
+          "x": 124.32826,
+          "y": 62.412285,
+          "z": -58.721275
+        },
+        "atHint": 0,
+        "firstPass": -0.5213047,
+        "firstTick": 53,
+        "muzzleRange": 267.63156
+      },
+      "neutral": {
+        "contact": false,
+        "across": -25.628141,
+        "rise": 10.918437,
+        "gap": 28.659084,
+        "ticks": 52,
+        "windSide": -0.7304101,
+        "velocity": {
+          "x": 128.81812,
+          "y": 47.643337,
+          "z": -62.745605
+        },
+        "atHint": 0,
+        "firstPass": -25.628141,
+        "firstTick": 52,
+        "muzzleRange": 267.63156
+      }
+    },
+    {
+      "label": "south",
+      "seed": 13,
+      "arrows": [
+        "ArrowLeft",
+        "ArrowUp"
+      ],
+      "holds": [
+        13,
+        5
+      ],
+      "planned": {
+        "m": 276,
+        "x": -27,
+        "y": 11
+      },
+      "live": {
+        "m": 268,
+        "x": -26,
+        "y": 10
+      },
+      "order": {
+        "op": "press",
+        "key": "primary",
+        "x": -0.4333333373069763,
+        "y": 0.1666666716337204
+      },
+      "trimmed": {
+        "contact": true,
+        "across": 2.9424214,
+        "rise": 0.023788193,
+        "gap": 5.934811,
+        "ticks": 53,
+        "windSide": 0.71846235,
+        "velocity": {
+          "x": -132.94215,
+          "y": -61.04305,
+          "z": 37.431686
+        },
+        "atHint": 0,
+        "firstPass": 2.9424214,
+        "firstTick": 53,
+        "muzzleRange": 267.69412
+      },
+      "neutral": {
+        "contact": false,
+        "across": 26.018799,
+        "rise": -8.997396,
+        "gap": 28.387377,
+        "ticks": 52,
+        "windSide": 0.71846235,
+        "velocity": {
+          "x": -129.34332,
+          "y": -58.368744,
+          "z": 51.61773
+        },
+        "atHint": 0,
+        "firstPass": 26.018799,
+        "firstTick": 52,
+        "muzzleRange": 267.69412
+      }
+    }
+  ],
+  "exit": 0
+}

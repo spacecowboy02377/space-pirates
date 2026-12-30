@@ -1,0 +1,58 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\BridgeDeck\\BridgeDeck.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-j2ifd1q2\\b", "-o", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-j2ifd1q2\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.16
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-j2ifd1q2\\out\\BridgeDeck.dll"]
+PASS Shipwright can sell a fresh crawlway
+FAIL Single refit remains listed, not clickable again
+FAIL Unaffordable fittings show their price without a dead action
+FAIL A stale purchase request explains the cost
+FAIL Only affordable equipment is actionable
+PASS Available iron contract at the factor
+FAIL No competing contracts while one is signed
+FAIL Officer is not told to cast off
+FAIL N skips another crew's working deposit
+PASS A contested deposit can still be deliberately charted
+FAIL Claim is visible without a futile mining prompt
+PASS Racing cutters get an actionable claim denial
+FAIL Moving ship sees the actual speed limit
+PASS Released deposit can be claimed without retargeting
+PASS Owner can still cancel
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Unattended pressure leak offers an actionable repair
+PASS Repair watch presents the authoritative triage estimate
+PASS A crewmate en route reserves the breach
+PASS Real robot started, but the leak is still open
+PASS No duplicate deployment or misleading alarm while robot works
+PASS Triage continues through a robot's autonomous countdown
+PASS Closing pressure leak reopens the exterior skin action
+PASS Chart shows a route to the contracted deposit
+PASS A running cutter advertises its actual cancel action
+PASS Iron mined in the simulation
+PASS Depleted rock remains inspectable without dead actions
+PASS Trade shows return leg, not another cut
+PASS Log accessible in all modes; mentor disabled outside solo
+PASS Log records the one observed delivery and contract
+PASS Rereading a log does not award progress
+PASS Gunnery shows the measured firing solution for helm
+PASS Gunnery offers moving to a lookout instead of invalid actions at helm
+PASS Gunnery shows the measured firing solution for gun
+PASS Gunnery offers moving to a lookout instead of invalid actions at gun
+PASS A lookout has exactly one live mark and a live intercept
+PASS No second intercept while the field is active
+PASS A lookout cannot paint the Anchorage as a hostile
+PASS Countermeasures available once recharged
+
+[run: FAIL, exit 1]

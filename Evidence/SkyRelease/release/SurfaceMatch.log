@@ -1,0 +1,20 @@
+Player and Editor type checks passed; 18 managed policies.
+Three r174: read 13 local GLBs, 3 PoseBank skins, 3 fitting layers.
+Live observations before rejection: {'samples': 3864, 'batches': 322, 'axisWitnesses': 2611, 'reversedY': 2417, 'reversedX': 0, 'misregistered': 672, 'nativeReversed': 0, 'maskPixels': 6291456, 'maskErrors': 0, 'glbWitnesses': 2417}
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    runpy.run_path(sys.argv[0],run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "Tests/SurfaceMatch/check.py", line 167, in <module>
+    with tempfile.TemporaryDirectory(prefix='probe-',dir=OUT) as d:run(Path(d),args.live)
+                                                                   ~~~^^^^^^^^^^^^^^^^^^^
+  File "Tests/SurfaceMatch/check.py", line 129, in run
+    audit.reject(original)
+    ~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\space pirates\Evidence\SkyRelease\release\r-ttgk1jo7\Tests\SurfaceMatch\audit.py", line 264, in reject
+    if failures:raise AssertionError('; '.join(failures))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: crew: 257 reversedY; crew: 360 misregistered; flag: 40 reversedY; hull: 1197 reversedY; lod-flag: 44 reversedY; lod-hull: 290 reversedY; lod-sail: 196 reversedY; sail: 197 reversedY; station: 196 reversedY; station: 312 misregistered

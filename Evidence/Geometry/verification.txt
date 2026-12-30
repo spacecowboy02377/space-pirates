@@ -1,0 +1,160 @@
+Solar Cutthroats | authoritative gunnery | D:/space pirates
+Windows .NET 8 command/simulation tests, C# 9. No editor or browser.
+
+The command checks compare 36 launches and their flash signals with fleet.json,
+shoot both faces of the fleet broadside (65 m, zero trim), aim at all 8 primary
+mouths and all 6 Ghost slats, and check that the transom gap is not a drive.
+Each of the 20 curtain checks fires from outside using only player trim and Step;
+the lower-wing shots select Hull, so the contact position has to determine damage.
+Four additional 480 m/s beams enter from 40 m below the wing roots. The 65 m
+Keelwing/Ghost regression uses both original commands without trim. The raid check
+uses Instruments and 39 ticks of the actual passage, then verifies damage and mode.
+
+Coverage is separate: 44,368 short near-surface probes, one per SCF2 triangle
+including both windings, through Step. Each source triangle contributes half its
+area per winding if the correct zone is hit within 50 cm of its centroid. Embedded
+wing roots, intervening hull, coarse edges, and misses count against coverage.
+This is not a combat hit rate, nor the old AABB clipping metric in Evidence/Anchors.
+
+Regenerate: python -B Tools/Anchors/combat.py
+The generated file contains private static data, not runtime JSON or mesh reads.
+Muzzle(design, 0..7) returns local metres; -1 is the lance. Aim(ship, area)
+returns world metres, using the starboard drive and the largest upper curtain
+per group. Salvos use the same marker as the reticle; no forced-zone hits.
+
+=== Verification ===
+
+> python -B Tools/Anchors/combat.py --check  (exit 0)
+Verified Unity\Assets\Scripts\Simulation\CombatGeometry.cs
+
+> dotnet run --project Tests/Geometry -c Release  (exit 0)
+Gunnery / .NET 8.0.21 / Microsoft Windows NT 10.0.22631.0
+65 m broadside: Drive 42 at (5.00,-1.55,-18.21); ForeSail 24 at (-1.31,10.55,12.17)
+02 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+02 8/8 cloth contacts near individual curtain anchors
+  Curtain_Moonwake             1440 probes  156.43/156.43 m²  100.00%
+  Curtain_Topsail              1440 probes   96.17/ 96.17 m²  100.00%
+  Curtain_Royals               1440 probes   59.50/ 59.50 m²  100.00%
+  Curtain_Forescythe           1824 probes   80.29/ 80.30 m²   99.98%
+  Curtain_WingForePort          720 probes   66.37/ 78.51 m²   84.54%
+  Curtain_WingAftPort           720 probes   86.86/102.15 m²   85.03%
+  Curtain_WingForeStarboard     720 probes   66.37/ 78.51 m²   84.54%
+  Curtain_WingAftStarboard      720 probes   86.86/102.15 m²   85.03%
+Drill 02 -> 05: Drifting, Drive 42 at (-4.35,-0.78,-20.40), hull 100
+05 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+05 4/4 cloth contacts near individual curtain anchors
+  Curtain_Jib                  1824 probes   59.07/ 59.26 m²   99.67%
+  Curtain_Razor                1824 probes  109.89/109.89 m²  100.00%
+  Curtain_Scimitar             1824 probes  137.21/137.21 m²  100.00%
+  Curtain_Stiletto             1824 probes   40.86/ 41.11 m²   99.38%
+Drill 05 -> 10: Drifting, Drive 42 at (-3.44,-0.69,-20.64), hull 100
+10 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+10 2/2 cloth contacts near individual curtain anchors
+  Curtain_AmberKnife           3732 probes   67.48/ 68.08 m²   99.12%
+  Curtain_SunShred             3692 probes   85.49/ 86.08 m²   99.31%
+Drill 10 -> 24: Drifting, Drive 42 at (-5.00,-1.44,-19.96), hull 100
+24 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+24 6/6 cloth contacts near individual curtain anchors
+  Curtain_PixelSkull           3756 probes  200.63/200.63 m²  100.00%
+  Curtain_StaticCrown          3756 probes   84.96/ 85.43 m²   99.45%
+  Curtain_Violet               3752 probes  135.79/135.79 m²  100.00%
+  Curtain_Flash                3780 probes   63.46/ 63.46 m²  100.00%
+  Curtain_Afterimage           3756 probes   59.04/ 59.24 m²   99.66%
+  Curtain_Cache                1824 probes   46.56/ 47.10 m²   98.86%
+Drill 24 -> 02: Drifting, Drive 42 at (-3.88,-3.18,-20.98), hull 100
+Geometry PASS
+
+> dotnet run --project Tests/Simulation -c Release  (exit 0)
+PASS  Four distinct fleets: 3-12 crew, 2 officers, 2:1 captain health & 3:2 officer ratio
+PASS  Breach leaks for 18s; three-second placement then robot independent of position
+PASS  Keel needs crawl access inside, exposed vents need suit, interruptions release patch
+PASS  Suit lasts 30s, cabin refills, one leak is eventually fatal, structural split is immediate
+PASS  Helm belongs to captain, crews walk, yaw & climb are bounded, helm returns stop stale axis
+PASS  A powered orbit takes 2-5 min across all designs; sail tear slows ship and turn
+PASS  Boarding windows require a disabled engine, a healthy engine can recover
+PASS  Captain can fire one special but cannot operate remote cannons; aimed shots wound real sectors
+PASS  All projectile types curve, lookout can mark and intercept but is supply limited
+PASS  Combat docking denial, walk to proper vendor & spend only owned credits
+PASS  Surveyable gold deposits take real extraction time, pay at dock not in flight, then refresh
+PASS  Navigator crosses horizon, stops inside mining reach and returns to port
+PASS  Board, accept, demote rival then appoint officer and break fealty with morale loss
+PASS  Mutiny requires explicit hostile choice; promotion by captain kill, no third officer
+PASS  Scuttle yields less, lookout can repel a boarder, sword not available from another ship
+PASS  Raid spawns four hulls · crew hold, man separate ports and fire on order
+PASS  AI watch helps with real nanites and obeys captain standby
+PASS  AI opens fire after grace period; defeated human crew return together, retaining gear
+PASS  Repeated defeats recycle fleet slots without duplicating crew
+PASS  Prize captains obey a live flagship course until they desert
+PASS  A bounty removes defenders but they relaunch as one party, without an extra prize
+PASS  Disconnect releases tools, passes captaincy to a human and preserves combat lockout
+PASS  Open leak drops cabin pressure, interior sealing repressurises without creating new air
+PASS  Cannon operators face the breech, never stand inside it
+PASS  Market remains in docking range but clears the launch plane and inbound pilot
+PASS  The Moon goes around Earth's centre at constant radius rather than tracing a polar small circle
+PASS  Bulkheads block strikes; boarders can take a hatch, not an enemy station or remote repair
+PASS  Ship's watch leaves hidden gun stations to fight a boarding party and returns once safe
+PASS  Boarding does not allow a hand to halt their own captain's helm or interfere with another raider's yields
+PASS  Top-deck bounds keep a pirate inside the cutwater and out of the stern galleries on all 4 hulls
+PASS  Small manoeuvring ducts spool with commanded yaw and coast to idle without applying thrust
+31 scenarios complete
+
+> dotnet run --project Tests/Trials -c Release  (exit 0)
+Lap Keelwing: 161.3s, altitude 285.0
+Lap Silk Knife: 148.6s, altitude 285.0
+Lap Shearwater: 185.3s, altitude 285.0
+Lap Secondhand Ghost: 171.0s, altitude 285.0
+Drive drill Keelwing vs Silk Knife: Drifting • Drive → Sailing, range 47, fleet 2, hold 160 /
+Drive drill Silk Knife vs Shearwater: Drifting • Drive → Sailing, range 46, fleet 2, hold 160 /
+Drive drill Shearwater vs Secondhand Ghost: Drifting • Drive → Sailing, range 50, fleet 2, hold 160 /
+Drive drill Secondhand Ghost vs Keelwing: Drifting • Drive → Sailing, range 48, fleet 2, hold 160 /
+Soak: 108000 ticks • 60 game minutes • 20 max simultaneous breaches • avg snapshot 3910 B / worst 5051 B • wall 2.57s
+
+> sha256sum Unity/Assets/Scripts/Simulation/{Guns,CombatGeometry}.cs Tools/Anchors/combat.py Art/Anchors/fleet.json Tests/Geometry/{*.cs,Geometry.csproj}  (exit 0)
+c2919fc9f0056560b97b315a23613342b744760848b855ac52222a5e7182e5c9 *Unity/Assets/Scripts/Simulation/Guns.cs
+1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918 *Unity/Assets/Scripts/Simulation/CombatGeometry.cs
+d62a9413d3696676a38cad81a300ba899ec9709e14bdaf0ec24e12aacf30a065 *Tools/Anchors/combat.py
+c9c510c85990510a1f714f2d8529ad0a5cb8dfedf972ac8ed14210b435d92f8a *Art/Anchors/fleet.json
+acd5ee6096b509dc1cba4fab72d1352f29af2eca57791ea10db31f45ad4328f0 *Tests/Geometry/Cloth.cs
+96f58f61b039e8744d73db814a8230b44e465b86afe9953efd8353ecdeba4f4e *Tests/Geometry/Coverage.cs
+10504469a7cac0ae026103f08ec3bea0344f0c4108a4f8c39766560ad830676b *Tests/Geometry/Program.cs
+5631687ebf254ddfa6bf7a3b865888eac242ad1e231fa5963d68c9f567aab689 *Tests/Geometry/Geometry.csproj
+
+=== TDD: selected failing lines before each fix (not the final build) ===
+The dual-shot failure followed the muzzle change, before drive targeting changed.
+The wing-root failure followed the curtain change, before narrowing the lower hull.
+
+[launch-red] dotnet run --project Tests/Geometry -c Release (exit 1)
+FAIL 02 0/9 launches on measured gun/lance origins
+FAIL 05 0/9 launches on measured gun/lance origins
+FAIL 10 0/9 launches on measured gun/lance origins
+FAIL 24 0/9 launches on measured gun/lance origins
+
+[drives-red] dotnet run --project Tests/Geometry -c Release (exit 1)
+FAIL 02 drive marker must sit on a primary mouth
+FAIL 02 drive (-2.24,-3.59,-21.64): Keel at (-2.25,-3.89,-20.00)
+FAIL 02 drive (2.24,-3.59,-21.64): Keel at (2.23,-3.89,-20.00)
+FAIL 02 between engines hit Drive, expected Stern
+
+[dual-red] dotnet run --project Tests/Geometry -c Release (exit 1)
+65 m broadside: Stern 42 at (5.00,-0.84,-14.22); ForeSail 24 at (8.00,9.25,7.21)
+
+[cloth-red] dotnet run --project Tests/Geometry -c Release (exit 1)
+02 0/8 cloth contacts near individual curtain anchors
+FAIL hit empty space below Keelwing
+05 0/4 cloth contacts near individual curtain anchors
+FAIL hit empty space between Knife curtains
+10 0/2 cloth contacts near individual curtain anchors
+24 1/6 cloth contacts near individual curtain anchors
+
+[wing-root-red] dotnet run --project Tests/Geometry -c Release (exit 1)
+FAIL wing root at (-4.22,-1.58,10.55) was Keel at (-4.43,-4.00,10.75)
+FAIL wing root at (-4.59,-2.53,-14.83) was Keel at (-4.73,-4.00,-14.61)
+FAIL wing root at (4.22,-1.58,10.55) was Keel at (4.41,-4.00,10.75)
+FAIL wing root at (4.59,-2.53,-14.83) was Keel at (4.69,-4.00,-14.61)
+
+=== Tooling compatibility ===
+The old recording probe Tools/Anchors/AnchorCheck.cs:107 was separately built into
+Tests/Geometry/obj/legacy and run with dotnet. It still compares Aim against the
+old fixed sailHits[].aim at (0, 11, +/-6) and stops with InvalidDataException: aim
+ForeSail. It is intentionally unmodified. Tests/Geometry checks the actual measured
+upper sail centers instead. The earlier anchor measurements remain unchanged.

@@ -1,0 +1,160 @@
+{
+  "runs": [
+    {
+      "parallel": false,
+      "enabled": false,
+      "driver": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "windows": [
+        {
+          "total": 16,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 0,
+            "bytes": 0
+          },
+          "parents": {}
+        },
+        {
+          "total": 64,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 0,
+            "bytes": 0
+          },
+          "parents": {}
+        },
+        {
+          "total": 128,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 0,
+            "bytes": 0
+          },
+          "parents": {}
+        },
+        {
+          "total": 192,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 0,
+            "bytes": 0
+          },
+          "parents": {}
+        },
+        {
+          "total": 320,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 0,
+            "bytes": 0
+          },
+          "parents": {}
+        },
+        {
+          "total": 512,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 0,
+            "bytes": 0
+          },
+          "parents": {}
+        }
+      ]
+    },
+    {
+      "parallel": true,
+      "enabled": true,
+      "driver": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "windows": [
+        {
+          "total": 16,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 16,
+            "bytes": 1536
+          },
+          "parents": {
+            "element from native:WebGLProgram": 16,
+            "element from native:(long)": 32
+          }
+        },
+        {
+          "total": 64,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 64,
+            "bytes": 6144
+          },
+          "parents": {
+            "element from native:WebGLProgram": 64,
+            "element from native:(long)": 128
+          }
+        },
+        {
+          "total": 128,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 128,
+            "bytes": 12288
+          },
+          "parents": {
+            "element from native:WebGLProgram": 128,
+            "element from native:(long)": 256
+          }
+        },
+        {
+          "total": 192,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 128,
+            "bytes": 12288
+          },
+          "parents": {
+            "element from native:WebGLProgram": 128,
+            "element from native:(long)": 256
+          }
+        },
+        {
+          "total": 320,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 128,
+            "bytes": 12288
+          },
+          "parents": {
+            "element from native:WebGLProgram": 128,
+            "element from native:(long)": 256
+          }
+        },
+        {
+          "total": 512,
+          "live": 0,
+          "error": 0,
+          "wrappers": {
+            "n": 128,
+            "bytes": 12288
+          },
+          "parents": {
+            "element from native:WebGLProgram": 128,
+            "element from native:(long)": 256
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.113",
+  "complete": true,
+  "closed": true
+}

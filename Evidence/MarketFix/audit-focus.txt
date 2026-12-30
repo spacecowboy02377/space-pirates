@@ -1,0 +1,20 @@
+Command (Tests/MarketFix): export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1; dotnet build ../TradeAudit/TradeAudit.csproj -c Release --artifacts-path 'D:/space pirates/Evidence/MarketFix/build/TradeAudit' --disable-build-servers -v:q -p:NuGetAudit=false -p:RestoreConfigFile='D:/space pirates/Tests/TradeAudit/NuGet.Config' && dotnet 'D:/space pirates/Evidence/MarketFix/build/TradeAudit/bin/TradeAudit/release/TradeAudit.dll' fresh-berth-shipwright-funding mining-deadlines remote-buyer-rank-and-wallet three-stalls-proximity-and-stock upgrades-price-owner-and-caps equipment-stays-with-hand-or-hull gold-quest iron-quest full-loadout-ledger-roundtrip
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.99
+  8 fresh admissions to one docked ship: spent=155, max hull=False, host credits=250
+PASS fresh-berth-shipwright-funding
+  32 nodes, seconds:ticks 10:300, 20:600, 30:900, 40:1200, 50:1500, 60:1800
+PASS mining-deadlines
+PASS remote-buyer-rank-and-wallet
+PASS three-stalls-proximity-and-stock
+PASS upgrades-price-owner-and-caps
+PASS equipment-stays-with-hand-or-hull
+PASS gold-quest
+PASS iron-quest
+PASS full-loadout-ledger-roundtrip
+9 cases: 9 passed, 0 failed, 0 errors
+Exit: 0

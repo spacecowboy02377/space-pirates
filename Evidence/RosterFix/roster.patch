@@ -1,0 +1,61 @@
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -186,4 +186,10 @@
+             if(key=="secondary")key=View().secondaryKey;
+             var parts=key.Split(':');int n=0;if(parts.Length>1&&!int.TryParse(parts[1],out n))return;
++            // Select may have replaced a lost lock, even on a previous repaint. Never retarget a drawn action.
++            if(parts[0]=="course"&&key!="course"&&key!=CourseKey||
++               parts[0]=="board"&&key!="board"&&key!=BoardKey||
++               parts[0]=="command"&&key!=CommandKey(n)){
++                game.Warn("Target or action changed • choose again");return;
++            }
+             var t=W.Find(locked);bool common=H.room==Room.Boarding||Enemies().Any();
+             if(Follow(key,t,common,x,y))return;
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -4,4 +4,8 @@
+ namespace Solar {
+     public sealed partial class Instruments {
++        // A row represents the displayed destination and action, not a fresh helm shortcut.
++        string CourseKey=>"course:"+locked+(S.nav==locked?":stop":"");
++        string BoardKey=>H.aboard==0?"board:"+locked:"board";
++        string CommandKey(int escort)=>"command:"+escort+":"+locked;
+         void Fill(Readout r,Ship t){
+             switch(Tab){
+@@ -9,5 +13,5 @@
+                     if(r.route!="")r.Row("",r.route);
+                     if(r.spent)r.Row("ore","Next deposit","N",1);
+-                    else if(r.canPilot)r.Row("course",S.nav==locked?"Disengage pilot":"Sail to "+(Callsigns.Vessel(t,13)??r.target),"Enter",1);
++                    else if(r.canPilot)r.Row(CourseKey,S.nav==locked?"Disengage pilot":"Sail to "+(Callsigns.Vessel(t,13)??r.target),"Enter",1);
+                     r.Row("target:-1","Anchorage",Range(Orbit.Port()),locked==-1?1:0);
+                     r.Row("","VESSELS");
+@@ -33,5 +37,7 @@
+                 case 3:
+                     if(r.solution!="")r.Row("",r.solution);
+-                    r.Row("primary",r.primary,"Space",1);r.Row(r.secondaryKey,r.secondary,"F");r.Row("next","Next target","T");
++                    r.Row("primary",r.primary,"Space",1);
++                    r.Row(r.secondaryKey=="course"?CourseKey:r.secondaryKey=="board"?BoardKey:r.secondaryKey,r.secondary,"F");
++                    r.Row("next","Next target","T");
+                     if(H.aboard==0&&!S.docked&&!S.Lost()&&H.hp>0&&S.mode!=Mode.Surrendered){
+                         if(FindPost(Room.Lookout,0)>=0)r.Row("look",H.room==Room.Lookout?"Next lookout":"Take lookout","5");
+@@ -102,5 +108,5 @@
+             }
+             if(!Prize(t)&&!H.exiled){
+-                if(H.aboard!=0||t!=null&&W.CanBoard(S,t))r.Row("board",H.aboard==0?"Board "+Callsigns.Vessel(t,13):"Return to vessel","B");
++                if(H.aboard!=0||t!=null&&W.CanBoard(S,t))r.Row(BoardKey,H.aboard==0?"Board "+Callsigns.Vessel(t,13):"Return to vessel","B");
+                 if(Enemies().Any()){r.Row("sword","Arc cutlass","4.8 m");if(World.Armed(H,Opponent()))r.Row("sidearm","Sidearm","35 m");}
+             }
+@@ -117,5 +123,5 @@
+                     if(x.mode==Mode.Sailing){
+                         bool recall=x.id==locked;
+-                        if(recall||!r.spent)r.Row("command:"+x.id,(recall?"Recall ":"Order ")+Callsigns.Vessel(x,13),recall?"To flagship":Callsigns.Vessel(t,13)??r.target);
++                        if(recall||!r.spent)r.Row(CommandKey(x.id),(recall?"Recall ":"Order ")+Callsigns.Vessel(x,13),recall?"To flagship":Callsigns.Vessel(t,13)??r.target);
+                         if(x.order!=0)r.Row("release:"+x.id,"Release helm "+Callsigns.Vessel(x,0),"Stay allied");
+                     }
+@@ -146,5 +152,5 @@
+                 if(r.route!="")r.Row("",r.route);
+                 r.Row("ore","Nearest deposit","N");
+-                if(r.canPilot)r.Row("course",S.nav==locked?"Stop course":"Chart course","Enter");
++                if(r.canPilot)r.Row(CourseKey,S.nav==locked?"Stop course":"Chart course","Enter");
+                 var seam=W.nodes.Find(n=>n.id==locked);
+                 if(H.mine!=0)r.Row("mine","Stop mining","M");

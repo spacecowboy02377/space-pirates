@@ -1,0 +1,350 @@
+{
+  "mode": "cancel-proposal",
+  "origin": "http://127.0.0.1:39468",
+  "stage": "D:\\space pirates\\Evidence\\Builds\\Stage-L",
+  "folder": "D:\\space pirates\\Evidence\\KeyboardWatch\\cancel-proposal-NMA2bu",
+  "keys": [
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:sound:SOUND ON"
+    },
+    {
+      "key": "Space",
+      "delay": 0,
+      "focus": "BUTTON:sound:SOUND OFF"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:quality:GRAPHICS · HIGH"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:quality:GRAPHICS · CINEMA"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:quality:GRAPHICS · LEAN"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:screen:Full screen"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:solo:SOLO"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:host:HOST MATCH"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:join:JOIN CREW"
+    },
+    {
+      "key": "Shift+Tab",
+      "delay": 0,
+      "focus": "BUTTON:host:HOST MATCH"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:host:HOST MATCH"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:join:JOIN CREW"
+    },
+    {
+      "key": "Space",
+      "delay": 0,
+      "focus": "BUTTON:join:JOIN CREW"
+    },
+    {
+      "key": "Shift+Tab",
+      "delay": 0,
+      "focus": "BUTTON:host:HOST MATCH"
+    },
+    {
+      "key": "Shift+Tab",
+      "delay": 0,
+      "focus": "BUTTON:solo:SOLO"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:solo:SOLO"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:host:HOST MATCH"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:join:JOIN CREW"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "INPUT:callsign"
+    },
+    {
+      "key": "Control+a",
+      "delay": 0,
+      "focus": "INPUT:callsign"
+    },
+    {
+      "type": "Wasp42",
+      "focus": "INPUT:callsign"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:-1:Remove hand"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:1:Add hand"
+    },
+    {
+      "key": "Space",
+      "delay": 0,
+      "focus": "BUTTON:1:Add hand"
+    },
+    {
+      "key": "Shift+Tab",
+      "delay": 0,
+      "focus": "BUTTON:-1:Remove hand"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:-1:Remove hand"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:1:Add hand"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:1:RAID\nRival captains"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:0:FREE SAIL\nNo raiders"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:0:FREE SAIL\nNo raiders"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:launch:SET SAIL\n❖\n⟶"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:2:02 / 44 M/S\nKeelwing"
+    },
+    {
+      "key": "Tab",
+      "delay": 0,
+      "focus": "BUTTON:5:05 / 48 M/S\nSilk Knife"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:5:05 / 48 M/S\nSilk Knife"
+    },
+    {
+      "key": "Shift+Tab",
+      "delay": 0,
+      "focus": "BUTTON:2:02 / 44 M/S\nKeelwing"
+    },
+    {
+      "key": "Space",
+      "delay": 0,
+      "focus": "BUTTON:2:02 / 44 M/S\nKeelwing"
+    },
+    {
+      "key": "Shift+Tab",
+      "delay": 0,
+      "focus": "BUTTON:launch:SET SAIL\n❖\n⟶"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "BUTTON:leave:CANCEL"
+    },
+    {
+      "key": "Escape",
+      "delay": 0,
+      "focus": "BUTTON:leave:CANCEL"
+    },
+    {
+      "key": "Enter",
+      "delay": 0,
+      "focus": "MAIN:menu:ORBITAL PRIVATEERS\nEARTH   /   3000 AD"
+    }
+  ],
+  "frames": [
+    {
+      "view": {
+        "vesselName": "Keelwing",
+        "callsign": "Wasp42",
+        "count": "4 / 12",
+        "action": "Set sail",
+        "note": "Solo equipment saves at port. F1 opens the field guide."
+      },
+      "scrollers": [],
+      "rows": [],
+      "focusVisible": true,
+      "focusRect": [
+        67,
+        485,
+        389,
+        51
+      ],
+      "docFocus": true,
+      "proposal": true,
+      "name": "01-setup",
+      "focus": "BUTTON:launch:SET SAIL\n❖\n⟶",
+      "keyCount": 37,
+      "image": "01-setup.jpg"
+    },
+    {
+      "view": {
+        "vesselName": "Keelwing",
+        "callsign": "Wasp42",
+        "count": "4 / 12",
+        "action": "Set sail",
+        "note": "Solo equipment saves at port. F1 opens the field guide."
+      },
+      "scrollers": [],
+      "rows": [],
+      "focusVisible": true,
+      "focusRect": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "docFocus": true,
+      "proposal": true,
+      "name": "01c-cancelled",
+      "focus": "MAIN:menu:ORBITAL PRIVATEERS\nEARTH   /   3000 AD",
+      "keyCount": 40,
+      "image": "01c-cancelled.jpg"
+    }
+  ],
+  "checks": [
+    {
+      "test": "Visible focus change: host → join",
+      "pass": true,
+      "detail": [
+        {
+          "outline": "2px solid rgb(255, 255, 255)",
+          "border": "1px solid rgba(120, 154, 165, 0.28)",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(169, 187, 200)",
+          "visible": true
+        },
+        {
+          "outline": "2px solid rgb(255, 255, 255)",
+          "border": "1px solid rgba(120, 154, 165, 0.28)",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(169, 187, 200)",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "test": "Visible focus change: remove → add",
+      "pass": true,
+      "detail": [
+        {
+          "outline": "2px solid rgb(255, 255, 255)",
+          "border": "0px none rgb(244, 201, 138)",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 201, 138)",
+          "visible": true
+        },
+        {
+          "outline": "2px solid rgb(255, 255, 255)",
+          "border": "0px none rgb(244, 201, 138)",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(244, 201, 138)",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "test": "Enter on Cancel returns to menu without launching",
+      "pass": true,
+      "detail": [
+        "BUTTON:leave:CANCEL"
+      ]
+    }
+  ],
+  "errors": [],
+  "pid": 54128,
+  "chrome": "159.0.8154.113",
+  "changes": [
+    {
+      "afterKey": 0,
+      "proposal": true
+    }
+  ],
+  "focusSamples": {
+    "host": {
+      "outline": "2px solid rgb(255, 255, 255)",
+      "border": "1px solid rgba(120, 154, 165, 0.28)",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(169, 187, 200)",
+      "visible": true
+    },
+    "join": {
+      "outline": "2px solid rgb(255, 255, 255)",
+      "border": "1px solid rgba(120, 154, 165, 0.28)",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(169, 187, 200)",
+      "visible": true
+    },
+    "remove": {
+      "outline": "2px solid rgb(255, 255, 255)",
+      "border": "0px none rgb(244, 201, 138)",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(244, 201, 138)",
+      "visible": true
+    },
+    "add": {
+      "outline": "2px solid rgb(255, 255, 255)",
+      "border": "0px none rgb(244, 201, 138)",
+      "background": "rgba(0, 0, 0, 0)",
+      "color": "rgb(244, 201, 138)",
+      "visible": true
+    }
+  },
+  "cancelPath": [
+    "BUTTON:leave:CANCEL"
+  ],
+  "complete": true,
+  "released": true
+}

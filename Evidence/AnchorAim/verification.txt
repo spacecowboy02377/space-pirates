@@ -1,0 +1,118 @@
+Sail aim verification | D:/space pirates | offline, .NET Release
+
+The Tooling compatibility note in Evidence/Geometry/verification.txt describes an older binary.
+A fresh AnchorCheck build already passed on the current fleet before this change. The stronger
+check requires exactly one lock per group, selects the largest upper curtain independently
+from sails[], and checks the mesh, triangle, exported aim and World.Aim. The original SCF2
+triangle centroid and normal checks and 0.0001 m position tolerance remain in force.
+
+8 locks, 20 external cloth contacts, 44,368 two-sided SCF2 probes. Geometry PASS.
+The probe count is the number attempted, not a hit count. Per-curtain areas are below.
+No asset generation, editor or server. Use a fresh absolute scratch path for $OUT.
+
+Negative tests on disposable copies of the 02 entry (before -> after):
+missing-aft: accepted -> rejected: 02 expected one fore and one aft cloth lock
+duplicate-fore: accepted -> rejected: 02 ForeSail expected exactly one cloth lock
+wrong-primary: accepted -> rejected: 02 AftSail expected largest upper curtain Curtain_Topsail face 214
+legacy-aim: rejected -> rejected: 02 ForeSail exported aim off hit triangle
+wrong-primary marks Moonwake lower; legacy-aim replaces only the fore aim with [0,11,6].
+
+> dotnet build Tools/Anchors/AnchorCheck.csproj -c Release --artifacts-path "$OUT/AnchorCheck" --disable-build-servers --nologo -v:q && dotnet "$OUT/AnchorCheck/bin/AnchorCheck/release/AnchorCheck.dll" Art/Anchors/fleet.json  (exit 0)
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.15
+02 ForeSail: Curtain_Forescythe face 314 OK
+02 AftSail: Curtain_Moonwake face 310 OK
+02 Keelwing: SCF2 OK; 8 guns (mesh), 4 lookouts, lance OK; seat to port 1.861-2.709 m; fore and aft cloth locks, both drive impacts OK
+05 ForeSail: Curtain_Razor face 269 OK
+05 AftSail: Curtain_Scimitar face 314 OK
+05 Silk Knife: SCF2 OK; 8 guns (mesh), 4 lookouts, lance OK; seat to port 1.702-2.325 m; fore and aft cloth locks, both drive impacts OK
+10 ForeSail: Curtain_AmberKnife face 555 OK
+10 AftSail: Curtain_SunShred face 551 OK
+10 Shearwater: SCF2 OK; 8 guns (mesh), 4 lookouts, lance OK; seat to port 2.469-3.626 m; fore and aft cloth locks, both drive impacts OK
+24 ForeSail: Curtain_Violet face 818 OK
+24 AftSail: Curtain_PixelSkull face 820 OK
+24 Secondhand Ghost: SCF2 OK; 8 guns (mesh), 4 lookouts, lance OK; seat to port 3.006-3.893 m; fore and aft cloth locks, both drive impacts OK
+
+> dotnet build Tests/Geometry/Geometry.csproj -c Release --artifacts-path "$OUT/Geometry" --disable-build-servers --nologo -v:q && dotnet "$OUT/Geometry/bin/Geometry/release/Geometry.dll"  (exit 0)
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.13
+Gunnery / .NET 8.0.21 / Microsoft Windows NT 10.0.22631.0
+65 m broadside: Drive 42 at (5.00,-1.55,-18.21); ForeSail 24 at (-1.31,10.55,12.17)
+02 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+02 8/8 cloth contacts near individual curtain anchors
+  Curtain_Moonwake             1440 probes  156.43/156.43 m²  100.00%
+  Curtain_Topsail              1440 probes   96.17/ 96.17 m²  100.00%
+  Curtain_Royals               1440 probes   59.50/ 59.50 m²  100.00%
+  Curtain_Forescythe           1824 probes   80.29/ 80.30 m²   99.98%
+  Curtain_WingForePort          720 probes   66.37/ 78.51 m²   84.54%
+  Curtain_WingAftPort           720 probes   86.86/102.15 m²   85.03%
+  Curtain_WingForeStarboard     720 probes   66.37/ 78.51 m²   84.54%
+  Curtain_WingAftStarboard      720 probes   86.86/102.15 m²   85.03%
+Drill 02 -> 05: Drifting, Drive 42 at (-4.35,-0.78,-20.40), hull 100
+05 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+05 4/4 cloth contacts near individual curtain anchors
+  Curtain_Jib                  1824 probes   59.07/ 59.26 m²   99.67%
+  Curtain_Razor                1824 probes  109.89/109.89 m²  100.00%
+  Curtain_Scimitar             1824 probes  137.21/137.21 m²  100.00%
+  Curtain_Stiletto             1824 probes   40.86/ 41.11 m²   99.38%
+Drill 05 -> 10: Drifting, Drive 42 at (-3.44,-0.69,-20.64), hull 100
+10 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+10 2/2 cloth contacts near individual curtain anchors
+  Curtain_AmberKnife           3732 probes   67.48/ 68.08 m²   99.12%
+  Curtain_SunShred             3692 probes   85.49/ 86.08 m²   99.31%
+Drill 10 -> 24: Drifting, Drive 42 at (-5.00,-1.44,-19.96), hull 100
+24 PASS: 8 guns + lance, both drive mouths, transom gap, 65 m locks from both sides
+24 6/6 cloth contacts near individual curtain anchors
+  Curtain_PixelSkull           3756 probes  200.63/200.63 m²  100.00%
+  Curtain_StaticCrown          3756 probes   84.96/ 85.43 m²   99.45%
+  Curtain_Violet               3752 probes  135.79/135.79 m²  100.00%
+  Curtain_Flash                3780 probes   63.46/ 63.46 m²  100.00%
+  Curtain_Afterimage           3756 probes   59.04/ 59.24 m²   99.66%
+  Curtain_Cache                1824 probes   46.56/ 47.10 m²   98.86%
+Drill 24 -> 02: Drifting, Drive 42 at (-3.88,-3.18,-20.98), hull 100
+Geometry PASS
+
+> python -B Tools/Anchors/export.py --check  (exit 0)
+Verified D:\space pirates\Art\Anchors\fleet.json 46217 bytes
+02 Keelwing 8 guns / 2 drives / 4 trim / 8 sails
+05 Silk Knife 8 guns / 2 drives / 4 trim / 4 sails
+10 Shearwater 8 guns / 2 drives / 4 trim / 2 sails
+24 Secondhand Ghost 8 guns / 2 drives / 4 trim / 6 sails
+
+> python -B Tools/Anchors/combat.py --check  (exit 0)
+Verified Unity\Assets\Scripts\Simulation\CombatGeometry.cs
+
+> python -B Tools/Anchors/test_anchors.py  (exit 0)
+test_broadside_slots (__main__.FleetTests.test_broadside_slots) ... ok
+test_cloth_on_both_sides (__main__.FleetTests.test_cloth_on_both_sides) ... ok
+test_deck_clearance_and_bow_projection (__main__.FleetTests.test_deck_clearance_and_bow_projection) ... ok
+test_exact_runtime_pairs (__main__.FleetTests.test_exact_runtime_pairs) ... ok
+test_proxy_clipping (__main__.FleetTests.test_proxy_clipping) ... ok
+test_serialized_export (__main__.FleetTests.test_serialized_export) ... ok
+test_thrusters (__main__.FleetTests.test_thrusters) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.160s
+
+OK
+
+> node Tools/Anchors/check_web.mjs  (exit 0)
+02 GLTFLoader OK: 15 clear axes, 10 triangle / normal / flipped UV matches
+05 GLTFLoader OK: 17 clear axes, 6 triangle / normal / flipped UV matches
+10 GLTFLoader OK: 16 clear axes, 4 triangle / normal / flipped UV matches
+24 GLTFLoader OK: 15 clear axes, 8 triangle / normal / flipped UV matches
+
+> python -B -c "import sys;sys.path.insert(0,'Tools/Anchors');from verify import coverage; print(coverage())"  (exit 0)
+Paired Unity SCF2 / GLB: 175 batches, 495173 vertices, 601776 triangles
+
+> dotnet build Tests/Simulation/Simulation.csproj -c Release --artifacts-path "$OUT/Simulation" --disable-build-servers -p:NuGetAudit=false -p:RestoreSources=. --nologo -v:q && dotnet "$OUT/Simulation/bin/Simulation/release/Simulation.dll"  (exit 0)
+31 scenarios complete
+
+> dotnet build Tests/Trials/Trials.csproj -c Release --artifacts-path "$OUT/Trials" --disable-build-servers -p:NuGetAudit=false -p:RestoreSources=. --nologo -v:q && dotnet "$OUT/Trials/bin/Trials/release/Trials.dll"  (exit 0)
+Soak: 108000 ticks | 60 game minutes | 22 max simultaneous breaches | avg snapshot 3921 B / worst 5078 B | wall 2.70s

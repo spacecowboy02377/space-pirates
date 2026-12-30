@@ -1,0 +1,16 @@
+.NET 8.0.21 exact patch, no TLS test substitutions
+PASS null TLS configuration cannot select private TCP
+PASS host identity must have a private key
+PASS empty target cannot skip name validation
+PASS invalid target refused
+PASS wrong role fails closed
+PASS Direct still refuses short invite
+PASS Direct still refuses invalid port
+PASS stalled TLS drop at 127.0.0.1:54727: 36 ms total; original task retired, socket closed, no events
+PASS stalled TLS dispose at 127.0.0.1:54729: 30 ms total; original task retired, socket closed, no events
+PASS stalled TLS replace at 127.0.0.1:54731: 16 ms total; original task retired, socket closed, no events
+PASS stalled TLS deadline at 127.0.0.1:54734: 5029 ms total; original task retired, socket closed, no events
+PASS TLS guest never retries a private TCP host in plaintext
+PASS 8 accepts per Poll; 32 pending limit; excess peer closed; no challenge before TLS
+PASS pending server batch cancelled and listener released
+PASS responsive while stalled: 331 polls, peak 2.767 ms

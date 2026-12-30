@@ -1,0 +1,6 @@
+Private test-only variants, same current simulation and session. Expected detection of each injected fixture mistake:
+Detected [original predicate] frame 1035: #1 dock(0,0,0) denied: 
+Detected [wrong reason] frame 1035: #34 expected 'Repel the boarders before docking', got 'Recall your away team before docking', docked=False
+Detected [late retry] frame 1036: wrong dock state on the frame of the last return
+Detected [before snapshot] frame 1035: Blue did not confirm docking and clear the away-team refusal
+Unaltered Docking passed; peer confirmation f=1038 docked=True notice=2 ''

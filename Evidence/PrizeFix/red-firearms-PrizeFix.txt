@@ -1,0 +1,17 @@
+From Tests/Succession:
+export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1 MSBUILDDISABLENODEREUSE=1; dotnet build ../PrizeFix/PrizeFix.csproj -c Release --disable-build-servers --artifacts-path 'D:/space pirates/Evidence/PrizeFix/artifacts/PrizeFix' -p:RestoreConfigFile='D:/space pirates/Tests/Succession/NuGet.Config' -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false && dotnet 'D:/space pirates/Evidence/PrizeFix/artifacts/PrizeFix/bin/PrizeFix/release/PrizeFix.dll' 
+
+Determining projects to restore...
+  All projects are up-to-date for restore.
+  PrizeFix -> D:\space pirates\Evidence\PrizeFix\artifacts\PrizeFix\bin\PrizeFix\release\PrizeFix.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.10
+PASS officer boarding spends grace only on success
+PASS delayed accept, refused accept, execute, replay and dock
+PASS empty prize excluded; re-crewed captures restore power without paying twice
+FAIL no public World.Armed(Hand, Hand) for the controller
+Exit: 1

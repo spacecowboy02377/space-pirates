@@ -1,0 +1,96 @@
+Windows offline player QA | isolated launch failures and read-only preflight
+
+python -B -X utf8 Tests/Preflight/test_preflight.py
+test_both_launcher_line_endings_and_manifest_binding (__main__.Preflight.test_both_launcher_line_endings_and_manifest_binding) ... ok
+test_browser_hint_and_local_address_without_launching (__main__.Preflight.test_browser_hint_and_local_address_without_launching) ... ok
+test_current_manifest_cannot_drop_distant_ships_checker_or_manual (__main__.Preflight.test_current_manifest_cannot_drop_distant_ships_checker_or_manual) ... ok
+test_historical_manifest_may_also_cover_the_checker_but_not_partial_lod (__main__.Preflight.test_historical_manifest_may_also_cover_the_checker_but_not_partial_lod) ... ok
+test_incomplete_native_build_shadows_working_flight (__main__.Preflight.test_incomplete_native_build_shadows_working_flight) ... ok
+test_integrity_includes_checker_and_player_in_new_zip (__main__.Preflight.test_integrity_includes_checker_and_player_in_new_zip) ... ok
+test_invalid_launcher_is_not_executed (__main__.Preflight.test_invalid_launcher_is_not_executed) ... ok
+test_legacy_manifest_with_separate_checker_still_checks_every_asset (__main__.Preflight.test_legacy_manifest_with_separate_checker_still_checks_every_asset) ... ok
+test_manifest_cannot_choose_arbitrary_reads (__main__.Preflight.test_manifest_cannot_choose_arbitrary_reads) ... ok
+test_missing_distant_ship_without_manifest (__main__.Preflight.test_missing_distant_ship_without_manifest) ... ok
+test_missing_flight_tree_has_short_recovery_instructions (__main__.Preflight.test_missing_flight_tree_has_short_recovery_instructions) ... ok
+test_missing_launcher_and_empty_player (__main__.Preflight.test_missing_launcher_and_empty_player) ... ok
+test_missing_or_empty_data_even_without_checksums (__main__.Preflight.test_missing_or_empty_data_even_without_checksums) ... ok
+test_native_only_requires_its_own_runtime_not_a_browser (__main__.Preflight.test_native_only_requires_its_own_runtime_not_a_browser) ... ok
+test_nested_tool_without_manifest (__main__.Preflight.test_nested_tool_without_manifest) ... ok
+test_new_files_are_hashed_and_missing_entire_lod_folder_is_not_legacy (__main__.Preflight.test_new_files_are_hashed_and_missing_entire_lod_folder_is_not_legacy) ... ok
+test_original_milestones_remain_readable (__main__.Preflight.test_original_milestones_remain_readable) ... ok
+test_player_guides_are_verified_not_treated_as_unknown_files (__main__.Preflight.test_player_guides_are_verified_not_treated_as_unknown_files) ... ok
+test_portable_double_click_from_unrelated_working_directory (__main__.Preflight.test_portable_double_click_from_unrelated_working_directory) ... ok
+test_real_extracted_archive_read_only (__main__.Preflight.test_real_extracted_archive_read_only) ... ok
+test_redirected_folder_is_not_traversed_even_for_valid_files (__main__.Preflight.test_redirected_folder_is_not_traversed_even_for_valid_files) ... ok
+test_rejects_partial_unreadable_and_duplicate_checksum_lists (__main__.Preflight.test_rejects_partial_unreadable_and_duplicate_checksum_lists) ... ok
+test_unity_source_archive_is_not_a_broken_player (__main__.Preflight.test_unity_source_archive_is_not_a_broken_player) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 13.494s
+
+OK
+Exit: 0
+
+python -B -X utf8 Tests/Portability/test_launcher.py
+Flight-03 EXE: f18e582699ca8749ed16afb08225796be5cd10e272fc2923d2e2cd34377858a3
+test_default_missing_index_has_no_developer_instructions (__main__.Launcher.test_default_missing_index_has_no_developer_instructions) ... ok
+test_missing_player_from_foreign_cwd (__main__.Launcher.test_missing_player_from_foreign_cwd) ... ok
+test_real_host_exits_match_with_site_override_and_blocked_extraction (__main__.Launcher.test_real_host_exits_match_with_site_override_and_blocked_extraction) ... missing-index: direct=0x1 PLAY=0x1
+blocked-extraction: direct=0x800080a0 PLAY=0x800080a0
+ok
+test_success_and_signed_error_in_both_line_endings (__main__.Launcher.test_success_and_signed_error_in_both_line_endings) ... LF PLAY.cmd SHA-256: a09f14f1b6930bcfbb20bfc3f494377fb398236b7e1c52bddb883c96f49815ee
+CRLF PLAY.cmd SHA-256: 3da857641b208ee7d5948b4f5fe4ad14de3234d6577d6a1470690518bbb5a25b
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.011s
+
+OK
+Exit: 0
+
+Release ZIP SHA-256 and verification of all manifest rows (read only); project files
+Builds\SolarCutthroats-Flight.zip bbb6d9754ea98f32f904231dd0276f84fb53e04025f1e03d5ef434eb312f9233 84 payloads verified; PLAY.cmd 150348bfb40f38020223a057934063b9ea8c7e33d9b680562f8b4c4330cd5b01
+Builds\Milestones\Flight-03.zip 1d17c2a475ac6592329f75a8127f14cc67ac24ab4f4260475afdd277ca539d96 84 payloads verified; PLAY.cmd 150348bfb40f38020223a057934063b9ea8c7e33d9b680562f8b4c4330cd5b01
+PLAY.cmd 3da857641b208ee7d5948b4f5fe4ad14de3234d6577d6a1470690518bbb5a25b
+Tools\Preflight\CHECK.cmd 5305c1e0d8fcda8c88c8b13a830cdedd3b662c6a137f7f571110551d465403ab
+Exit: 0
+
+Historical CHECK.cmd /here from Tools/Preflight, without copying or replacing any client files
+Builds/Milestones/Flight-03
+CHECK.cmd /here exit
+0
+Solar Cutthroats  /  Offline player check
+Read-only. No game or browser will open.
+[OK] PLAY.cmd, Flight player and 71 Flight files present.
+Verifying archive files...
+[OK] SHA-256: 84 files match SHA256SUMS.txt.
+[OK] Browser found: Edge, Chrome
+Flight needs a current Edge or Chrome with hardware acceleration and WebGL 2 (not tested).
+Double-click PLAY.cmd in the extracted folder.
+Keep the console open. No game tab? Copy the entire 127.0.0.1 address from the console into Edge or Chrome. Do not open index.html.
+
+Builds/Milestones/Flight-02
+CHECK.cmd /here exit
+0
+Solar Cutthroats  /  Offline player check
+Read-only. No game or browser will open.
+[OK] PLAY.cmd, Flight player and 71 Flight files present.
+[NOTE] No SHA256SUMS.txt: Flight files checked for presence, not integrity.
+[OK] Browser found: Edge, Chrome
+Flight needs a current Edge or Chrome with hardware acceleration and WebGL 2 (not tested).
+Double-click PLAY.cmd in the extracted folder.
+Keep the console open. No game tab? Copy the entire 127.0.0.1 address from the console into Edge or Chrome. Do not open index.html.
+
+Evidence/Builds/Check-D
+CHECK.cmd /here exit
+0
+Solar Cutthroats  /  Offline player check
+Read-only. No game or browser will open.
+[OK] PLAY.cmd, Flight player and 71 Flight files present.
+Verifying archive files...
+[OK] SHA-256: 84 files match SHA256SUMS.txt.
+[OK] Browser found: Edge, Chrome
+Flight needs a current Edge or Chrome with hardware acceleration and WebGL 2 (not tested).
+Double-click PLAY.cmd in the extracted folder.
+Keep the console open. No game tab? Copy the entire 127.0.0.1 address from the console into Edge or Chrome. Do not open index.html.
+Exit: 0

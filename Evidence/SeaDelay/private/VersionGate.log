@@ -1,0 +1,4 @@
+PASS old Welcome warns, no snapshot, speech or ticket; outbound v4 stamps a copy
+PASS no orders/voice without Hello; malformed Hello denied; retry admitted once; duplicates ignored
+PASS join=-1: absent, zero, v3, future and negative denied before allocation and resume; v4 reclaims same hand and ship, rotates ticket
+PASS join=0: absent, zero, v3, future and negative denied before allocation and resume; v4 reclaims same hand and ship, rotates ticket

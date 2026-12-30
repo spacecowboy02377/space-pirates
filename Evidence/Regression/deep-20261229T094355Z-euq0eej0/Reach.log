@@ -1,0 +1,52 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\Reach\\Reach.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-1ru1bhio\\b", "-o", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-1ru1bhio\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.20
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-1ru1bhio\\out\\Reach.dll", "--mesh"]
+Reach / .NET 8.0.21 / C# 9 / 30 Hz
+  02 30s: watch 18->108->558; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=900, hurt=901, refill=30.0000000
+  05 35s: watch 17->107->557; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=1050, hurt=1051, refill=35.0000000
+  10 40s: watch 17->107->557; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=1200, hurt=1201, refill=40.0000000
+  24 45s: watch 16->106->556; tank[-1,0]=0.0333333,0.0000000, HP@0=240.000, empty=1350, hurt=1351, refill=45.0000000
+PASS all hulls: keel robot launches on last suit tick and just before death; fatal tick cancels and relief restarts
+PASS boarding 30s, 12 one-tick cabin refills, first dry tick, return home
+PASS 02 port lower aft wing: panel walk interrupted, R interrupted at 89/90, E redeployed; completed at 664
+PASS relief: human disconnect -> bot -> reconnect at 89/90 -> E -> autonomous seal across disconnect -> watch plating
+PASS docking clears in-flight crew route before the next tick
+PASS E claim releases competing walk immediately; both crew independently launch robots
+PASS 24 cabin abort -> exterior re-acquisition; two separate drive wounds at one socket finish independently
+PASS 10 zero pressure -> seal -> capped pressure 72.145, reserve 14.429 unchanged through plating; dock restores gas
+PASS 02 exhausted EVA worker released the task; fresh suit and successful repair after respawn
+PASS 02 2 bots / 9 wounds (3 leaks, 2 drives, 4 lower wings), crawl=False: 11 robots, reserve 45.856
+PASS 02 2 bots / 9 wounds (3 leaks, 2 drives, 4 lower wings), crawl=True: 12 robots, reserve 44.639
+  02 Keel hit (0.281,-4.000,-18.047) -> Underbelly XZ (0.281,-15.000)
+  02 Keel hit (0.620,-3.275,17.924) -> Underbelly XZ (0.620,15.000)
+  02 ForeSail hit (-6.231,-1.980,8.151) -> Deck XZ (-2.895,8.151)
+  02 AftSail hit (-6.907,-2.200,-6.724) -> Deck XZ (-3.080,-6.724)
+  02 ForeSail hit (6.229,-1.979,8.151) -> Deck XZ (2.895,8.151)
+  02 AftSail hit (6.904,-2.199,-6.723) -> Deck XZ (3.080,-6.723)
+PASS 152 live impacts, 8 lower wing, 32 beyond keel walk bounds: both sides, all 7 zones, human and watch restoration
+PASS 48 opposite-corner routes at 6 m/s; max movement steps: deck 117, cabin 155, underbelly 151
+PASS natural reserve exhaustion: seal on tick 3614 saves ship, 3615 loses it; fresh repair after relaunch
+PASS 24 emergency watch plates at 14 hull while combat lock active; drift ends only with structure and drive restored
+PASS 02 134 sites, z=-21.92..27.48; human 232, bot 193, seals 98, exteriors 327
+PASS 05 101 sites, z=-23.84..24.65; human 199, bot 160, seals 98, exteriors 261
+PASS 10 91 sites, z=-21.88..37.41; human 189, bot 150, seals 98, exteriors 241
+PASS 24 133 sites, z=-21.48..23.67; human 231, bot 192, seals 98, exteriors 325
+  02 Curtain_WingForePort: 568 contacts
+  02 Curtain_WingForeStarboard: 568 contacts
+  02 Curtain_WingAftPort: 568 contacts
+  02 Curtain_WingAftStarboard: 568 contacts
+PASS mesh 02: 23202 contacts / 19 meshes; human 36198, bot 33064, seals 12996, exteriors 56266
+PASS mesh 05: 30760 contacts / 16 meshes; human 60056, bot 58076, seals 29296, exteriors 88836
+PASS mesh 10: 22380 contacts / 13 meshes; human 34844, bot 31976, seals 12464, exteriors 54356
+PASS mesh 24: 27121 contacts / 17 meshes; human 45993, bot 43685, seals 18872, exteriors 70806
+PASS mesh total: 103463 contacts (2272 lower), human 177091, bot 166801, seals 73628, exteriors 270264
+PASS max service gap 1.099999 m; longest initial dispatch from station 77 ticks (excludes watch standby)
+
+[run: PASS, exit 0]

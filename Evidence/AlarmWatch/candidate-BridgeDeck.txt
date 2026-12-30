@@ -1,0 +1,64 @@
+candidate-BridgeDeck | shared sources SHA-256 aa3ad3b3a13916bb2a96906ec71ab0556dd058dc4cda16cf8a141b65387cc1eb
+patch SHA-256 58ad7e899abb7f4f5418f54d495e05a452cce01a4e883eb7d2a2dfeb81c742c8
+PASS Lookout guidance honours launch protection
+PASS Available sight gives actual marking shortcut
+PASS Intruder takes precedence over paint while on watch
+PASS A boarder is visible even without a ship lock
+PASS Sidearm lands on the identified intruder
+PASS Sight parks again after release
+PASS Two independent lookouts occupy separate posts
+PASS Refused field confirmed in both displays
+PASS Remote field success clears stale rejection
+PASS Captain sees success; unrelated notice survives
+PASS Refused docking generates a real remote error
+PASS Confirmed service retires the previous remote denial
+PASS A service transition does not hide recovery notices
+PASS Captain sees why Anchorage is closed
+PASS A successful retry clears the host's obsolete warning
+PASS Shipwright can sell a fresh crawlway
+PASS Single refit remains listed, not clickable again
+PASS Unaffordable fittings show their price without a dead action
+PASS A stale purchase request explains the cost
+PASS Only affordable equipment is actionable
+PASS Available iron contract at the factor
+PASS No competing contracts while one is signed
+PASS Officer is not told to cast off
+PASS N skips another crew's working deposit
+PASS A contested deposit can still be deliberately charted
+PASS Claim is visible without a futile mining prompt
+PASS Racing cutters get an actionable claim denial
+PASS Moving ship sees the actual speed limit
+PASS Released deposit can be claimed without retargeting
+PASS Owner can still cancel
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Unattended pressure leak offers an actionable repair
+PASS Repair watch presents the authoritative triage estimate
+PASS A crewmate en route reserves the breach
+PASS Real robot started, but the leak is still open
+PASS No duplicate deployment or misleading alarm while robot works
+PASS Triage continues through a robot's autonomous countdown
+PASS Closing pressure leak reopens the exterior skin action
+PASS Chart shows a route to the contracted deposit
+PASS A running cutter advertises its actual cancel action
+PASS Iron mined in the simulation
+PASS Depleted rock remains inspectable without dead actions
+PASS Trade shows return leg, not another cut
+PASS Log accessible in all modes; mentor disabled outside solo
+PASS Log records the one observed delivery and contract
+PASS Rereading a log does not award progress
+PASS Gunnery shows the measured firing solution for helm
+PASS Gunnery offers moving to a lookout instead of invalid actions at helm
+PASS Gunnery shows the measured firing solution for gun
+PASS Gunnery offers moving to a lookout instead of invalid actions at gun
+PASS A lookout has exactly one live mark and a live intercept
+PASS No second intercept while the field is active
+PASS A lookout cannot paint the Anchorage as a hostile
+PASS Countermeasures available once recharged
+exit 0

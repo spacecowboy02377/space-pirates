@@ -1,0 +1,61 @@
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -170,5 +170,8 @@
+     if(working&&!inside)this.tools.push({item,boat,zone:b.zone,id:b.id});
+    }
+-   item.visible=!(sail&&!atDeck&&!working)&&!(b.ship===s.id&&h.room===7&&b.zone!==3);
++   // Match the EVA foot plane, not the collision box buried in the keel trim.
++   const below=b.ship===s.id&&h.room===7,above=b.ship===s.id&&(h.room===2||h.room===6);
++   if(below&&b.zone===3)pos.y=-5;
++   item.visible=!(sail&&!atDeck&&!working)&&!(below&&b.zone!==3)&&!(above&&b.zone===3);
+    item.position.copy(pos);item.quaternion.setFromUnitVectors(v(0,0,1),n);
+    const {burn,ring,drone,scan,beacon}=item.userData;
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -75,6 +75,7 @@
+         }
+         GameObject droneTemplate;
+-        void Impacts(World world,Ship s,bool inside,bool port){
+-            if(!port)foreach(var b in world.holes){
++        void Impacts(World world,Ship s,Room room){
++            bool inside=room==Room.Cabin;
++            if(room!=Room.Market)foreach(var b in world.holes){
+                 if(!fleet.TryGetValue(b.ship,out var boat)||inside&&(s.id!=b.ship||!b.open))continue;
+                 keep.Add(b.id);var parent=inside?cabin.transform:boat.root;
+@@ -98,5 +99,8 @@
+                 bool working=b.worker!=0||b.done>0,sail=b.zone>=Area.ForeSail;
+                 if(atDeck){loc=P(b.outlet);face=Vector3.up;}else if(sail)loc=boat.Wound(b);
+-                item.SetActive(!sail||atDeck||working);
++                // Match the EVA foot plane, not the collision box buried in the keel trim.
++                bool below=s.id==b.ship&&room==Room.Underbelly,above=s.id==b.ship&&weather.activeSelf;
++                if(below&&b.zone==Area.Keel)loc.y=-5;
++                item.SetActive((!sail||atDeck||working)&&!(below&&b.zone!=Area.Keel)&&!(above&&b.zone==Area.Keel));
+                 item.transform.GetChild(0).gameObject.SetActive(!atDeck&&!sail&&(b.skin||b.zone==Area.Drive));
+                 item.transform.SetPositionAndRotation(parent.TransformPoint(loc),parent.rotation*Quaternion.LookRotation(face,Abs(face.y)>.99f?Vector3.forward:Vector3.up));
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -111,5 +111,5 @@
+             delete.Clear();foreach(var kv in fleet)if(!keep.Contains(kv.Key)){delete.Add(kv.Key);kv.Value.Dispose();}
+             foreach(var id in delete)fleet.Remove(id);keep.Clear();
+-            Rocks(w,s);Characters(w,self,s,indoors,port,ui.defending,dt);Impacts(w,s,indoors,port);Effects(w,s,dt);
++            Rocks(w,s);Characters(w,self,s,indoors,port,ui.defending,dt);Impacts(w,s,self.room);Effects(w,s,dt);
+             salvos.Draw(w,s,self,dt);wreckage.Draw(w,s,self,dt);grapnels.Draw(w,s,self,dt);
+             cutter.Draw(w,s,self,dt);breach.Draw(w,s,self,dt);field.Draw(w,s,self,dt);
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -514,5 +514,5 @@
+             }
+             if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+Clock((b.install-W.frame)*World.Dt)+" • hold still";}
+-            else if(H.walk!=0)r.warning="Routing to breach • move to cancel";
++            else if(H.walk!=0)r.warning="Routing to repair • move to cancel";
+         }
+     }
+--- a/Unity/Assets/Scripts/Session/Triage.cs
++++ b/Unity/Assets/Scripts/Session/Triage.cs
+@@ -144,5 +144,5 @@
+         static string Sealed(Ship s,string action){
+             if(s.air>=100&&s.pressure>=100)return action;
+-            string gas="Reserve "+(s.air<1?"<1":Math.Floor(s.air).ToString())+"%";
++            string gas="Reserve "+(s.air<1?"<1":Math.Ceiling(s.air).ToString())+"%";
+             string pressure=s.pressure<Math.Min(100,s.air*5)?" · pressure rising":s.pressure<100?" · pressure capped":"";
+             if(action==""&&s.air<100)action="Dock to replenish";

@@ -1,0 +1,4296 @@
+[
+  [
+    {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 21,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        217.0181647362719,
+        -1252.9564322397048
+      ],
+      "rotation": [
+        -0.500757172210313,
+        0.5786126469373117,
+        -0.4064571377208154,
+        0.49924167942984365
+      ],
+      "total": {
+        "calls": 324,
+        "triangles": 761602,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 12
+        },
+        "ships": {
+          "calls": 301,
+          "triangles": 667252,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 279
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2640,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 192,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1522,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.0027906528238381737,
+            -0.07842428290640752,
+            0.997296309783275
+          ],
+          "distance": 102.74933270741421,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.29304247854817,
+          "loaded": true,
+          "projected": [
+            0.5061776954157725,
+            -0.10965367472788061,
+            0.9981054594994196
+          ],
+          "distance": 159.06018908822261,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 76.89844078128544,
+          "loaded": true,
+          "projected": [
+            -0.5129646176755609,
+            -0.11026903947729144,
+            0.9981054993197204
+          ],
+          "distance": 159.39844298116836,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 114.49872487157967,
+          "loaded": true,
+          "projected": [
+            0.10579600866265841,
+            -0.5198842201389164,
+            0.9986602454293259
+          ],
+          "distance": 212.4404814342005,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 45,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 407.4736083675754,
+          "loaded": true,
+          "projected": [
+            0.549636481928424,
+            0.4200343305394633,
+            0.9993896029922149
+          ],
+          "distance": 495.43632777845744,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 473.12249707597846,
+          "loaded": true,
+          "projected": [
+            -0.5511154177254435,
+            0.4197567003010137,
+            0.9994639762453419
+          ],
+          "distance": 561.5598961210278,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.6576506718519,
+          "loaded": true,
+          "projected": [
+            0.17911141538110253,
+            0.44006332744065957,
+            0.9994519618326038
+          ],
+          "distance": 506.23474097274993,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.3949398381564,
+          "loaded": true,
+          "projected": [
+            -0.18179321663229445,
+            0.43985678770517533,
+            0.9993954625648315
+          ],
+          "distance": 460.8222436025273,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.3659289173678,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2981523442621,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.8443145090382,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.8017144578212,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          5
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          5
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          5
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          5
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          5
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          5
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          5
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          5
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          5
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          5
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          5
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          5
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          5
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          5
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          5
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          5
+        ]
+      ],
+      "crew": 1,
+      "shots": 34,
+      "liveShots": 34,
+      "glError": 0,
+      "scars": [
+        [
+          115,
+          true,
+          false,
+          -3.6543067,
+          -2.5987911,
+          0.031680115
+        ],
+        [
+          118,
+          false,
+          false,
+          -5.887681513598061,
+          13.479259995903021,
+          9.35337970289737
+        ],
+        [
+          121,
+          true,
+          false,
+          5,
+          2.760705,
+          1.9378397
+        ],
+        [
+          140,
+          false,
+          false,
+          -4.9610789049400665,
+          10.787673974761674,
+          10.460569309797336
+        ],
+        [
+          148,
+          false,
+          false,
+          1.4869715,
+          6.6942897,
+          -7.9903336
+        ],
+        [
+          151,
+          false,
+          false,
+          4.716157,
+          10.074302,
+          12.804409
+        ]
+      ],
+      "anchors": [
+        [
+          1,
+          [],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0.17085339951200804,
+            0.9852964609066603,
+            0,
+            0,
+            -0.9852964609066603,
+            0.17085339951200804,
+            0,
+            0,
+            -1249.999720198033,
+            -0.0025227229342021924,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            [
+              140,
+              -4.96107890494008,
+              10.78767397476157,
+              10.460569309797362
+            ]
+          ],
+          [
+            0.9994256837077201,
+            -0.033844586800241896,
+            -0.001687213583742173,
+            0,
+            0.005759611512862087,
+            0.12059333450938058,
+            0.99268528474389,
+            0,
+            -0.033393556572745856,
+            -0.9921248871065365,
+            0.12071900746441427,
+            0,
+            9.346521778751833e-9,
+            -1241.0347397161408,
+            -0.0027536384576476694,
+            1
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              118,
+              -5.887681513598068,
+              13.479259995902773,
+              9.353379702897298
+            ]
+          ],
+          [
+            0.999425684007452,
+            -0.03384098105619816,
+            0.0017578815063758865,
+            0,
+            0.005759609627737678,
+            0.2207614094036282,
+            0.9753108361004695,
+            0,
+            -0.03339354792729416,
+            -0.9747405747783433,
+            0.2208295334359736,
+            0,
+            8.525447015017026e-9,
+            -1241.0347440674825,
+            -0.0023980030381947786,
+            1.0000000000000002
+          ]
+        ],
+        [
+          36,
+          [],
+          [
+            0.9969384610119923,
+            -0.07818163283248007,
+            -0.0011563921030796535,
+            0,
+            0.013289766024112026,
+            0.15485400922760334,
+            0.9878479730947705,
+            0,
+            -0.07705249557329828,
+            -0.9848390061914025,
+            0.15541893324862552,
+            0,
+            1.8434693060995754e-7,
+            -1189.5614520401841,
+            -0.0032809938493660444,
+            1
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              151,
+              4.905645962460896,
+              10.037282496001232,
+              12.81537716104663
+            ]
+          ],
+          [
+            0.9646972136401372,
+            -0.2602831969224778,
+            -0.040149014867152194,
+            0,
+            0.044762811428237806,
+            0.011820186371453108,
+            0.9989277120533269,
+            0,
+            -0.25952952954919833,
+            -0.9654599632273049,
+            0.02305390851900629,
+            0,
+            2.713454705374486e-8,
+            -1344.849051792126,
+            -0.0021609780566598153,
+            1
+          ]
+        ],
+        [
+          38,
+          [
+            [
+              148,
+              1.4944143424602636,
+              6.6908236302564035,
+              -7.99102851169236
+            ]
+          ],
+          [
+            0.9525754159209394,
+            -0.2997815650637029,
+            0.05225983381507792,
+            0,
+            0.05172146208253325,
+            0.32873870568050423,
+            0.9430035809787182,
+            0,
+            -0.2998749194955586,
+            -0.8955790733523186,
+            0.3286535501437151,
+            0,
+            1.4819261195816968e-7,
+            -1367.424473477387,
+            -0.0028630056267807983,
+            1
+          ]
+        ],
+        [
+          39,
+          [],
+          [
+            0.9549931279684392,
+            -0.29618808220816045,
+            -0.016147615635271995,
+            0,
+            0.05041700619499124,
+            0.10843158824555278,
+            0.9928246150014809,
+            0,
+            -0.29231190707733185,
+            -0.948954799041744,
+            0.11848433800490252,
+            0,
+            -1.0740467359893343e-7,
+            -1350.563422658911,
+            -0.002665447440097451,
+            1
+          ]
+        ],
+        [
+          40,
+          [],
+          [
+            0.9639644530394109,
+            -0.26566938388751704,
+            0.013867650856450545,
+            0,
+            0.045216550547112946,
+            0.21498901785161267,
+            0.9755691598951208,
+            0,
+            -0.2621602502899128,
+            -0.9397869442840109,
+            0.21925442412872828,
+            0,
+            -5.064195533922183e-7,
+            -1336.1649326792467,
+            -0.0033048241482296,
+            1
+          ]
+        ]
+      ],
+      "sha": "ec344b4e699530c643a6ae5bbb6465e7b3e16493168e98e181f338c3db81671d",
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    },
+    {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 45,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        219.20140979188002,
+        -1252.5759247189653
+      ],
+      "rotation": [
+        -0.5003222429815793,
+        0.5789663702015954,
+        -0.4059531280524751,
+        0.4996775492033651
+      ],
+      "total": {
+        "calls": 322,
+        "triangles": 764638,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 12
+        },
+        "ships": {
+          "calls": 299,
+          "triangles": 669764,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 279
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2640,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 244,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1994,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.00677638623115766,
+            -0.07842511738039656,
+            0.9972963099759347
+          ],
+          "distance": 102.75074808995998,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.36379858360495,
+          "loaded": true,
+          "projected": [
+            0.5039187085590422,
+            -0.10943686325967475,
+            0.9981054788849388
+          ],
+          "distance": 158.95110263231206,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 76.60312437242199,
+          "loaded": true,
+          "projected": [
+            -0.5129786197171993,
+            -0.11027529679521376,
+            0.9981054485774424
+          ],
+          "distance": 159.39493732290975,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 114.25029147276081,
+          "loaded": true,
+          "projected": [
+            0.09683276378195396,
+            -0.5196483305431069,
+            0.9986602435497183
+          ],
+          "distance": 212.304909701068,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 46,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 407.8997838556098,
+          "loaded": true,
+          "projected": [
+            0.5503847386159058,
+            0.41967638748999514,
+            0.9993897304281315
+          ],
+          "distance": 495.6391120691941,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 472.9603653411678,
+          "loaded": true,
+          "projected": [
+            -0.5519379154416011,
+            0.4197294203366553,
+            0.999463829934666
+          ],
+          "distance": 561.5573748200356,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.6059539813374,
+          "loaded": true,
+          "projected": [
+            0.1774031466796861,
+            0.440170779043629,
+            0.999452010071765
+          ],
+          "distance": 506.1787011165283,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.4505211643634,
+          "loaded": true,
+          "projected": [
+            -0.18411640915914096,
+            0.4396979618390874,
+            0.9993954096878884
+          ],
+          "distance": 460.9084475664111,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.4978972775817,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2996526942354,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.8982649648615,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.7434912675405,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          17
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          17
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          17
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          17
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          17
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          17
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          17
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          17
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          17
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          17
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          17
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          17
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          17
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          17
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          17
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          17
+        ]
+      ],
+      "crew": 1,
+      "shots": 41,
+      "liveShots": 41,
+      "glError": 0,
+      "scars": [
+        [
+          115,
+          true,
+          true,
+          -3.6543067,
+          -2.5987911,
+          0.031680115
+        ],
+        [
+          118,
+          false,
+          false,
+          -5.887681513598062,
+          13.479259995902797,
+          9.353379702897316
+        ],
+        [
+          121,
+          true,
+          true,
+          5,
+          2.760705,
+          1.9378397
+        ],
+        [
+          140,
+          false,
+          false,
+          -4.961078904940074,
+          10.787673974761674,
+          10.460569309797364
+        ],
+        [
+          148,
+          false,
+          false,
+          1.494414342460175,
+          6.69082363025632,
+          -7.991028511692392
+        ],
+        [
+          151,
+          false,
+          false,
+          4.905645962460993,
+          10.037282496000897,
+          12.815377161046625
+        ],
+        [
+          154,
+          false,
+          false,
+          0.7687735817762587,
+          10.95811371845707,
+          15.815537961888502
+        ]
+      ],
+      "anchors": [
+        [
+          1,
+          [],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0.1728430563219219,
+            0.9849493783343879,
+            0,
+            0,
+            -0.9849493783343879,
+            0.1728430563219219,
+            0,
+            0,
+            -1249.9994021868074,
+            -0.003431764653214487,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            [
+              140,
+              -4.96107890494008,
+              10.78767397476157,
+              10.460569309797362
+            ]
+          ],
+          [
+            0.999425683150396,
+            -0.0338478560882723,
+            -0.0016206472756072857,
+            0,
+            0.005759613191608392,
+            0.12254543155104303,
+            0.9924461920234731,
+            0,
+            -0.03339357296318224,
+            -0.9918855477544963,
+            0.12267000220329492,
+            0,
+            1.2452048281375536e-9,
+            -1241.0348609072887,
+            -0.003042396731643873,
+            1
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              118,
+              -5.887681513598068,
+              13.479259995902773,
+              9.353379702897298
+            ]
+          ],
+          [
+            0.9994256834768962,
+            -0.033837883978414446,
+            0.0018168144105008385,
+            0,
+            0.005759613925912721,
+            0.22245964526228412,
+            0.9749248858640729,
+            0,
+            -0.03339356306480746,
+            -0.9743545062437565,
+            0.22252677616007177,
+            0,
+            -3.687650007577288e-8,
+            -1241.0347429331873,
+            -0.0027669525380243716,
+            1
+          ]
+        ],
+        [
+          36,
+          [],
+          [
+            0.9969384596081201,
+            -0.07818481279458782,
+            -0.000918042738371745,
+            0,
+            0.013289767522612425,
+            0.15786481889108311,
+            0.9873712984673896,
+            0,
+            -0.07705251347872524,
+            -0.9843606219299201,
+            0.1584205673574271,
+            0,
+            1.2612882471804195e-7,
+            -1189.5609786808113,
+            -0.005179705017646753,
+            1
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              151,
+              4.905645962460896,
+              10.037282496001232,
+              12.81537716104663
+            ]
+          ],
+          [
+            0.9646971830856226,
+            -0.2603408120720788,
+            -0.03977444551896992,
+            0,
+            0.04476281287300599,
+            0.013257549699350795,
+            0.9989096695699741,
+            0,
+            -0.2595296428741566,
+            -0.9654257604530496,
+            0.02444310790355304,
+            0,
+            -5.285585302776134e-9,
+            -1344.8491056677822,
+            -0.0023738631316323235,
+            1
+          ]
+        ],
+        [
+          38,
+          [
+            [
+              148,
+              1.4944143424602636,
+              6.6908236302564035,
+              -7.99102851169236
+            ]
+          ],
+          [
+            0.9525754009499858,
+            -0.2996831661766978,
+            0.05282144841933802,
+            0,
+            0.051721458730709595,
+            0.33050499025814734,
+            0.9423859836026007,
+            0,
+            -0.2998749676274673,
+            -0.8949617038142936,
+            0.33033097412390167,
+            0,
+            -0.0000012187727520154595,
+            -1367.4243897507579,
+            -0.003132224440392667,
+            1
+          ]
+        ],
+        [
+          39,
+          [],
+          [
+            0.9549931270642441,
+            -0.2962226601945879,
+            -0.015500414435337274,
+            0,
+            0.05041699956706845,
+            0.1106006005927451,
+            0.992585327974613,
+            0,
+            -0.29231191117551075,
+            -0.9486936506286197,
+            0.12055747114581027,
+            0,
+            8.400110118662882e-8,
+            -1350.5630728804342,
+            -0.004210655912405103,
+            1
+          ]
+        ],
+        [
+          40,
+          [
+            [
+              154,
+              0.7687735817763561,
+              10.958113718457009,
+              15.815537961888529
+            ]
+          ],
+          [
+            0.9639644491624649,
+            -0.26563631308648067,
+            0.014487578154172755,
+            0,
+            0.04521656165222641,
+            0.2172650446816148,
+            0.9750647993404661,
+            0,
+            -0.26216026263204434,
+            -0.9392727237231654,
+            0.22144693984649005,
+            0,
+            1.779029048522743e-7,
+            -1336.1648531284743,
+            -0.003767162402145275,
+            0.9999999999999999
+          ]
+        ]
+      ],
+      "sha": "83035566fb444e31f3558c84467cef71105df9e87ed6d88ce0a19584c6a1ba26",
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    },
+    {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 77,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        222.90097834187202,
+        -1251.9225189655954
+      ],
+      "rotation": [
+        -0.49958361536645335,
+        0.5795653785217407,
+        -0.4050974845872917,
+        0.5004160381696249
+      ],
+      "total": {
+        "calls": 346,
+        "triangles": 768318,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 10
+        },
+        "ships": {
+          "calls": 323,
+          "triangles": 673856,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 293
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2592,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 296,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1578,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.007230942953646881,
+            -0.07842222717985399,
+            0.9972963093086582
+          ],
+          "distance": 102.75095252468849,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.86821316203995,
+          "loaded": true,
+          "projected": [
+            0.5081256278256268,
+            -0.10978599372714515,
+            0.9981056020962485
+          ],
+          "distance": 159.16762558515993,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 75.91968798074406,
+          "loaded": true,
+          "projected": [
+            -0.5069018882739222,
+            -0.10974888974818889,
+            0.9981052902150042
+          ],
+          "distance": 159.08180784368992,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 113.93535984266033,
+          "loaded": true,
+          "projected": [
+            0.0842361087145705,
+            -0.5193517349645221,
+            0.9986602369862974
+          ],
+          "distance": 212.13387335977515,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 45,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 408.7130212740542,
+          "loaded": true,
+          "projected": [
+            0.5539444365769274,
+            0.4184477920392394,
+            0.9993899278369253
+          ],
+          "distance": 496.3041980521871,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 472.46287276933725,
+          "loaded": true,
+          "projected": [
+            -0.5506375445193724,
+            0.4204778175174334,
+            0.9994636092524672
+          ],
+          "distance": 561.1380248928888,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.5310176808651,
+          "loaded": true,
+          "projected": [
+            0.17540924449304338,
+            0.44027115363066166,
+            0.9994520847473354
+          ],
+          "distance": 506.1296010800501,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.3646768753149,
+          "loaded": true,
+          "projected": [
+            -0.18399422331826426,
+            0.4397963144496151,
+            0.9993953281520059
+          ],
+          "distance": 460.84587563927374,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.6815731125871,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2930255947151,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.9732395164583,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.6490104545915,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          33
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          33
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          33
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          33
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          33
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          33
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          33
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          33
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          33
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          33
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          33
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          33
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          33
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          33
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          33
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          33
+        ]
+      ],
+      "crew": 1,
+      "shots": 29,
+      "liveShots": 29,
+      "glError": 0,
+      "scars": [
+        [
+          115,
+          true,
+          true,
+          -3.6543067,
+          -2.5987911,
+          0.031680115
+        ],
+        [
+          118,
+          true,
+          true,
+          -5.887681513598068,
+          13.479259995903021,
+          9.353379702897257
+        ],
+        [
+          121,
+          true,
+          true,
+          5,
+          2.760705,
+          1.9378397
+        ],
+        [
+          140,
+          true,
+          true,
+          -4.961078904940088,
+          10.78767397476122,
+          10.460569309797364
+        ],
+        [
+          148,
+          true,
+          true,
+          1.4944143424602316,
+          6.690823630256318,
+          -7.991028511692325
+        ],
+        [
+          151,
+          false,
+          false,
+          4.905645962460937,
+          10.037282496001353,
+          12.815377161046623
+        ],
+        [
+          154,
+          false,
+          false,
+          0.7687735817763723,
+          10.958113718456843,
+          15.815537961888655
+        ]
+      ],
+      "anchors": [
+        [
+          1,
+          [],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0.1757833167826068,
+            0.9844288829270023,
+            0,
+            0,
+            -0.9844288829270023,
+            0.1757833167826068,
+            0,
+            0,
+            -1249.9992260223094,
+            -0.003521087319398929,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            [
+              140,
+              -4.96107890494008,
+              10.78767397476157,
+              10.460569309797362
+            ]
+          ],
+          [
+            0.9994256840252177,
+            -0.03385182117884168,
+            -0.0015350288600922306,
+            0,
+            0.005759610078856926,
+            0.12505529159896445,
+            0.992133056063804,
+            0,
+            -0.03339354731778462,
+            -0.9915720993682906,
+            0.12517844363771755,
+            0,
+            -7.818644576215887e-8,
+            -1241.0351642625935,
+            -0.002896163669332904,
+            1.0000000000000002
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              118,
+              -5.887681513598068,
+              13.479259995902773,
+              9.353379702897298
+            ]
+          ],
+          [
+            0.9994256832291551,
+            -0.03383354437150352,
+            0.0018960425095269754,
+            0,
+            0.005759617616796051,
+            0.2247419298676398,
+            0.974401299139179,
+            0,
+            -0.03339356984278146,
+            -0.9738307636517102,
+            0.22480772508640556,
+            0,
+            -5.927836355112024e-8,
+            -1241.0344407856617,
+            -0.00270144544833741,
+            1.0000000000000002
+          ]
+        ],
+        [
+          36,
+          [],
+          [
+            0.9969384618908463,
+            -0.07818828410158701,
+            -0.0005435365347153843,
+            0,
+            0.013289761993719456,
+            0.16259238587136832,
+            0.9866038203266296,
+            0,
+            -0.07705248489740837,
+            -0.9835905186032446,
+            0.16313370677217165,
+            0,
+            -8.817167440613826e-9,
+            -1189.5608168572505,
+            -0.005408261495093031,
+            1
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              151,
+              4.905645962460896,
+              10.037282496001232,
+              12.81537716104663
+            ]
+          ],
+          [
+            0.9646971911067472,
+            -0.2604118576707608,
+            -0.03930640984852433,
+            0,
+            0.04476280639277528,
+            0.015053081186292443,
+            0.9988842254784404,
+            0,
+            -0.2595296141764166,
+            -0.9653802717739182,
+            0.026178430705240414,
+            0,
+            -3.7726408663692316e-8,
+            -1344.8487346364216,
+            -0.002220149306653174,
+            1
+          ]
+        ],
+        [
+          38,
+          [
+            [
+              148,
+              1.4944143424602636,
+              6.6908236302564035,
+              -7.99102851169236
+            ]
+          ],
+          [
+            0.9525754146172808,
+            -0.29955887368151457,
+            0.05352159064252443,
+            0,
+            0.05172143606293576,
+            0.33270619402723023,
+            0.9416111094824997,
+            0,
+            -0.29987492812476213,
+            -0.8941873794948901,
+            0.33242135585366434,
+            0,
+            -5.374381544206126e-7,
+            -1367.423676807676,
+            -0.002927571006162332,
+            0.9999999999999998
+          ]
+        ],
+        [
+          39,
+          [],
+          [
+            0.9549930981447321,
+            -0.2962741570446098,
+            -0.014484694097734549,
+            0,
+            0.05041701008468936,
+            0.11400312241305405,
+            0.9922002888367618,
+            0,
+            -0.2923120038413055,
+            -0.9482747027845564,
+            0.12380945223516586,
+            0,
+            -1.1427169965752421e-7,
+            -1350.5629260529572,
+            -0.004389949464495696,
+            1
+          ]
+        ],
+        [
+          40,
+          [
+            [
+              154,
+              0.7687735817763561,
+              10.958113718457009,
+              15.815537961888529
+            ]
+          ],
+          [
+            0.9639644036422403,
+            -0.26559476770379103,
+            0.015233117870800943,
+            0,
+            0.045216598605097066,
+            0.2200010224955959,
+            0.9744511323477973,
+            0,
+            -0.2621604236384317,
+            -0.9386474148963968,
+            0.2240824464529497,
+            0,
+            6.555014238224382e-7,
+            -1336.1649154576894,
+            -0.003413352277640016,
+            1.0000000000000002
+          ]
+        ]
+      ],
+      "sha": "3aa9ac9a8c41427085a91a8e45ab67e18a27314ca2172498b6c819a74edfc2ad",
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    }
+  ],
+  [
+    {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 21,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        217.0181647362719,
+        -1252.9564322397048
+      ],
+      "rotation": [
+        -0.500757172210313,
+        0.5786126469373117,
+        -0.4064571377208154,
+        0.49924167942984365
+      ],
+      "total": {
+        "calls": 324,
+        "triangles": 761602,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 12
+        },
+        "ships": {
+          "calls": 301,
+          "triangles": 667252,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 279
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2640,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 192,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1522,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.0027906528238381737,
+            -0.07842428290640752,
+            0.997296309783275
+          ],
+          "distance": 102.74933270741421,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.29304247854817,
+          "loaded": true,
+          "projected": [
+            0.5061776954157725,
+            -0.10965367472788061,
+            0.9981054594994196
+          ],
+          "distance": 159.06018908822261,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 76.89844078128544,
+          "loaded": true,
+          "projected": [
+            -0.5129646176755609,
+            -0.11026903947729144,
+            0.9981054993197204
+          ],
+          "distance": 159.39844298116836,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 114.49872487157967,
+          "loaded": true,
+          "projected": [
+            0.10579600866265841,
+            -0.5198842201389164,
+            0.9986602454293259
+          ],
+          "distance": 212.4404814342005,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 45,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 407.4736083675754,
+          "loaded": true,
+          "projected": [
+            0.549636481928424,
+            0.4200343305394633,
+            0.9993896029922149
+          ],
+          "distance": 495.43632777845744,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 473.12249707597846,
+          "loaded": true,
+          "projected": [
+            -0.5511154177254435,
+            0.4197567003010137,
+            0.9994639762453419
+          ],
+          "distance": 561.5598961210278,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.6576506718519,
+          "loaded": true,
+          "projected": [
+            0.17911141538110253,
+            0.44006332744065957,
+            0.9994519618326038
+          ],
+          "distance": 506.23474097274993,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.3949398381564,
+          "loaded": true,
+          "projected": [
+            -0.18179321663229445,
+            0.43985678770517533,
+            0.9993954625648315
+          ],
+          "distance": 460.8222436025273,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.3659289173678,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2981523442621,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.8443145090382,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.8017144578212,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          5
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          5
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          5
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          5
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          5
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          5
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          5
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          5
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          5
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          5
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          5
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          5
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          5
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          5
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          5
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          5
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          5
+        ]
+      ],
+      "crew": 1,
+      "shots": 34,
+      "liveShots": 34,
+      "glError": 0,
+      "scars": [
+        [
+          115,
+          true,
+          false,
+          -3.6543067,
+          -2.5987911,
+          0.031680115
+        ],
+        [
+          118,
+          false,
+          false,
+          -5.887681513598061,
+          13.479259995903021,
+          9.35337970289737
+        ],
+        [
+          121,
+          true,
+          false,
+          5,
+          2.760705,
+          1.9378397
+        ],
+        [
+          140,
+          false,
+          false,
+          -4.9610789049400665,
+          10.787673974761674,
+          10.460569309797336
+        ],
+        [
+          148,
+          false,
+          false,
+          1.4869715,
+          6.6942897,
+          -7.9903336
+        ],
+        [
+          151,
+          false,
+          false,
+          4.716157,
+          10.074302,
+          12.804409
+        ]
+      ],
+      "anchors": [
+        [
+          1,
+          [],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0.17085339951200804,
+            0.9852964609066603,
+            0,
+            0,
+            -0.9852964609066603,
+            0.17085339951200804,
+            0,
+            0,
+            -1249.999720198033,
+            -0.0025227229342021924,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            [
+              140,
+              -4.96107890494008,
+              10.78767397476157,
+              10.460569309797362
+            ]
+          ],
+          [
+            0.9994256837077201,
+            -0.033844586800241896,
+            -0.001687213583742173,
+            0,
+            0.005759611512862087,
+            0.12059333450938058,
+            0.99268528474389,
+            0,
+            -0.033393556572745856,
+            -0.9921248871065365,
+            0.12071900746441427,
+            0,
+            9.346521778751833e-9,
+            -1241.0347397161408,
+            -0.0027536384576476694,
+            1
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              118,
+              -5.887681513598068,
+              13.479259995902773,
+              9.353379702897298
+            ]
+          ],
+          [
+            0.999425684007452,
+            -0.03384098105619816,
+            0.0017578815063758865,
+            0,
+            0.005759609627737678,
+            0.2207614094036282,
+            0.9753108361004695,
+            0,
+            -0.03339354792729416,
+            -0.9747405747783433,
+            0.2208295334359736,
+            0,
+            8.525447015017026e-9,
+            -1241.0347440674825,
+            -0.0023980030381947786,
+            1.0000000000000002
+          ]
+        ],
+        [
+          36,
+          [],
+          [
+            0.9969384610119923,
+            -0.07818163283248007,
+            -0.0011563921030796535,
+            0,
+            0.013289766024112026,
+            0.15485400922760334,
+            0.9878479730947705,
+            0,
+            -0.07705249557329828,
+            -0.9848390061914025,
+            0.15541893324862552,
+            0,
+            1.8434693060995754e-7,
+            -1189.5614520401841,
+            -0.0032809938493660444,
+            1
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              151,
+              4.905645962460896,
+              10.037282496001232,
+              12.81537716104663
+            ]
+          ],
+          [
+            0.9646972136401372,
+            -0.2602831969224778,
+            -0.040149014867152194,
+            0,
+            0.044762811428237806,
+            0.011820186371453108,
+            0.9989277120533269,
+            0,
+            -0.25952952954919833,
+            -0.9654599632273049,
+            0.02305390851900629,
+            0,
+            2.713454705374486e-8,
+            -1344.849051792126,
+            -0.0021609780566598153,
+            1
+          ]
+        ],
+        [
+          38,
+          [
+            [
+              148,
+              1.4944143424602636,
+              6.6908236302564035,
+              -7.99102851169236
+            ]
+          ],
+          [
+            0.9525754159209394,
+            -0.2997815650637029,
+            0.05225983381507792,
+            0,
+            0.05172146208253325,
+            0.32873870568050423,
+            0.9430035809787182,
+            0,
+            -0.2998749194955586,
+            -0.8955790733523186,
+            0.3286535501437151,
+            0,
+            1.4819261195816968e-7,
+            -1367.424473477387,
+            -0.0028630056267807983,
+            1
+          ]
+        ],
+        [
+          39,
+          [],
+          [
+            0.9549931279684392,
+            -0.29618808220816045,
+            -0.016147615635271995,
+            0,
+            0.05041700619499124,
+            0.10843158824555278,
+            0.9928246150014809,
+            0,
+            -0.29231190707733185,
+            -0.948954799041744,
+            0.11848433800490252,
+            0,
+            -1.0740467359893343e-7,
+            -1350.563422658911,
+            -0.002665447440097451,
+            1
+          ]
+        ],
+        [
+          40,
+          [],
+          [
+            0.9639644530394109,
+            -0.26566938388751704,
+            0.013867650856450545,
+            0,
+            0.045216550547112946,
+            0.21498901785161267,
+            0.9755691598951208,
+            0,
+            -0.2621602502899128,
+            -0.9397869442840109,
+            0.21925442412872828,
+            0,
+            -5.064195533922183e-7,
+            -1336.1649326792467,
+            -0.0033048241482296,
+            1
+          ]
+        ]
+      ],
+      "sha": "ec344b4e699530c643a6ae5bbb6465e7b3e16493168e98e181f338c3db81671d",
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    },
+    {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 45,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        219.20140979188002,
+        -1252.5759247189653
+      ],
+      "rotation": [
+        -0.5003222429815793,
+        0.5789663702015954,
+        -0.4059531280524751,
+        0.4996775492033651
+      ],
+      "total": {
+        "calls": 322,
+        "triangles": 764638,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 12
+        },
+        "ships": {
+          "calls": 299,
+          "triangles": 669764,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 279
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2640,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 244,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1994,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.00677638623115766,
+            -0.07842511738039656,
+            0.9972963099759347
+          ],
+          "distance": 102.75074808995998,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.36379858360495,
+          "loaded": true,
+          "projected": [
+            0.5039187085590422,
+            -0.10943686325967475,
+            0.9981054788849388
+          ],
+          "distance": 158.95110263231206,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 76.60312437242199,
+          "loaded": true,
+          "projected": [
+            -0.5129786197171993,
+            -0.11027529679521376,
+            0.9981054485774424
+          ],
+          "distance": 159.39493732290975,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 114.25029147276081,
+          "loaded": true,
+          "projected": [
+            0.09683276378195396,
+            -0.5196483305431069,
+            0.9986602435497183
+          ],
+          "distance": 212.304909701068,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 46,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 407.8997838556098,
+          "loaded": true,
+          "projected": [
+            0.5503847386159058,
+            0.41967638748999514,
+            0.9993897304281315
+          ],
+          "distance": 495.6391120691941,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 472.9603653411678,
+          "loaded": true,
+          "projected": [
+            -0.5519379154416011,
+            0.4197294203366553,
+            0.999463829934666
+          ],
+          "distance": 561.5573748200356,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.6059539813374,
+          "loaded": true,
+          "projected": [
+            0.1774031466796861,
+            0.440170779043629,
+            0.999452010071765
+          ],
+          "distance": 506.1787011165283,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.4505211643634,
+          "loaded": true,
+          "projected": [
+            -0.18411640915914096,
+            0.4396979618390874,
+            0.9993954096878884
+          ],
+          "distance": 460.9084475664111,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.4978972775817,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2996526942354,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.8982649648615,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.7434912675405,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          17
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          17
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          17
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          17
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          17
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          17
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          17
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          17
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          17
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          17
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          17
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          17
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          17
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          17
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          17
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          17
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          17
+        ]
+      ],
+      "crew": 1,
+      "shots": 41,
+      "liveShots": 41,
+      "glError": 0,
+      "scars": [
+        [
+          115,
+          true,
+          true,
+          -3.6543067,
+          -2.5987911,
+          0.031680115
+        ],
+        [
+          118,
+          false,
+          false,
+          -5.887681513598062,
+          13.479259995902797,
+          9.353379702897316
+        ],
+        [
+          121,
+          true,
+          true,
+          5,
+          2.760705,
+          1.9378397
+        ],
+        [
+          140,
+          false,
+          false,
+          -4.961078904940074,
+          10.787673974761674,
+          10.460569309797364
+        ],
+        [
+          148,
+          false,
+          false,
+          1.494414342460175,
+          6.69082363025632,
+          -7.991028511692392
+        ],
+        [
+          151,
+          false,
+          false,
+          4.905645962460993,
+          10.037282496000897,
+          12.815377161046625
+        ],
+        [
+          154,
+          false,
+          false,
+          0.7687735817762587,
+          10.95811371845707,
+          15.815537961888502
+        ]
+      ],
+      "anchors": [
+        [
+          1,
+          [],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0.1728430563219219,
+            0.9849493783343879,
+            0,
+            0,
+            -0.9849493783343879,
+            0.1728430563219219,
+            0,
+            0,
+            -1249.9994021868074,
+            -0.003431764653214487,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            [
+              140,
+              -4.96107890494008,
+              10.78767397476157,
+              10.460569309797362
+            ]
+          ],
+          [
+            0.999425683150396,
+            -0.0338478560882723,
+            -0.0016206472756072857,
+            0,
+            0.005759613191608392,
+            0.12254543155104303,
+            0.9924461920234731,
+            0,
+            -0.03339357296318224,
+            -0.9918855477544963,
+            0.12267000220329492,
+            0,
+            1.2452048281375536e-9,
+            -1241.0348609072887,
+            -0.003042396731643873,
+            1
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              118,
+              -5.887681513598068,
+              13.479259995902773,
+              9.353379702897298
+            ]
+          ],
+          [
+            0.9994256834768962,
+            -0.033837883978414446,
+            0.0018168144105008385,
+            0,
+            0.005759613925912721,
+            0.22245964526228412,
+            0.9749248858640729,
+            0,
+            -0.03339356306480746,
+            -0.9743545062437565,
+            0.22252677616007177,
+            0,
+            -3.687650007577288e-8,
+            -1241.0347429331873,
+            -0.0027669525380243716,
+            1
+          ]
+        ],
+        [
+          36,
+          [],
+          [
+            0.9969384596081201,
+            -0.07818481279458782,
+            -0.000918042738371745,
+            0,
+            0.013289767522612425,
+            0.15786481889108311,
+            0.9873712984673896,
+            0,
+            -0.07705251347872524,
+            -0.9843606219299201,
+            0.1584205673574271,
+            0,
+            1.2612882471804195e-7,
+            -1189.5609786808113,
+            -0.005179705017646753,
+            1
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              151,
+              4.905645962460896,
+              10.037282496001232,
+              12.81537716104663
+            ]
+          ],
+          [
+            0.9646971830856226,
+            -0.2603408120720788,
+            -0.03977444551896992,
+            0,
+            0.04476281287300599,
+            0.013257549699350795,
+            0.9989096695699741,
+            0,
+            -0.2595296428741566,
+            -0.9654257604530496,
+            0.02444310790355304,
+            0,
+            -5.285585302776134e-9,
+            -1344.8491056677822,
+            -0.0023738631316323235,
+            1
+          ]
+        ],
+        [
+          38,
+          [
+            [
+              148,
+              1.4944143424602636,
+              6.6908236302564035,
+              -7.99102851169236
+            ]
+          ],
+          [
+            0.9525754009499858,
+            -0.2996831661766978,
+            0.05282144841933802,
+            0,
+            0.051721458730709595,
+            0.33050499025814734,
+            0.9423859836026007,
+            0,
+            -0.2998749676274673,
+            -0.8949617038142936,
+            0.33033097412390167,
+            0,
+            -0.0000012187727520154595,
+            -1367.4243897507579,
+            -0.003132224440392667,
+            1
+          ]
+        ],
+        [
+          39,
+          [],
+          [
+            0.9549931270642441,
+            -0.2962226601945879,
+            -0.015500414435337274,
+            0,
+            0.05041699956706845,
+            0.1106006005927451,
+            0.992585327974613,
+            0,
+            -0.29231191117551075,
+            -0.9486936506286197,
+            0.12055747114581027,
+            0,
+            8.400110118662882e-8,
+            -1350.5630728804342,
+            -0.004210655912405103,
+            1
+          ]
+        ],
+        [
+          40,
+          [
+            [
+              154,
+              0.7687735817763561,
+              10.958113718457009,
+              15.815537961888529
+            ]
+          ],
+          [
+            0.9639644491624649,
+            -0.26563631308648067,
+            0.014487578154172755,
+            0,
+            0.04521656165222641,
+            0.2172650446816148,
+            0.9750647993404661,
+            0,
+            -0.26216026263204434,
+            -0.9392727237231654,
+            0.22144693984649005,
+            0,
+            1.779029048522743e-7,
+            -1336.1648531284743,
+            -0.003767162402145275,
+            0.9999999999999999
+          ]
+        ]
+      ],
+      "sha": "83035566fb444e31f3558c84467cef71105df9e87ed6d88ce0a19584c6a1ba26",
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    },
+    {
+      "level": 0,
+      "setting": "Graphics · Lean",
+      "persisted": "0",
+      "post": 0,
+      "shadows": false,
+      "shadowMap": null,
+      "viewport": [
+        1280,
+        720
+      ],
+      "buffer": [
+        1280,
+        720
+      ],
+      "scope": [
+        1280,
+        720
+      ],
+      "tick": 77,
+      "room": 1,
+      "aboard": 0,
+      "fov": 51,
+      "eye": [
+        100.45039080724521,
+        222.90097834187202,
+        -1251.9225189655954
+      ],
+      "rotation": [
+        -0.49958361536645335,
+        0.5795653785217407,
+        -0.4050974845872917,
+        0.5004160381696249
+      ],
+      "total": {
+        "calls": 346,
+        "triangles": 768318,
+        "points": 7400,
+        "lines": 0
+      },
+      "layers": {
+        "crew": {
+          "calls": 12,
+          "triangles": 9920,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 10
+        },
+        "ships": {
+          "calls": 323,
+          "triangles": 673856,
+          "points": 0,
+          "lines": 0,
+          "transparent": 16,
+          "passed": 293
+        },
+        "moon": {
+          "calls": 1,
+          "triangles": 48768,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "sparks": {
+          "calls": 1,
+          "triangles": 2592,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "lodes": {
+          "calls": 3,
+          "triangles": 3948,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 3
+        },
+        "sky": {
+          "calls": 1,
+          "triangles": 2160,
+          "points": 0,
+          "lines": 0,
+          "transparent": 0,
+          "passed": 1
+        },
+        "stars": {
+          "calls": 1,
+          "triangles": 0,
+          "points": 7400,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "haze": {
+          "calls": 1,
+          "triangles": 25056,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "slipstream": {
+          "calls": 1,
+          "triangles": 144,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "breach": {
+          "calls": 1,
+          "triangles": 296,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        },
+        "salvos": {
+          "calls": 1,
+          "triangles": 1578,
+          "points": 0,
+          "lines": 0,
+          "transparent": 1,
+          "passed": 1
+        }
+      },
+      "rows": [
+        {
+          "id": 1,
+          "design": 2,
+          "range": 0,
+          "loaded": true,
+          "projected": [
+            -0.007230942953646881,
+            -0.07842222717985399,
+            0.9972963093086582
+          ],
+          "distance": 102.75095252468849,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 151368,
+          "depthPassingDraws": 50,
+          "unresolved": 0
+        },
+        {
+          "id": 34,
+          "design": 5,
+          "range": 76.86821316203995,
+          "loaded": true,
+          "projected": [
+            0.5081256278256268,
+            -0.10978599372714515,
+            0.9981056020962485
+          ],
+          "distance": 159.16762558515993,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 50,
+          "triangles": 136302,
+          "depthPassingDraws": 48,
+          "unresolved": 0
+        },
+        {
+          "id": 35,
+          "design": 10,
+          "range": 75.91968798074406,
+          "loaded": true,
+          "projected": [
+            -0.5069018882739222,
+            -0.10974888974818889,
+            0.9981052902150042
+          ],
+          "distance": 159.08180784368992,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 53,
+          "triangles": 163048,
+          "depthPassingDraws": 53,
+          "unresolved": 0
+        },
+        {
+          "id": 36,
+          "design": 24,
+          "range": 113.93535984266033,
+          "loaded": true,
+          "projected": [
+            0.0842361087145705,
+            -0.5193517349645221,
+            0.9986602369862974
+          ],
+          "distance": 212.13387335977515,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 52,
+          "triangles": 172102,
+          "depthPassingDraws": 45,
+          "unresolved": 0
+        },
+        {
+          "id": 37,
+          "design": 2,
+          "range": 408.7130212740542,
+          "loaded": true,
+          "projected": [
+            0.5539444365769274,
+            0.4184477920392394,
+            0.9993899278369253
+          ],
+          "distance": 496.3041980521871,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 21,
+          "triangles": 10612,
+          "depthPassingDraws": 21,
+          "unresolved": 0
+        },
+        {
+          "id": 38,
+          "design": 5,
+          "range": 472.46287276933725,
+          "loaded": true,
+          "projected": [
+            -0.5506375445193724,
+            0.4204778175174334,
+            0.9994636092524672
+          ],
+          "distance": 561.1380248928888,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10432,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 39,
+          "design": 10,
+          "range": 408.5310176808651,
+          "loaded": true,
+          "projected": [
+            0.17540924449304338,
+            0.44027115363066166,
+            0.9994520847473354
+          ],
+          "distance": 506.1296010800501,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 17,
+          "triangles": 10644,
+          "depthPassingDraws": 17,
+          "unresolved": 0
+        },
+        {
+          "id": 40,
+          "design": 24,
+          "range": 363.3646768753149,
+          "loaded": true,
+          "projected": [
+            -0.18399422331826426,
+            0.4397963144496151,
+            0.9993953281520059
+          ],
+          "distance": 460.84587563927374,
+          "onscreen": true,
+          "sections": 7,
+          "calls": 18,
+          "triangles": 11952,
+          "depthPassingDraws": 18,
+          "unresolved": 0
+        },
+        {
+          "id": 41,
+          "design": 2,
+          "range": 725.6815731125871,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 42,
+          "design": 5,
+          "range": 725.2930255947151,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 43,
+          "design": 10,
+          "range": 1254.9732395164583,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        },
+        {
+          "id": 44,
+          "design": 24,
+          "range": 1254.6490104545915,
+          "loaded": false,
+          "projected": null,
+          "distance": null,
+          "onscreen": false,
+          "sections": 0,
+          "calls": 0,
+          "triangles": 0,
+          "depthPassingDraws": 0,
+          "unresolved": 0
+        }
+      ],
+      "panels": [
+        [
+          1,
+          "Curtain_Forescythe",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingForePort",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingForeStarboard",
+          33
+        ],
+        [
+          1,
+          "Curtain_Moonwake",
+          33
+        ],
+        [
+          1,
+          "Curtain_Topsail",
+          33
+        ],
+        [
+          1,
+          "Curtain_Royals",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingAftPort",
+          33
+        ],
+        [
+          1,
+          "Curtain_WingAftStarboard",
+          33
+        ],
+        [
+          34,
+          "Curtain_Jib",
+          33
+        ],
+        [
+          34,
+          "Curtain_Razor",
+          33
+        ],
+        [
+          34,
+          "Curtain_Scimitar",
+          33
+        ],
+        [
+          34,
+          "Curtain_Stiletto",
+          33
+        ],
+        [
+          35,
+          "Curtain_AmberKnife",
+          33
+        ],
+        [
+          35,
+          "Curtain_SunShred",
+          33
+        ],
+        [
+          36,
+          "Curtain_Violet",
+          33
+        ],
+        [
+          36,
+          "Curtain_Flash",
+          33
+        ],
+        [
+          36,
+          "Curtain_Cache",
+          33
+        ],
+        [
+          36,
+          "Curtain_PixelSkull",
+          33
+        ],
+        [
+          36,
+          "Curtain_StaticCrown",
+          33
+        ],
+        [
+          36,
+          "Curtain_Afterimage",
+          33
+        ]
+      ],
+      "crew": 1,
+      "shots": 29,
+      "liveShots": 29,
+      "glError": 0,
+      "scars": [
+        [
+          115,
+          true,
+          true,
+          -3.6543067,
+          -2.5987911,
+          0.031680115
+        ],
+        [
+          118,
+          true,
+          true,
+          -5.887681513598068,
+          13.479259995903021,
+          9.353379702897257
+        ],
+        [
+          121,
+          true,
+          true,
+          5,
+          2.760705,
+          1.9378397
+        ],
+        [
+          140,
+          true,
+          true,
+          -4.961078904940088,
+          10.78767397476122,
+          10.460569309797364
+        ],
+        [
+          148,
+          true,
+          true,
+          1.4944143424602316,
+          6.690823630256318,
+          -7.991028511692325
+        ],
+        [
+          151,
+          false,
+          false,
+          4.905645962460937,
+          10.037282496001353,
+          12.815377161046623
+        ],
+        [
+          154,
+          false,
+          false,
+          0.7687735817763723,
+          10.958113718456843,
+          15.815537961888655
+        ]
+      ],
+      "anchors": [
+        [
+          1,
+          [],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0.1757833167826068,
+            0.9844288829270023,
+            0,
+            0,
+            -0.9844288829270023,
+            0.1757833167826068,
+            0,
+            0,
+            -1249.9992260223094,
+            -0.003521087319398929,
+            1
+          ]
+        ],
+        [
+          34,
+          [
+            [
+              140,
+              -4.96107890494008,
+              10.78767397476157,
+              10.460569309797362
+            ]
+          ],
+          [
+            0.9994256840252177,
+            -0.03385182117884168,
+            -0.0015350288600922306,
+            0,
+            0.005759610078856926,
+            0.12505529159896445,
+            0.992133056063804,
+            0,
+            -0.03339354731778462,
+            -0.9915720993682906,
+            0.12517844363771755,
+            0,
+            -7.818644576215887e-8,
+            -1241.0351642625935,
+            -0.002896163669332904,
+            1.0000000000000002
+          ]
+        ],
+        [
+          35,
+          [
+            [
+              118,
+              -5.887681513598068,
+              13.479259995902773,
+              9.353379702897298
+            ]
+          ],
+          [
+            0.9994256832291551,
+            -0.03383354437150352,
+            0.0018960425095269754,
+            0,
+            0.005759617616796051,
+            0.2247419298676398,
+            0.974401299139179,
+            0,
+            -0.03339356984278146,
+            -0.9738307636517102,
+            0.22480772508640556,
+            0,
+            -5.927836355112024e-8,
+            -1241.0344407856617,
+            -0.00270144544833741,
+            1.0000000000000002
+          ]
+        ],
+        [
+          36,
+          [],
+          [
+            0.9969384618908463,
+            -0.07818828410158701,
+            -0.0005435365347153843,
+            0,
+            0.013289761993719456,
+            0.16259238587136832,
+            0.9866038203266296,
+            0,
+            -0.07705248489740837,
+            -0.9835905186032446,
+            0.16313370677217165,
+            0,
+            -8.817167440613826e-9,
+            -1189.5608168572505,
+            -0.005408261495093031,
+            1
+          ]
+        ],
+        [
+          37,
+          [
+            [
+              151,
+              4.905645962460896,
+              10.037282496001232,
+              12.81537716104663
+            ]
+          ],
+          [
+            0.9646971911067472,
+            -0.2604118576707608,
+            -0.03930640984852433,
+            0,
+            0.04476280639277528,
+            0.015053081186292443,
+            0.9988842254784404,
+            0,
+            -0.2595296141764166,
+            -0.9653802717739182,
+            0.026178430705240414,
+            0,
+            -3.7726408663692316e-8,
+            -1344.8487346364216,
+            -0.002220149306653174,
+            1
+          ]
+        ],
+        [
+          38,
+          [
+            [
+              148,
+              1.4944143424602636,
+              6.6908236302564035,
+              -7.99102851169236
+            ]
+          ],
+          [
+            0.9525754146172808,
+            -0.29955887368151457,
+            0.05352159064252443,
+            0,
+            0.05172143606293576,
+            0.33270619402723023,
+            0.9416111094824997,
+            0,
+            -0.29987492812476213,
+            -0.8941873794948901,
+            0.33242135585366434,
+            0,
+            -5.374381544206126e-7,
+            -1367.423676807676,
+            -0.002927571006162332,
+            0.9999999999999998
+          ]
+        ],
+        [
+          39,
+          [],
+          [
+            0.9549930981447321,
+            -0.2962741570446098,
+            -0.014484694097734549,
+            0,
+            0.05041701008468936,
+            0.11400312241305405,
+            0.9922002888367618,
+            0,
+            -0.2923120038413055,
+            -0.9482747027845564,
+            0.12380945223516586,
+            0,
+            -1.1427169965752421e-7,
+            -1350.5629260529572,
+            -0.004389949464495696,
+            1
+          ]
+        ],
+        [
+          40,
+          [
+            [
+              154,
+              0.7687735817763561,
+              10.958113718457009,
+              15.815537961888529
+            ]
+          ],
+          [
+            0.9639644036422403,
+            -0.26559476770379103,
+            0.015233117870800943,
+            0,
+            0.045216598605097066,
+            0.2200010224955959,
+            0.9744511323477973,
+            0,
+            -0.2621604236384317,
+            -0.9386474148963968,
+            0.2240824464529497,
+            0,
+            6.555014238224382e-7,
+            -1336.1649154576894,
+            -0.003413352277640016,
+            1.0000000000000002
+          ]
+        ]
+      ],
+      "sha": "3aa9ac9a8c41427085a91a8e45ab67e18a27314ca2172498b6c819a74edfc2ad",
+      "verified": {
+        "loaded": 8,
+        "visible": 8,
+        "full": 4,
+        "lod": 4,
+        "near": 3,
+        "far": 4,
+        "issues": []
+      }
+    }
+  ]
+]

@@ -1,0 +1,26 @@
+Exchange.cs SHA256: 84b08c7d3691551554b090314b78585cf62215a6bafcb167417dd23ed0d956e8
+
+PortService (exit 1)
+FAIL negative cargo cannot debit: wallet 250 -> 210, hold -43/3 -> 0/0
+FAIL combined hold cannot wrap: wallet 250 -> -2147483398, hold 2147483647/1 -> 0/0
+FAIL single wallet cannot wrap: wallet 250 -> -2147483399, hold 0/2147483647 -> 0/0
+FAIL negative cargo: hold -43/3 -> 0/0; wallets 250/250 -> 405/405; event 'Anchorage • repairs and supplies • +-20 cr'
+FAIL bad wallet cannot be repaired by a sale: hold 10/10 -> 0/0; wallets 250/-1 -> 435/184; event 'Anchorage • repairs and supplies • +10 cr'
+FAIL counter rolled negative: hold 10/10 -> 0/0; wallets 250/250 -> 435/260; event 'Anchorage • repairs and supplies • +10 cr'
+FAIL watch services unstaffed prize without losing ore: no payable hand: cargo 84 -> 0; event 'Anchorage • repairs and supplies • +84 cr'
+FAIL 2: home order retires: cast-off: move=False, order=-1, nav=-1, throttle=0
+PASS 2: follow order retained
+FAIL 5: home order retires: cast-off: move=False, order=-1, nav=-1, throttle=0
+PASS 5: follow order retained
+FAIL 10: home order retires: cast-off: move=False, order=-1, nav=-1, throttle=0
+PASS 10: follow order retained
+FAIL 24: home order retires: cast-off: move=False, order=-1, nav=-1, throttle=0
+PASS 24: follow order retained
+FAIL negative gold masked by positive cargo: hold 15/-15 -> 0/0; wallets 250/250 -> 425/425; event 'Anchorage • repairs and supplies • +0 cr'
+FAIL two legal fields exceed hold limit: hold 2147483647/1 -> 0/0; wallets 250/250 -> -1073741399/-1073741399; event 'Anchorage • repairs and supplies • +-1073741824 cr'
+FAIL overflow from first remainder: hold 1/0 -> 0/0; wallets 2147483472/250 -> -2147483648/425; event 'Anchorage • repairs and supplies • +0 cr'
+FAIL later wallet cannot accept its share: hold 4/0 -> 0/0; wallets 250/2147483646 -> 427/-2147483648; event 'Anchorage • repairs and supplies • +2 cr'
+FAIL later contract cannot fit with share: hold 3/0 -> 0/0; wallets 250/2147483472 -> 427/-2147483648; event 'Anchorage • repairs and supplies • +1 cr'
+FAIL contract-only overflow: hold 0/0 -> 0/0; wallets 250/2147483473 -> 425/-2147483648; event 'Anchorage • repairs and supplies • +0 cr'
+FAIL unknown mission cannot earn a bounty: hold 4/5 -> 0/0; wallets 250/250 -> 430/429; event 'Anchorage • repairs and supplies • +4 cr'
+22 cases: 4 passed, 18 failed

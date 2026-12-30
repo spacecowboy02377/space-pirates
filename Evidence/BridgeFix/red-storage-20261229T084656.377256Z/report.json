@@ -1,0 +1,193 @@
+{
+  "run": "20261229T084656.377256Z",
+  "completed": true,
+  "failures": [
+    "first dock seeds a fallback",
+    "purchase rotates the prior dock",
+    "forced exit keeps last distinct purchase in backup",
+    "restart recovers and repairs truncated ledger; first HUD paint reports backup",
+    "compatible BOM ledger left byte-for-byte intact; missing backup seeded",
+    "compatible BOM ledger left byte-for-byte intact; corrupt backup seeded",
+    "missing primary recovers same hull only",
+    "wrong design primary recovers same hull only",
+    "incomplete primary recovers same hull only",
+    "invalid UTF-8 primary recovers same hull only",
+    "out-of-range primary recovers same hull only",
+    "null primary recovers same hull only",
+    "no usable copy: refuse without changing files (fresh=False)",
+    "no usable copy: refuse without changing files (fresh=True)",
+    "no usable copy: refuse without changing files (fresh=False)",
+    "no usable copy: refuse without changing files (fresh=True)",
+    "no usable copy: refuse without changing files (fresh=False)",
+    "no usable copy: refuse without changing files (fresh=True)",
+    "no usable copy: refuse without changing files (fresh=False)",
+    "no usable copy: refuse without changing files (fresh=True)"
+  ],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/red/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/red-storage-20261229T084656.377256Z/Saves",
+      "dll_sha256": "fab466030a033fabfacb4faa74efd15868cda335c667349d6a8fbacf1a63b9ef"
+    },
+    {
+      "event": "boot",
+      "pid": 3908,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:57720"
+    },
+    {
+      "event": "FAIL first dock seeds a fallback"
+    },
+    {
+      "event": "FAIL purchase rotates the prior dock"
+    },
+    {
+      "event": "child exited",
+      "pid": 3908,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "FAIL forced exit keeps last distinct purchase in backup",
+      "current": {
+        "credits": 65,
+        "kit": 1,
+        "blade": 1,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "boot",
+      "pid": 2192,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:57724"
+    },
+    {
+      "event": "FAIL restart recovers and repairs truncated ledger; first HUD paint reports backup",
+      "loaded": {
+        "credits": 250,
+        "kit": 0,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "status": "Could not read previous loadout",
+      "notice": ""
+    },
+    {
+      "event": "FAIL compatible BOM ledger left byte-for-byte intact; missing backup seeded"
+    },
+    {
+      "event": "FAIL compatible BOM ledger left byte-for-byte intact; corrupt backup seeded"
+    },
+    {
+      "event": "FAIL missing primary recovers same hull only",
+      "notice": "",
+      "status": ""
+    },
+    {
+      "event": "FAIL wrong design primary recovers same hull only",
+      "notice": "",
+      "status": ""
+    },
+    {
+      "event": "FAIL incomplete primary recovers same hull only",
+      "notice": "",
+      "status": ""
+    },
+    {
+      "event": "FAIL invalid UTF-8 primary recovers same hull only",
+      "notice": "",
+      "status": "Could not read previous loadout"
+    },
+    {
+      "event": "FAIL out-of-range primary recovers same hull only",
+      "notice": "",
+      "status": ""
+    },
+    {
+      "event": "FAIL null primary recovers same hull only",
+      "notice": "",
+      "status": ""
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=False)",
+      "status": "Could not read previous loadout",
+      "primary": "b'{'",
+      "backup": "b'torn'"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=True)",
+      "status": "",
+      "primary": "b'{'",
+      "backup": "b'torn'"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=False)",
+      "status": "",
+      "primary": "None",
+      "backup": "b'bad backup'"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=True)",
+      "status": "",
+      "primary": "None",
+      "backup": "b'bad backup'"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=False)",
+      "status": "",
+      "primary": "b'{\"design\":2}'",
+      "backup": "None"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=True)",
+      "status": "",
+      "primary": "b'{\"design\":2}'",
+      "backup": "None"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=False)",
+      "status": "",
+      "primary": "b'null'",
+      "backup": "b'{\"credits\": 165, \"kit\": 1, \"blade\": 0, \"gun\": 0, \"contract\": 0, \"design\": 10, \"plates\": 0, \"rig\": 0, \"level\": 0, \"crawl\": false}'"
+    },
+    {
+      "event": "FAIL no usable copy: refuse without changing files (fresh=True)",
+      "status": "",
+      "primary": "b'null'",
+      "backup": "b'{\"credits\": 165, \"kit\": 1, \"blade\": 0, \"gun\": 0, \"contract\": 0, \"design\": 10, \"plates\": 0, \"rig\": 0, \"level\": 0, \"crawl\": false}'"
+    },
+    {
+      "event": "PASS failed start leaves slot usable after manual repair"
+    },
+    {
+      "event": "child exited",
+      "pid": 2192,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -14,6 +14,17 @@
+ const bar=(label,val,max,suffix,col)=>{
+  let el=$el('div','scale',label),f=$el('b',''),fill=$el('i','');el.style.setProperty('--c',col);fill.style.width=Math.max(0,Math.min(100,100*val/max))+'%';f.append(fill);el.prepend($el('span','',suffix));el.append(f);return el;
+ };
++// Same public signed Hand.id and cell budget as Solar.Callsigns.Pirate.
++export function callsign(p,cells=16){
++ const tag=p.id<0?'B'+(-p.id):'P'+p.id,name=p.name||'';
++ let room=cells-tag.length-1,n=0;
++ for(const c of name){
++  const size=c.charCodeAt(0)>127||'DHMNQWmw'.includes(c)?2:1;
++  if(room<size+(n+1<name.length?1:0))break;
++  room-=size;n++;
++ }
++ return n?tag+' '+name.slice(0,n).trimEnd()+(n<name.length?'…':''):tag;
++}
+ export class Readout {
+  constructor(){
+   for(const [k,name,cmd] of keys)$('stations').append(command(name,cmd,k));
+@@ -31,7 +42,7 @@
+   say('ownName',ship.name);say('berth',`${u.rankName}   /   ${u.roomName}`);
+   $('gauges').replaceChildren(bar('Structure',ship.hull,100,Math.ceil(ship.hull)+'%',ship.hull<40?'var(--warning)':'var(--cream)'),bar('Air / pressure',ship.air,100,Math.ceil(ship.air)+'% / '+Math.ceil(ship.pressure)+' kPa',u.leaks?'var(--warning)':'var(--cyan)'),bar('Curtains',u.sail,1,Math.round(u.sail*100)+'%','var(--gold)'));
+   $('suit').replaceChildren(bar('EVA tank',hand.tank,u.tankMax,hand.tank.toFixed(1)+' s',hand.tank<8?'var(--warning)':'var(--cyan)'));
+-  $('health').replaceChildren(bar(hand.name,hand.hp,u.hpMax,Math.ceil(hand.hp)+' HP','var(--cream)'));
++  $('health').replaceChildren(bar(callsign(hand,13),hand.hp,u.hpMax,Math.ceil(hand.hp)+' HP','var(--cream)'));
+   $('radio').textContent=(data.online?`V  ${radio}`:'SOLO')+(fps>0?'  ·  '+Math.round(fps)+' FPS':'')+(data.online&&data.host?`  ·  ${data.channels} LINK`:'');
+   say('bearing',(u.bearing<0?'Port':'Starboard')+'  '+Math.round(Math.abs(u.bearing))+'°');say('dist',Math.round(u.distance)+' m');
+   say('target',u.target);say('detail',u.details+(Math.abs(u.height)>4?'  /  '+(u.height<0?'−':'+')+Math.round(Math.abs(u.height))+' m':''));
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -1,4 +1,5 @@
+ import * as T from 'three';
++import {callsign} from './hud.js';
+ import {clampEye,clearEye} from './globe-pose.js';
+ import {Shipyard,group,point,v} from './assets.js';
+ import {Orrery} from './orrery.js';
+@@ -209,7 +210,7 @@
+    for(const [id,guy] of this.people){if(id===h.id)continue;let p=w.people.find(p=>p.id===id);if(p){
+     const party=w.ships.find(ship=>ship.id===p.ship),other=p.ship===h.ship?p.rebel!==h.rebel:(party?.leader||p.ship)!==(this.home.leader||h.ship);
+     const chosen=id===u.foe,up=v(0,h.room===7?-1:1,0).applyQuaternion(root.quaternion);
+-    tag(guy.getWorldPosition(v()).addScaledVector(up,2.12),(chosen?'› ':'')+p.name+'  '+Math.ceil(p.hp),other?chosen?'#ffce81':'#ff8469':'#8af3ea',chosen?7:3);
++    tag(guy.getWorldPosition(v()).addScaledVector(up,2.12),(chosen?'› ':'')+callsign(p)+'  '+Math.ceil(p.hp),other?chosen?'#ffce81':'#ff8469':'#8af3ea',chosen?7:3);
+    }}
+    if(!h.aboard)for(const b of w.holes){
+     const mark=this.fx.scars.get(b.id);if(!mark||!mark.visible||b.ship!==s.id)continue;
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -125,7 +125,7 @@
+                 if(p.room!=Room.Market&&!s.Lost())Radar(world,s,u);
+                 Activity(u);
+             }
+-            Box(22,h-198,295,171,ink);Text(p.name+"   /   "+p.credits+" cr  •  "+(s.cargo+s.gold)+" hold",36,h-190,272,26,16,white);
++            Box(22,h-198,295,171,ink);Text(Callsigns.Pirate(p,11)+"   /   "+p.credits+" cr  •  "+(s.cargo+s.gold)+" hold",36,h-190,272,26,16,white);
+             Gauge("VITALS",p.hp,u.hpMax,CeilToInt(p.hp)+" HP",36,h-156,264,aqua);Gauge("SUIT",p.tank,u.tankMax,p.tank.ToString("0.0")+" s",36,h-118,264,p.tank<8?danger:white);
+             Text(f.Online?"V   "+f.Radio:"Solo   /   "+f.Fps.ToString("0")+" fps",36,h-76,264,38,13,muted,2);
+             float bx=cx-292,by=h-163;Box(bx,by,584,136,ink);
+--- a/Unity/Assets/Scripts/Client/TacticalDisplay.cs
++++ b/Unity/Assets/Scripts/Client/TacticalDisplay.cs
+@@ -61,7 +61,7 @@
+             float x=p.x*w,y=(1-p.y)*h;
+             if(p.z<=0||x<77||x>w-77||y<68||y>h-160)return;
+             if(x<330&&y<228||x>w-330&&y<179)return;
+-            float width=Clamp(label.Length*7.8f+16,72,221);
++            float width=Clamp(Callsigns.Cells(label)*7.8f+16,72,221);
+             Box(x-width*.5f,y-26,width,21,ink);
+             Text(label,x-width*.5f,y-26,width,21,13,tint,2,TextAnchor.MiddleCenter);
+             Box(x-2,y-2,4,4,tint);if(selected)Box(x-width*.5f,y-5,width,2,tint);
+@@ -79,7 +79,7 @@
+                 if(hand==self||hand.hp<=0||World.On(hand)!=place.id||World.Layer(self)!=World.Layer(hand))continue;
+                 if(!stage.TryLabel(hand.id,false,up*2.12f,out var pos))continue;
+                 bool focus=u.foe==hand.id;
+-                Marker(pos,hand.name+"  "+CeilToInt(hand.hp),focus?gold:world.Opposed(self,hand)?danger:aqua,focus);
++                Marker(pos,Callsigns.Pirate(hand,16)+"  "+CeilToInt(hand.hp),focus?gold:world.Opposed(self,hand)?danger:aqua,focus);
+             }
+             if(self.aboard!=0)return;
+             foreach(var b in world.holes){
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -166,9 +166,9 @@
+             var r=new Readout{locked=locked,tab=Tab,ship=S.id,room=(int)H.room,rank=H.rank,pick=pick,kind=kind,zone=zone,leaks=W.Leaks(S),
+                 mount=H.room==Room.Gun?World.Muzzle(S.design,H.slot):World.Seat(H.room,H.slot),
+                 kindName=Weapons[kind],zoneName=Areas[zone],rankName=Ranks[H.rank],roomName=Rooms[(int)H.room],speed=S.v.Length(),hpMax=H.MaxHealth(),tankMax=H.TankSize(),
+-                label=S.name,heading=Tabs[Tab],moon=Orbit.Moon(W.Time()),point=loc,aimPoint=t!=null?World.Aim(t,zone):loc,port=Orbit.Port(),distance=d.Length(),height=loc.Length()-S.p.Length(),
++                label=Callsigns.Vessel(S),heading=Tabs[Tab],moon=Orbit.Moon(W.Time()),point=loc,aimPoint=t!=null?World.Aim(t,zone):loc,port=Orbit.Port(),distance=d.Length(),height=loc.Length()-S.p.Length(),
+                 bearing=Atan2(V.Dot(d,S.Right()),V.Dot(d,S.f))*57.29578f,altitude=S.p.Length()-Orbit.Earth,sail=W.Rigging(S),
+-                wind=wind,windX=V.Dot(wind,S.Right()),windZ=V.Dot(wind,S.f),target=t?.name??(node!=null?Rock(node):"Anchorage"),
++                wind=wind,windX=V.Dot(wind,S.Right()),windZ=V.Dot(wind,S.f),target=Callsigns.Vessel(t)??(node!=null?Rock(node):"Anchorage"),
+                 primary="Storm lance",secondary="Order volley",secondaryKey="volley",warning="",tip="W / S throttle   ·   A / D steer   ·   Q / E climb"};
+             if(H.room==Room.Gun)r.roomName=(H.slot%2==0?"Port ":"Starboard ")+(1+H.slot/2);
+             if(H.room==Room.Lookout)r.roomName=Posts[H.slot]+" watch";
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -8,10 +8,10 @@
+                 case 1:
+                     if(r.route!="")r.Row("",r.route);
+                     if(r.spent)r.Row("ore","Next deposit","N",1);
+-                    else r.Row("course",S.nav==locked?"Disengage pilot":"Sail to "+r.target,"Enter",1);
++                    else r.Row("course",S.nav==locked?"Disengage pilot":"Sail to "+(Callsigns.Vessel(t,13)??r.target),"Enter",1);
+                     r.Row("target:-1","Anchorage",Range(Orbit.Port()),locked==-1?1:0);
+                     r.Row("","VESSELS");
+-                    foreach(var a in Other())r.Row("target:"+a.id,a.name+" #"+a.id,(S.Faction()==a.Faction()?"Ally  ":"")+Range(a.p),locked==a.id?1:0);
++                    foreach(var a in Other())r.Row("target:"+a.id,Callsigns.Vessel(a),(S.Faction()==a.Faction()?"Ally  ":"")+Range(a.p),locked==a.id?1:0);
+                     r.Row("","DEPOSITS");
+                     foreach(var n in Ore(true))r.Row("target:"+n.id,Rock(n)+" / "+(n.ClaimedByOther(S)?"Claimed":n.duration+"s"),Range(n.p),locked==n.id?1:0);
+                     break;
+@@ -77,7 +77,7 @@
+         }
+         void StationItem(Readout r,int k,Room room,string title){
+             var occupant=W.people.Find(p=>p.ship==S.id&&p.room==room&&p.slot==k&&p.hp>0);
+-            r.Row((room==Room.Gun?"gun:":"look:")+k,title,occupant==H?"YOU":occupant?.name??"Free",occupant==H?1:0);
++            r.Row((room==Room.Gun?"gun:":"look:")+k,title,occupant==H?"YOU":Callsigns.Pirate(occupant,13)??"Free",occupant==H?1:0);
+         }
+         void Crew(Readout r,Ship t){
+             if(Terms(t)){
+@@ -95,20 +95,20 @@
+                 return;
+             }
+             if(!Prize(t)&&!H.exiled){
+-                if(H.aboard!=0||t!=null&&W.CanBoard(S,t))r.Row("board",H.aboard==0?"Board "+r.target:"Return to vessel","B");
++                if(H.aboard!=0||t!=null&&W.CanBoard(S,t))r.Row("board",H.aboard==0?"Board "+Callsigns.Vessel(t,13):"Return to vessel","B");
+                 if(Enemies().Any()){r.Row("sword","Arc cutlass","4.8 m");if(World.Armed(H,Opponent()))r.Row("sidearm","Sidearm","35 m");}
+             }
+             r.Row("tab:8","Voyage log","This voyage");
+             if(H.rank==2){
+                 if(S.mode==Mode.Drifting)r.Row("yield","Surrender","To boarders",2);
+-                if(Prize(t)&&Eligible(W.Player(pick)))r.Row("appoint","Promote "+W.Player(pick)?.name,"Give prize",1);
++                if(Prize(t)&&Eligible(W.Player(pick)))r.Row("appoint","Promote "+Callsigns.Pirate(W.Player(pick),11),"Give prize",1);
+                 if(S.leader!=0)r.Row("break","Desert fleet","−20% power",2);
+                 foreach(var x in W.ships)if((x.mode==Mode.Prize?x.grantor:x.leader)==S.id&&!x.rescueHull){
+-                    r.Row("target:"+x.id,"Flag: "+x.name,Modes[(int)x.mode]);
++                    r.Row("target:"+x.id,"Flag: "+Callsigns.Vessel(x,13),Modes[(int)x.mode]);
+                     if(x.mode==Mode.Sailing){
+                         bool recall=x.id==locked;
+-                        if(recall||!r.spent)r.Row("command:"+x.id,(recall?"Recall ":"Order ")+x.name,recall?"To flagship":r.target);
+-                        if(x.order!=0)r.Row("release:"+x.id,"Release helm","Stay allied");
++                        if(recall||!r.spent)r.Row("command:"+x.id,(recall?"Recall ":"Order ")+Callsigns.Vessel(x,13),recall?"To flagship":Callsigns.Vessel(t,13)??r.target);
++                        if(x.order!=0)r.Row("release:"+x.id,"Release helm "+Callsigns.Vessel(x,0),"Stay allied");
+                     }
+                 }
+             }else if(!H.rebel)r.Row("mutiny","Raise mutiny","Hostile",2);
+@@ -127,7 +127,7 @@
+         void CrewEntry(Readout r,Hand p){
+             bool foe=W.Opposed(H,p);
+             string where=foe?World.Layer(p)!=World.Layer(H)?Rooms[(int)p.room]:V.Distance(W.Position(H),W.Position(p)).ToString("0.0")+" m":p.relief?"Relief":p.bot?"AI":"";
+-            r.Row("pick:"+p.id,p.name+(where.Length==0?"":" • "+where),Ranks[p.rank]+"  "+Ceiling(p.hp),p.id==pick?1:foe?2:0);
++            r.Row("pick:"+p.id,Callsigns.Pirate(p,where.Length==0?18:where.Length<=6?12:9)+(where.Length==0?"":" • "+where),Ranks[p.rank]+"  "+Ceiling(p.hp),p.id==pick?1:foe?2:0);
+         }
+         void Trade(Readout r){
+             r.Row("",H.credits+" CR   /   "+(S.cargo+S.gold)+" IN HOLD");
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -92,7 +92,7 @@
+                 r.tip=LayerHint(H,foe,r);
+             }
+             string range=World.Layer(foe)==World.Layer(H)?V.Distance(W.Position(foe),W.Position(H)).ToString("0.0")+" m":Rooms[(int)foe.room];
+-            r.duel=foe.name+"  /  "+Math.Ceiling(foe.hp)+" HP  /  "+range;
++            r.duel=Callsigns.Pirate(foe,16)+"  /  "+Math.Ceiling(foe.hp)+" HP  /  "+range;
+         }
+     }
+ }

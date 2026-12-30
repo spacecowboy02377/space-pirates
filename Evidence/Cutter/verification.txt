@@ -1,0 +1,66 @@
+Mining cutter / CPU verification
+Run from the project root: python -B Tests/Cutter/verify.py --evidence
+
+Unity: C# 9 API check against local references and managed runtime exercise of Cutter.Frame (no scene renderer or GPU).
+Web: actual Three.js world transforms with the production rotating lodes and double-sided ray casts into the four production GLB hulls.
+All compiler output and intermediate traces use a disposable directory under Tests/Cutter. No Unity launch, shared build or package restore.
+
+samples.json: iron and gold for each hull, both in Unity coordinates. a/b = rail and contact; cooled = completed sleeve length; glow = contact diameter; mote = first return chip along the beam. All lengths in metres.
+
+Unity C# 9 API: current Simulation, StageKit, Unity Core and cached HDRP references passed
+Unity CPU: World.Act/Step cut, beam 29.512 m, contact radius 7.616 m
+Unity CPU: visibility, two crews, extraction gates, pre-tick cancel, restart and completion passed
+Unity CPU: 5000 frames at 32 cuts, 0 B managed generator allocations; cooling and inbound motes passed
+TAP version 13
+# 320 reusable meshes, 6 shared finishes; no additional Object3D in 1000 saturated frames
+# 288 generated segments; worst client mismatch 0.000178 m; hull intersections 0
+# Subtest: origin follows the displayed ship; terminus is on the near side of the world deposit
+ok 1 - origin follows the displayed ship; terminus is on the near side of the world deposit
+  ---
+  duration_ms: 2.7344
+  ...
+# Subtest: Exchange.Extract gates, rooms, visibility, missing IDs and cancellation clear the entire effect immediately
+ok 2 - Exchange.Extract gates, rooms, visibility, missing IDs and cancellation clear the entire effect immediately
+  ---
+  duration_ms: 4.9205
+  ...
+# Subtest: one beam per worked deposit, including a different crew; no detached beams beyond the view range
+ok 3 - one beam per worked deposit, including a different crew; no detached beams beyond the view range
+  ---
+  duration_ms: 0.7136
+  ...
+# Subtest: cooling front encodes progress, ore spirals inbound, contact pulses and palettes are shared
+ok 4 - cooling front encodes progress, ore spirals inbound, contact pulses and palettes are shared
+  ---
+  duration_ms: 0.8465
+  ...
+# Subtest: a passing hull interrupts the beam; close large lodes still have a working gap
+ok 5 - a passing hull interrupts the beam; close large lodes still have a working gap
+  ---
+  duration_ms: 0.3913
+  ...
+# Subtest: steady draws, cancellation and changed IDs reuse a bounded scene pool
+ok 6 - steady draws, cancellation and changed IDs reuse a bounded scene pool
+  ---
+  duration_ms: 39.6236
+  ...
+# Subtest: strike follows a visible, rotating crystal; no lode leakage on disappearance
+ok 7 - strike follows a visible, rotating crystal; no lode leakage on disappearance
+  ---
+  duration_ms: 28.6784
+  ...
+# Subtest: C\# and Three endpoints agree; cast every beam against both faces of the four real hulls
+ok 8 - C\# and Three endpoints agree; cast every beam against both faces of the four real hulls
+  ---
+  duration_ms: 144.0851
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 317.2733
+11404 extra drawn segments, 116 suppressed, 0 hull contacts

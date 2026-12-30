@@ -1,0 +1,4339 @@
+{
+ "02": {
+  "candidate": {
+   "changed_triangles": 160,
+   "tubes": 16,
+   "walk_margin_m": 0.56121,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 358,
+    "Lookout": 224,
+    "Gun": 1184
+   },
+   "origin_clearance_m": 1.797071,
+   "contacts": [],
+   "canvas": [
+    {
+     "curtain": "Curtain_Forescythe",
+     "bound_m": 0.261971,
+     "nearest": {
+      "mesh": "ForeSail_laminate",
+      "from_m": [
+       -3.639,
+       2.88,
+       11.51
+      ],
+      "to_m": [
+       -0.74,
+       15.32,
+       9.845
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_Moonwake",
+     "bound_m": 0.388898,
+     "nearest": {
+      "mesh": "AftSail_laminate",
+      "from_m": [
+       -4.513,
+       2.905,
+       -6.53
+      ],
+      "to_m": [
+       -0.47,
+       14.49,
+       -3.394
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_Topsail",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_Royals",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_WingForePort",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_WingAftPort",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_WingForeStarboard",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_WingAftStarboard",
+     "bound_m": 0.5,
+     "nearest": null
+    }
+   ]
+  },
+  "control": {
+   "changed_triangles": 488,
+   "tubes": 68,
+   "walk_margin_m": 0.64104,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 358,
+    "Lookout": 224,
+    "Gun": 1184
+   },
+   "origin_clearance_m": -0.058071,
+   "contacts": [
+    {
+     "order": 45,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": {
+      "tick": 0,
+      "metre": 7.592909,
+      "part": "ForeSail_laminate",
+      "point": [
+       -4.375275,
+       1.821193,
+       8.796995
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 87,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 131,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 174,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 0,
+      "metre": 4.83359,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.8033,
+       1.852991,
+       -6.480105
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 195,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 216,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 4.933282,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.885931,
+       1.571495,
+       -6.469598
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 237,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": {
+      "tick": 0,
+      "metre": 5.03674,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.887369,
+       1.573764,
+       -8.14048
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 258,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 4.933278,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.719162,
+       2.523244,
+       -5.660987
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 279,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 298,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 319,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 0,
+      "metre": 7.57672,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.815182,
+       1.850262,
+       -8.15207
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 320,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 1,
+      "metre": 11.571875,
+      "part": "ForeSail_laminate",
+      "point": [
+       -4.421164,
+       1.755823,
+       7.933006
+      ]
+     },
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 361,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 362,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 404,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 526,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 527,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 529,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 535,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 547,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 548,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 550,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 556,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": {
+      "tick": 0,
+      "metre": 7.498796,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.321556,
+       1.823409,
+       8.874242
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 568,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 569,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 571,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 577,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 6.850265,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.309441,
+       1.620218,
+       9.688634
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 589,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 590,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 592,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 610,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 611,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 613,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 619,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 6.043503,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.018406,
+       2.591935,
+       10.524963
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 631,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 632,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 634,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 640,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": {
+      "tick": 0,
+      "metre": 6.757506,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.144944,
+       2.509111,
+       9.687362
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 652,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 653,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 655,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 673,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 674,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 676,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 694,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 695,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 697,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 715,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 716,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 718,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 736,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 737,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 739,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 757,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 758,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 760,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 799,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 800,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 802,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 832,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 874,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 905,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 907,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 925,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 926,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 928,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 937,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 946,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 947,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 949,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 1234,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1235,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1237,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1238,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1239,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1241,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1242,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1243,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1245,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1246,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1247,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1249,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1250,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1251,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1253,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1258,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1259,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1261,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1262,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1263,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1265,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1266,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1267,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1269,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1270,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1271,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1273,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1274,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1275,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1277,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1278,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1279,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1281,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1286,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1287,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1289,
+     "room": "Gun",
+     "slot": 5,
+     "label": "cross_Bow",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1442,
+     "room": "Gun",
+     "slot": 2,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1444,
+     "room": "Gun",
+     "slot": 2,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1460,
+     "room": "Gun",
+     "slot": 3,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1492,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1493,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1496,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1505,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 1507,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1509,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    }
+   ]
+  }
+ },
+ "05": {
+  "candidate": {
+   "changed_triangles": 192,
+   "tubes": 24,
+   "walk_margin_m": 0.54618,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 354,
+    "Lookout": 224,
+    "Gun": 1184
+   },
+   "origin_clearance_m": 2.212048,
+   "contacts": [],
+   "canvas": [
+    {
+     "curtain": "Curtain_Razor",
+     "bound_m": 0.221702,
+     "nearest": {
+      "mesh": "ForeSail_laminate",
+      "from_m": [
+       3.523,
+       2.813,
+       13.71
+      ],
+      "to_m": [
+       0.32,
+       18.67,
+       7.065
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_Jib",
+     "bound_m": 0.416911,
+     "nearest": {
+      "mesh": "ForeSail_laminate",
+      "from_m": [
+       3.291,
+       2.861,
+       14.92
+      ],
+      "to_m": [
+       0.79,
+       18.67,
+       7.635
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_Scimitar",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_Stiletto",
+     "bound_m": 0.5,
+     "nearest": null
+    }
+   ]
+  },
+  "control": {
+   "changed_triangles": 560,
+   "tubes": 80,
+   "walk_margin_m": 0.52439,
+   "post_contacts": [
+    [
+     4,
+     2,
+     0
+    ],
+    [
+     3.725,
+     2,
+     0
+    ]
+   ],
+   "counts": {
+    "Helm": 354,
+    "Lookout": 224,
+    "Gun": 1184
+   },
+   "origin_clearance_m": 0.556897,
+   "contacts": [
+    {
+     "order": 1851,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 1872,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 1893,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 1895,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1937,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 1956,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 1977,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2082,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": {
+      "tick": 0,
+      "metre": 4.145844,
+      "part": "ForeSail_laminate",
+      "point": [
+       -3.58037,
+       1.833662,
+       12.916421
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2126,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2147,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2148,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": {
+      "tick": 0,
+      "metre": 7.400017,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.49533,
+       1.81315,
+       -1.124853
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2168,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2189,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2210,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2231,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2252,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2253,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2273,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 2349,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": {
+      "tick": 1,
+      "metre": 12.045361,
+      "part": "ForeSail_laminate",
+      "point": [
+       3.727918,
+       1.473891,
+       12.030789
+      ]
+     },
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 2362,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2364,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": {
+      "tick": 0,
+      "metre": 0.458247,
+      "part": "AftSail_laminate",
+      "point": [
+       4.348732,
+       1.992428,
+       -0.297184
+      ]
+     },
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2383,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2385,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2404,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2406,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2425,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2427,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2467,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 5.288297,
+      "part": "ForeSail_laminate",
+      "point": [
+       3.674309,
+       2.514815,
+       11.231644
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2469,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 0.449406,
+      "part": "AftSail_laminate",
+      "point": [
+       4.338487,
+       2.050355,
+       -0.291303
+      ]
+     },
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2488,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2490,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2658,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": {
+      "tick": 0,
+      "metre": 0.713921,
+      "part": "AftSail_laminate",
+      "point": [
+       4.439756,
+       1.9806,
+       0.562069
+      ]
+     },
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2659,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": {
+      "tick": 0,
+      "metre": 7.439411,
+      "part": "AftSail_laminate",
+      "point": [
+       4.51996,
+       1.812156,
+       -1.094111
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 2679,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2721,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2763,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    },
+    {
+     "order": 2784,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": 0
+    }
+   ]
+  }
+ },
+ "10": {
+  "candidate": {
+   "changed_triangles": 160,
+   "tubes": 16,
+   "walk_margin_m": 0.76978,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 590,
+    "Lookout": 224,
+    "Gun": 1632
+   },
+   "origin_clearance_m": 2.415931,
+   "contacts": [],
+   "canvas": [
+    {
+     "curtain": "Curtain_AmberKnife",
+     "bound_m": 0.349063,
+     "nearest": {
+      "mesh": "ForeSail_laminate",
+      "from_m": [
+       4.05,
+       3.007,
+       9.79
+      ],
+      "to_m": [
+       0.66,
+       20.5,
+       8.165
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_SunShred",
+     "bound_m": 0.5,
+     "nearest": null
+    }
+   ]
+  },
+  "control": {
+   "changed_triangles": 560,
+   "tubes": 80,
+   "walk_margin_m": 0.91395,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 590,
+    "Lookout": 224,
+    "Gun": 1632
+   },
+   "origin_clearance_m": 1.539934,
+   "contacts": [
+    {
+     "order": 3716,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 0,
+      "metre": 7.047046,
+      "part": "ForeSail_laminate",
+      "point": [
+       -4.440367,
+       1.861867,
+       9.529634
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 3737,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 3758,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 7.070513,
+      "part": "ForeSail_laminate",
+      "point": [
+       -4.447681,
+       1.608007,
+       9.517607
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 3970,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 3991,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": {
+      "tick": 1,
+      "metre": 12.679761,
+      "part": "ForeSail_laminate",
+      "point": [
+       -4.39771,
+       1.673933,
+       9.49465
+      ]
+     },
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 3992,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4013,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 0,
+      "metre": 7.843462,
+      "part": "AftSail_laminate",
+      "point": [
+       -5.256497,
+       1.837103,
+       -1.180842
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4034,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4055,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 7.872711,
+      "part": "AftSail_laminate",
+      "point": [
+       -5.267232,
+       1.536364,
+       -1.167257
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4076,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": {
+      "tick": 0,
+      "metre": 6.676739,
+      "part": "AftSail_laminate",
+      "point": [
+       -5.197699,
+       1.852134,
+       -2.811814
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4096,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 4097,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4118,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4198,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4208,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4227,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 0,
+      "metre": 7.069351,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.454741,
+       1.861517,
+       9.512575
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4229,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4248,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": {
+      "tick": 0,
+      "metre": 7.777897,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.482402,
+       1.816837,
+       8.646245
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4269,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 7.051083,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.435774,
+       1.609084,
+       9.53293
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4271,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4313,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4332,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4397,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4439,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4503,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4524,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": {
+      "tick": 0,
+      "metre": 7.872591,
+      "part": "AftSail_laminate",
+      "point": [
+       5.27643,
+       1.836498,
+       -1.159603
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4545,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4566,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 7.850498,
+      "part": "AftSail_laminate",
+      "point": [
+       5.252777,
+       1.537672,
+       -1.184082
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4608,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 4629,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    }
+   ]
+  }
+ },
+ "24": {
+  "candidate": {
+   "changed_triangles": 160,
+   "tubes": 16,
+   "walk_margin_m": 0.75585,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 362,
+    "Lookout": 224,
+    "Gun": 1184
+   },
+   "origin_clearance_m": 1.831248,
+   "contacts": [],
+   "canvas": [
+    {
+     "curtain": "Curtain_Violet",
+     "bound_m": 0.307216,
+     "nearest": {
+      "mesh": "ForeSail_laminate",
+      "from_m": [
+       -4.576,
+       3.159,
+       5.1
+      ],
+      "to_m": [
+       -0.47,
+       14.97,
+       8.186
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_PixelSkull",
+     "bound_m": 0.312634,
+     "nearest": {
+      "mesh": "AftSail_laminate",
+      "from_m": [
+       -4.814,
+       3.438,
+       -8.77
+      ],
+      "to_m": [
+       -0.47,
+       16.417,
+       -4.251
+      ]
+     }
+    },
+    {
+     "curtain": "Curtain_StaticCrown",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_Flash",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_Afterimage",
+     "bound_m": 0.5,
+     "nearest": null
+    },
+    {
+     "curtain": "Curtain_Cache",
+     "bound_m": 0.5,
+     "nearest": null
+    }
+   ]
+  },
+  "control": {
+   "changed_triangles": 500,
+   "tubes": 70,
+   "walk_margin_m": 0.79681,
+   "post_contacts": [],
+   "counts": {
+    "Helm": 362,
+    "Lookout": 224,
+    "Gun": 1184
+   },
+   "origin_clearance_m": 0.291849,
+   "contacts": [
+    {
+     "order": 6260,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6261,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6263,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6281,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6282,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6283,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6284,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6302,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6303,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6305,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6318,
+     "room": "Gun",
+     "slot": 2,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6323,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6324,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6325,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6326,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6351,
+     "room": "Lookout",
+     "slot": 2,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 1
+    },
+    {
+     "order": 6365,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6366,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6368,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6386,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6387,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6388,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6389,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6394,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6407,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6408,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6410,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6415,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6436,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6449,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6450,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6452,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6457,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6478,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 5.158532,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.946673,
+       2.611942,
+       -5.670939
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6491,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6492,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6493,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6494,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6499,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6512,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6513,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6515,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6518,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Bow",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6534,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6536,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6576,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6578,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6602,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6617,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6618,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6620,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6623,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 8.341587,
+      "part": "AftSail_laminate",
+      "point": [
+       -4.994548,
+       2.571191,
+       -7.343401
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6641,
+     "room": "Gun",
+     "slot": 6,
+     "label": "lock",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6644,
+     "room": "Lookout",
+     "slot": 1,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6755,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Hull",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6776,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": {
+      "tick": 0,
+      "metre": 8.168496,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.707505,
+       1.807638,
+       8.327165
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6797,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Keel",
+     "body": {
+      "tick": 0,
+      "metre": 7.566408,
+      "part": "ForeSail_laminate",
+      "point": [
+       4.759961,
+       1.580514,
+       9.133371
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6839,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6860,
+     "room": "Lookout",
+     "slot": 0,
+     "label": "lock",
+     "kind": 2,
+     "dial": "AftSail",
+     "body": null,
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6893,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6894,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6896,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6989,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "ForeSail",
+     "body": {
+      "tick": 0,
+      "metre": 5.190894,
+      "part": "AftSail_laminate",
+      "point": [
+       4.941746,
+       2.681444,
+       -5.564674
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 6998,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 6999,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7001,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7061,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7062,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7064,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7073,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": {
+      "tick": 0,
+      "metre": 6.915272,
+      "part": "AftSail_laminate",
+      "point": [
+       5.082078,
+       1.891835,
+       -2.311528
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 7082,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7083,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7084,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7085,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7103,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7104,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7106,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7115,
+     "room": "Lookout",
+     "slot": 3,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": {
+      "tick": 0,
+      "metre": 6.341743,
+      "part": "AftSail_laminate",
+      "point": [
+       5.040669,
+       1.791456,
+       -3.157361
+      ]
+     },
+     "launch": false,
+     "wide_tick": 0
+    },
+    {
+     "order": 7124,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7125,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7126,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7127,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7146,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7148,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7166,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7167,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7169,
+     "room": "Gun",
+     "slot": 5,
+     "label": "lock",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7510,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7511,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7513,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7514,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7515,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7517,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7518,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7519,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7520,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 2,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7521,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7522,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7523,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7525,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7526,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7527,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7528,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 2,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7529,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7530,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7531,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7533,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7534,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7535,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7537,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7538,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7539,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7541,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Bow",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7542,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7543,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7545,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7546,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7547,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7549,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Stern",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7550,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7551,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7553,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Keel",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7554,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 0,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7555,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7557,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "Drive",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7559,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 1,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7561,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "ForeSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7565,
+     "room": "Gun",
+     "slot": 6,
+     "label": "cross_Stern",
+     "kind": 3,
+     "dial": "AftSail",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7653,
+     "room": "Gun",
+     "slot": 1,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7655,
+     "room": "Gun",
+     "slot": 1,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7656,
+     "room": "Gun",
+     "slot": 1,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7657,
+     "room": "Gun",
+     "slot": 1,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7662,
+     "room": "Gun",
+     "slot": 2,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7664,
+     "room": "Gun",
+     "slot": 2,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7665,
+     "room": "Gun",
+     "slot": 2,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7666,
+     "room": "Gun",
+     "slot": 2,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7680,
+     "room": "Gun",
+     "slot": 3,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7689,
+     "room": "Gun",
+     "slot": 3,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7698,
+     "room": "Gun",
+     "slot": 4,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7707,
+     "room": "Gun",
+     "slot": 4,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7725,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7727,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7728,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7729,
+     "room": "Gun",
+     "slot": 5,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7736,
+     "room": "Gun",
+     "slot": 6,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7737,
+     "room": "Gun",
+     "slot": 6,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7738,
+     "room": "Gun",
+     "slot": 6,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7739,
+     "room": "Gun",
+     "slot": 6,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7740,
+     "room": "Gun",
+     "slot": 6,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7741,
+     "room": "Gun",
+     "slot": 6,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7748,
+     "room": "Gun",
+     "slot": 7,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7750,
+     "room": "Gun",
+     "slot": 7,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    },
+    {
+     "order": 7752,
+     "room": "Gun",
+     "slot": 7,
+     "label": "edge",
+     "kind": 3,
+     "dial": "Hull",
+     "body": null,
+     "launch": true,
+     "wide_tick": null
+    }
+   ]
+  }
+ }
+}

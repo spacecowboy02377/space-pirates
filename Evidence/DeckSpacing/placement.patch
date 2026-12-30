@@ -1,0 +1,138 @@
+--- a/Unity/Assets/Scripts/Simulation/Fleet.cs
++++ b/Unity/Assets/Scripts/Simulation/Fleet.cs
+@@ -42,6 +42,7 @@
+         [NonSerialized] public bool recycle,wasDeserter;
+         [NonSerialized] public int until;
+         [NonSerialized] public V axes;
++        [NonSerialized] internal (int hull,Room room,int revision,float x,float z) footing;
+         // Peers can account for returning sailors, but never see the ticket or expiration clock.
+         public bool rebel,bot,exiled,relief;
+         public bool HoldsBerth()=>!bot||relief;
+@@ -76,16 +77,21 @@
+             }
+             return s;
+         }
+-        private Hand Add(Ship s,int id,string name,int rank,Room room){var h=new Hand{id=id,name=name,rank=rank,ship=s.id,room=room,bot=id<0};h.hp=h.MaxHealth();people.Add(h);return h;}
++        private Hand Add(Ship s,int id,string name,int rank,Room room){
++            var h=new Hand{id=id,name=name,rank=rank,ship=s.id,room=room,bot=id<0};h.hp=h.MaxHealth();
++            people.Add(h);return h;
++        }
+         public Hand Enlist(int id,string name,int ship){
++            // The welcome packet precedes the first tick. Account for the berth's health first.
++            Hand SignedOn(Hand sailor){StandClear(sailor,joining:true);return sailor;}
+             var s=Find(ship);if(s==null||s.Lost()||s.ai||s.mode==Mode.Surrendered||s.mode==Mode.Prize||id<=0||Player(id)!=null)return null;
+             var h=people.Where(x=>x.ship==ship&&x.bot&&x.rank!=2&&!x.rebel&&!x.exiled&&x.aboard==0&&!x.relief)
+                 .OrderByDescending(x=>x.hp>0).ThenByDescending(x=>x.rank).FirstOrDefault();
+-            if(h==null)return Count(ship)<12?Add(s,id,name,0,Room.Cabin):null;
++            if(h==null)return Count(ship)<12?SignedOn(Add(s,id,name,0,Room.Cabin)):null;
+             // Replace a berth, not a person's wallet, loadout, or disconnected session identity.
+             StopJob(h);people.Remove(h);var recruit=Add(s,id,name,h.rank,Room.Cabin);
+             recruit.hp=h.hp;recruit.respawn=h.respawn;recruit.delay=h.delay;
+-            return recruit;
++            return SignedOn(recruit);
+         }
+         public void Step(){
+             frame++;if(automated&&frame%6==0)Watches();Motion();Ballistics();LifeSupport();Extract();
+@@ -103,6 +109,8 @@
+                 if(s.mode==Mode.Sailing&&Count(s.id)<3)Refill(s);
+             }
+             if(automated&&raiders&&frame%30==0)ReinforceRaid();
++            foreach(var h in people)if(!h.bot)StandClear(h);
++            foreach(var h in people)if(WaitingAtHatch(h))StandClear(h);
+         }
+     }
+-}
++}--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -29,6 +29,8 @@
+             if(h.hp<=0)return false;
+             if(s.leader!=0&&s.order!=0&&Helm(h,s)&&(o.op=="move"||o.op=="course"||o.op=="brake"))return false;
+             if(o.op=="move"){
++                // Board + steer may arrive before the next step. Reserve the landing before moving.
++                if(!h.bot&&!Walking(h)&&h.footing!=Footing(h))StandClear(h,Clamp(o.x,-1,1),Clamp(o.z,-1,1));
+                 h.axes=new V(Clamp(o.x,-1,1),Clamp(o.y,-1,1),Clamp(o.z,-1,1));h.until=frame+12;
+                 if(h.axes.Length()>.01f){StopJob(h);h.walk=0;if(Helm(h,s))s.nav=0;}return true;
+             }
+@@ -53,6 +55,8 @@
+                     }
+                 }
+                 if(!Accessible(s,h,b))return false;
++                // Standby offsets must not advance or delay the watch's route from the grating.
++                if(h.bot&&h.room==Room.Cabin&&h.decision==0&&h.footing==Footing(h)){h.x=h.z=0;h.footing=default;}
+                 h.axes=default;h.walk=b.id;Walk(h,s);return true;
+             }
+             if(o.op=="brake"&&Helm(h,s)){s.throttle=0;s.nav=0;h.axes=default;return true;}
+@@ -109,6 +113,73 @@
+             return s.At(h.x,y,h.z);
+         }
+         static float WalkBeam(float z)=>3.35f-Max(0,z-7)*.161f;
++        // Keep crossing lanes permeable. At rest, defer to a post, installer or planted hand.
++        // Only idle hires returned to the common entry can yield; never redirect a watch or sentry.
++        static bool WaitingAtHatch(Hand p)=>p.bot&&p.room==Room.Cabin&&p.x==0&&p.z==0&&p.decision==0;
++        static bool FixedPost(Hand p)=>p.job!=0||p.room==Room.Gun||p.room==Room.Lookout||p.room==Room.Helm;
++        bool Walking(Hand p)=>p.walk!=0||p.until>=frame&&(p.axes.x!=0||p.axes.z!=0);
++        static (int,Room,int,float,float) Footing(Hand p)=>(On(p),p.room,p.stationRevision,p.x,p.z);
++        // Leave the port aisle open at sign-on. Every spot still gets the grating, not a battery.
++        static readonly (float x,float z)[] Grating={
++            (0,0),(.71f,.575f),(-.41f,.82f),(-.41f,-.82f),(.71f,-.575f),
++            (-.11f,1.68f),(-.11f,-1.68f),(.8f,1.49f),(.8f,-1.49f),(1.62f,.46f),(1.62f,-.46f),(-1.25f,0)
++        };
++        // Face the grapple first; keep the first watch in cutlass reach and clear of the starboard post.
++        static readonly (float x,float z)[] DeckHatch={
++            (0,0),(0,1.05f),(.78f,.59f),(-.78f,.59f),(0,-1),(.81f,-.59f),(-.81f,-.59f),
++            (.79f,1.495f),(-.79f,1.495f),(.74f,-1.52f),(-.74f,-1.52f),(-1.6f,0),(1.6f,0)
++        };
++        static readonly (float x,float z)[] StepsAside={
++            (0,0),(-.92f,0),(.92f,0),(-.46f,-.8f),(.46f,-.8f),(-1.38f,-.8f),(1.38f,-.8f),
++            (-1.84f,0),(1.84f,0),(-2.3f,-.8f),(2.3f,-.8f),(-1.84f,-1.6f),(1.84f,-1.6f),
++            (-.46f,.8f),(.46f,.8f),(-1.38f,.8f),(1.38f,.8f),(0,1.6f),(0,-1.6f),
++            (-.92f,-1.6f),(.92f,-1.6f),(-.92f,1.6f),(.92f,1.6f),(-.46f,-2.4f),(.46f,-2.4f),
++            (-1.38f,-2.4f),(1.38f,-2.4f),(-2.3f,.8f),(2.3f,.8f),(0,-2.4f),(0,2.4f)
++        };
++        // Two crews cannot fit at full separation within E reach. Never evict a regular pad.
++        static readonly (float x,float z)[] TightHatch={
++            (0,-1.69f),(0,1.69f),(-1.61f,-.525f),(1.61f,-.525f),(-1.56f,.655f),(1.61f,.525f),
++            (-.8f,.065f),(.8f,.065f),(-1.375f,-.995f),(1.375f,-.995f),(1.375f,.995f)
++        };
++        void StandClear(Hand h,float steerX=0,float steerZ=0,bool joining=false){
++            if(h.hp<=0||h.exiled||FixedPost(h)||Walking(h)){h.footing=default;return;}
++            bool port=h.room==Room.Market, weather=h.room==Room.Deck||h.room==Room.Boarding;
++            int hull=On(h),layer=Layer(h);
++            bool Clear(float x,float z,float radius=.9f){
++                foreach(var q in people){
++                    if(q==h||q.hp<=0||q.exiled||!port&&On(q)!=hull||Layer(q)!=layer)continue;
++                    float dx=q.x-x,dz=q.z-z;
++                    if(dx*dx+dz*dz>=radius*radius)continue;
++                    if(joining||radius<.9f||FixedPost(q))return false;
++                    if(q.walk!=0||Walking(q)&&(q.axes.x!=steerX||q.axes.z!=steerZ))continue;
++                    if(q.bot&&!WaitingAtHatch(q))return false;
++                    if((h.bot||!q.bot)&&q.footing==Footing(q))return false;
++                }
++                return true;
++            }
++            h.footing=Footing(h);
++            if(Clear(h.x,h.z))return;
++            float ox=h.x,oz=h.z;var ship=Find(h.ship);var prompt=Nearby(h,ship);
++            // Centre hatch pads on the grating, not on the latest hand to stop there.
++            bool hatch=prompt.type==Touch.Up||prompt.type==Touch.Down;
++            float centre=weather&&oz==15.4f?0:ox; // The bow tapers to a single short rail.
++            foreach(var step in hatch?(weather?DeckHatch:Grating):StepsAside){
++                float x=hatch?step.x:centre+step.x,z=hatch?step.z:oz+(port?-step.z:step.z);
++                if(z<(port?-9:weather?-9.2f:-16)||z>(port?5:weather?15.4f:16))continue;
++                if(Abs(x)>(port?10:weather?WalkBeam(z)-.27f:2.95f)||!Clear(x,z))continue;
++                h.x=x;h.z=z;
++                var next=Nearby(h,ship);
++                if(next.type==prompt.type&&next.slot==prompt.slot){h.footing=Footing(h);return;}
++            }
++            h.x=ox;h.z=oz;h.footing=default;
++            if(!hatch||Clear(ox,oz,.52f))return;
++            foreach(var pad in TightHatch){
++                if(!Clear(pad.x,pad.z,.52f))continue;
++                h.x=pad.x;h.z=pad.z;
++                if(Nearby(h,ship).type==prompt.type)return;
++            }
++            h.x=ox;h.z=oz;
++        }
+         public void Walk(Hand p,Ship s){
+             if(p.room!=Room.Deck&&p.room!=Room.Cabin&&p.room!=Room.Market&&p.room!=Room.Boarding&&p.room!=Room.Underbelly)return;
+             bool port=p.room==Room.Market,weather=p.room==Room.Deck||p.room==Room.Boarding;

@@ -1,0 +1,52 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\TradeAudit\\TradeAudit.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-zyqm4309\\b", "-o", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-zyqm4309\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.24
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\ClaimFix\\verified\\w-zyqm4309\\out\\TradeAudit.dll", "prize-accept-banks-once", "prize-execute-banks-once", "steal-actual-ore-not-bank-balance", "split-transfers-quarter-of-each-hold", "salvage-is-not-a-prize", "mining-deadlines", "incoming-lance-on-extraction-tick", "contested-belt", "interrupted-cut-restarts", "split-before-cut", "suffocate-on-final-tick", "dock-permissions-and-neutrality", "fire-refreshes-both-locks", "no-dock-with-boarding-party", "dock-explains-missing-away-team", "bounty-renews-port-lock", "boarding-ends-port-immunity", "spotter-cannot-instantly-dock", "two-ships-one-node", "escort-defends-while-mining", "unallied-bot-rearms-only-after-combat", "empty-bot-escort-can-rearm-at-port", "flagship-cannot-dock-behind-escort-fire", "three-stalls-proximity-and-stock", "upgrades-price-owner-and-caps", "equipment-stays-with-hand-or-hull", "iron-quest", "gold-quest", "fresh-berth-shipwright-funding", "remote-buyer-rank-and-wallet", "remote-miner-has-exclusive-claim", "armourer-discloses-rank-gate"]
+PASS prize-accept-banks-once
+PASS prize-execute-banks-once
+  84 iron stolen, rescued hold before dock=0, pirate wallet=484, rescued miner wallet=425, quest=0
+PASS steal-actual-ore-not-bank-balance
+PASS split-transfers-quarter-of-each-hold
+PASS salvage-is-not-a-prize
+  32 nodes, seconds:ticks 10:300, 20:600, 30:900, 40:1200, 50:1500, 60:1800
+PASS mining-deadlines
+  lance flight=9 ticks, extraction lead=0, salvage=26, cooldown=0.00s
+  lance flight=9 ticks, extraction lead=1, salvage=47, cooldown=89.97s
+PASS incoming-lance-on-extraction-tick
+  64 races: every hull pairing, both arrival orders, 3 or 12 miners
+PASS contested-belt
+PASS interrupted-cut-restarts
+PASS split-before-cut
+PASS suffocate-on-final-tick
+PASS dock-permissions-and-neutrality
+PASS fire-refreshes-both-locks
+PASS no-dock-with-boarding-party
+PASS dock-explains-missing-away-team
+PASS bounty-renews-port-lock
+PASS boarding-ends-port-immunity
+PASS spotter-cannot-instantly-dock
+  32 autonomous rendezvous, human/AI escort, largest settled range 46.95 m
+PASS two-ships-one-node
+PASS escort-defends-while-mining
+PASS unallied-bot-rearms-only-after-combat
+PASS empty-bot-escort-can-rearm-at-port
+PASS flagship-cannot-dock-behind-escort-fire
+PASS three-stalls-proximity-and-stock
+PASS upgrades-price-owner-and-caps
+PASS equipment-stays-with-hand-or-hull
+PASS iron-quest
+PASS gold-quest
+  8 fresh admissions to one docked ship: spent=155, max hull=False, host credits=250
+PASS fresh-berth-shipwright-funding
+PASS remote-buyer-rank-and-wallet
+PASS remote-miner-has-exclusive-claim
+PASS armourer-discloses-rank-gate
+32 cases: 32 passed, 0 failed, 0 errors
+
+[run: PASS, exit 0]

@@ -1,0 +1,8 @@
+node --no-warnings --input-type=module -e "import fs from 'node:fs'; import {syncBuiltinESMExports} from 'node:module'; const read=fs.readFileSync; let mapped=0; fs.readFileSync=function(p,...args){ if(p instanceof URL && /\/Art\/(Shipyard|ShipLOD)\/Web\/\d+.glb$/.test(p.pathname)){p=new URL(p.href.replace('/Art/Shipyard/Web/','/Evidence/Release044/Staging/Flight/Builds/Playtest/Flight/hull/').replace('/Art/ShipLOD/Web/','/Evidence/Release044/Staging/Flight/Builds/Playtest/Flight/hull/lod/'));mapped++}return read(p,...args)};syncBuiltinESMExports();await import('./Tests/SceneShift/flight.mjs');console.log('04.4 staged GLBs:',mapped)"
+10: 2 curtains, 74 private releases; splits, wake rebind, crew and fallback pass
+24: 6 curtains, 135 private releases; splits, wake rebind, crew and fallback pass
+02: 8 curtains, 155 private releases; splits, wake rebind, crew and fallback pass
+05: 4 curtains, 94 private releases; splits, wake rebind, crew and fallback pass
+PASS 232 framed poses, 80 actual swaps, 1368 wake attachment checks
+04.4 staged GLBs: 8
+exit 0

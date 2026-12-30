@@ -1,0 +1,152 @@
+{
+  "scenario": "dispose",
+  "clean": false,
+  "unowned": 2,
+  "errors": [
+    "Repeated asset release requests: 32",
+    "Reverse reset left 2 unowned"
+  ],
+  "rejections": 0,
+  "details": [],
+  "allocated": {},
+  "cache": {},
+  "calls": {
+    "frames": 6,
+    "highIncludingBorrowed": 356,
+    "direct": 85,
+    "cascaded": 250,
+    "duplicateRoots": 0,
+    "duplicateAssets": 32,
+    "created": 337,
+    "retired": 335,
+    "borrowed": 30,
+    "sites": [
+      {
+        "site": "GameObject",
+        "created": 68,
+        "retired": 68,
+        "live": 0,
+        "peak": 66
+      },
+      {
+        "site": "Material Berth.cs:171",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Finish.cs:54",
+        "created": 15,
+        "retired": 15,
+        "live": 0,
+        "peak": 15
+      },
+      {
+        "site": "Material FleetMesh.cs:155",
+        "created": 3,
+        "retired": 3,
+        "live": 0,
+        "peak": 3
+      },
+      {
+        "site": "Material IonWake.cs:163",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Livery.cs:98",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Berth.cs:40",
+        "created": 5,
+        "retired": 5,
+        "live": 0,
+        "peak": 5
+      },
+      {
+        "site": "Mesh FleetMesh.cs:190",
+        "created": 46,
+        "retired": 46,
+        "live": 0,
+        "peak": 46
+      },
+      {
+        "site": "Mesh IonWake.cs:142",
+        "created": 6,
+        "retired": 6,
+        "live": 0,
+        "peak": 6
+      },
+      {
+        "site": "Mesh Livery.cs:133",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh SailDamage.cs:83",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "MeshFilter",
+        "created": 57,
+        "retired": 57,
+        "live": 0,
+        "peak": 56
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 57,
+        "retired": 57,
+        "live": 0,
+        "peak": 56
+      },
+      {
+        "site": "Texture2D Berth.cs:167",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:149",
+        "created": 3,
+        "retired": 3,
+        "live": 0,
+        "peak": 3
+      },
+      {
+        "site": "Texture2D IonWake.cs:159",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Livery.cs:91",
+        "created": 2,
+        "retired": 0,
+        "live": 2,
+        "peak": 2
+      },
+      {
+        "site": "Transform",
+        "created": 68,
+        "retired": 68,
+        "live": 0,
+        "peak": 66
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "mesh": {
+    "vertices": 25425,
+    "maxErrorDeg": 2.39056620950448e-05,
+    "eastRight": true
+  },
+  "pose": {
+    "radii": [
+      965,
+      973,
+      992,
+      227
+    ],
+    "frames": 4844,
+    "maxAxisErrorDeg": {
+      "earth": 1.846994795519993e-05,
+      "clouds": 1.7075472925031942e-05,
+      "moon": 8.18910913293408e-06
+    },
+    "maxMarkerDeg": 2.6971681077672704e-05
+  },
+  "camera": {
+    "samples": 29521,
+    "limited": 1728,
+    "corrected": 2016,
+    "minRadius": 992.4998893981124,
+    "maxDelta": 0.0001118263753858181,
+    "maxBoomDelta": 7.343916879581641e-05,
+    "cornerMargin": 0.18089783268133597,
+    "flightFloorZoom": 91.30871278555576
+  },
+  "reflection": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "standardRevision": "174",
+    "rays": 32,
+    "cloudOnly": 4,
+    "groundMaxDeg": 7.664015539999097e-05,
+    "cloudMaxDeg": 0.00011744586742342329
+  }
+}

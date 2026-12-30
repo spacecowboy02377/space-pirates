@@ -1,0 +1,335 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\RoutePlan\\RoutePlan.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T095036Z-c358v717\\w-z2q1l3wa\\b", "-o", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T095036Z-c358v717\\w-z2q1l3wa\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.34
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T095036Z-c358v717\\w-z2q1l3wa\\out\\RoutePlan.dll"]
+.NET 8.0.21; GameSession.Tick dt=0.033333s; raw: FirstWatch | PilotBook; HUD: advice | warning | optional panel row
+
+Retarget
+  f39 farther live iron selected: solo Helm lock=4 (646.9m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #2 / ETA ~3s / tailwind / 10s cut
+    HUD: Enter to set a course for the selected iron deposit. |  | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut
+  f39 Enter set course: solo Helm lock=4 (646.9m) nav=4 v=0.0 mine=0
+    raw: Let the pilot brake within 54 m. Steering cancels the course. | Iron #4 / ETA ~14s / tailwind / 30s cut
+    HUD: Let the pilot brake within 54 m. Steering cancels the course. |  | Chart: Iron #4 / ETA ~14s / tailwind / 30s cut
+  PASS ETA and hazard line must not silently describe a different rock from the active course
+  f150 at first rock: solo Helm lock=2 (39.9m) nav=0 v=0.5 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: M to mine iron. Keep the ship still. |  | Chart: Iron #2 / If locked: Mine now / 10s cut
+  PASS aligned stopped cut
+  f150 only the lock changed: solo Helm lock=4 (581.5m) nav=0 v=0.5 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Enter to set a course for the selected iron deposit. |  | Chart: Iron #2 / If locked: Mine now / 10s cut
+  f150 First Watch switched off: solo Helm lock=4 (581.5m) nav=0 v=0.5 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / If locked: Mine now / 10s cut |  | Chart: Iron #2 / If locked: Mine now / 10s cut
+  PASS solo guide toggle actually suppresses mentor
+  M: Close to 54 m • Enter to set course
+  FAIL Mine now must correspond to an executable M on the current lock
+  f150 reselect first while sailing to second: solo Helm lock=2 (39.9m) nav=4 v=0.5 mine=0
+    raw: On course for iron #4. Select it before mining. | Iron #4 / ETA ~12s / tailwind / 30s cut
+    HUD: On course for iron #4. Select it before mining. |  | Chart: Iron #4 / ETA ~12s / tailwind / 30s cut
+  f240 3s after following Mine now: solo Helm lock=2 (103.4m) nav=4 v=48.6 mine=0
+    raw: On course for iron #4. Select it before mining. | Iron #4 / ETA ~10s / tailwind / 30s cut
+    HUD: On course for iron #4. Select it before mining. |  | Chart: Iron #4 / ETA ~10s / tailwind / 30s cut
+  PASS an active departing pilot must not silently abort the suggested cut
+
+OppositeOre
+  f39 iron opposite, 10m off axis: solo Helm lock=2 (2500.0m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #19 / ETA ~8s / tailwind / 60s cut
+    HUD: Enter to set a course for the selected iron deposit. |  | Chart: Iron #19 / ETA ~8s / tailwind / 60s cut
+  f39 opposite iron plotted: solo Helm lock=2 (2500.0m) nav=2 v=0.0 mine=0
+    raw: Let the pilot brake within 54 m. Steering cancels the course. | Iron #2 / ETA ~101s / headwind / 10s cut
+    HUD: Let the pilot brake within 54 m. Steering cancels the course. |  | Chart: Iron #2 / ETA ~101s / headwind / 10s cut
+  f3060 automatic arrival: solo Helm lock=2 (42.0m) nav=0 v=6.4 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: M to mine iron. Keep the ship still. |  | Chart: Iron #2 / If locked: Mine now / 10s cut
+  PASS arc pilot really can reach the opposite iron
+  PASS navigator follows the reachable opposite ore course instead of switching targets
+
+OppositePort
+  f420 iron aboard, opposite port: solo Helm lock=2 (2553.2m) nav=0 v=0.0 mine=0
+    raw: P to sail back to Anchorage. | Anchorage / ETA ~105s / headwind
+    HUD: P to sail back to Anchorage. |  | Chart: Anchorage / ETA ~105s / headwind
+  f420 P accepted: solo Helm lock=-1 (2624.0m) nav=-1 v=0.0 mine=0
+    raw: Let the pilot bring you within 99 m of Anchorage. | Anchorage / ETA ~105s / headwind
+    HUD: Let the pilot bring you within 99 m of Anchorage. |  | Chart: Anchorage / ETA ~105s / headwind
+  f3558 no manual input: solo Helm lock=-1 (83.2m) nav=0 v=22.3 mine=0
+    raw: O to dock and collect the Iron run payment. | Anchorage / Dock now
+    HUD: O to dock and collect the Iron run payment. |  | Chart: Anchorage / Dock now
+  f3558 paid: solo Helm lock=-1 (83.2m) nav=0 v=0.0 mine=0
+    raw: Iron run paid. O to cast off whenever you're ready. | 
+    HUD: Iron run paid. O to cast off whenever you're ready. | Anchorage • serviced
+  PASS automatic arc return and payment
+  PASS navigator does not demand manual steering when automatic return succeeds
+
+Crew
+  f3 full crew: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD:  | 
+  PASS 12 real in-process seats, host and each decoded peer silent
+  f159 officer cutting: shared Helm lock=2 (39.9m) nav=0 v=0.4 mine=0
+    raw:  | Iron #2 / cutting / 9s left
+    HUD: Iron #2 / cutting / 9s left | 
+  PASS crew and host see one cut
+  PASS live human seats during extraction: 12,11,10,9,8,7,6,5,4,3
+  f189 miner just left: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / If locked: Mine now / 10s cut | 
+  PASS no stale cutting progress after the only miner leaves before the next tick
+  f190 claim released: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / If locked: Mine now / 10s cut | 
+  PASS cut released, shared host still suppresses solo coaching
+  f193 miner resumed: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / If locked: Mine now / 10s cut | 
+  PASS real resume seat, no shared tutorial
+  f494 last guest left with iron secured: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: P to sail back to Anchorage. | Anchorage / ETA ~5s / headwind
+    HUD: Anchorage / ETA ~5s / headwind | 
+  PASS shared return leg, not another ore leg
+  f643 host alone, delivery: shared Helm lock=-1 (83.1m) nav=0 v=0.0 mine=0
+    raw: Iron run paid. O to cast off whenever you're ready. | 
+    HUD:  | Anchorage • serviced
+  PASS paid once, no tutorial loop
+
+Contested
+  PASS out-of-range host not heard
+  f146 rival claimed the plotted rock: shared Helm lock=2 (135.0m) nav=2 v=20.5 mine=0
+    raw:  | #2 claimed / ETA ~3s / tailwind / replot Iron #32 / gun risk
+    HUD: #2 claimed / ETA ~3s / tailwind / replot Iron #32 / gun risk |  | Chart: #2 claimed / ETA ~3s / tailwind / replot Iron #32 / gun risk
+  PASS shared mentor quiet and navigator skips occupied node
+  f241 pilot stopped at occupied rock: shared Helm lock=2 (40.7m) nav=0 v=2.5 mine=0
+    raw:  | Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk
+  separation=28.2m; host heard=1; rival heard=1
+  PASS real VoicePacket relay both ways while in range does not change advice
+  N locked #33, M: Close to 54 m • Enter to set course
+  PASS pilot or chart flags a contested course before sailing to an unusable lock
+  f446 rival emptied lock; 20 s · 185 cr: shared Helm lock=33 (263.0m) nav=0 v=0.0 mine=0
+    raw:  | Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+  PASS cooldown excluded by both navigator and course
+  FAIL spent deposit and stale course disappear from chart
+  f449 last rival left, caretaker armed: shared Helm lock=33 (263.0m) nav=0 v=0.0 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+  PASS no new direct order for the depleted lock after departure
+  f449 new destination in hostile coverage: shared Helm lock=4 (584.4m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+  PASS private host does not surface the raw solo prompt after a guest leaves
+  f1050 caretaker actually fired: shared Helm lock=4 (584.4m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #32 / ETA ~14s / tailwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~14s / tailwind / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~14s / tailwind / 10s cut / intercept risk
+  PASS incoming fire risk visible instead of raw solo hint
+
+Protected
+  f217 rival has 6.0s spawn grace: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+    HUD: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk |  | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+  rival fired from grace; host hull=58, latest hit=37; attacker grace=0
+  PASS a protected opponent who can immediately fire must count as a threat
+  f224 after incoming lance: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / intercept risk
+    HUD: Reserve 120s · Seal Hull −42 · 2 cabin | 1 air leak • R to repair | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / intercept risk
+  PASS hostile coverage reported after shot breaks grace
+  f230 drifting rival at starboard battery: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+    HUD: Reserve 120s · Crew to Hull · 3s + robot 15s | 1 air leak • sealing | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+  PASS disabled engines do not disable hostile batteries
+  f806 rival drive repaired: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+    HUD: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk |  | Chart: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+  PASS repaired rival still tracked
+  f809 bot-sealed host: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+    HUD: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk |  | Chart: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+  PASS repaired host can still be overheard without losing the threat warning
+
+RouteRisk
+  f395 enemy at #4, now plotted: shared Helm lock=4 (646.9m) nav=4 v=0.0 mine=0
+    raw:  | Iron #4 / ETA ~13s / tailwind / 30s cut / intercept risk
+    HUD: Iron #4 / ETA ~13s / tailwind / 30s cut / intercept risk | 
+  rival distances: host=606.4m, first iron=522.0m, plotted iron=41.3m
+  f530 already inside range: shared Helm lock=4 (439.0m) nav=4 v=50.1 mine=0
+    raw:  | Iron #4 / ETA ~9s / tailwind / 30s cut / intercept risk
+    HUD: Iron #4 / ETA ~9s / tailwind / 30s cut / intercept risk | 
+  PASS navigator evaluates hostile at actual destination before entering gun range
+  PASS navigator detects current exposure
+
+Repair
+  f217 auto-walk to breach: solo Cabin lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 10s cut
+    HUD: Reserve 120s · Approach Hull · 3s + robot 15s | Routing to breach • move to cancel | Chart: Iron #2 / 10s cut
+  f230 deployment cancelled M: solo Cabin lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD: Reserve 120s · Hull · hold 3s + robot 15s | Deploying · 3.0 s • hold still
+  PASS no mine order that auto-walk will immediately undo
+  PASS deployment pre-empts ore
+  f770 sealed in cabin: solo Cabin lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: 1 to take the helm for the iron run. | Iron #2 / 10s cut
+    HUD: 1 to take the helm for the iron run. |  | Chart: Iron #2 / 10s cut
+  PASS breach sealed, take helm
+  f770 battery: solo Gun lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: 1 to take the helm for the iron run. | Iron #2 / 10s cut
+    HUD: 1 to take the helm for the iron run. |  | Chart: Iron #2 / 10s cut
+  f770 EVA: solo Deck lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 10s cut
+    HUD: Reserve 84% · pressure rising · Patch Hull skin −8 · EVA OK | EVA · 30 s • 2 to refill | Chart: Iron #2 / 10s cut
+  PASS station and EVA precedence
+  f1209 disabled at port: solo Helm lock=-1 (83.2m) nav=0 v=23.9 mine=0
+    raw:  | 
+    HUD:  | Disabled • check repairs
+  PASS no docking while disabled
+  f1788 drive online, captain outside: solo Deck lock=-1 (75.0m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / dock locked 13s
+    HUD: Reserve 84% · Patch Hull skin −8 · EVA OK | EVA · 11 s • 2 to refill | Chart: Anchorage / dock locked 13s
+  f1788 port combat timer: solo Helm lock=-1 (75.0m) nav=0 v=0.0 mine=0
+    raw: Stay near Anchorage until the combat lock clears. | Anchorage / dock locked 13s
+    HUD: Stay near Anchorage until the combat lock clears. |  | Chart: Anchorage / dock locked 13s
+  PASS repaired host still respects suit and combat lock
+  f2170 lock ended: solo Helm lock=-1 (75.0m) nav=0 v=0.0 mine=0
+    raw: O to dock and collect the Iron run payment. | Anchorage / Dock now
+    HUD: O to dock and collect the Iron run payment. |  | Chart: Anchorage / Dock now
+  PASS successful serviced delivery after repairs
+
+RaidOre
+  f39 signed Iron run during raid: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+    HUD: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk |  | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+  PASS an explicit ore lock and active contract do not trigger a competing boarding order
+  f217 AI competing during post-port grace, owner=34: solo Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk
+  PASS AI-owned iron not recommended for cutting
+  f81 raid, at iron: solo Helm lock=2 (42.5m) nav=0 v=7.9 mine=0
+    raw:  | Iron #2 / 10s cut / intercept risk
+    HUD: Iron #2 / 10s cut / intercept risk |  | Chart: Iron #2 / 10s cut / intercept risk
+  PASS do not simultaneously order targeting a rival and mining
+  f381 raid with earned delivery: solo Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~5s / headwind / intercept risk
+    HUD: Anchorage / ETA ~5s / headwind / intercept risk |  | Chart: Anchorage / ETA ~5s / headwind / intercept risk
+  f381 raid, home course active: solo Helm lock=-1 (174.5m) nav=-1 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~5s / headwind / intercept risk
+    HUD: Anchorage / ETA ~5s / headwind / intercept risk |  | Chart: Anchorage / ETA ~5s / headwind / intercept risk
+  PASS do not push a fresh fight over an earned delivery
+  f529 can collect now: solo Helm lock=-1 (83.4m) nav=0 v=18.0 mine=0
+    raw:  | Anchorage / Dock now / intercept risk
+    HUD: Anchorage / Dock now / intercept risk |  | Chart: Anchorage / Dock now / intercept risk
+  PASS dock when eligible instead of targeting a rival
+
+RaidPrize
+  f0 prize contract: solo Helm lock=34 (160.5m) nav=0 v=0.0 mine=0
+    raw: Space to fire the storm lance once. Hold the broadside. | 
+    HUD: Space to fire the storm lance once. Hold the broadside. | 
+  f20 lance disabled hostile: solo Helm lock=34 (160.5m) nav=0 v=0.0 mine=0
+    raw: Enter to approach the disabled ship. Get inside 64 m. | 
+    HUD: Enter to approach the disabled ship. Get inside 64 m. | 
+  f106 boarding window: solo Helm lock=34 (63.6m) nav=34 v=46.7 mine=0
+    raw: B to board before their repair crew restores power. | 
+    HUD: B to board before their repair crew restores power. | 
+  f106 aboard: solo Boarding lock=34 (63.6m) nav=0 v=46.7 mine=0
+    raw: F to fire your sidearm at their captain. | 
+    HUD: F to fire your sidearm at their captain. | Boarding • 30 s
+  PASS prize raid: no ore distraction during disable, approach or boarding
+  f191 prize accepted: solo Helm lock=34 (47.2m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~4s / headwind / dock locked 32s
+    HUD:  | Prize secured
+  f191 prize assigned: solo Helm lock=34 (47.2m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~4s / headwind / dock locked 32s
+    HUD: Anchorage / ETA ~4s / headwind / dock locked 32s |  | Trade: Anchorage / ETA ~4s / headwind / dock locked 32s
+  PASS after successful prize the mentor stands down and navigator requests collection
+
+DeadRock
+  f39 fixture: zero worth: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~14s / headwind / 10s cut
+    HUD: Choose Iron · 32 under Deposits on the Chart. |  | Chart: Iron #32 / ETA ~14s / headwind / 10s cut
+  f120 zero-value rock in reach: solo Helm lock=2 (42.5m) nav=0 v=7.9 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~17s / headwind / 10s cut
+    HUD: Choose Iron · 32 under Deposits on the Chart. |  | Chart: Iron #32 / ETA ~17s / headwind / 10s cut
+  zero-value cut: cargo=0, contract progress=1
+  PASS do not point at a worthless rock
+  f39 fixture: below flight floor: solo Helm lock=2 (332.1m) nav=0 v=0.0 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~14s / headwind / 10s cut
+    HUD: Choose Iron · 32 under Deposits on the Chart. |  | Chart: Iron #32 / ETA ~14s / headwind / 10s cut
+  f1839 after 60s at minimum altitude: solo Helm lock=2 (127.1m) nav=2 v=0.0 mine=0
+    raw: Chart: select Iron #32 and replot for the Iron run. | Unavailable / replot Iron #32
+    HUD: Chart: select Iron #32 and replot for the Iron run. |  | Chart: Unavailable / replot Iron #32
+  radius=1060.0, floor=1060, height gap=-120.0
+  PASS mentor excludes out-of-shell deposits that the navigator rejects
+
+Reopen
+  f39 fixture: all iron cooling: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw: No free iron yet. Check the Chart when a deposit reopens. | 
+    HUD: No free iron yet. Check the Chart when a deposit reopens. | 
+  PASS neither adviser sends the player to a depleted rock
+  f69 first iron reopens under a gold lock: solo Helm lock=33 (214.0m) nav=0 v=0.0 mine=0
+    raw: N to select the nearest deposit: iron. | Iron #2 / ETA ~3s / tailwind / 10s cut
+    HUD: N to select the nearest deposit: iron. | 
+  PASS both recognize the reopened iron
+  f448 real 90s cooldown after cut: solo Helm lock=2 (36.7m) nav=0 v=0.0 mine=0
+    raw: P to sail back to Anchorage. | Anchorage / ETA ~5s / headwind
+    HUD: P to sail back to Anchorage. | 
+  PASS reopened iron can be cut and paid
+
+Suit
+  f1017 deck, nearly empty suit: solo Deck lock=2 (38.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 2 refill / 10s cut
+    HUD: Suit low · 2 refill | EVA · 1 s • 2 to refill | Chart: Iron #2 / 2 refill / 10s cut
+  f1302 waited for the recommended cut: solo Helm lock=2 (38.7m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD:  | Medbay · 11 s
+  hp=0.0, contract progress=0
+  PASS do not start a cut the suit cannot survive
+  f1632 back at the helm: solo Helm lock=2 (38.7m) nav=0 v=0.0 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: M to mine iron. Keep the ship still. |  | Chart: Iron #2 / If locked: Mine now / 10s cut
+  PASS ready again after medbay
+
+AirBudget
+  f3579 reserve 7.0, 10s cut: solo Helm lock=2 (46.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 10s cut / air risk
+    HUD: Reserve 8s · Hull seal 19s · too late · try docking | 1 air leak • R to repair | Trade: Iron #2 / 10s cut / air risk
+  PASS air warning anticipates depletion during the cut
+  f3832 cut outcome: solo Helm lock=2 (46.7m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD:  | Air depleted • ship lost
+  PASS replace a fatal Mine now imperative with the air warning
+  f3724 control: home instead; reserve 2.97: solo Helm lock=-1 (98.5m) nav=-1 v=36.5 mine=0
+    raw:  | Anchorage / Dock now
+    HUD: Reserve 3s · Hull seal 19s · too late · try docking | 1 air leak • R to repair | Trade: Anchorage / Dock now
+  PASS identical starting point, P then O saves the ship and keeps the pending job
+
+GraceWindow
+  f301 3.2s immunity left before 10s cut: shared Helm lock=2 (42.5m) nav=0 v=7.8 mine=0
+    raw:  | Iron #2 / 10s cut / gun risk
+    HUD: Iron #2 / 10s cut / gun risk |  | Chart: Iron #2 / 10s cut / gun risk
+  f401 grace expired during cut: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=2
+    raw:  | Iron #2 / cutting / 7s left / intercept risk
+    HUD: Iron #2 / cutting / 7s left / intercept risk | Extracting • stay within 54 m | Chart: Iron #2 / cutting / 7s left / intercept risk
+  PASS warn before a stationary cut outlasts own protection, not just after expiry
+
+Gold
+  f39 gold job, N selected nearest iron: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Gold #33 / ETA ~6s / headwind / 20s cut
+    HUD: Gold #33 / ETA ~6s / headwind / 20s cut |  | Chart: Gold #33 / ETA ~6s / headwind / 20s cut
+  PASS gold job not replaced by iron tutorial
+  f215 gold in range: solo Helm lock=33 (40.8m) nav=0 v=7.9 mine=0
+    raw:  | Gold #33 / If locked: Mine now / 20s cut
+    HUD: Gold #33 / If locked: Mine now / 20s cut |  | Chart: Gold #33 / If locked: Mine now / 20s cut
+  PASS explicit gold lock and successful harvest
+  f1086 gold return: solo Helm lock=-1 (71.8m) nav=0 v=5.9 mine=0
+    raw:  | Anchorage / Dock now
+    HUD: Anchorage / Dock now |  | Chart: Anchorage / Dock now
+  PASS gold delivery paid in full
+
+Cases=16, checks passed=59, failed=2, setup/errors=0
+
+[run: FAIL, exit 1]

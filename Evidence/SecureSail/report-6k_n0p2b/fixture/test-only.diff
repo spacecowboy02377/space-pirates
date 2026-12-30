@@ -1,0 +1,20 @@
+--- Wire.cs
++++ TestWire.cs
+@@ -500,6 +500,8 @@
+ 
+         internal Task Authenticate(SslStream stream, CancellationToken stop)
+         {
++            if (IsServer && Relay.ReverseAcceptedSocket)
++                return Client("localhost").Authenticate(stream, stop);
+             if (IsServer)
+                 return stream.AuthenticateAsServerAsync(new SslServerAuthenticationOptions
+                 {
+@@ -512,7 +514,7 @@
+             return stream.AuthenticateAsClientAsync(new SslClientAuthenticationOptions
+             {
+                 TargetHost = target, EnabledSslProtocols = Versions, AllowRenegotiation = false,
+-                CertificateRevocationCheckMode = X509RevocationMode.Online,
++                CertificateChainPolicy = Relay.Trusted.Policy(),
+ #if NET8_0_OR_GREATER
+                 AllowTlsResume = false,
+ #endif

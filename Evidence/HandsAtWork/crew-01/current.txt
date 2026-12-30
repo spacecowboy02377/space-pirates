@@ -1,0 +1,987 @@
+$ dotnet --version
+8.0.408
+exit=0
+$ dotnet build HandsAtWork.csproj --disable-build-servers -c Release -v:q -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false --configfile D:\space pirates\Evidence\HandsAtWork\sandbox-4485dq7t\snapshot\NuGet.Config
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.66
+exit=0
+$ dotnet bin/Release/net8.0/HandsAtWork.dll
+START iron harbour Free sail 02 Keelwing #1 | captain P2 + officers P3,P4
+  f3 joined P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP iron: no station or helm orientation for P3
+  f3 joined P4 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP iron: no station or helm orientation for P4
+  f6 P3 dock: denied | Only the captain can cast off
+  f9 first dock P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP iron: docked officer lacks market entry cue
+  f69 P3 look:0: denied | Station occupied or inaccessible
+  f78 muster P4 #1 Officer/Bow watch · Iron · 2: 10 s · 84 cr | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Stations: Pressurised cabin [2] | Top deck · EVA [3] | Underside · EVA [6] | BROADSIDE   /   4 | Port 1 [P3 Finch] | Starboard 1 [Free] | Port 2 [Free] | Starboard 2 [Free] | Port 3 [Free] | Starboard 3 [Free] | Port 4 [Free] | Starboard 4 [Free] | LOOKOUTS   /   5 | Bow [YOU] | Stern [Free] | Starboard [Free] | Windscreen [Free]
+  f81 P3 helm: denied | Only the captain steers
+  f84 P4 course: denied | Only the captain can set a course or brake
+  f84 P3 home: local | Only the captain can set a course or brake
+  f87 underway P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP iron: no crew destination during approach
+  f189 cutter ready P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP iron: no personal start cue on a ready lock
+  f219 on watch, lock on port P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+  f219 on seam P3 #1 Officer/Lower deck · Iron · 2: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #2 / cutting / 9s left | warning= | meter= 0.0 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #2 / cutting / 9s left | Nearest deposit [N] | Mine deposit [M]
+GAP iron: lookout lacks crew ore, deposit and progress behind port lock
+GAP iron: officer on seam lacks a shared meter before joining
+GAP iron: Trade does not identify backup or unchanged speed
+  f219 officer guide P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Guide: Voyage log [This voyage] | PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target. | FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first. | VOLLEY • Hired gunners fire when able. At a gun or lookout, open K and choose Match to copy the target and section. Close K, then fire with Space. | BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire. | SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air. | BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize. | TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls. | VOICE • Hold V to talk to nearby pirates in a networked voyage. Do not share crew codes publicly.
+GAP iron: Guide has no support contract
+GAP iron: officer guide advertises captain actions
+  f249 overlap P3 #1 Officer/Lower deck · Iron · 2: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #2 / cutting / 8s left | warning=Extracting • stay within 54 m | meter=Extract iron 20.0 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #2 / cutting / 8s left | Nearest deposit [N] | Stop mining [M]
+GAP iron: overlapping hand cannot see coverage or personal leave action
+  f252 helm stepped off P3 #1 Officer/Lower deck · Iron · 2: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Extracting • stay within 54 m | meter=Extract iron 21.0 %
+GAP iron: sole cutter unaware moving or changing post loses cut
+  f339 half cut P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP iron: no halfway signal during officer-only cut
+  CUT #2 10s, f189->489, 300 ticks; iron=84 gold=0, wallets unchanged
+  f492 loaded P3 #1 Officer/Lower deck · Iron · 2: 90 s recharge | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+  f492 loaded P4 #1 Officer/Bow watch · Iron · 2: 90 s recharge | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   84 IN HOLD | No contract | Nearest deposit [N]
+GAP iron: no role-correct pay or delivery cue
+  f642 P4 dock: denied | Only the captain can dock
+  f648 at berth P4 #1 Officer/Bow watch · Iron · 2: 85 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP iron: docked lookout still prompted to intercept, no receipt path
+  f648 P4 flare: denied | Intercept recharging • check K for remaining time
+  f651 bank P2 #1 Captain/Helm · Anchorage: Neutral port | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 28 cr | Captain · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f651 bank P3 #1 Officer/Lower deck · Iron · 2: 85 s recharge | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 203 cr | Officer · Contracts 1 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f651 bank P4 #1 Officer/Bow watch · Iron · 2: 85 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 28 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Last sale 84 cr · 3 crew | Crew: 3 × 28 cr | Your share 28 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE iron f657 frames=660 orders=30 denials=6 wallets=278/453/278 sha256=0E9B9E118884EDB05A17B497D2D0631FF97DBB9E6E1265966947E7BBEF3B7E16
+START gold playing host Free sail 05 Silk Knife #1 | captain P1 + officers P2,P3
+  f3 joined P2 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP gold: no station or helm orientation for P2
+  f3 joined P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP gold: no station or helm orientation for P3
+  f6 P2 dock: denied | Only the captain can cast off
+  f9 first dock P2 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP gold: docked officer lacks market entry cue
+  f69 P2 look:0: denied | Station occupied or inaccessible
+  f78 muster P3 #1 Officer/Bow watch · Iron · 2: 10 s · 84 cr | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Stations: Pressurised cabin [2] | Top deck · EVA [3] | Underside · EVA [6] | BROADSIDE   /   4 | Port 1 [P2 Finch] | Starboard 1 [Free] | Port 2 [Free] | Starboard 2 [Free] | Port 3 [Free] | Starboard 3 [Free] | Port 4 [Free] | Starboard 4 [Free] | LOOKOUTS   /   5 | Bow [YOU] | Stern [Free] | Starboard [Free] | Windscreen [Free]
+  f81 P2 helm: denied | Only the captain steers
+  f84 P3 course: denied | Only the captain can set a course or brake
+  f84 P2 home: local | Only the captain can set a course or brake
+  f87 underway P2 #1 Officer/Lower deck · Gold · 3: 20 s · 185 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP gold: no crew destination during approach
+  f309 cutter ready P2 #1 Officer/Lower deck · Gold · 3: 20 s · 185 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP gold: no personal start cue on a ready lock
+  f339 on watch, lock on port P3 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+  f339 on seam P2 #1 Officer/Lower deck · Gold · 3: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Gold #3 / cutting / 19s left | warning= | meter= 0.0 %
+    Trade: 250 CR   /   0 IN HOLD | Gold run • pending | Gold #3 / cutting / 19s left | Nearest deposit [N] | Mine deposit [M]
+GAP gold: lookout lacks crew ore, deposit and progress behind port lock
+GAP gold: officer on seam lacks a shared meter before joining
+GAP gold: Trade does not identify backup or unchanged speed
+GAP gold: Guide has no support contract
+GAP gold: officer guide advertises captain actions
+  f369 overlap P2 #1 Officer/Lower deck · Gold · 3: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Gold #3 / cutting / 18s left | warning=Extracting • stay within 54 m | meter=Extract gold 10.0 %
+    Trade: 250 CR   /   0 IN HOLD | Gold run • pending | Gold #3 / cutting / 18s left | Nearest deposit [N] | Stop mining [M]
+GAP gold: overlapping hand cannot see coverage or personal leave action
+  f372 helm stepped off P2 #1 Officer/Lower deck · Gold · 3: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Extracting • stay within 54 m | meter=Extract gold 10.5 %
+GAP gold: sole cutter unaware moving or changing post loses cut
+  f609 half cut P3 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP gold: no halfway signal during officer-only cut
+  CUT #3 20s, f309->909, 600 ticks; iron=0 gold=185, wallets unchanged
+  f912 loaded P2 #1 Officer/Lower deck · Gold · 3: 90 s recharge | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+  f912 loaded P3 #1 Officer/Bow watch · Gold · 3: 90 s recharge | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   185 IN HOLD | No contract | Nearest deposit [N]
+GAP gold: no role-correct pay or delivery cue
+  f1206 P3 dock: denied | Only the captain can dock
+  f1212 at berth P3 #1 Officer/Bow watch · Gold · 3: 80 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP gold: docked lookout still prompted to intercept, no receipt path
+  f1212 P3 flare: denied | Intercept recharging • check K for remaining time
+  f1215 bank P1 #1 Captain/Helm · Anchorage: Neutral port | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 62 cr | Captain · Contracts 0 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 62 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f1215 bank P2 #1 Officer/Lower deck · Gold · 3: 80 s recharge | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 237 cr | Officer · Contracts 1 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 62 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f1215 bank P3 #1 Officer/Bow watch · Gold · 3: 80 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 61 cr | Officer · Contracts 0 | Mined: Iron 0 · Gold 185 cr | Last sale 185 cr · 3 crew | Crew: 2×62 + 1×61 cr | Your share 61 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE gold f1221 frames=816 orders=21 denials=6 wallets=312/487/311 sha256=86D1FF33D9A50DD7FC6967EEA997CBF0952136CDDE9FF6FF966C638E8E963357
+START ram harbour Free sail 10 Shearwater #1 | captain P2 + officers P3,P4
+  f3 joined P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ram: no station or helm orientation for P3
+  f3 joined P4 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ram: no station or helm orientation for P4
+  f6 P3 dock: denied | Only the captain can cast off
+  f9 first dock P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP ram: docked officer lacks market entry cue
+  f69 P3 look:0: denied | Station occupied or inaccessible
+  f78 muster P4 #1 Officer/Bow watch · Iron · 2: 10 s · 84 cr | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Stations: Pressurised cabin [2] | Top deck · EVA [3] | Underside · EVA [6] | BROADSIDE   /   4 | Port 1 [P3 Finch] | Starboard 1 [Free] | Port 2 [Free] | Starboard 2 [Free] | Port 3 [Free] | Starboard 3 [Free] | Port 4 [Free] | Starboard 4 [Free] | LOOKOUTS   /   5 | Bow [YOU] | Stern [Free] | Starboard [Free] | Windscreen [Free]
+  f81 P3 helm: denied | Only the captain steers
+  f84 P4 course: denied | Only the captain can set a course or brake
+  f84 P3 home: local | Only the captain can set a course or brake
+  f87 underway P3 #1 Officer/Lower deck · Iron · 4: 30 s · 170 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ram: no crew destination during approach
+  f549 cutter ready P3 #1 Officer/Lower deck · Iron · 4: 30 s · 170 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ram: no personal start cue on a ready lock
+  f579 on watch, lock on port P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+  f579 on seam P3 #1 Officer/Lower deck · Iron · 4: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #4 / cutting / 29s left | warning= | meter= 0.0 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #4 / cutting / 29s left | Nearest deposit [N] | Mine deposit [M]
+GAP ram: lookout lacks crew ore, deposit and progress behind port lock
+GAP ram: officer on seam lacks a shared meter before joining
+GAP ram: Trade does not identify backup or unchanged speed
+GAP ram: Guide has no support contract
+GAP ram: officer guide advertises captain actions
+  f609 overlap P3 #1 Officer/Lower deck · Iron · 4: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #4 / cutting / 28s left | warning=Extracting • stay within 54 m | meter=Extract iron 6.7 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #4 / cutting / 28s left | Nearest deposit [N] | Stop mining [M]
+GAP ram: overlapping hand cannot see coverage or personal leave action
+  f612 helm stepped off P3 #1 Officer/Lower deck · Iron · 4: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Extracting • stay within 54 m | meter=Extract iron 7.0 %
+GAP ram: sole cutter unaware moving or changing post loses cut
+  f999 half cut P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP ram: no halfway signal during officer-only cut
+  CUT #4 30s, f549->1449, 900 ticks; iron=170 gold=0, wallets unchanged
+  f1452 loaded P3 #1 Officer/Lower deck · Iron · 4: 90 s recharge | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+  f1452 loaded P4 #1 Officer/Bow watch · Iron · 4: 90 s recharge | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   170 IN HOLD | No contract | Nearest deposit [N]
+GAP ram: no role-correct pay or delivery cue
+  f2100 P4 dock: denied | Only the captain can dock
+  f2106 at berth P4 #1 Officer/Bow watch · Iron · 4: 69 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP ram: docked lookout still prompted to intercept, no receipt path
+  f2106 P4 flare: denied | Intercept recharging • check K for remaining time
+  f2109 bank P2 #1 Captain/Helm · Anchorage: Neutral port | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 57 cr | Captain · Contracts 0 | Mined: Iron 170 · Gold 0 cr | Last sale 170 cr · 3 crew | Crew: 2×57 + 1×56 cr | Your share 57 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f2109 bank P3 #1 Officer/Lower deck · Iron · 4: 69 s recharge | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 232 cr | Officer · Contracts 1 | Mined: Iron 170 · Gold 0 cr | Last sale 170 cr · 3 crew | Crew: 2×57 + 1×56 cr | Your share 57 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f2109 bank P4 #1 Officer/Bow watch · Iron · 4: 69 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 56 cr | Officer · Contracts 0 | Mined: Iron 170 · Gold 0 cr | Last sale 170 cr · 3 crew | Crew: 2×57 + 1×56 cr | Your share 56 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE ram f2115 frames=2118 orders=30 denials=6 wallets=307/482/306 sha256=9493CB01D9071794383C44DEA0199BDB56FCBB315C8F2CF6A56A3C8761E24284
+START ghost playing host Free sail 24 Secondhand Ghost #1 | captain P1 + officers P2,P3
+  f3 joined P2 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ghost: no station or helm orientation for P2
+  f3 joined P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ghost: no station or helm orientation for P3
+  f6 P2 dock: denied | Only the captain can cast off
+  f9 first dock P2 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP ghost: docked officer lacks market entry cue
+  f69 P2 look:0: denied | Station occupied or inaccessible
+  f78 muster P3 #1 Officer/Bow watch · Iron · 2: 10 s · 84 cr | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Stations: Pressurised cabin [2] | Top deck · EVA [3] | Underside · EVA [6] | BROADSIDE   /   4 | Port 1 [P2 Finch] | Starboard 1 [Free] | Port 2 [Free] | Starboard 2 [Free] | Port 3 [Free] | Starboard 3 [Free] | Port 4 [Free] | Starboard 4 [Free] | LOOKOUTS   /   5 | Bow [YOU] | Stern [Free] | Starboard [Free] | Windscreen [Free]
+  f81 P2 helm: denied | Only the captain steers
+  f84 P3 course: denied | Only the captain can set a course or brake
+  f84 P2 home: local | Only the captain can set a course or brake
+  f87 underway P2 #1 Officer/Lower deck · Iron · 5: 40 s · 213 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ghost: no crew destination during approach
+  f645 cutter ready P2 #1 Officer/Lower deck · Iron · 5: 40 s · 213 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP ghost: no personal start cue on a ready lock
+  f675 on watch, lock on port P3 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+  f675 on seam P2 #1 Officer/Lower deck · Iron · 5: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #5 / cutting / 39s left | warning= | meter= 0.0 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #5 / cutting / 39s left | Nearest deposit [N] | Mine deposit [M]
+GAP ghost: lookout lacks crew ore, deposit and progress behind port lock
+GAP ghost: officer on seam lacks a shared meter before joining
+GAP ghost: Trade does not identify backup or unchanged speed
+GAP ghost: Guide has no support contract
+GAP ghost: officer guide advertises captain actions
+  f705 overlap P2 #1 Officer/Lower deck · Iron · 5: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #5 / cutting / 38s left | warning=Extracting • stay within 54 m | meter=Extract iron 5.0 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #5 / cutting / 38s left | Nearest deposit [N] | Stop mining [M]
+GAP ghost: overlapping hand cannot see coverage or personal leave action
+  f708 helm stepped off P2 #1 Officer/Lower deck · Iron · 5: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Extracting • stay within 54 m | meter=Extract iron 5.2 %
+GAP ghost: sole cutter unaware moving or changing post loses cut
+  f1245 half cut P3 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP ghost: no halfway signal during officer-only cut
+  CUT #5 40s, f645->1845, 1200 ticks; iron=213 gold=0, wallets unchanged
+  f1848 loaded P2 #1 Officer/Lower deck · Iron · 5: 90 s recharge | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+  f1848 loaded P3 #1 Officer/Bow watch · Iron · 5: 90 s recharge | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   213 IN HOLD | No contract | Nearest deposit [N]
+GAP ghost: no role-correct pay or delivery cue
+  f2634 P3 dock: denied | Only the captain can dock
+  f2640 at berth P3 #1 Officer/Bow watch · Iron · 5: 64 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP ghost: docked lookout still prompted to intercept, no receipt path
+  f2640 P3 flare: denied | Intercept recharging • check K for remaining time
+  f2643 bank P1 #1 Captain/Helm · Anchorage: Neutral port | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 71 cr | Captain · Contracts 0 | Mined: Iron 213 · Gold 0 cr | Last sale 213 cr · 3 crew | Crew: 3 × 71 cr | Your share 71 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f2643 bank P2 #1 Officer/Lower deck · Iron · 5: 64 s recharge | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 246 cr | Officer · Contracts 1 | Mined: Iron 213 · Gold 0 cr | Last sale 213 cr · 3 crew | Crew: 3 × 71 cr | Your share 71 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f2643 bank P3 #1 Officer/Bow watch · Iron · 5: 64 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 71 cr | Officer · Contracts 0 | Mined: Iron 213 · Gold 0 cr | Last sale 213 cr · 3 crew | Crew: 3 × 71 cr | Your share 71 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE ghost f2649 frames=1768 orders=21 denials=6 wallets=321/496/321 sha256=41D6EF04B08845C3E4A224ED7AE550EDC82B7825BFB5AA9A161FC661906D2313
+START long-gold harbour Free sail 02 Keelwing #1 | captain P2 + officers P3,P4
+  f3 joined P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-gold: no station or helm orientation for P3
+  f3 joined P4 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-gold: no station or helm orientation for P4
+  f6 P3 dock: denied | Only the captain can cast off
+  f9 first dock P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP long-gold: docked officer lacks market entry cue
+  f69 P3 look:0: denied | Station occupied or inaccessible
+  f78 muster P4 #1 Officer/Bow watch · Iron · 2: 10 s · 84 cr | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Stations: Pressurised cabin [2] | Top deck · EVA [3] | Underside · EVA [6] | BROADSIDE   /   4 | Port 1 [P3 Finch] | Starboard 1 [Free] | Port 2 [Free] | Starboard 2 [Free] | Port 3 [Free] | Starboard 3 [Free] | Port 4 [Free] | Starboard 4 [Free] | LOOKOUTS   /   5 | Bow [YOU] | Stern [Free] | Starboard [Free] | Windscreen [Free]
+  f81 P3 helm: denied | Only the captain steers
+  f84 P4 course: denied | Only the captain can set a course or brake
+  f84 P3 home: local | Only the captain can set a course or brake
+  f87 underway P3 #1 Officer/Lower deck · Gold · 6: 50 s · 314 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-gold: no crew destination during approach
+  f801 cutter ready P3 #1 Officer/Lower deck · Gold · 6: 50 s · 314 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-gold: no personal start cue on a ready lock
+  f831 on watch, lock on port P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+  f831 on seam P3 #1 Officer/Lower deck · Gold · 6: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Gold #6 / cutting / 49s left | warning= | meter= 0.0 %
+    Trade: 250 CR   /   0 IN HOLD | Gold run • pending | Gold #6 / cutting / 49s left | Nearest deposit [N] | Mine deposit [M]
+GAP long-gold: lookout lacks crew ore, deposit and progress behind port lock
+GAP long-gold: officer on seam lacks a shared meter before joining
+GAP long-gold: Trade does not identify backup or unchanged speed
+GAP long-gold: Guide has no support contract
+GAP long-gold: officer guide advertises captain actions
+  f861 overlap P3 #1 Officer/Lower deck · Gold · 6: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Gold #6 / cutting / 48s left | warning=Extracting • stay within 54 m | meter=Extract gold 4.0 %
+    Trade: 250 CR   /   0 IN HOLD | Gold run • pending | Gold #6 / cutting / 48s left | Nearest deposit [N] | Stop mining [M]
+GAP long-gold: overlapping hand cannot see coverage or personal leave action
+  f864 helm stepped off P3 #1 Officer/Lower deck · Gold · 6: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Extracting • stay within 54 m | meter=Extract gold 4.2 %
+GAP long-gold: sole cutter unaware moving or changing post loses cut
+  f1551 half cut P4 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP long-gold: no halfway signal during officer-only cut
+  CUT #6 50s, f801->2301, 1500 ticks; iron=0 gold=314, wallets unchanged
+  f2304 loaded P3 #1 Officer/Lower deck · Gold · 6: 90 s recharge | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+  f2304 loaded P4 #1 Officer/Bow watch · Gold · 6: 90 s recharge | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   314 IN HOLD | No contract | Nearest deposit [N]
+GAP long-gold: no role-correct pay or delivery cue
+  f3237 P4 dock: denied | Only the captain can dock
+  f3243 at berth P4 #1 Officer/Bow watch · Gold · 6: 59 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP long-gold: docked lookout still prompted to intercept, no receipt path
+  f3243 P4 flare: denied | Intercept recharging • check K for remaining time
+  f3246 bank P2 #1 Captain/Helm · Anchorage: Neutral port | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 105 cr | Captain · Contracts 0 | Mined: Iron 0 · Gold 314 cr | Last sale 314 cr · 3 crew | Crew: 2×105 + 1×104 cr | Your share 105 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f3246 bank P3 #1 Officer/Lower deck · Gold · 6: 59 s recharge | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 280 cr | Officer · Contracts 1 | Mined: Iron 0 · Gold 314 cr | Last sale 314 cr · 3 crew | Crew: 2×105 + 1×104 cr | Your share 105 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f3246 bank P4 #1 Officer/Bow watch · Gold · 6: 59 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 104 cr | Officer · Contracts 0 | Mined: Iron 0 · Gold 314 cr | Last sale 314 cr · 3 crew | Crew: 2×105 + 1×104 cr | Your share 104 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE long-gold f3252 frames=3255 orders=30 denials=6 wallets=355/530/354 sha256=07B877471995CCFE587DC3D4E589D914F5C3829CFCA4053CC48CFC6AB11B5332
+START long-iron playing host Free sail 05 Silk Knife #1 | captain P1 + officers P2,P3
+  f3 joined P2 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-iron: no station or helm orientation for P2
+  f3 joined P3 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-iron: no station or helm orientation for P3
+  f6 P2 dock: denied | Only the captain can cast off
+  f9 first dock P2 #1 Officer/Lower deck · Iron · 2: 10 s · 84 cr | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP long-iron: docked officer lacks market entry cue
+  f69 P2 look:0: denied | Station occupied or inaccessible
+  f78 muster P3 #1 Officer/Bow watch · Iron · 2: 10 s · 84 cr | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Stations: Pressurised cabin [2] | Top deck · EVA [3] | Underside · EVA [6] | BROADSIDE   /   4 | Port 1 [P2 Finch] | Starboard 1 [Free] | Port 2 [Free] | Starboard 2 [Free] | Port 3 [Free] | Starboard 3 [Free] | Port 4 [Free] | Starboard 4 [Free] | LOOKOUTS   /   5 | Bow [YOU] | Stern [Free] | Starboard [Free] | Windscreen [Free]
+  f81 P2 helm: denied | Only the captain steers
+  f84 P3 course: denied | Only the captain can set a course or brake
+  f84 P2 home: local | Only the captain can set a course or brake
+  f87 underway P2 #1 Officer/Lower deck · Iron · 7: 60 s · 299 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-iron: no crew destination during approach
+  f867 cutter ready P2 #1 Officer/Lower deck · Iron · 7: 60 s · 299 cr | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP long-iron: no personal start cue on a ready lock
+  f897 on watch, lock on port P3 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+  f897 on seam P2 #1 Officer/Lower deck · Iron · 7: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #7 / cutting / 59s left | warning= | meter= 0.0 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #7 / cutting / 59s left | Nearest deposit [N] | Mine deposit [M]
+GAP long-iron: lookout lacks crew ore, deposit and progress behind port lock
+GAP long-iron: officer on seam lacks a shared meter before joining
+GAP long-iron: Trade does not identify backup or unchanged speed
+GAP long-iron: Guide has no support contract
+GAP long-iron: officer guide advertises captain actions
+  f927 overlap P2 #1 Officer/Lower deck · Iron · 7: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice=Iron #7 / cutting / 58s left | warning=Extracting • stay within 54 m | meter=Extract iron 3.3 %
+    Trade: 250 CR   /   0 IN HOLD | Iron run • pending | Iron #7 / cutting / 58s left | Nearest deposit [N] | Stop mining [M]
+GAP long-iron: overlapping hand cannot see coverage or personal leave action
+  f930 helm stepped off P2 #1 Officer/Lower deck · Iron · 7: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Extracting • stay within 54 m | meter=Extract iron 3.5 %
+GAP long-iron: sole cutter unaware moving or changing post loses cut
+  f1767 half cut P3 #1 Officer/Bow watch · Anchorage: Neutral port | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP long-iron: no halfway signal during officer-only cut
+  CUT #7 60s, f867->2667, 1800 ticks; iron=299 gold=0, wallets unchanged
+  f2670 loaded P2 #1 Officer/Lower deck · Iron · 7: 90 s recharge | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+  f2670 loaded P3 #1 Officer/Bow watch · Iron · 7: 90 s recharge | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   299 IN HOLD | No contract | Nearest deposit [N]
+GAP long-iron: no role-correct pay or delivery cue
+  f3696 P3 dock: denied | Only the captain can dock
+  f3702 at berth P3 #1 Officer/Bow watch · Iron · 7: 56 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+GAP long-iron: docked lookout still prompted to intercept, no receipt path
+  f3702 P3 flare: denied | Intercept recharging • check K for remaining time
+  f3705 bank P1 #1 Captain/Helm · Anchorage: Neutral port | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 100 cr | Captain · Contracts 0 | Mined: Iron 299 · Gold 0 cr | Last sale 299 cr · 3 crew | Crew: 2×100 + 1×99 cr | Your share 100 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f3705 bank P2 #1 Officer/Lower deck · Iron · 7: 56 s recharge | Market / Crew | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 275 cr | Officer · Contracts 1 | Mined: Iron 299 · Gold 0 cr | Last sale 299 cr · 3 crew | Crew: 2×100 + 1×99 cr | Your share 100 · Contract 175 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f3705 bank P3 #1 Officer/Bow watch · Iron · 7: 56 s recharge | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 99 cr | Officer · Contracts 0 | Mined: Iron 299 · Gold 0 cr | Last sale 299 cr · 3 crew | Crew: 2×100 + 1×99 cr | Your share 99 · Contract 0 cr | Service 2 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 0 · Takedowns 0 | Crew claims 0 · Salvage 0 | Crew: Captures 0 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE long-iron f3711 frames=2476 orders=21 denials=6 wallets=350/525/349 sha256=A5D65541A2D22AA590FF6693C3718A2F515630A0B211F47817854CB54BB11EDC
+START reset harbour Free sail 24 Secondhand Ghost #1 | captain P2 + officers P3,P4
+  f6 underway P3 #1 Officer/Lower deck · Anchorage: Neutral port | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP reset: no crew destination during approach
+  f189 off-lock cabin P3 #1 Officer/Lower deck · Anchorage: Neutral port | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP reset: no safe reselect path to the ship's seam
+  f189 ready for relief P3 #1 Officer/Lower deck · Iron · 2: Our crew cutting | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+GAP reset: no visible same-speed backup prompt
+  f342 EVA during cut P3 #1 Officer/Top deck · Iron · 2: Our crew cutting | Repairs / Refill suit | tip=E  Close airlock • go below     /     WASD move   ·   H repairs | advice= | warning=EVA · 29 s • 2 to refill | meter= 0.0 %
+  Abandoned cuts reset; covered handoff and personal retarget preserved; no pay.
+TRACE reset f348 frames=351 orders=16 denials=0 wallets=250/250/250 sha256=2DB65BEAC666AC4C7EDA626056B663D1DA9195E8D7B026DA6DB5B836EF08A482
+START quiet harbour Free sail 10 Shearwater #1 | captain P2 + officers P3,P4
+  f9 underway P3 #1 Officer/Starboard 2 · Anchorage: Neutral port | Cannon / Next round | tip=E  Leave station     /     X round   ·   Arrows trim | advice= | warning= | meter= 0.0 %
+GAP quiet: no crew destination during approach
+  f174 quiet gun off-lock P3 #1 Officer/Starboard 2 · Anchorage: Neutral port | Cannon / Next round | tip=E  Leave station     /     X round   ·   Arrows trim | advice= | warning= | meter= 0.0 %
+  f174 quiet lookout on seam P4 #1 Officer/Starboard watch · Iron · 2: Our crew cutting | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP quiet: idle gun lacks safe path from port to cutter
+GAP quiet: idle lookout cannot discover same-speed backup in place
+  f204 three cutters P3 #1 Officer/Starboard 2 · Iron · 2: Our crew cutting | Cannon / Next round | tip=E  Leave station     /     X round   ·   Arrows trim | advice= | warning=Extracting • stay within 54 m | meter=Extract iron 30.0 %
+    Trade: 250 CR   /   0 IN HOLD | No contract | Nearest deposit [N] | Stop mining [M]
+GAP quiet: crew size or speed hidden with three cutters
+  QUIET f114->414 84 cr shared 28 each. No contract, denied action, prior dock or station change.
+TRACE quiet f588 frames=591 orders=10 denials=0 wallets=278/278/278 sha256=55D0D741A45A02EB03D1F023F34DE97C65213AED33934A178D8855FB5AD3FF43
+START exposed harbour Raid 02 Keelwing #1 | captain P2 + officers P3,P4
+  f243 arrival lock 3, #3 owner=0, cut=0, cool=0, range=254.25934, sight=
+  f255 gun cover P3 #1 Officer/Starboard 1 · #34 Silk Knife: Under sail · 100% hull | Cannon / Next round | tip=E  Leave station     /     X round   ·   Arrows trim | advice=262m ~1.7s · Wind L14m U4m · Lead 0m | warning= | meter= 0.0 %
+  f255 watch cover P4 #1 Officer/Bow watch · #34 Silk Knife: Under sail · 100% hull | Point defence / Mark target | tip=E  Leave station     /     L intercept   ·   F mark | advice= | warning= | meter= 0.0 %
+GAP exposed: no shared progress on hostile locks
+  f318 P3: impact Cannon · Silk Knife • Stern hit; mark 12.0s, cut 2.5s
+  f660 -> f678 Repeater · Keelwing • Stern hit breach loss=5.76 flares=6 cut=14.50s
+  f750 repair takes priority P3 #1 Officer/Lower deck · #34 Silk Knife: Under sail · 76% hull | Repairs / Refill suit | tip=WASD move   ·   H repairs   ·   2 refill suit | advice=Reserve 118s · Stern · hold 3s + robot 15s | warning=Deploying · 3.0 s • hold still | meter=Deploying tool 0.0 %
+  f843 completed gold #3, 185 in hold after 600 ticks; no sale.
+TRACE exposed f843 frames=846 orders=9 denials=0 wallets=250/250/250 sha256=43010F1E7B4531EF63F6F77B73101FB6CA3CE326DC50D40AB8156157D134DC92
+START covered harbour Raid 02 Keelwing #1 | captain P2 + officers P3,P4
+  f243 arrival lock 3, #3 owner=0, cut=0, cool=0, range=254.25934, sight=
+  f255 gun cover P3 #1 Officer/Starboard 1 · #34 Silk Knife: Under sail · 100% hull | Cannon / Next round | tip=E  Leave station     /     X round   ·   Arrows trim | advice=262m ~1.7s · Wind L14m U4m · Lead 0m | warning= | meter= 0.0 %
+  f255 watch cover P4 #1 Officer/Bow watch · #34 Silk Knife: Under sail · 100% hull | Point defence / Mark target | tip=E  Leave station     /     L intercept   ·   F mark | advice= | warning= | meter= 0.0 %
+GAP covered: no shared progress on hostile locks
+  f318 P3: impact Cannon · Silk Knife • Stern hit; mark 12.0s, cut 2.5s
+  f660 -> f678 Shot deflected breach loss=0.00 flares=5 cut=14.50s
+  f843 completed gold #3, 185 in hold after 600 ticks; no sale.
+TRACE covered f843 frames=846 orders=9 denials=0 wallets=250/250/250 sha256=A3759DBB797655F4C30E96EC44B2F8C2B7E9BCEF3D50ABD52FEA97B5F531EEA9
+  DEFENCE f660 type=2, first shot loss 5.76 vs 0.00
+START escort playing host Raid 02 Keelwing #1 | captain P1 + officers P2,P3
+  f180 before promotion P2 #1 Officer/Lower deck · #34 Silk Knife: Prize · 100% hull | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+    Crew: Voyage log [This voyage] | Raise mutiny [Hostile] | YOUR CREW | P1 Rowan [Captain  240] | B3 Polaris • AI [Deckhand  120] | B4 Vale • AI [Deckhand  120] | B5 Latch • AI [Deckhand  120] | B6 Cinder • AI [Deckhand  120] | P2 Finch [Officer  19] | P3 Finch [Officer  160]
+GAP escort: Crew does not warn that changing hull forfeits flagship share
+  f186 former officer at escort helm P2 #34 Captain/Helm · Iron · 2: 10 s · 84 cr | Mine / Chart | tip=W / S throttle   ·   A / D steer   ·   Q / E descend / climb | advice= | warning=Under flagship orders • J for crew | meter= 0.0 %
+  f186 P2 course: denied | Flagship course • ask the flagship to release your helm
+  f216 Friendly hull  /  T for next rival, 30.0 m. Escort relinquished course and accepted recall.
+  f216 P3 primary: denied | Lookout guns • 110 m range
+  f489 watching the escort P3 #1 Officer/Bow watch · #34 Silk Knife: Under sail · 100% hull | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP escort: same-hull observer cannot follow mining with friendly lock
+  f639 return under combat lock P3 #1 Officer/Bow watch · #34 Silk Knife: Under sail · 100% hull | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+    Trade: 250 CR   /   244 IN HOLD | No contract | Nearest deposit [N]
+GAP escort: loaded watch has no Trade payout explanation while combat blocks docking
+  LOADED #1: 244 (55 loot + 105 capture + 84 ore), #34 Silk Knife P2: 0 following #1
+  f1146 miner receipt P3 #1 Officer/Bow watch · #36 Secondhand Ghost: Under sail · 100% hull | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 122 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Capture +160 cr to hold | Loot: Cargo 55 · Gold 0 cr | Prize 105 · Bounty 0 cr | Last sale 244 cr · 2 crew | Crew: 2 × 122 cr | Your share 122 · Contract 0 cr | Service 1 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 1 · Takedowns 1 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+  f1146 escort receipt P2 #34 Captain/Helm · Iron · 2: 74 s recharge | Market / Cast off | tip=G enter market   ·   O undock | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 0 · Pay 0 cr | Captain · Contracts 0 | Capture +160 cr to hold | Loot: Cargo 55 · Gold 0 cr | Prize 105 · Bounty 0 cr | Service 1 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 1 · Takedowns 0 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE escort f1146 frames=766 orders=16 denials=2 wallets=372/250/372 sha256=5B9E0AAEEA109B9B8273A777B776B7A14094E7BCFCEA0B6B15C48CA5B6222D65
+START fleet harbour Raid 02 Keelwing #1 | captain P2 + officers P3,P4
+  f180 before promotion P3 #1 Officer/Lower deck · #34 Silk Knife: Prize · 100% hull | Repairs / Refill suit | tip=E  Climb to deck     /     WASD move   ·   H repairs | advice= | warning= | meter= 0.0 %
+    Crew: Voyage log [This voyage] | Raise mutiny [Hostile] | YOUR CREW | P2 Rowan [Captain  240] | B3 Polaris • AI [Deckhand  120] | B4 Vale • AI [Deckhand  120] | B5 Latch • AI [Deckhand  120] | B6 Cinder • AI [Deckhand  120] | P3 Finch [Officer  19] | P4 Finch [Officer  160]
+GAP fleet: Crew does not warn that changing hull forfeits flagship share
+GAP fleet: P3 cannot see Iron #2 for locked escort #34 in Crew
+  f189 P3 J · escort #34, order 2: (not shown)
+GAP fleet: P4 cannot see Iron #2 for locked escort #34 in Crew
+  f189 P4 J · escort #34, order 2: (not shown)
+  f204 B3 Polaris • AI commands #34; Order #34 Silk Kni… to Iron · 2, range 121.0 -> 109.0 m.
+GAP fleet: P3 cannot see Follow for locked escort #34 in Crew
+  f207 P3 J · escort #34, order 1: (not shown)
+GAP fleet: P4 cannot see Follow for locked escort #34 in Crew
+  f207 P4 J · escort #34, order 1: (not shown)
+  f486 gunner tracks escort P3 #1 Officer/Starboard 1 · #34 Silk Knife: Under sail · 100% hull | Cannon / Next round | tip=E  Leave station     /     X round   ·   Arrows trim | advice= | warning= | meter= 0.0 %
+  f486 watch tracks escort P4 #1 Officer/Bow watch · #34 Silk Knife: Under sail · 100% hull | Point defence / Chart | tip=E  Leave station     /     L intercept   ·   F chart | advice= | warning= | meter= 0.0 %
+GAP fleet: both officers tracking their escort need the miner's half-cut meter
+  LOADED #1: 244 (55 loot + 105 capture + 84 ore), #34 Silk Knife Polaris: 0 following #1; both officers still assigned to #1.
+GAP fleet: P3 cannot see Anchorage for locked escort #34 in Crew
+  f639 P3 J · escort #34, order -1: (not shown)
+GAP fleet: P4 cannot see Anchorage for locked escort #34 in Crew
+  f639 P4 J · escort #34, order -1: (not shown)
+GAP fleet: P3 cannot see No order for locked escort #34 in Crew
+  f1140 P3 J · escort #34, order 0: (not shown)
+GAP fleet: P4 cannot see No order for locked escort #34 in Crew
+  f1140 P4 J · escort #34, order 0: (not shown)
+  f1143 both officers paid P4 #1 Officer/Bow watch · #34 Silk Knife: Under sail · 100% hull | Market / Crew | tip=E  Leave station     /     L intercept   ·   F crew | advice= | warning=Anchorage • serviced | meter= 0.0 %
+    Voyage log: Deliveries 1 · Pay 81 cr | Officer · Contracts 0 | Mined: Iron 84 · Gold 0 cr | Capture +160 cr to hold | Loot: Cargo 55 · Gold 0 cr | Prize 105 · Bounty 0 cr | Last sale 244 cr · 3 crew | Crew: 1×82 + 2×81 cr | Your share 81 · Contract 0 cr | Service 1 · Repairs & supplies | You: Shots 0 · Robots 0 | Boardings 1 · Takedowns 1 | Crew claims 1 · Salvage 0 | Crew: Captures 1 · Bounties 0 | Ships lost 0 · Times down 0 | Field guide [F1]
+TRACE fleet f1143 frames=1146 orders=25 denials=0 wallets=332/331/331 sha256=8D2CDBF898A54F474A504699F155C4C290B259C586C1D3689E31E8179A7D38E6
+Gameplay checks passed. HUD findings: 112
+exit=3
+$ dotnet build ClaimRace.csproj --disable-build-servers -c Release -v:q -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false --configfile D:\space pirates\Evidence\HandsAtWork\sandbox-4485dq7t\snapshot\NuGet.Config
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.68
+exit=0
+$ dotnet bin/Release/net8.0/ClaimRace.dll
+ThreeWay
+  f180 Iron · 2 40.9m 0.00m/s | Iron · 2 36.8m 0.01m/s | Iron · 2 38.9m 0.00m/s
+  M/Space denial: 'Already claimed by another crew • N for fresh ore' / 'Already claimed by another crew • N for fresh ore'; helm=Claim info, Trade mine=False, Chart='Iron · 2 / Claimed 37 m'
+  Chart -> #3, Enter, M, M worked; original cargo A/B/C=84/0/0
+  PASS
+Release
+  Released via Space on another lock; takeover started at 0.1s. Spent M='Deposit recharging • N for fresh ore', Enter='Deposit recharging • N for fresh ore'
+  f3282: original lock reactivated after natural recharge, M started and stopped again
+  PASS
+StaleLock
+  Host f481 spent, guest f480 at helm: Enter='Deposit recharging • N for fresh ore'
+  PASS
+EmptyLock
+  N/M acquired from non-ore lock; M stopped after switching back to port
+  PASS
+Shipmate
+  Own crew could join; first stop retained claim, last released it, rival N/M reacquired
+  PASS
+Approach
+  A to #2, B via #7 -> #2, A presses M at f783
+  Incoming ship 44.4m/s; nav at payout=0, next snapshot=0, stopped; N/Enter -> #6
+  PASS
+PayoutEnter
+  f1083 Enter spent #2, client/host nav=0/0, 'Deposit recharging • N for fresh ore'; payout+3s throttle=0.00 speed=0.0m/s
+  f1084 Enter spent #2, client/host nav=0/0, 'Deposit recharging • N for fresh ore'; payout+3s throttle=0.00 speed=0.0m/s
+  f1085 Enter spent #2, client/host nav=0/0, 'Deposit recharging • N for fresh ore'; payout+3s throttle=0.00 speed=0.0m/s
+  f1086 Enter spent #2, client/host nav=0/0, 'Deposit recharging • N for fresh ore'; payout+3s throttle=0.00 speed=0.0m/s
+  PASS
+Controls
+  Enter cancelled nav; after 2s throttle=0.73 speed=39.7m/s
+  Replot to Anchorage, change lock, C and manual helm override worked
+  PASS
+8 cases, 191 checks, 0 failures
+exit=0
+$ dotnet build BridgeDeck.csproj --disable-build-servers -c Release -v:q -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false --configfile D:\space pirates\Evidence\HandsAtWork\sandbox-4485dq7t\snapshot\NuGet.Config
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.63
+exit=0
+$ dotnet bin/Release/net8.0/BridgeDeck.dll
+PASS Can book a future prize at the factor
+PASS Stranded prize can switch to either ore job
+PASS Swap shows the eventual reward, not an immediate cash award
+PASS A fulfilled prize must settle, not swap
+PASS No swaps away from the factor
+PASS Swap signs gold once, with no pay or inherited progress
+PASS Can book a future prize at the factor
+PASS An available target keeps the signed prize
+PASS No swapping an active prize by stale action
+PASS Lookout guidance honours launch protection
+PASS Available sight gives actual marking shortcut
+PASS Intruder takes precedence over paint while on watch
+PASS A boarder is visible even without a ship lock
+PASS Sidearm lands on the identified intruder
+PASS Sight parks again after release
+PASS Two independent lookouts occupy separate posts
+PASS Refused field confirmed in both displays
+PASS Remote field success clears stale rejection
+PASS Captain sees success; unrelated notice survives
+PASS Refused docking generates a real remote error
+PASS Confirmed service retires the previous remote denial
+PASS A service transition does not hide recovery notices
+PASS Captain sees why Anchorage is closed
+PASS A successful retry clears the host's obsolete warning
+PASS Shipwright can sell a fresh crawlway
+PASS Single refit remains listed, not clickable again
+PASS Unaffordable fittings show their price without a dead action
+PASS A stale purchase request explains the cost
+PASS Only affordable equipment is actionable
+PASS Available iron contract at the factor
+PASS No competing contracts while one is signed
+PASS Officer is not told to cast off
+PASS N skips another crew's working deposit
+PASS A contested deposit can still be deliberately charted
+PASS Claim is visible without a futile mining prompt
+PASS Racing cutters get an actionable claim denial
+PASS Moving ship sees the actual speed limit
+PASS Released deposit can be claimed without retargeting
+PASS Owner can still cancel
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Solo HUD follows the current lesson
+PASS Solo guide can toggle First Watch
+PASS Mentor can be dismissed for this voyage
+PASS Guide does not change station controls
+PASS Unattended pressure leak offers an actionable repair
+PASS Repair watch presents the authoritative triage estimate
+PASS A crewmate en route reserves the breach
+PASS Real robot started, but the leak is still open
+PASS No duplicate deployment or misleading alarm while robot works
+PASS Triage continues through a robot's autonomous countdown
+PASS Closing pressure leak reopens the exterior skin action
+PASS Chart shows a route to the contracted deposit
+PASS A running cutter advertises its actual cancel action
+PASS Iron mined in the simulation
+PASS Depleted rock remains inspectable without dead actions
+PASS Trade shows return leg, not another cut
+PASS Log accessible in all modes; mentor disabled outside solo
+PASS Log records the one observed delivery and contract
+PASS Rereading a log does not award progress
+PASS Gunnery shows the measured firing solution for helm
+PASS Gunnery offers moving to a lookout instead of invalid actions at helm
+PASS Gunnery shows the measured firing solution for gun
+PASS Gunnery offers moving to a lookout instead of invalid actions at gun
+PASS A lookout has exactly one live mark and a live intercept
+PASS No second intercept while the field is active
+PASS A lookout cannot paint the Anchorage as a hostile
+PASS Countermeasures available once recharged
+exit=0
+$ dotnet build RoutePlan.csproj --disable-build-servers -c Release -v:q -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false --configfile D:\space pirates\Evidence\HandsAtWork\sandbox-4485dq7t\snapshot\NuGet.Config
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.76
+exit=0
+$ dotnet bin/Release/net8.0/RoutePlan.dll
+.NET 8.0.21; GameSession.Tick dt=0.033333s; raw: FirstWatch | PilotBook; HUD: advice | warning | optional panel row
+
+Retarget
+  f51 farther live iron selected: solo Helm lock=4 (646.9m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #2 / ETA ~3s / tailwind / 10s cut
+    HUD: Enter to set a course for the selected iron deposit. |  | Chart: Iron #4 / ETA ~14s / tailwind / 30s cut
+  f51 Enter set course: solo Helm lock=4 (646.9m) nav=4 v=0.0 mine=0
+    raw: Let the pilot brake within 54 m. Steering cancels the course. | Iron #4 / ETA ~14s / tailwind / 30s cut
+    HUD: Let the pilot brake within 54 m. Steering cancels the course. |  | Chart: Iron #4 / ETA ~14s / tailwind / 30s cut
+  PASS ETA and hazard line must not silently describe a different rock from the active course
+  f162 at first rock: solo Helm lock=2 (39.9m) nav=0 v=0.5 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: M to mine iron. Keep the ship still. |  | Chart: Iron #2 / Mine now / 10s cut
+  PASS aligned stopped cut
+  f162 only the lock changed: solo Helm lock=4 (581.5m) nav=0 v=0.5 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Enter to set a course for the selected iron deposit. |  | Chart: Iron #4 / ETA ~12s / tailwind / 30s cut
+  f162 First Watch switched off: solo Helm lock=4 (581.5m) nav=0 v=0.5 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #4 / ETA ~12s / tailwind / 30s cut |  | Chart: Iron #4 / ETA ~12s / tailwind / 30s cut
+  PASS solo guide toggle actually suppresses mentor
+  M: Close to 54 m • Enter to set course
+  PASS Mine now must correspond to an executable M on the current lock
+  f162 reselect first while sailing to second: solo Helm lock=2 (39.9m) nav=4 v=0.5 mine=0
+    raw: On course for iron #4. Select it before mining. | Iron #4 / ETA ~12s / tailwind / 30s cut
+    HUD: On course for iron #4. Select it before mining. |  | Chart: Iron #4 / ETA ~12s / tailwind / reselect / 30s cut
+  f252 3s after following Mine now: solo Helm lock=2 (103.4m) nav=4 v=48.6 mine=0
+    raw: On course for iron #4. Select it before mining. | Iron #4 / ETA ~10s / tailwind / 30s cut
+    HUD: On course for iron #4. Select it before mining. |  | Chart: Iron #4 / ETA ~10s / tailwind / reselect / 30s cut
+  PASS an active departing pilot must not silently abort the suggested cut
+
+OppositeOre
+  f51 iron opposite, 10m off axis: solo Helm lock=2 (2500.0m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #19 / ETA ~8s / tailwind / 60s cut
+    HUD: Enter to set a course for the selected iron deposit. |  | Chart: Iron #2 / ETA ~101s / headwind / 10s cut
+  f51 opposite iron plotted: solo Helm lock=2 (2500.0m) nav=2 v=0.0 mine=0
+    raw: Let the pilot brake within 54 m. Steering cancels the course. | Iron #2 / ETA ~101s / headwind / 10s cut
+    HUD: Let the pilot brake within 54 m. Steering cancels the course. |  | Chart: Iron #2 / ETA ~101s / headwind / 10s cut
+  f3072 automatic arrival: solo Helm lock=2 (42.1m) nav=0 v=6.7 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: M to mine iron. Keep the ship still. |  | Chart: Iron #2 / Mine now / 10s cut
+  PASS arc pilot really can reach the opposite iron
+  PASS navigator follows the reachable opposite ore course instead of switching targets
+
+OppositePort
+  f432 iron aboard, opposite port: solo Helm lock=2 (2553.2m) nav=0 v=0.0 mine=0
+    raw: P to sail back to Anchorage. | Anchorage / ETA ~105s / headwind
+    HUD: P to sail back to Anchorage. |  | Chart: Anchorage / ETA ~105s / headwind
+  f432 P accepted: solo Helm lock=-1 (2624.0m) nav=-1 v=0.0 mine=0
+    raw: Let the pilot bring you within 99 m of Anchorage. | Anchorage / ETA ~105s / headwind
+    HUD: Let the pilot bring you within 99 m of Anchorage. |  | Chart: Anchorage / ETA ~105s / headwind
+  f3569 no manual input: solo Helm lock=-1 (82.8m) nav=0 v=21.6 mine=0
+    raw: O to dock and collect the Iron run payment. | Anchorage / Dock now
+    HUD: O to dock and collect the Iron run payment. |  | Chart: Anchorage / Dock now
+  f3569 paid: solo Helm lock=-1 (82.8m) nav=0 v=0.0 mine=0
+    raw: Iron run paid. O to cast off whenever you're ready. | 
+    HUD: Iron run paid. O to cast off whenever you're ready. | Anchorage • serviced
+  PASS automatic arc return and payment
+  PASS navigator does not demand manual steering when automatic return succeeds
+
+Crew
+  f3 full crew: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD:  | 
+  PASS 12 real in-process seats, host and each decoded peer silent
+  f171 officer cutting: shared Helm lock=2 (39.9m) nav=0 v=0.4 mine=0
+    raw:  | Iron #2 / cutting / 9s left
+    HUD: Iron #2 / cutting / 9s left | 
+  PASS crew and host see one cut
+  PASS live human seats during extraction: 12,11,10,9,8,7,6,5,4,3
+  f201 miner just left: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / Mine now / 10s cut | 
+  PASS no stale cutting progress after the only miner leaves before the next tick
+  f202 claim released: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / Mine now / 10s cut | 
+  PASS cut released, shared host still suppresses solo coaching
+  f205 miner resumed: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / If locked: Mine now / 10s cut
+    HUD: Iron #2 / Mine now / 10s cut | 
+  PASS real resume seat, no shared tutorial
+  f506 last guest left with iron secured: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: P to sail back to Anchorage. | Anchorage / ETA ~5s / headwind
+    HUD: Anchorage / ETA ~5s / headwind | 
+  PASS shared return leg, not another ore leg
+  f655 host alone, delivery: shared Helm lock=-1 (83.0m) nav=0 v=0.0 mine=0
+    raw: Iron run paid. O to cast off whenever you're ready. | 
+    HUD:  | Anchorage • serviced
+  PASS paid once, no tutorial loop
+
+Contested
+  PASS out-of-range host not heard
+  f158 rival claimed the plotted rock: shared Helm lock=2 (135.0m) nav=2 v=20.5 mine=0
+    raw:  | #2 claimed / ETA ~3s / tailwind / replot Iron #32 / gun risk
+    HUD: #2 claimed / ETA ~3s / tailwind / replot Iron #32 / gun risk |  | Chart: #2 claimed / ETA ~3s / tailwind / replot Iron #32 / gun risk
+  PASS shared mentor quiet and navigator skips occupied node
+  f253 pilot stopped at occupied rock: shared Helm lock=2 (40.7m) nav=0 v=2.5 mine=0
+    raw:  | Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk
+    HUD: #2 claimed / replot Iron #32 / intercept risk |  | Chart: #2 claimed / replot Iron #32 / intercept risk
+  separation=28.3m; host heard=1; rival heard=1
+  PASS real VoicePacket relay both ways while in range does not change advice
+  PASS N skips the claimed rock and selects a free one
+  N locked #33, deliberate M at #2: Already claimed by another crew • N for fresh ore
+  PASS pilot or chart flags a contested course before sailing to an unusable lock
+  f458 rival emptied lock; 90 s recharge: shared Helm lock=2 (39.9m) nav=0 v=0.0 mine=0
+    raw:  | Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~16s / headwind / select / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~16s / headwind / select / 10s cut / intercept risk
+  PASS cooldown excluded by both navigator and course
+  PASS spent deposit and stale course disappear from chart
+  f461 last rival left, caretaker armed: shared Helm lock=2 (39.9m) nav=0 v=0.0 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+    HUD: Iron #32 / ETA ~16s / headwind / select / 10s cut / intercept risk |  | Chart: Iron #32 / ETA ~16s / headwind / select / 10s cut / intercept risk
+  PASS no new direct order for the depleted lock after departure
+  f461 new destination in hostile coverage: shared Helm lock=4 (584.4m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #32 / ETA ~16s / headwind / 10s cut / intercept risk
+    HUD: Iron #4 / ETA ~12s / tailwind / 30s cut / intercept risk |  | Chart: Iron #4 / ETA ~12s / tailwind / 30s cut / intercept risk
+  PASS private host does not surface the raw solo prompt after a guest leaves
+  f1062 caretaker actually fired: shared Helm lock=4 (584.4m) nav=0 v=0.0 mine=0
+    raw: Enter to set a course for the selected iron deposit. | Iron #32 / ETA ~14s / tailwind / 10s cut / intercept risk
+    HUD: Iron #4 / ETA ~13s / tailwind / 30s cut / intercept risk |  | Chart: Iron #4 / ETA ~13s / tailwind / 30s cut / intercept risk
+  PASS incoming fire risk visible instead of raw solo hint
+
+Protected
+  f229 rival has 6.0s spawn grace: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+    HUD: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk |  | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+  rival fired from grace; host hull=58, latest hit=37; attacker grace=0
+  PASS a protected opponent who can immediately fire must count as a threat
+  f236 after incoming lance: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / intercept risk
+    HUD: Reserve 120s · Seal Hull −42 · 2 cabin | 1 air leak • R to repair | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / intercept risk
+  PASS hostile coverage reported after shot breaks grace
+  f242 drifting rival at starboard battery: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+    HUD: Reserve 120s · Crew to Hull · 3s + robot 15s | 1 air leak • sealing | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+  PASS disabled engines do not disable hostile batteries
+  f818 rival drive repaired: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+    HUD: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk |  | Chart: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+  PASS repaired rival still tracked
+  f821 bot-sealed host: shared Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+    HUD: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk |  | Chart: Iron #2 / ETA ~4s / tailwind / 10s cut / intercept risk
+  PASS repaired host can still be overheard without losing the threat warning
+
+RouteRisk
+  f407 enemy at #4, now plotted: shared Helm lock=4 (646.9m) nav=4 v=0.0 mine=0
+    raw:  | Iron #4 / ETA ~13s / tailwind / 30s cut / intercept risk
+    HUD: Iron #4 / ETA ~13s / tailwind / 30s cut / intercept risk | 
+  rival distances: host=606.4m, first iron=522.0m, plotted iron=41.2m
+  f542 already inside range: shared Helm lock=4 (438.6m) nav=4 v=50.3 mine=0
+    raw:  | Iron #4 / ETA ~9s / tailwind / 30s cut / intercept risk
+    HUD: Iron #4 / ETA ~9s / tailwind / 30s cut / intercept risk | 
+  PASS navigator evaluates hostile at actual destination before entering gun range
+  PASS navigator detects current exposure
+
+Repair
+  f229 auto-walk to breach: solo Cabin lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 10s cut
+    HUD: Reserve 120s · Approach Hull · 3s + robot 15s | Routing to breach • move to cancel | Chart: Iron #2 / 10s cut
+  f242 deployment cancelled M: solo Cabin lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD: Reserve 120s · Hull · hold 3s + robot 15s | Deploying · 3.0 s • hold still
+  PASS no mine order that auto-walk will immediately undo
+  PASS deployment pre-empts ore
+  f782 sealed in cabin: solo Cabin lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: 1 to take the helm for the iron run. | Iron #2 / 10s cut
+    HUD: 1 to take the helm for the iron run. |  | Chart: Iron #2 / 10s cut
+  PASS breach sealed, take helm
+  f782 battery: solo Gun lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw: 1 to take the helm for the iron run. | Iron #2 / 10s cut
+    HUD: 1 to take the helm for the iron run. |  | Chart: Iron #2 / 10s cut
+  f782 EVA: solo Deck lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 10s cut
+    HUD: Reserve 84% · pressure rising · Patch Hull skin −8 · EVA OK | EVA · 30 s • 2 to refill | Chart: Iron #2 / 10s cut
+  PASS station and EVA precedence
+  f1222 disabled at port: solo Helm lock=-1 (82.6m) nav=0 v=22.5 mine=0
+    raw:  | 
+    HUD:  | Disabled • check repairs
+  PASS no docking while disabled
+  f1801 drive online, captain outside: solo Deck lock=-1 (74.9m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / dock locked 13s
+    HUD: Reserve 84% · Patch Hull skin −8 · EVA OK | EVA · 11 s • 2 to refill | Chart: Anchorage / dock locked 13s
+  f1801 port combat timer: solo Helm lock=-1 (74.9m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / dock locked 13s
+    HUD: Stay near Anchorage until the combat lock clears. | Port closed until combat ends | Chart: Anchorage / dock locked 13s
+  PASS repaired host still respects suit and combat lock
+  f2183 lock ended: solo Helm lock=-1 (74.9m) nav=0 v=0.0 mine=0
+    raw: O to dock and collect the Iron run payment. | Anchorage / Dock now
+    HUD: O to dock and collect the Iron run payment. |  | Chart: Anchorage / Dock now
+  PASS successful serviced delivery after repairs
+
+RaidOre
+  f51 signed Iron run during raid: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+    HUD: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk |  | Chart: Iron #2 / ETA ~3s / tailwind / 10s cut / gun risk
+  PASS an explicit ore lock and active contract do not trigger a competing boarding order
+  f229 AI competing during post-port grace, owner=34: solo Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #32 / ETA ~17s / headwind / 10s cut / intercept risk
+    HUD: #2 claimed / replot Iron #32 / intercept risk |  | Chart: #2 claimed / replot Iron #32 / intercept risk
+  PASS AI-owned iron not recommended for cutting
+  f81 raid, at iron: solo Helm lock=2 (42.5m) nav=0 v=7.9 mine=0
+    raw:  | Iron #2 / 10s cut / intercept risk
+    HUD: Iron #2 / 10s cut / intercept risk |  | Chart: Iron #2 / 10s cut / intercept risk
+  PASS do not simultaneously order targeting a rival and mining
+  f381 raid with earned delivery: solo Helm lock=2 (39.7m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~5s / headwind / intercept risk
+    HUD: Anchorage / ETA ~5s / headwind / intercept risk |  | Chart: Anchorage / ETA ~5s / headwind / intercept risk
+  f381 raid, home course active: solo Helm lock=-1 (174.5m) nav=-1 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~5s / headwind / intercept risk
+    HUD: Anchorage / ETA ~5s / headwind / intercept risk |  | Chart: Anchorage / ETA ~5s / headwind / intercept risk
+  PASS do not push a fresh fight over an earned delivery
+  f529 can collect now: solo Helm lock=-1 (83.4m) nav=0 v=18.0 mine=0
+    raw:  | Anchorage / Dock now / intercept risk
+    HUD: Anchorage / Dock now / intercept risk |  | Chart: Anchorage / Dock now / intercept risk
+  PASS dock when eligible instead of targeting a rival
+
+RaidPrize
+  f0 prize contract: solo Helm lock=34 (160.5m) nav=0 v=0.0 mine=0
+    raw: Space to fire the storm lance once. Hold the broadside. | 
+    HUD: Space to fire the storm lance once. Hold the broadside. | 
+  f20 lance disabled hostile: solo Helm lock=34 (160.5m) nav=0 v=0.0 mine=0
+    raw: Enter to approach the disabled ship. Get inside 64 m. | 
+    HUD: Enter to approach the disabled ship. Get inside 64 m. | 
+  f106 boarding window: solo Helm lock=34 (63.6m) nav=34 v=46.7 mine=0
+    raw: B to board before their repair crew restores power. | 
+    HUD: B to board before their repair crew restores power. | 
+  f106 aboard: solo Boarding lock=34 (63.6m) nav=0 v=46.7 mine=0
+    raw: F to fire your sidearm at their captain. | 
+    HUD: F to fire your sidearm at their captain. | Boarding • 30 s
+  PASS prize raid: no ore distraction during disable, approach or boarding
+  f191 prize accepted: solo Helm lock=34 (47.2m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~4s / headwind / dock locked 32s
+    HUD:  | Prize secured
+  f191 prize assigned: solo Helm lock=34 (47.2m) nav=0 v=0.0 mine=0
+    raw:  | Anchorage / ETA ~4s / headwind / dock locked 32s
+    HUD: Anchorage / ETA ~4s / headwind / dock locked 32s |  | Trade: Anchorage / ETA ~4s / headwind / dock locked 32s
+  PASS after successful prize the mentor stands down and navigator requests collection
+
+DeadRock
+  f51 fixture: zero worth: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~14s / headwind / 10s cut
+    HUD: Choose Iron · 32 under Deposits on the Chart. |  | Chart: Iron #32 / ETA ~14s / headwind / select / 10s cut
+  f132 zero-value rock in reach: solo Helm lock=2 (42.5m) nav=0 v=7.8 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~17s / headwind / 10s cut
+    HUD: Choose Iron · 32 under Deposits on the Chart. |  | Chart: Iron #32 / ETA ~17s / headwind / select / 10s cut
+  zero-value cut: cargo=0, contract progress=1
+  PASS do not point at a worthless rock
+  f51 fixture: below flight floor: solo Helm lock=2 (332.1m) nav=0 v=0.0 mine=0
+    raw: Choose Iron · 32 under Deposits on the Chart. | Iron #32 / ETA ~14s / headwind / 10s cut
+    HUD: Choose Iron · 32 under Deposits on the Chart. |  | Chart: Iron #32 / ETA ~14s / headwind / select / 10s cut
+  f1851 after 60s at minimum altitude: solo Helm lock=2 (127.1m) nav=2 v=0.0 mine=0
+    raw: Chart: select Iron #32 and replot for the Iron run. | Unavailable / replot Iron #32
+    HUD: Chart: select Iron #32 and replot for the Iron run. |  | Chart: Unavailable / replot Iron #32
+  radius=1060.0, floor=1060, height gap=-120.0
+  PASS mentor excludes out-of-shell deposits that the navigator rejects
+
+Reopen
+  f51 fixture: all iron cooling: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw: No free iron yet. Check the Chart when a deposit reopens. | 
+    HUD: No free iron yet. Check the Chart when a deposit reopens. | 
+  PASS neither adviser sends the player to a depleted rock
+  f81 first iron reopens under a gold lock: solo Helm lock=33 (214.0m) nav=0 v=0.0 mine=0
+    raw: N to select the nearest deposit: iron. | Iron #2 / ETA ~3s / tailwind / 10s cut
+    HUD: N to select the nearest deposit: iron. | 
+  PASS both recognize the reopened iron
+  f460 real 90s cooldown after cut: solo Helm lock=2 (36.7m) nav=0 v=0.0 mine=0
+    raw: P to sail back to Anchorage. | Anchorage / ETA ~5s / headwind
+    HUD: P to sail back to Anchorage. | 
+  PASS reopened iron can be cut and paid
+
+Suit
+  f1029 deck, nearly empty suit: solo Deck lock=2 (38.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 2 refill / 10s cut
+    HUD: Suit low · 2 refill | EVA · 1 s • 2 to refill | Chart: Iron #2 / 2 refill / 10s cut
+  f1314 waited for the recommended cut: solo Helm lock=2 (38.7m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD:  | Medbay · 11 s
+  hp=0.0, contract progress=0
+  PASS do not start a cut the suit cannot survive
+  f1644 back at the helm: solo Helm lock=2 (38.7m) nav=0 v=0.0 mine=0
+    raw: M to mine iron. Keep the ship still. | Iron #2 / If locked: Mine now / 10s cut
+    HUD: M to mine iron. Keep the ship still. | 
+  PASS ready again after medbay
+
+AirBudget
+  f3591 reserve 7.0, 10s cut: solo Helm lock=2 (46.7m) nav=0 v=0.0 mine=0
+    raw:  | Iron #2 / 10s cut / air risk
+    HUD: Reserve 8s · Hull seal 19s · too late · try docking | 1 air leak • R to repair | Trade: Iron #2 / 10s cut / air risk
+  PASS air warning anticipates depletion during the cut
+  f3844 cut outcome: solo Helm lock=2 (46.7m) nav=0 v=0.0 mine=0
+    raw:  | 
+    HUD:  | Air depleted • ship lost
+  PASS replace a fatal Mine now imperative with the air warning
+  f3736 control: home instead; reserve 2.97: solo Helm lock=-1 (98.6m) nav=-1 v=36.4 mine=0
+    raw:  | Anchorage / Dock now
+    HUD: Reserve 3s · Hull seal 19s · too late · try docking | 1 air leak • R to repair | Trade: Anchorage / Dock now
+  PASS identical starting point, P then O saves the ship and keeps the pending job
+
+GraceWindow
+  f313 3.2s immunity left before 10s cut: shared Helm lock=2 (42.5m) nav=0 v=7.8 mine=0
+    raw:  | Iron #2 / 10s cut / gun risk
+    HUD: Iron #2 / 10s cut / gun risk |  | Chart: Iron #2 / 10s cut / gun risk
+  f413 grace expired during cut: shared Helm lock=2 (39.7m) nav=0 v=0.0 mine=2
+    raw:  | Iron #2 / cutting / 7s left / intercept risk
+    HUD: Iron #2 / cutting / 7s left / intercept risk | Extracting • stay within 54 m | Chart: Iron #2 / cutting / 7s left / intercept risk
+  PASS warn before a stationary cut outlasts own protection, not just after expiry
+
+Gold
+  f51 gold job, N selected nearest iron: solo Helm lock=2 (137.5m) nav=0 v=0.0 mine=0
+    raw:  | Gold #33 / ETA ~6s / headwind / 20s cut
+    HUD: Gold #33 / ETA ~6s / headwind / select / 20s cut |  | Chart: Gold #33 / ETA ~6s / headwind / select / 20s cut
+  PASS gold job not replaced by iron tutorial
+  f227 gold in range: solo Helm lock=33 (40.7m) nav=0 v=7.7 mine=0
+    raw:  | Gold #33 / If locked: Mine now / 20s cut
+    HUD: Gold #33 / Mine now / 20s cut |  | Chart: Gold #33 / Mine now / 20s cut
+  PASS explicit gold lock and successful harvest
+  f1098 gold return: solo Helm lock=-1 (71.8m) nav=0 v=5.8 mine=0
+    raw:  | Anchorage / Dock now
+    HUD: Anchorage / Dock now |  | Chart: Anchorage / Dock now
+  PASS gold delivery paid in full
+
+Cases=16, checks passed=62, failed=0, setup/errors=0
+exit=0
+$ dotnet build Convoy.csproj --disable-build-servers -c Release -v:q -p:NuGetAudit=false -p:UseSharedCompilation=false -p:UseAppHost=false --configfile D:\space pirates\Evidence\HandsAtWork\sandbox-4485dq7t\snapshot\NuGet.Config
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.58
+exit=0
+$ dotnet bin/Release/net8.0/Convoy.dll
+
+--- Rotating crews ---
+f   63 | All signed: Take a prize
+f  108 | #34 Silk Knife 109.4m Ion drive Storm lance
+f  249 | Two crews Ash+Cedar #1, Birch+Dune #34. Holds 160/0, prize progress 1/1/1/0
+f  249 | Birch under orders: Flagship orders; P: Flagship course • ask the flagship to release your helm
+f  378 | Pre-service: Port closed until combat ends / Port closed until combat ends
+f 1209 | Setup (Ash/Birch/Cedar/Dune) NPC hold 55 + first capture 105 -> shares 80/0/80/0; contracts 175/175/175/0; balances 505/425/505/250
+f 1266 | All signed: Gold run
+f 1272 | Cedar on #1: Gold #6 / ETA ~26s / tailwind / 50s cut / gun risk; Birch+Dune defend vs #35 Shearwater
+f 2088 | Cedar started #6: 50s / 314 cr
+f 2133 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #6: 'Already claimed by another crew • N for fresh ore'
+f 2523 | Salvaged Shearwater during cut: NPC cargo/gold 110/0 -> #34 +53 salvage, #1 +0
+f 3588 | #6 Active: miner hull/air 94.24/83.18; escort 100.00/100.00; incoming 5, escort lance/round/field/deflections 2/5/3/3
+f 3588 | Holds Ash/Birch 314/53; Gold progress Ash/Birch/Cedar/Dune 1/0/1/0; wallets unchanged
+f 3594 | Dune on #34: Gold #3 / ETA ~19s / headwind / 20s cut; Ash+Cedar defend vs #36 Secondhand Ghost
+f 4161 | Dune started #3: 20s / 185 cr
+f 4206 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #3: 'Already claimed by another crew • N for fresh ore'
+f 4332 | Salvaged Secondhand Ghost during cut: NPC cargo/gold 0/185 -> #1 +72 salvage, #34 +0
+f 4761 | #3 Active: miner hull/air 100.00/100.00; escort 100.00/83.18; incoming 1, escort lance/round/field/deflections 1/6/1/1
+f 4761 | Holds Ash/Birch 386/238; Gold progress Ash/Birch/Cedar/Dune 1/1/1/1; wallets unchanged
+f 4761 | Ash alongside with 386 in hold. J: tab,target,command,pick; U: ore,course,home
+f 4761 | Birch alongside with 238 in hold. J: tab,break,pick; U: ore,course,home
+f 4761 | Cedar alongside with 386 in hold. J: tab,mutiny,pick; U: ore
+f 4761 | Dune alongside with 238 in hold. J: tab,mutiny,pick; U: ore
+f 5070 | At port: A/B 97.1/74.0m; combat 6.8/0.0s; O: Port closed until combat ends
+f 5073 | #34 Birch: Your share 119 · Contract 175 cr; wallet 425 -> 719 (+294)
+f 5073 | #34 Dune: Your share 119 · Contract 175 cr; wallet 250 -> 544 (+294)
+f 5073 | Anchorage • repairs and supplies • +119 cr
+f 5277 | #1 Ash: Your share 193 · Contract 175 cr; wallet 505 -> 873 (+368)
+f 5277 | #1 Cedar: Your share 193 · Contract 175 cr; wallet 505 -> 873 (+368)
+f 5277 | Anchorage • repairs and supplies • +193 cr
+f 5283 | Empty redock, no additional pay: 873/719/873/544
+f 5382 | Plating -110 / coils -165 / suit -85 / suit -85; balances 763/554/788/459
+f 5424 | All signed: Iron run
+f 5430 | Both hulls underway on fresh Iron run #2, four active contracts
+PASS Rotating crews
+
+--- Dedicated guard ---
+f   63 | All signed: Take a prize
+f  108 | #34 Silk Knife 109.4m Ion drive Storm lance
+f  249 | Two crews Ash+Cedar #1, Birch+Dune #34. Holds 160/0, prize progress 1/1/1/0
+f  249 | Birch under orders: Flagship orders; P: Flagship course • ask the flagship to release your helm
+f  378 | Pre-service: Port closed until combat ends / Port closed until combat ends
+f 1209 | Setup (Ash/Birch/Cedar/Dune) NPC hold 55 + first capture 105 -> shares 80/0/80/0; contracts 175/175/175/0; balances 505/425/505/250
+f 1266 | All signed: Gold run
+f 1272 | Cedar on #1: Gold #6 / ETA ~26s / tailwind / 50s cut / gun risk; Birch+Dune defend vs #35 Shearwater
+f 2088 | Cedar started #6: 50s / 314 cr
+f 2133 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #6: 'Already claimed by another crew • N for fresh ore'
+f 2523 | Salvaged Shearwater during cut: NPC cargo/gold 110/0 -> #34 +53 salvage, #1 +0
+f 3588 | #6 Active: miner hull/air 94.24/83.18; escort 100.00/100.00; incoming 5, escort lance/round/field/deflections 2/5/3/3
+f 3588 | Holds Ash/Birch 314/53; Gold progress Ash/Birch/Cedar/Dune 1/0/1/0; wallets unchanged
+f 3594 | Cedar on #1: Gold #3 / ETA ~20s / headwind / delivery due; Birch+Dune defend vs #36 Secondhand Ghost
+f 4194 | Cedar started #3: 20s / 185 cr
+f 4239 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #3: 'Already claimed by another crew • N for fresh ore'
+f 4752 | Salvaged Secondhand Ghost during cut: NPC cargo/gold 0/185 -> #34 +72 salvage, #1 +0
+f 4794 | #3 Active: miner hull/air 80.16/72.42; escort 94.24/95.66; incoming 5, escort lance/round/field/deflections 2/3/3/3
+f 4794 | Holds Ash/Birch 499/125; Gold progress Ash/Birch/Cedar/Dune 2/0/2/0; wallets unchanged
+f 4794 | Ash alongside with 499 in hold. J: tab,target,command,pick; U: ore,course,home
+f 4794 | Birch alongside with 125 in hold. J: tab,break,pick; U: ore,course,home
+f 4794 | Cedar alongside with 499 in hold. J: tab,mutiny,pick; U: ore
+f 4794 | Dune alongside with 125 in hold. J: tab,mutiny,pick; U: ore
+f 5103 | At port: A/B 97.0/74.0m; combat 8.8/20.3s; O: Port closed until combat ends
+f 5370 | #1 Ash: Your share 250 · Contract 175 cr; wallet 505 -> 930 (+425)
+f 5370 | #1 Cedar: Your share 249 · Contract 175 cr; wallet 505 -> 929 (+424)
+f 5370 | Anchorage • repairs and supplies • +249 cr
+f 5718 | #34 Birch: Your share 63 · Contract 0 cr; wallet 425 -> 488 (+63)
+f 5718 | #34 Dune: Your share 62 · Contract 0 cr; wallet 250 -> 312 (+62)
+f 5718 | Anchorage • repairs and supplies • +62 cr
+f 5724 | Empty redock, no additional pay: 930/488/929/312
+f 5778 | Birch at factor: Gold run • pending  | Signed • Gold run +175 cr; no new quest
+f 5778 | Dune at factor: Gold run • pending  | Signed • Gold run +175 cr; no new quest
+f 8415 | Recovery #30: Birch+Dune delivered 314, mining shares +157 and contract +175 each; Ash/Cedar +0; deltas 0/332/0/332
+f 8472 | All signed: Iron run
+PASS Dedicated guard
+
+--- Matched hold fire ---
+f   63 | All signed: Take a prize
+f  108 | #34 Silk Knife 109.4m Ion drive Storm lance
+f  249 | Two crews Ash+Cedar #1, Birch+Dune #34. Holds 160/0, prize progress 1/1/1/0
+f  249 | Birch under orders: Flagship orders; P: Flagship course • ask the flagship to release your helm
+f  378 | Pre-service: Port closed until combat ends / Port closed until combat ends
+f 1209 | Setup (Ash/Birch/Cedar/Dune) NPC hold 55 + first capture 105 -> shares 80/0/80/0; contracts 175/175/175/0; balances 505/425/505/250
+f 1266 | All signed: Gold run
+f 1272 | Cedar on #1: Gold #6 / ETA ~26s / tailwind / 50s cut / gun risk; Birch+Dune defend vs #35 Shearwater
+f 2088 | Cedar started #6: 50s / 314 cr
+f 2133 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #6: 'Already claimed by another crew • N for fresh ore'
+f 2523 | Salvaged Shearwater during cut: NPC cargo/gold 110/0 -> #34 +53 salvage, #1 +0
+f 3588 | #6 Active: miner hull/air 94.24/83.18; escort 100.00/100.00; incoming 5, escort lance/round/field/deflections 2/5/3/3
+f 3588 | Holds Ash/Birch 314/53; Gold progress Ash/Birch/Cedar/Dune 1/0/1/0; wallets unchanged
+f 3594 | Dune on #34: Gold #3 / ETA ~19s / headwind / 20s cut; Ash+Cedar defend vs #36 Secondhand Ghost
+f 4161 | Dune started #3: 20s / 185 cr
+f 4206 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #3: 'Already claimed by another crew • N for fresh ore'
+f 4539 | Missile on #34 f4488 -> f4538: Missile · Silk Knife • Hull hit; fields escort/target 0.0/0.0s
+f 4761 | #3 Hold: miner hull/air 74.40/90.32; escort 64.80/59.69; incoming 5, escort lance/round/field/deflections 0/0/0/0
+f 4761 | Holds Ash/Birch 314/238; Gold progress Ash/Birch/Cedar/Dune 1/1/1/1; wallets unchanged
+PASS Matched hold fire
+
+--- Matched one field ---
+f   63 | All signed: Take a prize
+f  108 | #34 Silk Knife 109.4m Ion drive Storm lance
+f  249 | Two crews Ash+Cedar #1, Birch+Dune #34. Holds 160/0, prize progress 1/1/1/0
+f  249 | Birch under orders: Flagship orders; P: Flagship course • ask the flagship to release your helm
+f  378 | Pre-service: Port closed until combat ends / Port closed until combat ends
+f 1209 | Setup (Ash/Birch/Cedar/Dune) NPC hold 55 + first capture 105 -> shares 80/0/80/0; contracts 175/175/175/0; balances 505/425/505/250
+f 1266 | All signed: Gold run
+f 1272 | Cedar on #1: Gold #6 / ETA ~26s / tailwind / 50s cut / gun risk; Birch+Dune defend vs #35 Shearwater
+f 2088 | Cedar started #6: 50s / 314 cr
+f 2133 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #6: 'Already claimed by another crew • N for fresh ore'
+f 2523 | Salvaged Shearwater during cut: NPC cargo/gold 110/0 -> #34 +53 salvage, #1 +0
+f 3588 | #6 Active: miner hull/air 94.24/83.18; escort 100.00/100.00; incoming 5, escort lance/round/field/deflections 2/5/3/3
+f 3588 | Holds Ash/Birch 314/53; Gold progress Ash/Birch/Cedar/Dune 1/0/1/0; wallets unchanged
+f 3594 | Dune on #34: Gold #3 / ETA ~19s / headwind / 20s cut; Ash+Cedar defend vs #36 Secondhand Ghost
+f 4161 | Dune started #3: 20s / 185 cr
+f 4206 | 24.0m separation: 'Friendly hull  /  T for next rival', fire/board refused. M on ally's #3: 'Already claimed by another crew • N for fresh ore'
+f 4491 | Cedar L only, cutter at 55%, gap 24.0m
+f 4530 | Missile on #34 f4488 -> f4530: Shot deflected; fields escort/target 2.3/0.0s
+f 4761 | #3 Field: miner hull/air 94.24/96.51; escort 64.80/59.69; incoming 5, escort lance/round/field/deflections 0/0/1/1
+f 4761 | Holds Ash/Birch 314/238; Gold progress Ash/Birch/Cedar/Dune 1/1/1/1; wallets unchanged
+PASS Matched one field
+PASS same #3 cut, miner hull at completion: hold 74.40 | one escort field 94.24 | active 100.00. Single L spared 19.84 hull.
+exit=0

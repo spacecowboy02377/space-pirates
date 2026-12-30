@@ -1,0 +1,98 @@
+{
+  "run": "20261229T084401.544185Z",
+  "completed": true,
+  "failures": [
+    "simultaneous starts: one owner, seven explicit refusals",
+    "pause retains lease even against a retry",
+    "independent process cannot bypass lease with fresh",
+    "acknowledged close releases design for immediate reuse"
+  ],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/red/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/red-leases-20261229T084401.544185Z/Saves",
+      "dll_sha256": "fab466030a033fabfacb4faa74efd15868cda335c667349d6a8fbacf1a63b9ef"
+    },
+    {
+      "event": "boot",
+      "pid": 52848,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:59579"
+    },
+    {
+      "event": "FAIL simultaneous starts: one owner, seven explicit refusals",
+      "owners": 8,
+      "messages": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "event": "FAIL pause retains lease even against a retry",
+      "status": ""
+    },
+    {
+      "event": "PASS other hull saves while original remains paused in space"
+    },
+    {
+      "event": "boot",
+      "pid": 32352,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:59634"
+    },
+    {
+      "event": "FAIL independent process cannot bypass lease with fresh",
+      "status": ""
+    },
+    {
+      "event": "child exited",
+      "pid": 32352,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "PASS killed owner releases lease with purchase intact",
+      "expected": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS start on another hull releases prior lease"
+    },
+    {
+      "event": "FAIL acknowledged close releases design for immediate reuse"
+    },
+    {
+      "event": "child exited",
+      "pid": 52848,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "page": "ce2603a8a1303bc22cfa3e62ae7cbf41d0a32380b0baed5d994b8a5746c39188",
+  "viewport": {
+    "width": 1000,
+    "height": 640
+  },
+  "offline": true,
+  "muted": true,
+  "loads": [
+    {
+      "id": "02",
+      "tier": "near",
+      "path": "Art/Shipyard/Web/02.glb",
+      "sha256": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "maps": 3,
+      "zones": {
+        "Bow": 24836,
+        "Hull": 18092,
+        "Stern": 62976,
+        "Keel": 2164,
+        "Drive": 6304,
+        "ForeSail": 11382,
+        "AftSail": 20100
+      },
+      "triangles": 145854
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "path": "Art/ShipLOD/Web/02.glb",
+      "sha256": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "maps": 4,
+      "zones": {
+        "Bow": 1564,
+        "Hull": 444,
+        "Stern": 1830,
+        "Keel": 198,
+        "Drive": 756,
+        "ForeSail": 2088,
+        "AftSail": 3716
+      },
+      "triangles": 10596
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "path": "Art/ShipLOD/Web/05.glb",
+      "sha256": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "maps": 3,
+      "zones": {
+        "Bow": 1800,
+        "Hull": 568,
+        "Stern": 1682,
+        "Keel": 648,
+        "Drive": 820,
+        "ForeSail": 2124,
+        "AftSail": 2774
+      },
+      "triangles": 10416
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "path": "Art/Shipyard/Web/05.glb",
+      "sha256": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "maps": 2,
+      "zones": {
+        "Bow": 27808,
+        "Hull": 20828,
+        "Stern": 41576,
+        "Keel": 8180,
+        "Drive": 6832,
+        "ForeSail": 11528,
+        "AftSail": 14228
+      },
+      "triangles": 130980
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "path": "Art/Shipyard/Web/10.glb",
+      "sha256": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "maps": 2,
+      "zones": {
+        "Bow": 30732,
+        "Hull": 20628,
+        "Stern": 75686,
+        "Keel": 2164,
+        "Drive": 6716,
+        "ForeSail": 10884,
+        "AftSail": 10930
+      },
+      "triangles": 157740
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "path": "Art/ShipLOD/Web/10.glb",
+      "sha256": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "maps": 3,
+      "zones": {
+        "Bow": 2562,
+        "Hull": 700,
+        "Stern": 2280,
+        "Keel": 212,
+        "Drive": 784,
+        "ForeSail": 1976,
+        "AftSail": 2114
+      },
+      "triangles": 10628
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "path": "Art/ShipLOD/Web/24.glb",
+      "sha256": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "maps": 3,
+      "zones": {
+        "Bow": 1930,
+        "Hull": 488,
+        "Stern": 1994,
+        "Keel": 264,
+        "Drive": 204,
+        "ForeSail": 3184,
+        "AftSail": 3816
+      },
+      "triangles": 11880
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "path": "Art/Shipyard/Web/24.glb",
+      "sha256": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "maps": 2,
+      "zones": {
+        "Bow": 26416,
+        "Hull": 18404,
+        "Stern": 73608,
+        "Keel": 4516,
+        "Drive": 1152,
+        "ForeSail": 19658,
+        "AftSail": 23448
+      },
+      "triangles": 167202
+    }
+  ],
+  "requests": [
+    "file:///D:/space%20pirates/Art/Drydock/Drydock.html"
+  ],
+  "errors": [],
+  "images": [
+    {
+      "name": "02-near",
+      "sha256": "0a377a361f70e09ccff5f9ac9f55b5c9f1f478371c69cd203ad5b76a24ea1ac1"
+    },
+    {
+      "name": "02-ForeSail",
+      "sha256": "4dfe13183207e94aed65687c4e847d885451986f6c0c1bcc1e62cb308129f473"
+    },
+    {
+      "name": "02-far",
+      "sha256": "912f82000367c08f9f79399a0d5d5bc0d4236634c3c9a16cbc91a2274eb6d36c"
+    },
+    {
+      "name": "05-far",
+      "sha256": "491f3bb6f1020feaf17585f9e2197bf28a7835b2011aebb414aefc41d7d787b1"
+    },
+    {
+      "name": "05-near",
+      "sha256": "56c5cca9b923922ed168f7631b6440fa400038a3d541641366079d03de5094f4"
+    },
+    {
+      "name": "10-near",
+      "sha256": "3a33af7f015f718bddf980b250e2d75b45a6d7dc99d9a7a08480b7206a84fc89"
+    },
+    {
+      "name": "10-far",
+      "sha256": "5d0d119a437db98b3a3b3c6bece20006416492c6585f455b6676df93c11af6e2"
+    },
+    {
+      "name": "24-far",
+      "sha256": "dec403624f3b12070601899cb281fab20333b9a9b1aad9b07d8a3943bb26e55a"
+    },
+    {
+      "name": "24-near",
+      "sha256": "0199b4e56755baffb8865365abe3d1cbfdd0e6d817d036505444607de687a16e"
+    },
+    {
+      "name": "24-Drive",
+      "sha256": "e169dd5879e16b8548990ddc630c2cd90725ed363f4b8a3a7884c8bb2c0346a4"
+    },
+    {
+      "name": "24-wire",
+      "sha256": "10dd3bc55b8212758fc062e51d458e097c5fc605f26d0d11f1baaada1e9a2231"
+    },
+    {
+      "name": "02-compare-profile",
+      "sha256": "7dfda6d32f2de276078c01e2e95e5ebba4cee9edc6742b1e6b3b3d64b0ab1181"
+    },
+    {
+      "name": "05-compare-profile",
+      "sha256": "3161d1ecf5644be7ae31370be0a4fabf85ea77e0c77cdaa7676f2d4c415af09e"
+    },
+    {
+      "name": "10-compare-profile",
+      "sha256": "aa1a74ea466537bb7efd43fa65f20c829d91f4ca441520133bc997b0ca15daff"
+    },
+    {
+      "name": "24-compare-profile",
+      "sha256": "669a22a6435c9eaed37d586e206f122823901477601c3de92c8e668c265f2f73"
+    },
+    {
+      "name": "24-compare-stern",
+      "sha256": "6d28427d4c70021a1f8f280d6477bee1eb4e7ac78023bd34ca4219b40f0cc67d"
+    },
+    {
+      "name": "sources",
+      "sha256": "a29586dda77bf3af52d5e716adc4514192c6702e681725830cbe1ec92403f1f3"
+    },
+    {
+      "name": "24-Drive-wire",
+      "sha256": "e183df5027fd7955e64d87d485c6209c83e05d08f221658cfa31f1ebfc177ae6"
+    },
+    {
+      "name": "compact",
+      "sha256": "7d11cdc6628cfa15d00633b47d813b80d0665147dc5cb739ac860da8c4c4e882"
+    }
+  ],
+  "browser": "159.0.8154.113",
+  "groups": [
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "Bow",
+      "rendered": 24836
+    },
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "Hull",
+      "rendered": 18092
+    },
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "Stern",
+      "rendered": 62976
+    },
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "Keel",
+      "rendered": 2164
+    },
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "Drive",
+      "rendered": 6304
+    },
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "ForeSail",
+      "rendered": 11382
+    },
+    {
+      "id": "02",
+      "tier": "near",
+      "zone": "AftSail",
+      "rendered": 20100
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "Bow",
+      "rendered": 1564
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "Hull",
+      "rendered": 444
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "Stern",
+      "rendered": 1830
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "Keel",
+      "rendered": 198
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "Drive",
+      "rendered": 756
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "ForeSail",
+      "rendered": 2088
+    },
+    {
+      "id": "02",
+      "tier": "far",
+      "zone": "AftSail",
+      "rendered": 3716
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "Bow",
+      "rendered": 1800
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "Hull",
+      "rendered": 568
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "Stern",
+      "rendered": 1682
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "Keel",
+      "rendered": 648
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "Drive",
+      "rendered": 820
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "ForeSail",
+      "rendered": 2124
+    },
+    {
+      "id": "05",
+      "tier": "far",
+      "zone": "AftSail",
+      "rendered": 2774
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "Bow",
+      "rendered": 27808
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "Hull",
+      "rendered": 20828
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "Stern",
+      "rendered": 41576
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "Keel",
+      "rendered": 8180
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "Drive",
+      "rendered": 6832
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "ForeSail",
+      "rendered": 11528
+    },
+    {
+      "id": "05",
+      "tier": "near",
+      "zone": "AftSail",
+      "rendered": 14228
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "Bow",
+      "rendered": 30732
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "Hull",
+      "rendered": 20628
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "Stern",
+      "rendered": 75686
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "Keel",
+      "rendered": 2164
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "Drive",
+      "rendered": 6716
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "ForeSail",
+      "rendered": 10884
+    },
+    {
+      "id": "10",
+      "tier": "near",
+      "zone": "AftSail",
+      "rendered": 10930
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "Bow",
+      "rendered": 2562
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "Hull",
+      "rendered": 700
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "Stern",
+      "rendered": 2280
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "Keel",
+      "rendered": 212
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "Drive",
+      "rendered": 784
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "ForeSail",
+      "rendered": 1976
+    },
+    {
+      "id": "10",
+      "tier": "far",
+      "zone": "AftSail",
+      "rendered": 2114
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "Bow",
+      "rendered": 1930
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "Hull",
+      "rendered": 488
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "Stern",
+      "rendered": 1994
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "Keel",
+      "rendered": 264
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "Drive",
+      "rendered": 204
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "ForeSail",
+      "rendered": 3184
+    },
+    {
+      "id": "24",
+      "tier": "far",
+      "zone": "AftSail",
+      "rendered": 3816
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "Bow",
+      "rendered": 26416
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "Hull",
+      "rendered": 18404
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "Stern",
+      "rendered": 73608
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "Keel",
+      "rendered": 4516
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "Drive",
+      "rendered": 1152
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "ForeSail",
+      "rendered": 19658
+    },
+    {
+      "id": "24",
+      "tier": "near",
+      "zone": "AftSail",
+      "rendered": 23448
+    }
+  ],
+  "downloads": [
+    {
+      "name": "Art/ShipLOD/Web/02.glb",
+      "filename": "02-far.glb",
+      "sha256": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662"
+    },
+    {
+      "name": "Art/ShipLOD/Web/05.glb",
+      "filename": "05-far.glb",
+      "sha256": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11"
+    },
+    {
+      "name": "Art/ShipLOD/Web/10.glb",
+      "filename": "10-far.glb",
+      "sha256": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb"
+    },
+    {
+      "name": "Art/ShipLOD/Web/24.glb",
+      "filename": "24-far.glb",
+      "sha256": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5"
+    },
+    {
+      "name": "Art/Shipyard/Source/02.blend",
+      "filename": "02.blend",
+      "sha256": "8429ce3b29e69dad101c58258d665325ee228bbc8aedb59d297b0abdad034e78"
+    },
+    {
+      "name": "Art/Shipyard/Web/02.glb",
+      "filename": "02-near.glb",
+      "sha256": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621"
+    },
+    {
+      "name": "Art/Locked/02_keelwing/top.jpg",
+      "filename": "02-Overhead.jpg",
+      "sha256": "0dd83b06ab96c90533f6979ee770b70503b816232f45c05a2453365e3294e50e"
+    },
+    {
+      "name": "Art/Shipyard/Source/05.blend",
+      "filename": "05.blend",
+      "sha256": "ba126aa33dc135f253a25f00aacd63e4ed96a924b93cab3ca84bc075000e7933"
+    },
+    {
+      "name": "Art/Shipyard/Web/05.glb",
+      "filename": "05-near.glb",
+      "sha256": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778"
+    },
+    {
+      "name": "Art/Locked/05_silk_knife/top.jpg",
+      "filename": "05-Overhead.jpg",
+      "sha256": "1152efe434ca7392d8292e0bb773ba52b7bf9fe021fdb9d2dfa38b3be1a92e37"
+    },
+    {
+      "name": "Art/Shipyard/Source/10.blend",
+      "filename": "10.blend",
+      "sha256": "c8d471c7d68c8dbccb2638cc8cf96cc69f1eddf43b827af52df10de403d89f7c"
+    },
+    {
+      "name": "Art/Shipyard/Web/10.glb",
+      "filename": "10-near.glb",
+      "sha256": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872"
+    },
+    {
+      "name": "Art/Locked/10_shearwater/top.jpg",
+      "filename": "10-Overhead.jpg",
+      "sha256": "82d2034f3ea5e8eeaf7f072312a00e8f3dbbdc517094ade37a4ed7fbcc9dcff4"
+    },
+    {
+      "name": "Art/Shipyard/Source/24.blend",
+      "filename": "24.blend",
+      "sha256": "3175f99b235e4f0cd34b1e701a305f3f798966e430cf18e2df4311ddf94e3f85"
+    },
+    {
+      "name": "Art/Shipyard/Web/24.glb",
+      "filename": "24-near.glb",
+      "sha256": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2"
+    },
+    {
+      "name": "Art/Locked/24_secondhand_ghost/Overhead.jpg",
+      "filename": "24-Overhead.jpg",
+      "sha256": "cf8ffb982fdca03ed1c3ff4e80f1b66832713ddc7079ad79cfa5a415ae66cf93"
+    },
+    {
+      "name": "Art/Drydock/Drydock-source.zip",
+      "filename": "Drydock-source.zip",
+      "sha256": "2ec13c5f6404e2d1f010a2c2fdf9a9c5a04580ab2e3cab98e778efa2044bc76e"
+    }
+  ],
+  "renders": [
+    {
+      "id": "02",
+      "name": "02-render.png",
+      "sha256": "a6f36dbb7d0215477fcaac4513d9833772642a0fc341683119ede7cd4ffd97a3",
+      "opaque": 57523,
+      "empty": 243081,
+      "clipped": 0,
+      "width": 736,
+      "height": 415
+    },
+    {
+      "id": "05",
+      "name": "05-render.png",
+      "sha256": "cdf8924740234045503aeeae000e976c3e7a4c1c7a24dcbd7374503b292f1ede",
+      "opaque": 60969,
+      "empty": 236849,
+      "clipped": 0,
+      "width": 736,
+      "height": 415
+    },
+    {
+      "id": "10",
+      "name": "10-render.png",
+      "sha256": "72f8388cad79c42d8be78e24013a2634a973d6d8b65eabd1a6127d5e826308b4",
+      "opaque": 48585,
+      "empty": 248073,
+      "clipped": 0,
+      "width": 736,
+      "height": 415
+    },
+    {
+      "id": "24",
+      "name": "24-render.png",
+      "sha256": "a71f54560fcefb66cc817d64eb6bbfa8c2b8fdae1f199e0cbc17f08ae2810c6c",
+      "opaque": 55443,
+      "empty": 244640,
+      "clipped": 0,
+      "width": 736,
+      "height": 415
+    }
+  ],
+  "inputs": [
+    "turntable",
+    "wireframe",
+    "drag",
+    "wheel",
+    "pan",
+    "stable tier swap",
+    "reset",
+    "keyboard switch",
+    "double-click pick",
+    "escape",
+    "compare",
+    "preset views",
+    "reference enlargement",
+    "credits",
+    "shortcuts",
+    "last selection wins"
+  ],
+  "comparisons": [
+    {
+      "id": "02",
+      "view": "Quarter",
+      "art": "Art/Locked/02_keelwing/Concept.jpg",
+      "camera": "95.1259,36.3230,56.0518,-0.0043,10.6379,2.7789"
+    },
+    {
+      "id": "02",
+      "view": "Profile",
+      "art": "Art/Locked/02_keelwing/profile.jpg",
+      "camera": "120.8886,10.6379,2.7789,-0.0043,10.6379,2.7789"
+    },
+    {
+      "id": "02",
+      "view": "Bow",
+      "art": "Art/Locked/02_keelwing/front.jpg",
+      "camera": "-0.0043,10.6379,75.5859,-0.0043,10.6379,2.7789"
+    },
+    {
+      "id": "02",
+      "view": "Stern",
+      "art": "Art/Locked/02_keelwing/stern.jpg",
+      "camera": "-0.0043,10.6379,-87.0254,-0.0043,10.6379,2.7789"
+    },
+    {
+      "id": "02",
+      "view": "Overhead",
+      "art": "Art/Locked/02_keelwing/top.jpg",
+      "camera": "-0.0043,110.0776,2.7779,-0.0043,10.6379,2.7789"
+    },
+    {
+      "id": "05",
+      "view": "Quarter",
+      "art": "Art/Locked/05_silk_knife/Concept.jpg",
+      "camera": "93.5421,36.4830,52.8376,-0.0907,11.2022,0.4032"
+    },
+    {
+      "id": "05",
+      "view": "Profile",
+      "art": "Art/Locked/05_silk_knife/profile.jpg",
+      "camera": "117.5469,11.2022,0.4032,-0.0907,11.2022,0.4032"
+    },
+    {
+      "id": "05",
+      "view": "Bow",
+      "art": "Art/Locked/05_silk_knife/front.jpg",
+      "camera": "-0.0907,11.2022,75.0427,-0.0907,11.2022,0.4032"
+    },
+    {
+      "id": "05",
+      "view": "Stern",
+      "art": "Art/Locked/05_silk_knife/stern.jpg",
+      "camera": "-0.0907,11.2022,-76.9829,-0.0907,11.2022,0.4032"
+    },
+    {
+      "id": "05",
+      "view": "Overhead",
+      "art": "Art/Locked/05_silk_knife/top.jpg",
+      "camera": "-0.0907,106.6923,0.4022,-0.0907,11.2022,0.4032"
+    },
+    {
+      "id": "10",
+      "view": "Quarter",
+      "art": "Art/Locked/10_shearwater/Concept.jpg",
+      "camera": "115.1485,41.1824,72.2200,0.0501,10.1058,7.7648"
+    },
+    {
+      "id": "10",
+      "view": "Profile",
+      "art": "Art/Locked/10_shearwater/profile.jpg",
+      "camera": "144.9583,10.1058,7.7648,0.0501,10.1058,7.7648"
+    },
+    {
+      "id": "10",
+      "view": "Bow",
+      "art": "Art/Locked/10_shearwater/front.jpg",
+      "camera": "0.0501,10.1058,68.8810,0.0501,10.1058,7.7648"
+    },
+    {
+      "id": "10",
+      "view": "Stern",
+      "art": "Art/Locked/10_shearwater/stern.jpg",
+      "camera": "0.0501,10.1058,-74.3872,0.0501,10.1058,7.7648"
+    },
+    {
+      "id": "10",
+      "view": "Overhead",
+      "art": "Art/Locked/10_shearwater/top.jpg",
+      "camera": "0.0501,127.0022,7.7637,0.0501,10.1058,7.7648"
+    },
+    {
+      "id": "24",
+      "view": "Quarter",
+      "art": "Art/Locked/24_secondhand_ghost/Concept.jpg",
+      "camera": "-90.5138,36.7927,-51.7743,0.6411,12.1809,1.0956"
+    },
+    {
+      "id": "24",
+      "view": "Profile",
+      "art": "Art/Locked/24_secondhand_ghost/Broadside.jpg",
+      "camera": "-112.0653,12.1809,1.0956,0.6411,12.1809,1.0956"
+    },
+    {
+      "id": "24",
+      "view": "Bow",
+      "art": "Art/Locked/24_secondhand_ghost/Bow.jpg",
+      "camera": "0.6411,12.1809,81.4240,0.6411,12.1809,1.0956"
+    },
+    {
+      "id": "24",
+      "view": "Stern",
+      "art": "Art/Locked/24_secondhand_ghost/Stern.jpg",
+      "camera": "0.6411,12.1809,-86.5632,0.6411,12.1809,1.0956"
+    },
+    {
+      "id": "24",
+      "view": "Overhead",
+      "art": "Art/Locked/24_secondhand_ghost/Overhead.jpg",
+      "camera": "0.6411,101.7840,1.0947,0.6411,12.1809,1.0956"
+    }
+  ],
+  "wire": {
+    "visible": 62189,
+    "peak": 1656
+  },
+  "pass": true
+}

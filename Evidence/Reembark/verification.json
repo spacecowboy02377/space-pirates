@@ -1,0 +1,3209 @@
+{
+  "hashes": {
+    "stock": "d79d6c4c5d42334aead7dfdc858964bd4f518b1df8daf41fde5acff01ee329aa",
+    "proposal": "87bfa9af5f5ee0650c8a9edf1e80c2973527d3f034d69ecd59604b137cde35f8",
+    "lists": "3049d4c377243ec5a6125e2a54d71a2d2572c16b4088909113bf8dc3005161f0",
+    "dll": "04e4fd5bc47ee893a31d131c0b89ad32993d33707c757403cbe871db4b9c7624",
+    "diff": "ffc3857b42b295791e247b41b93e1d050f1f616c68d42a07508a1cbbafd638d2",
+    "archive": "6a4894e1c20ae5278cbea72086ccc57dd16e56554934304c0bce71c44bdf19cc",
+    "probe": "00559797ce026864c644dc2cf6e6aee7a0aa59cd0ac084e1652959155902c0de",
+    "fxProbe": "16ad9285f1d9a50338a0951ca82e586b8f52de14e247588ae052b8e02963d68a"
+  },
+  "browser": "159.0.8154.113",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": {
+    "stock": {
+      "input": "stock",
+      "launches": 60,
+      "worlds": 50,
+      "warmup": 2,
+      "measured": 48,
+      "packets": 580,
+      "priorAlive": 0,
+      "menuRetained": 60,
+      "timerPeak": 28,
+      "timerFired": 60,
+      "timerCleared": 0,
+      "pendingAtExit": 60,
+      "idleWorld": {
+        "packet": true,
+        "hand": true,
+        "ship": true,
+        "home": true,
+        "fleet": 2,
+        "people": 1,
+        "lodes": 10,
+        "bodies": 0,
+        "poseBank": 2,
+        "scars": 1,
+        "sparks": 98,
+        "particles": 98,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": true,
+        "breach": true,
+        "grapnels": false,
+        "cutter": 1,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 31,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 273,
+          "texture": 56,
+          "program": 43,
+          "references": 328,
+          "glTextures": 60,
+          "glPrograms": 43,
+          "glBuffers": 1136,
+          "vaos": 315,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12000032,
+              12611048
+            ],
+            "delta": 611016
+          },
+          "backingBytes": {
+            "range": [
+              116515480,
+              116515481
+            ],
+            "delta": 1
+          },
+          "launchTimers": {
+            "range": [
+              13,
+              26
+            ],
+            "delta": 12
+          },
+          "watchedAlive": {
+            "range": [
+              48,
+              48
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 268,
+          "texture": 56,
+          "program": 43,
+          "references": 325,
+          "glTextures": 60,
+          "glPrograms": 43,
+          "glBuffers": 1114,
+          "vaos": 308,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12093460,
+              12680184
+            ],
+            "delta": 586724
+          },
+          "backingBytes": {
+            "range": [
+              116453390,
+              116453435
+            ],
+            "delta": 2
+          },
+          "launchTimers": {
+            "range": [
+              14,
+              26
+            ],
+            "delta": 12
+          },
+          "watchedAlive": {
+            "range": [
+              55,
+              55
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 262,
+          "texture": 56,
+          "program": 42,
+          "references": 323,
+          "glTextures": 60,
+          "glPrograms": 42,
+          "glBuffers": 1086,
+          "vaos": 304,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11903604,
+              12496408
+            ],
+            "delta": 592804
+          },
+          "backingBytes": {
+            "range": [
+              116065646,
+              116065648
+            ],
+            "delta": 2
+          },
+          "launchTimers": {
+            "range": [
+              15,
+              27
+            ],
+            "delta": 10
+          },
+          "watchedAlive": {
+            "range": [
+              30,
+              30
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 262,
+          "texture": 56,
+          "program": 42,
+          "references": 323,
+          "glTextures": 60,
+          "glPrograms": 42,
+          "glBuffers": 1086,
+          "vaos": 302,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11943732,
+              12465124
+            ],
+            "delta": 521392
+          },
+          "backingBytes": {
+            "range": [
+              116065646,
+              116065648
+            ],
+            "delta": 2
+          },
+          "launchTimers": {
+            "range": [
+              16,
+              27
+            ],
+            "delta": 7
+          },
+          "watchedAlive": {
+            "range": [
+              38,
+              38
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 269,
+          "texture": 55,
+          "program": 42,
+          "references": 329,
+          "glTextures": 59,
+          "glPrograms": 42,
+          "glBuffers": 1116,
+          "vaos": 307,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12057356,
+              12531708
+            ],
+            "delta": 474352
+          },
+          "backingBytes": {
+            "range": [
+              116130172,
+              116130173
+            ],
+            "delta": 1
+          },
+          "launchTimers": {
+            "range": [
+              17,
+              28
+            ],
+            "delta": 5
+          },
+          "watchedAlive": {
+            "range": [
+              42,
+              42
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 280,
+          "texture": 59,
+          "program": 43,
+          "references": 337,
+          "glTextures": 63,
+          "glPrograms": 43,
+          "glBuffers": 1157,
+          "vaos": 323,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12335776,
+              12803332
+            ],
+            "delta": 467556
+          },
+          "backingBytes": {
+            "range": [
+              118746132,
+              118746133
+            ],
+            "delta": 1
+          },
+          "launchTimers": {
+            "range": [
+              18,
+              27
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              67,
+              67
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 570,
+      "market": 30,
+      "cabin": 40,
+      "heldMove": 100,
+      "witnesses": 2800,
+      "menusWithAttributes": 0,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 280,
+          "textures": 59,
+          "programs": 43,
+          "usedTimes": 337
+        },
+        "gl": {
+          "Texture": 63,
+          "Program": 43,
+          "Buffer": 1157,
+          "VertexArray": 323,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 12800216,
+          "totalSize": 14204928,
+          "embedderHeapUsedSize": 2581464,
+          "backingStorageSize": 118746421
+        },
+        "renderList": [
+          148,
+          7,
+          0
+        ]
+      },
+      "deadline": {
+        "armed": 2,
+        "afterCancel": 2,
+        "next": 3,
+        "elapsed": 18066.200000000186,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 3,
+          "cancelled": 0,
+          "peak": 3,
+          "draws": 32,
+          "frames": 2064
+        }
+      },
+      "tape": "852deb39898892bd0d722c72e38ccf006bdaeaabc3760fab4b1b2b62ff137a35",
+      "result": "143d9253a0c4536335bff11974671d38e83de6b6af8b625a80f5c027cb7b4a8f"
+    },
+    "sustained": {
+      "input": "stock",
+      "launches": 120,
+      "worlds": 100,
+      "warmup": 2,
+      "measured": 108,
+      "packets": 1160,
+      "priorAlive": 0,
+      "menuRetained": 120,
+      "timerPeak": 30,
+      "timerFired": 120,
+      "timerCleared": 0,
+      "pendingAtExit": 120,
+      "idleWorld": {
+        "packet": true,
+        "hand": true,
+        "ship": true,
+        "home": true,
+        "fleet": 2,
+        "people": 1,
+        "lodes": 10,
+        "bodies": 0,
+        "poseBank": 2,
+        "scars": 1,
+        "sparks": 170,
+        "particles": 170,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": true,
+        "breach": true,
+        "grapnels": false,
+        "cutter": 1,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 31,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 273,
+          "texture": 56,
+          "program": 43,
+          "references": 328,
+          "glTextures": 60,
+          "glPrograms": 43,
+          "glBuffers": 1136,
+          "vaos": 315,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11998104,
+              12898736
+            ],
+            "delta": 893712
+          },
+          "backingBytes": {
+            "range": [
+              116515480,
+              116515481
+            ],
+            "delta": 1
+          },
+          "launchTimers": {
+            "range": [
+              7,
+              29
+            ],
+            "delta": -6
+          },
+          "watchedAlive": {
+            "range": [
+              48,
+              48
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 268,
+          "texture": 56,
+          "program": 43,
+          "references": 325,
+          "glTextures": 60,
+          "glPrograms": 43,
+          "glBuffers": 1114,
+          "vaos": 308,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12087372,
+              12965656
+            ],
+            "delta": 878284
+          },
+          "backingBytes": {
+            "range": [
+              116453390,
+              116453437
+            ],
+            "delta": 47
+          },
+          "launchTimers": {
+            "range": [
+              8,
+              28
+            ],
+            "delta": -6
+          },
+          "watchedAlive": {
+            "range": [
+              55,
+              55
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 262,
+          "texture": 56,
+          "program": 42,
+          "references": 323,
+          "glTextures": 60,
+          "glPrograms": 42,
+          "glBuffers": 1086,
+          "vaos": 304,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11869328,
+              12728400
+            ],
+            "delta": 833436
+          },
+          "backingBytes": {
+            "range": [
+              116065646,
+              116065648
+            ],
+            "delta": 2
+          },
+          "launchTimers": {
+            "range": [
+              9,
+              28
+            ],
+            "delta": -6
+          },
+          "watchedAlive": {
+            "range": [
+              30,
+              30
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 262,
+          "texture": 56,
+          "program": 42,
+          "references": 323,
+          "glTextures": 60,
+          "glPrograms": 42,
+          "glBuffers": 1086,
+          "vaos": 302,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11924080,
+              12735884
+            ],
+            "delta": 811804
+          },
+          "backingBytes": {
+            "range": [
+              116065646,
+              116065648
+            ],
+            "delta": 2
+          },
+          "launchTimers": {
+            "range": [
+              9,
+              28
+            ],
+            "delta": -6
+          },
+          "watchedAlive": {
+            "range": [
+              38,
+              38
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 269,
+          "texture": 55,
+          "program": 42,
+          "references": 329,
+          "glTextures": 59,
+          "glPrograms": 42,
+          "glBuffers": 1116,
+          "vaos": 307,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12037436,
+              12840480
+            ],
+            "delta": 803044
+          },
+          "backingBytes": {
+            "range": [
+              116130172,
+              116130173
+            ],
+            "delta": 1
+          },
+          "launchTimers": {
+            "range": [
+              7,
+              29
+            ],
+            "delta": -6
+          },
+          "watchedAlive": {
+            "range": [
+              42,
+              42
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 280,
+          "texture": 59,
+          "program": 43,
+          "references": 337,
+          "glTextures": 63,
+          "glPrograms": 43,
+          "glBuffers": 1157,
+          "vaos": 323,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12313460,
+              13093012
+            ],
+            "delta": 777720
+          },
+          "backingBytes": {
+            "range": [
+              118746132,
+              118746133
+            ],
+            "delta": 1
+          },
+          "launchTimers": {
+            "range": [
+              6,
+              29
+            ],
+            "delta": -6
+          },
+          "watchedAlive": {
+            "range": [
+              67,
+              67
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 1140,
+      "market": 60,
+      "cabin": 80,
+      "heldMove": 200,
+      "witnesses": 5600,
+      "menusWithAttributes": 0,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 280,
+          "textures": 59,
+          "programs": 43,
+          "usedTimes": 337
+        },
+        "gl": {
+          "Texture": 63,
+          "Program": 43,
+          "Buffer": 1157,
+          "VertexArray": 323,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 13090180,
+          "totalSize": 14204928,
+          "embedderHeapUsedSize": 2544816,
+          "backingStorageSize": 118746421
+        },
+        "renderList": [
+          147,
+          7,
+          0
+        ]
+      },
+      "deadline": {
+        "armed": 2,
+        "afterCancel": 2,
+        "next": 3,
+        "elapsed": 18091.099999999627,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 3,
+          "cancelled": 0,
+          "peak": 3,
+          "draws": 33,
+          "frames": 2206
+        }
+      },
+      "tape": "8fd340539cb741a640385428e363840410159417b597494a0c7bf45b448a6b5b",
+      "result": "35c08dafadc3ccb5d5954ac7a28f7b7bdc46a291f75f7ee191e3298c2145d37a"
+    },
+    "lists-only": {
+      "input": "lists",
+      "launches": 60,
+      "worlds": 50,
+      "warmup": 2,
+      "measured": 48,
+      "packets": 580,
+      "priorAlive": 0,
+      "menuRetained": 0,
+      "timerPeak": 1,
+      "timerFired": 0,
+      "timerCleared": 60,
+      "pendingAtExit": 0,
+      "idleWorld": {
+        "packet": false,
+        "hand": false,
+        "ship": false,
+        "home": false,
+        "fleet": 0,
+        "people": 0,
+        "lodes": 0,
+        "bodies": 0,
+        "poseBank": 0,
+        "scars": 0,
+        "sparks": 0,
+        "particles": 0,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": false,
+        "breach": false,
+        "grapnels": false,
+        "cutter": 0,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 17,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11528764,
+              11912800
+            ],
+            "delta": 384036
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11537716,
+              11914732
+            ],
+            "delta": 377016
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11611704,
+              11934212
+            ],
+            "delta": 322508
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11603888,
+              11934528
+            ],
+            "delta": 330640
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11659616,
+              11976812
+            ],
+            "delta": 317196
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11624264,
+              11943552
+            ],
+            "delta": 319288
+          },
+          "backingBytes": {
+            "range": [
+              115397771,
+              115397771
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 570,
+      "market": 30,
+      "cabin": 40,
+      "heldMove": 100,
+      "witnesses": 2800,
+      "menusWithAttributes": 0,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 258,
+          "textures": 53,
+          "programs": 41,
+          "usedTimes": 321
+        },
+        "gl": {
+          "Texture": 57,
+          "Program": 41,
+          "Buffer": 1070,
+          "VertexArray": 296,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 11941052,
+          "totalSize": 12894208,
+          "embedderHeapUsedSize": 2551880,
+          "backingStorageSize": 115397771
+        },
+        "renderList": [
+          0,
+          0,
+          0
+        ]
+      },
+      "deadline": {
+        "armed": 1,
+        "afterCancel": 0,
+        "next": 1,
+        "elapsed": 18098,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 1,
+          "cancelled": 2,
+          "peak": 1,
+          "draws": 49,
+          "frames": 2235
+        }
+      },
+      "tape": "852deb39898892bd0d722c72e38ccf006bdaeaabc3760fab4b1b2b62ff137a35",
+      "result": "823bc25ae830ae184fc8b96873acf3d802b844b9b70e8a73740e6ab6006f7cf8"
+    },
+    "proposal": {
+      "input": "proposal",
+      "launches": 60,
+      "worlds": 50,
+      "warmup": 2,
+      "measured": 48,
+      "packets": 580,
+      "priorAlive": 0,
+      "menuRetained": 0,
+      "timerPeak": 1,
+      "timerFired": 0,
+      "timerCleared": 60,
+      "pendingAtExit": 0,
+      "idleWorld": {
+        "packet": false,
+        "hand": false,
+        "ship": false,
+        "home": false,
+        "fleet": 0,
+        "people": 0,
+        "lodes": 0,
+        "bodies": 0,
+        "poseBank": 0,
+        "scars": 0,
+        "sparks": 0,
+        "particles": 0,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": false,
+        "breach": false,
+        "grapnels": false,
+        "cutter": 0,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 17,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11562212,
+              11965092
+            ],
+            "delta": 402880
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11564548,
+              11966620
+            ],
+            "delta": 402072
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11612392,
+              11986320
+            ],
+            "delta": 373928
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11648336,
+              11987544
+            ],
+            "delta": 339208
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11702952,
+              12029100
+            ],
+            "delta": 326148
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11670692,
+              11977908
+            ],
+            "delta": 307216
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 570,
+      "market": 30,
+      "cabin": 40,
+      "heldMove": 100,
+      "witnesses": 2800,
+      "menusWithAttributes": 0,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 258,
+          "textures": 53,
+          "programs": 41,
+          "usedTimes": 321
+        },
+        "gl": {
+          "Texture": 57,
+          "Program": 41,
+          "Buffer": 1070,
+          "VertexArray": 296,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 11975896,
+          "totalSize": 13156352,
+          "embedderHeapUsedSize": 2488880,
+          "backingStorageSize": 115291807
+        },
+        "renderList": [
+          0,
+          0,
+          0
+        ]
+      },
+      "deadline": {
+        "armed": 1,
+        "afterCancel": 0,
+        "next": 1,
+        "elapsed": 18124.5,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 1,
+          "cancelled": 2,
+          "peak": 1,
+          "draws": 32,
+          "frames": 2266
+        }
+      },
+      "tape": "852deb39898892bd0d722c72e38ccf006bdaeaabc3760fab4b1b2b62ff137a35",
+      "result": "113d6e429442ec323666dc46530c89411906ab9655e677631f233d43b5a1074b"
+    },
+    "fx-stock": {
+      "input": "stock",
+      "launches": 42,
+      "worlds": 36,
+      "warmup": 2,
+      "measured": 28,
+      "packets": 366,
+      "priorAlive": 0,
+      "menuRetained": 42,
+      "timerPeak": 30,
+      "timerFired": 42,
+      "timerCleared": 0,
+      "pendingAtExit": 42,
+      "idleWorld": {
+        "packet": true,
+        "hand": true,
+        "ship": true,
+        "home": true,
+        "fleet": 2,
+        "people": 1,
+        "lodes": 10,
+        "bodies": 0,
+        "poseBank": 2,
+        "scars": 1,
+        "sparks": 186,
+        "particles": 186,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": true,
+        "breach": true,
+        "grapnels": false,
+        "cutter": 1,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 31,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Boarding / grapnels",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 273,
+          "texture": 56,
+          "program": 43,
+          "references": 328,
+          "glTextures": 60,
+          "glPrograms": 43,
+          "glBuffers": 1136,
+          "vaos": 315,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12250456,
+              12517164
+            ],
+            "delta": 266708
+          },
+          "backingBytes": {
+            "range": [
+              116515480,
+              116515480
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              15,
+              28
+            ],
+            "delta": 13
+          },
+          "watchedAlive": {
+            "range": [
+              48,
+              48
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 268,
+          "texture": 56,
+          "program": 43,
+          "references": 325,
+          "glTextures": 60,
+          "glPrograms": 43,
+          "glBuffers": 1114,
+          "vaos": 308,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12315712,
+              12601148
+            ],
+            "delta": 285436
+          },
+          "backingBytes": {
+            "range": [
+              116453390,
+              116453435
+            ],
+            "delta": -45
+          },
+          "launchTimers": {
+            "range": [
+              16,
+              29
+            ],
+            "delta": 13
+          },
+          "watchedAlive": {
+            "range": [
+              55,
+              55
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 262,
+          "texture": 56,
+          "program": 42,
+          "references": 323,
+          "glTextures": 60,
+          "glPrograms": 42,
+          "glBuffers": 1086,
+          "vaos": 304,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12130940,
+              12362584
+            ],
+            "delta": 231644
+          },
+          "backingBytes": {
+            "range": [
+              116065646,
+              116065646
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              17,
+              29
+            ],
+            "delta": 12
+          },
+          "watchedAlive": {
+            "range": [
+              30,
+              30
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 262,
+          "texture": 56,
+          "program": 42,
+          "references": 323,
+          "glTextures": 60,
+          "glPrograms": 42,
+          "glBuffers": 1086,
+          "vaos": 302,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12092840,
+              12399084
+            ],
+            "delta": 306244
+          },
+          "backingBytes": {
+            "range": [
+              116065646,
+              116065646
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              18,
+              29
+            ],
+            "delta": 11
+          },
+          "watchedAlive": {
+            "range": [
+              38,
+              38
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 269,
+          "texture": 55,
+          "program": 42,
+          "references": 329,
+          "glTextures": 59,
+          "glPrograms": 42,
+          "glBuffers": 1116,
+          "vaos": 307,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12211344,
+              12506884
+            ],
+            "delta": 295540
+          },
+          "backingBytes": {
+            "range": [
+              116130172,
+              116130172
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              19,
+              29
+            ],
+            "delta": 10
+          },
+          "watchedAlive": {
+            "range": [
+              42,
+              42
+            ],
+            "delta": 0
+          }
+        },
+        "board": {
+          "geometry": 270,
+          "texture": 55,
+          "program": 42,
+          "references": 330,
+          "glTextures": 59,
+          "glPrograms": 42,
+          "glBuffers": 1122,
+          "vaos": 308,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12445428,
+              12726808
+            ],
+            "delta": 281380
+          },
+          "backingBytes": {
+            "range": [
+              116487569,
+              116487569
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              20,
+              30
+            ],
+            "delta": 10
+          },
+          "watchedAlive": {
+            "range": [
+              64,
+              64
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 280,
+          "texture": 59,
+          "program": 43,
+          "references": 337,
+          "glTextures": 63,
+          "glPrograms": 43,
+          "glBuffers": 1157,
+          "vaos": 323,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              12520236,
+              12784428
+            ],
+            "delta": 264192
+          },
+          "backingBytes": {
+            "range": [
+              118746132,
+              118746132
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              21,
+              29
+            ],
+            "delta": 8
+          },
+          "watchedAlive": {
+            "range": [
+              67,
+              67
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 360,
+      "market": 18,
+      "cabin": 24,
+      "heldMove": 66,
+      "witnesses": 2064,
+      "menusWithAttributes": 12,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 280,
+          "textures": 59,
+          "programs": 43,
+          "usedTimes": 337
+        },
+        "gl": {
+          "Texture": 63,
+          "Program": 43,
+          "Buffer": 1157,
+          "VertexArray": 323,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 12776972,
+          "totalSize": 13942784,
+          "embedderHeapUsedSize": 2507664,
+          "backingStorageSize": 118746420
+        },
+        "renderList": [
+          147,
+          7,
+          0
+        ],
+        "attributes": [
+          {
+            "generation": 42,
+            "key": "field",
+            "name": "indexBuffer",
+            "bytes": 82944
+          },
+          {
+            "generation": 42,
+            "key": "field",
+            "name": "positionBuffer",
+            "bytes": 552960
+          },
+          {
+            "generation": 42,
+            "key": "field",
+            "name": "map",
+            "bytes": 0
+          },
+          {
+            "generation": 42,
+            "key": "field",
+            "name": "material",
+            "bytes": 0
+          },
+          {
+            "generation": 42,
+            "key": "field",
+            "name": "geometry",
+            "bytes": 0
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "indexBuffer",
+            "bytes": 13824
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "uvBuffer",
+            "bytes": 36864
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "positionBuffer",
+            "bytes": 55296
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "map",
+            "bytes": 0
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "material",
+            "bytes": 0
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "geometry",
+            "bytes": 0
+          }
+        ]
+      },
+      "deadline": {
+        "armed": 2,
+        "afterCancel": 2,
+        "next": 3,
+        "elapsed": 18124.400000000373,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 3,
+          "cancelled": 0,
+          "peak": 3,
+          "draws": 34,
+          "frames": 2310
+        }
+      },
+      "tape": "db4d5431f36e0f082fdc170f30fa91b18555a5885392f3fae4439fd70915b2da",
+      "result": "73fe6dc0d032b54e47ed7a22c962aef17b71286b85fe0fa6c50758c00d5b3403"
+    },
+    "fx-lists-only": {
+      "input": "lists",
+      "launches": 42,
+      "worlds": 36,
+      "warmup": 2,
+      "measured": 28,
+      "packets": 366,
+      "priorAlive": 0,
+      "menuRetained": 0,
+      "timerPeak": 1,
+      "timerFired": 0,
+      "timerCleared": 42,
+      "pendingAtExit": 0,
+      "idleWorld": {
+        "packet": false,
+        "hand": false,
+        "ship": false,
+        "home": false,
+        "fleet": 0,
+        "people": 0,
+        "lodes": 0,
+        "bodies": 0,
+        "poseBank": 0,
+        "scars": 0,
+        "sparks": 0,
+        "particles": 0,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": false,
+        "breach": false,
+        "grapnels": false,
+        "cutter": 0,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 17,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Boarding / grapnels",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11689520,
+              11890640
+            ],
+            "delta": 201120
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11684728,
+              11895780
+            ],
+            "delta": 211052
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11688060,
+              11900172
+            ],
+            "delta": 212112
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11688144,
+              11907476
+            ],
+            "delta": 219332
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11767104,
+              11963392
+            ],
+            "delta": 196288
+          },
+          "backingBytes": {
+            "range": [
+              115291787,
+              115291787
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "board": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11770664,
+              11972448
+            ],
+            "delta": 201784
+          },
+          "backingBytes": {
+            "range": [
+              115292155,
+              115292155
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11740008,
+              11941916
+            ],
+            "delta": 201908
+          },
+          "backingBytes": {
+            "range": [
+              115397771,
+              115397771
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 360,
+      "market": 18,
+      "cabin": 24,
+      "heldMove": 66,
+      "witnesses": 2064,
+      "menusWithAttributes": 6,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 258,
+          "textures": 53,
+          "programs": 41,
+          "usedTimes": 321
+        },
+        "gl": {
+          "Texture": 57,
+          "Program": 41,
+          "Buffer": 1070,
+          "VertexArray": 296,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 11940912,
+          "totalSize": 13156352,
+          "embedderHeapUsedSize": 2515464,
+          "backingStorageSize": 115397771
+        },
+        "renderList": [
+          0,
+          0,
+          0
+        ],
+        "attributes": [
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "indexBuffer",
+            "bytes": 13824
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "uvBuffer",
+            "bytes": 36864
+          },
+          {
+            "generation": 42,
+            "key": "breach",
+            "name": "positionBuffer",
+            "bytes": 55296
+          }
+        ]
+      },
+      "deadline": {
+        "armed": 1,
+        "afterCancel": 0,
+        "next": 1,
+        "elapsed": 18132.799999999814,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 1,
+          "cancelled": 2,
+          "peak": 1,
+          "draws": 34,
+          "frames": 2274
+        }
+      },
+      "tape": "db4d5431f36e0f082fdc170f30fa91b18555a5885392f3fae4439fd70915b2da",
+      "result": "b6abf70db0104aca9c197d9a389dbbc14dbf4459134e559823c16fbb79da272f"
+    },
+    "fx-proposal": {
+      "input": "proposal",
+      "launches": 42,
+      "worlds": 36,
+      "warmup": 2,
+      "measured": 28,
+      "packets": 366,
+      "priorAlive": 0,
+      "menuRetained": 0,
+      "timerPeak": 1,
+      "timerFired": 0,
+      "timerCleared": 42,
+      "pendingAtExit": 0,
+      "idleWorld": {
+        "packet": false,
+        "hand": false,
+        "ship": false,
+        "home": false,
+        "fleet": 0,
+        "people": 0,
+        "lodes": 0,
+        "bodies": 0,
+        "poseBank": 0,
+        "scars": 0,
+        "sparks": 0,
+        "particles": 0,
+        "salvos": 0,
+        "wreckage": 0,
+        "field": false,
+        "breach": false,
+        "grapnels": false,
+        "cutter": 0,
+        "cutterPool": 1,
+        "market": false,
+        "cabin": false,
+        "weather": false,
+        "sceneChildren": 17,
+        "flowPanels": 0
+      },
+      "submitted": [
+        "Berth",
+        "Heraldry",
+        "Curtain",
+        "Livery",
+        "Ion wake",
+        "Cabin",
+        "PoseRig",
+        "Moonside / trade seals",
+        "Trim pulse",
+        "Solar wind / metallic dust",
+        "Cutter",
+        "Sparks",
+        "Boarding / grapnels",
+        "Salvos / live ordnance",
+        "Watch / interception",
+        "Breach / pressure and weave",
+        "Wreckage / frame joints"
+      ],
+      "routes": {
+        "free": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 243,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1022,
+              1022
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11785508,
+              11923672
+            ],
+            "delta": 138164
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "host": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 247,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1030,
+              1030
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11767340,
+              11927872
+            ],
+            "delta": 160532
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "join": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 241,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1018,
+              1018
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11771060,
+              11941116
+            ],
+            "delta": 170056
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "resume": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 239,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1017,
+              1017
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11770628,
+              11954244
+            ],
+            "delta": 183616
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "mine": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1014,
+              1014
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11833152,
+              12008064
+            ],
+            "delta": 174912
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "board": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11836640,
+              11994184
+            ],
+            "delta": 157544
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        },
+        "raid": {
+          "geometry": 258,
+          "texture": 53,
+          "program": 41,
+          "references": 321,
+          "glTextures": 57,
+          "glPrograms": 41,
+          "glBuffers": 1070,
+          "vaos": 296,
+          "domElements": 237,
+          "listeners": 23,
+          "raf": 1,
+          "menuNodes": {
+            "range": [
+              1013,
+              1013
+            ],
+            "delta": 0
+          },
+          "heapBytes": {
+            "range": [
+              11798188,
+              12057352
+            ],
+            "delta": 259164
+          },
+          "backingBytes": {
+            "range": [
+              115291807,
+              115291807
+            ],
+            "delta": 0
+          },
+          "launchTimers": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          },
+          "watchedAlive": {
+            "range": [
+              0,
+              0
+            ],
+            "delta": 0
+          }
+        }
+      },
+      "renderedViews": 360,
+      "market": 18,
+      "cabin": 24,
+      "heldMove": 66,
+      "witnesses": 2064,
+      "menusWithAttributes": 0,
+      "jsListeners": [
+        23,
+        25
+      ],
+      "idle": {
+        "three": {
+          "geometries": 258,
+          "textures": 53,
+          "programs": 41,
+          "usedTimes": 321
+        },
+        "gl": {
+          "Texture": 57,
+          "Program": 41,
+          "Buffer": 1070,
+          "VertexArray": 296,
+          "Framebuffer": 1,
+          "Renderbuffer": 0
+        },
+        "heap": {
+          "usedSize": 12054316,
+          "totalSize": 13156352,
+          "embedderHeapUsedSize": 2499384,
+          "backingStorageSize": 115291807
+        },
+        "renderList": [
+          0,
+          0,
+          0
+        ],
+        "attributes": []
+      },
+      "deadline": {
+        "armed": 1,
+        "afterCancel": 0,
+        "next": 1,
+        "elapsed": 18066.200000000186,
+        "post": 0,
+        "callbacks": {
+          "started": 3,
+          "fired": 1,
+          "cancelled": 2,
+          "peak": 1,
+          "draws": 56,
+          "frames": 2337
+        }
+      },
+      "tape": "db4d5431f36e0f082fdc170f30fa91b18555a5885392f3fae4439fd70915b2da",
+      "result": "2c113e8c4298471701665f821ea503d801b2c15c5d9c8ebbf82be14f93640015"
+    }
+  },
+  "pairs": [
+    {
+      "stock": "stock",
+      "proposal": "proposal",
+      "matchedThreeViews": 570,
+      "matchedGLChecks": 120,
+      "deltaIdleJS": -824320,
+      "deltaIdleBacking": -3454614
+    },
+    {
+      "stock": "fx-stock",
+      "proposal": "fx-proposal",
+      "matchedThreeViews": 360,
+      "matchedGLChecks": 84,
+      "deltaIdleJS": -722656,
+      "deltaIdleBacking": -3454613
+    }
+  ],
+  "controls": [
+    {
+      "label": "stock",
+      "expectedFailure": "60 retained scenes, 60 launches with stale deadline"
+    },
+    {
+      "label": "fx-lists-only",
+      "expectedFailure": "6 departures kept an FX buffer"
+    }
+  ],
+  "programs": [
+    {
+      "label": "round2",
+      "alloc": 63,
+      "freed": 20,
+      "active": 43,
+      "cap": 63,
+      "predicted": 63,
+      "wrappers": 63
+    },
+    {
+      "label": "round8",
+      "alloc": 117,
+      "freed": 74,
+      "active": 43,
+      "cap": 117,
+      "predicted": 117,
+      "wrappers": 117
+    },
+    {
+      "label": "round10",
+      "alloc": 135,
+      "freed": 92,
+      "active": 43,
+      "cap": 128,
+      "predicted": 133,
+      "wrappers": 133
+    },
+    {
+      "label": "round12",
+      "alloc": 153,
+      "freed": 110,
+      "active": 43,
+      "cap": 128,
+      "predicted": 150,
+      "wrappers": 150
+    },
+    {
+      "label": "round14",
+      "alloc": 171,
+      "freed": 128,
+      "active": 43,
+      "cap": 128,
+      "predicted": 165,
+      "wrappers": 165
+    },
+    {
+      "label": "round16",
+      "alloc": 189,
+      "freed": 146,
+      "active": 43,
+      "cap": 128,
+      "predicted": 169,
+      "wrappers": 169
+    },
+    {
+      "label": "round18",
+      "alloc": 207,
+      "freed": 164,
+      "active": 43,
+      "cap": 128,
+      "predicted": 169,
+      "wrappers": 169
+    },
+    {
+      "label": "round20",
+      "alloc": 225,
+      "freed": 182,
+      "active": 43,
+      "cap": 128,
+      "predicted": 169,
+      "wrappers": 169
+    },
+    {
+      "label": "idle",
+      "alloc": 225,
+      "freed": 182,
+      "active": 43,
+      "cap": 128,
+      "predicted": 169,
+      "wrappers": 169
+    }
+  ],
+  "totals": {
+    "stock": {
+      "launches": 222,
+      "measured": 184,
+      "worlds": 186,
+      "packets": 2106,
+      "renderedViews": 2070,
+      "witnesses": 10464,
+      "priorAlive": 0,
+      "menuRetained": 222
+    },
+    "proposal": {
+      "launches": 102,
+      "measured": 76,
+      "worlds": 86,
+      "packets": 946,
+      "renderedViews": 930,
+      "witnesses": 4864,
+      "priorAlive": 0,
+      "menuRetained": 0
+    },
+    "intermediate": {
+      "launches": 102,
+      "measured": 76,
+      "worlds": 86,
+      "packets": 946,
+      "renderedViews": 930,
+      "witnesses": 4864,
+      "priorAlive": 0,
+      "menuRetained": 0
+    }
+  }
+}

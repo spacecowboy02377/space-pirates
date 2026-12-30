@@ -1,0 +1,18 @@
+test_deferred_clouds_need_equal_depth (test_shaders.ShaderTests.test_deferred_clouds_need_equal_depth) ... ok
+test_earth_binds_night_alongside_mapped_rock (test_shaders.ShaderTests.test_earth_binds_night_alongside_mapped_rock) ... ok
+test_glass_writes_motion_target (test_shaders.ShaderTests.test_glass_writes_motion_target) ... ok
+test_hdri_uses_exposure_for_the_view_not_the_probe (test_shaders.ShaderTests.test_hdri_uses_exposure_for_the_view_not_the_probe) ... ok
+test_hdrp_vertex_and_pixel_shaders (test_shaders.ShaderTests.test_hdrp_vertex_and_pixel_shaders) ... ok
+test_unknown_lit_keyword_is_rejected (test_shaders.ShaderTests.test_unknown_lit_keyword_is_rejected) ... ok
+test_unknown_transform_is_rejected (test_shaders.ShaderTests.test_unknown_transform_is_rejected) ... ok
+test_authored_surfaces (test_surfaces.SurfaceChecks.test_authored_surfaces) ... ok
+test_clouds_cannot_be_opaque_or_fully_clipped (test_surfaces.SurfaceChecks.test_clouds_cannot_be_opaque_or_fully_clipped) ... ok
+test_missing_smoothness_channel (test_surfaces.SurfaceChecks.test_missing_smoothness_channel) ... ok
+test_planet_maps_and_cloud_cutout (test_surfaces.SurfaceChecks.test_planet_maps_and_cloud_cutout) ... ok
+test_sky_must_be_complete (test_surfaces.SurfaceChecks.test_sky_must_be_complete) ... ok
+test_sky_must_be_equirectangular (test_surfaces.SurfaceChecks.test_sky_must_be_equirectangular) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.974s
+
+OK

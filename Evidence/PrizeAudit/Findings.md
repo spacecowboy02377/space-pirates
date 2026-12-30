@@ -1,0 +1,31 @@
+# Solar Cutthroats — prize and crew audit (pre-fix baseline)
+
+This is the original defect report. For the current implementation, run `python Tools/check_rules.py`; see `../QA/PrizeAudit.txt` for the latest regression results.
+
+`cd 'D:/space pirates' && dotnet run --project Tests/PrizeAudit -c Release`
+
+The linked simulation/session build succeeded. Two identical runs: **29 cases, 7 passed, 22 failed, 0 harness errors**. Exit 1 means an invariant failed; exit 2 means a test could not run. Append `-- rescue-then-accept rescue-then-bounty` to select cases, or `-- --list`. `run.txt` records build output, failures, controls and source hashes. These are regression tests, not expected-failure snapshots. No runtime changes.
+
+Paths below are relative to `Unity/Assets/Scripts/Simulation` unless marked `Session`. Test references are relative to `Tests/PrizeAudit`. Tests place ships in range and use `World.Act` and `Step`; targeted damage fixtures also use `World.Hit`. The rescue races and repeat-capture loop use real lance shots and swept collisions. Session cases use in-memory peers, not a live server or player saves.
+
+## Fix first
+
+| Reproduction and impact | Runtime cause and concrete fix | Cases |
+|---|---|---|
+| Yield, then the last invader returns, or kill the defending captain and disconnect. Still surrendered after 120 s with nobody aboard; dead captain at 0 HP. | `Prize.cs:26–30,69,73–78`, `Watch.cs:52`, `Damage.cs:104`. Expire an abandoned surrender on the host; when no eligible hostile boarding party remains, recompute sailing/drifting from hull and drive, resume watch and respawns. Allow a bounded decision window for a live captor. | `Boarding.cs:19,25` |
+| Execute, appoint, then a third captain captures again within the 8 s rescue window. Accept leaves an original captain **alive, exiled and unable to act**; execute merges the prior 12 and new captain into **13**. With 11 hulls, appoint then launch the 12th: the original crew is still dead at 120 s. | `Prize.cs:32–36,76–93,111–126`, `Damage.cs:88`, `Navigation.cs:14`, `Fleet.cs:54`. Exclude exiles from survivors and capacity checks. Assign a unique rescue group per defeat, not the mutable hull ID. Reserve a slot at settlement or defer appointment until that hull can be recycled. Allocate the rescue ID only once capacity is secured. | `Rescue.cs:5–45` |
+| Officer boards: throttle 0.98 → 0, course cancelled. Ordered human prize boards/returns or docks/undocks: `order` remains but `nav=0` and helm input is denied. Drive repair instead erases the order and grants free steering at full power. | `Prize.cs:16–20,36–43`, `Exchange.cs:50`, `Navigation.cs:17,87–96`, `Watch.cs:110–112`. Never let a subordinate change helm state by boarding. Suspend rather than erase a live flagship order; restore valid orders for **human and bot** captains on return, undock and repair. Clear order and nav together on completion, release or desertion. | `Boarding.cs:10`, `Loyalty.cs:16,25,35` |
+| Desert, lose, relaunch: power goes from 0.8 to 1.0 without a victory. | `Watch.cs:25–34`, `Prize.cs:42–43,96–100`. Carry `old.deserter` through recommission. Only an eligible rival victory should clear it. | `Loyalty.cs:42` |
+| Six real lance → yield → accept → reappoint → break cycles on the same empty hull yielded **630 cargo and 6 claims**. A paid empty prize also yielded 26 salvage. A stale attacker got a second claim when flagship loss automatically suffocated its uncrewed prize. | `Prize.cs:96–106,113,128–131`, `Damage.cs:40,55–59`. Clear `lastHit` at capture; consume settlement eligibility atomically per hull life. Never pay for orphan cleanup or an unmanned prize. Separate newly earned cargo from the one-time base bounty, claims, quest progress and penalty clearance. Do not rearm these on appointment alone. | `Settlement.cs:6,16,32` |
+| One 150-credit payout became 150 each for the captain and two late joiners. A fresh player also inherited a disconnected officer's purchased kit and remaining wallet. | `Exchange.cs:51–55`, `Fleet.cs:63–67`, `Watch.cs:38–41`, `Session/GameSession.cs:71–78`. Split and pay the same eligible human set. Separate the person's wallet, gear, contracts and statistics from a bot berth; restore only for that person's own resume. | `Turnover.cs:50,60` |
+
+## Other reproducible failures
+
+- **Succession:** a declared rebel with zero kills or a dead officer takes command ahead of a living loyal officer. New arrivals can also inherit a dead berth despite a living vacancy. Prefer living loyal non-exiles before rank; use a caretaker if no one qualifies. Prefer live unreserved bots for joins. `Watch.cs:43–47`, `Fleet.cs:65–67`; `Turnover.cs:25,34,42`.
+- **Fleet friendly fire:** allied boarders on the same target can shoot one another. A prize captain taking another hull can fire on their own unappointed prize because `leader` is the immediate captor, whereas `Faction()` resolves only one hop. Resolve the root fleet consistently, separate appointment authority from allegiance, and retain explicit mutiny hostility. `Prize.cs:8,51,129–130`, `Fleet.cs:22`, `Guns.cs:18`, `Session/Instruments.cs:40`; `Boarding.cs:41`, `Loyalty.cs:50`.
+- **Docking strands an outgoing boarder:** after the combat timer expires, the home captain may dock but B to return is denied. Recall outgoing hands at dock or allow returns before rejecting docked party orders. `Exchange.cs:42–54`, `Prize.cs:14–20`; `Boarding.cs:33`.
+- **Dead fleet slot:** an uncrewed orphan wreck has no player to relaunch it and no AI to recycle it. After its timer reaches zero the 12-ship limit still blocks a replacement. Retire empty expired wrecks only after pending rescues are detached. `Prize.cs:103–107,130`, `Watch.cs:51`, `Fleet.cs:54,69`; `Settlement.cs:23`.
+
+## Controls that passed
+
+`Stress.cs:17,44` exercised 800 capture matchups across four flagship designs, 3–12 versus 3–12, all-human and mixed crews (512 accepted, 288 over-cap refusals followed by bounties), each with appointment and bot takeover. Another 80 mutinies completed through captain death, handover and respawn. Normal paths maintained one captain, at most two officers and 3–12 active crew per sailing ship. Replaying settlement immediately without intervening turnover did not pay twice. A normal full-world rescue recycled one hull for one crew.

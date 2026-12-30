@@ -1,0 +1,94 @@
+Managed: inertia, stationary hit, 10 Hz fallback, rigid spin, render/tick expiry, stale join, log rollover and reset OK
+{
+  "budget": {
+    "losses": 12,
+    "concurrent": 3,
+    "peakVertices": 4128,
+    "samples": 2048,
+    "allocated": 0,
+    "managedComposeUs": 120.77470703125
+  },
+  "ships": [
+    {
+      "design": 24,
+      "start": 54,
+      "drift": {
+        "x": 1.4203196,
+        "y": 0.19184156,
+        "z": 3.062082
+      },
+      "lastActive": 184,
+      "peak": 1376,
+      "total": 126728
+    },
+    {
+      "design": 2,
+      "start": 54,
+      "drift": {
+        "x": 1.5242585,
+        "y": 0.19105045,
+        "z": 3.2861652
+      },
+      "lastActive": 184,
+      "peak": 1376,
+      "total": 126728
+    },
+    {
+      "design": 5,
+      "start": 54,
+      "drift": {
+        "x": 1.6628466,
+        "y": 0.18990876,
+        "z": 3.5849485
+      },
+      "lastActive": 184,
+      "peak": 1376,
+      "total": 126728
+    },
+    {
+      "design": 10,
+      "start": 54,
+      "drift": {
+        "x": 1.0669793,
+        "y": 0.1925341,
+        "z": 2.9544635
+      },
+      "lastActive": 184,
+      "peak": 1376,
+      "total": 126728
+    }
+  ]
+}
+
+{
+  frames: 640,
+  vertices: 506912,
+  positionErrorM: 0.0004883373589613479,
+  uvError: 8.940696716308594e-7,
+  rgbaByteError: 0,
+  designs: [ 24, 2, 5, 10 ],
+  checks: [
+    'managed XYZUV / linear palette parity',
+    'no state mutation',
+    'four hulls: sailing, disabled, split, relaunch, air loss',
+    'no detached hot chords',
+    'paired momentum at bow/stern joints',
+    'rigid spin',
+    'heat decay, fade and TTL',
+    'packet replay, stall, frame jump and late join',
+    '10 Hz lost-tick velocity fallback',
+    'stationary impact overrides prior motion',
+    'interior and distance suppression',
+    'mode gate even with an explosion signal',
+    'production lance + air loss, target identity and missed explosion after log rollover',
+    '12 concurrent losses capped at three, own ship retained',
+    'reuse, reset and disposal'
+  ],
+  stress: {
+    samples: 2048,
+    composeUs: 82.469970703125,
+    peakVertices: 4128,
+    poolSize: 60,
+    sceneMeshes: 1
+  }
+}

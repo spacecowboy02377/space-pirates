@@ -1,0 +1,53 @@
+[
+  [
+    2,
+    [ 'Hull_brass', 4.835520868508084 ],
+    [ [Array], [Array], [Array], [Array] ]
+  ],
+  [
+    5,
+    [ 'Hull_inset', 4.567898649397707 ],
+    [ [Array], [Array], [Array], [Array] ]
+  ],
+  [
+    10,
+    [ 'Hull_iron', 5.228900882392157 ],
+    [ [Array], [Array], [Array], [Array] ]
+  ],
+  [
+    24,
+    [ 'Hull_shell', 5.035943275896835 ],
+    [ [Array], [Array], [Array], [Array] ]
+  ]
+]
+node:internal/process/esm_loader:34
+      internalBinding('errors').triggerUncaughtException(
+                                ^
+
+AssertionError [ERR_ASSERTION]: A split should reveal a real cavity at every joint, not the original flush lid
+    at file:///D:/space%20pirates/Tests/RivenHull/contract.mjs:73:8 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    '02: no exposed ribs in the cavity: 8 interior vertices and 7 intercepted rays',
+    '02: no exposed ribs in the cavity: 0 interior vertices and 5 intercepted rays',
+    '02: no exposed ribs in the cavity: 12 interior vertices and 1 intercepted rays',
+    '02: no exposed ribs in the cavity: 0 interior vertices and 2 intercepted rays',
+    '05: no exposed ribs in the cavity: 0 interior vertices and 7 intercepted rays',
+    '05: no exposed ribs in the cavity: 16 interior vertices and 9 intercepted rays',
+    '05: no exposed ribs in the cavity: 0 interior vertices and 2 intercepted rays',
+    '05: no exposed ribs in the cavity: 0 interior vertices and 4 intercepted rays',
+    '10: no exposed ribs in the cavity: 0 interior vertices and 1 intercepted rays',
+    '10: no exposed ribs in the cavity: 20 interior vertices and 3 intercepted rays',
+    '10: no exposed ribs in the cavity: 0 interior vertices and 0 intercepted rays',
+    '10: no exposed ribs in the cavity: 0 interior vertices and 0 intercepted rays',
+    '24: no exposed ribs in the cavity: 0 interior vertices and 0 intercepted rays',
+    '24: no exposed ribs in the cavity: 0 interior vertices and 0 intercepted rays',
+    '24: no exposed ribs in the cavity: 0 interior vertices and 0 intercepted rays',
+    '24: no exposed ribs in the cavity: 0 interior vertices and 0 intercepted rays'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual'
+}
+
+Node.js v20.11.0

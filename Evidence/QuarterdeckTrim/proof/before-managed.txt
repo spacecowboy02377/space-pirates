@@ -1,0 +1,60 @@
+dotnet build Tools/Fitout -c Release --disable-build-servers -p:UseSharedCompilation=false -p:NuGetAudit=false -p:RestoreConfigFile=D:\space pirates\Evidence\QuarterdeckTrim\proof\offline.config -p:RestoreSources=D:\space pirates\Evidence\QuarterdeckTrim\proof\before -v:q
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.70
+
+dotnet Tools/Fitout/bin/Release/net8.0/Fitout.dll D:\space pirates\Evidence\QuarterdeckTrim\proof\before\export\cabin.json
+1180 interior / 635 weather deck / 26 robot parts  D:\space pirates\Evidence\QuarterdeckTrim\proof\before\export\cabin.json
+
+dotnet build Tests/Fitout -c Release --disable-build-servers -p:UseSharedCompilation=false -p:NuGetAudit=false -p:RestoreConfigFile=D:\space pirates\Evidence\QuarterdeckTrim\proof\offline.config -p:RestoreSources=D:\space pirates\Evidence\QuarterdeckTrim\proof\before -v:q
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.06
+
+dotnet Tests/Fitout/bin/Release/net8.0/FitoutChecks.dll D:\space pirates\Evidence\QuarterdeckTrim\proof\before\export
+cabin: 1180 fittings, 12 materials, 12 runs, 22792 Flight triangles
+deck: 635 fittings, 7 materials, 7 runs, 9960 Flight triangles
+robot: 26 fittings, 7 materials, 7 runs, 1352 Flight triangles
+Fitout PASS
+
+dotnet build Tests/Fitout/Unity -c Release --disable-build-servers -p:UseSharedCompilation=false -p:NuGetAudit=false -p:RestoreConfigFile=D:\space pirates\Evidence\QuarterdeckTrim\proof\offline.config -p:RestoreSources=D:\space pirates\Evidence\QuarterdeckTrim\proof\before -v:q -p:Refs=D:/space pirates/Tests/UnityCompile/bin/Release/netstandard2.1
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.03
+
+dotnet build Tests/StationArt -c Release --disable-build-servers -p:UseSharedCompilation=false -p:NuGetAudit=false -p:RestoreConfigFile=D:\space pirates\Evidence\QuarterdeckTrim\proof\offline.config -p:RestoreSources=D:\space pirates\Evidence\QuarterdeckTrim\proof\before -v:q -f net8.0
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.53
+
+StationArt: exit=3762504530 after 59 placement records. Unhandled exception. System.Exception: managed churn: 96000
+   at Check.Require(Boolean ok, String reason) in D:\space pirates\Evidence\QuarterdeckTrim\proof\before\Tests\StationArt\Check.cs:line 27
+   at Check.Main() in D:\space pirates\Evidence\QuarterdeckTrim\proof\before\Tests\StationArt\Check.cs:line 115
+
+dotnet build Tests/QuarterdeckTrim -c Release --disable-build-servers -p:UseSharedCompilation=false -p:NuGetAudit=false -p:RestoreConfigFile=D:\space pirates\Evidence\QuarterdeckTrim\proof\offline.config -p:RestoreSources=D:\space pirates\Evidence\QuarterdeckTrim\proof\before -v:q
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.84
+
+dotnet Tests/QuarterdeckTrim/bin/Release/net8.0/Probe.dll
+At retained z=-10 Watch #1: 1000 station draws=96000, Nearby=96000, PostOwner=96000 bytes
+At actual deck entry z=0 Down: draws=0 bytes
+PASS independent station reset, recovery and double dispose
+PASS 16 manual approaches, E claims, robot handoffs and completed repairs
+
+dotnet Tests/Fitout/bin/Release/net8.0/FitoutChecks.dll --frames

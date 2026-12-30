@@ -1,0 +1,21 @@
+--- a/Unity/Assets/Scripts/Client/Flight.cs
++++ b/Unity/Assets/Scripts/Client/Flight.cs
+@@ -136,7 +136,7 @@
+                 saveFailed=true;nextSave=Time.unscaledTime+3;
+                 Announce("Loadout not saved • check the Saves folder");
+             }else if(saveFailed){
+-                saveFailed=false;Announce("Loadout saved at port");
++                saveFailed=false;nextSave=0;Announce("Loadout saved at port");
+             }
+         }
+         public void EndGame(){
+@@ -175,6 +175,9 @@
+         public void Press(string key){
+             if(!AtControls||!Playing||string.IsNullOrEmpty(key))return;
+             if(key=="secondary")key=Info.secondaryKey;
++            // Retry a failed port transaction before the next action can cast off
++            // or change the paid record. Idle Update retries remain rate limited.
++            if(saveFailed)Save(true);
+             Panel.Press(key,Trim.x,Trim.y);Save();Info=Panel.View();
+             if(key=="next"||key=="ore"||key.StartsWith("target:",StringComparison.Ordinal))Trim=default;
+             if(key.StartsWith("tab:",StringComparison.Ordinal))audioBus.Click();

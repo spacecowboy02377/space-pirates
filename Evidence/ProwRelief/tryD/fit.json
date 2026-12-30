@@ -1,0 +1,395 @@
+{
+  "geometry_errors": [],
+  "sight_errors": [],
+  "repair_errors": [],
+  "cloth_errors": [],
+  "tear_misses": [],
+  "deck_contacts": [],
+  "scanner_contacts": [],
+  "scar_envelopes": [],
+  "sights_behind_base": [],
+  "scope_overlays": [],
+  "repair_envelopes": [],
+  "panels": [
+    {
+      "panel": "Curtain_Violet",
+      "area": "ForeSail",
+      "loss": 42,
+      "actual": [
+        -2.2956266,
+        10.683745,
+        11.422802
+      ],
+      "selected": "Curtain_Violet",
+      "tear": [
+        -2.390876,
+        10.667118,
+        11.478245
+      ],
+      "pair": [
+        821,
+        2697
+      ],
+      "aim_error_m": 0.31322,
+      "panel_error_m": 0.11146,
+      "tear_offset_m": 0.11146
+    },
+    {
+      "panel": "Curtain_Flash",
+      "area": "ForeSail",
+      "loss": 42,
+      "actual": [
+        -1.6504732,
+        19.173656,
+        10.541157
+      ],
+      "selected": "Curtain_Flash",
+      "tear": [
+        -1.755297,
+        19.131489,
+        10.588322
+      ],
+      "pair": [
+        748,
+        2638
+      ],
+      "aim_error_m": 0.34247,
+      "panel_error_m": 0.12244,
+      "tear_offset_m": 0.12244
+    },
+    {
+      "panel": "Curtain_Cache",
+      "area": "ForeSail",
+      "loss": 42,
+      "actual": [
+        -2.450285,
+        13.2198515,
+        17.16358
+      ],
+      "selected": "Curtain_Cache",
+      "tear": [
+        -2.494766,
+        13.205683,
+        17.15618
+      ],
+      "pair": [
+        314,
+        1226
+      ],
+      "aim_error_m": 0.41124,
+      "panel_error_m": 0.04727,
+      "tear_offset_m": 0.04727
+    },
+    {
+      "panel": "Curtain_PixelSkull",
+      "area": "AftSail",
+      "loss": 42,
+      "actual": [
+        -2.9516687,
+        10.781887,
+        -0.8100452
+      ],
+      "selected": "Curtain_PixelSkull",
+      "tear": [
+        -3.041162,
+        10.7669,
+        -0.763325
+      ],
+      "pair": [
+        823,
+        2701
+      ],
+      "aim_error_m": 0.33728,
+      "panel_error_m": 0.10206,
+      "tear_offset_m": 0.10206
+    },
+    {
+      "panel": "Curtain_StaticCrown",
+      "area": "AftSail",
+      "loss": 42,
+      "actual": [
+        -1.8597001,
+        21.345554,
+        -1.4653527
+      ],
+      "selected": "Curtain_StaticCrown",
+      "tear": [
+        -1.926455,
+        21.322968,
+        -1.430504
+      ],
+      "pair": [
+        741,
+        2619
+      ],
+      "aim_error_m": 0.31904,
+      "panel_error_m": 0.07862,
+      "tear_offset_m": 0.07862
+    },
+    {
+      "panel": "Curtain_Afterimage",
+      "area": "AftSail",
+      "loss": 42,
+      "actual": [
+        -1.6111763,
+        14.390015,
+        -11.192629
+      ],
+      "selected": "Curtain_Afterimage",
+      "tear": [
+        -1.690599,
+        14.357884,
+        -11.154588
+      ],
+      "pair": [
+        748,
+        2626
+      ],
+      "aim_error_m": 0.33023,
+      "panel_error_m": 0.09374,
+      "tear_offset_m": 0.09374
+    }
+  ],
+  "raking_scars": [],
+  "axis_gaps_m": {
+    "battery": {
+      "count": 8,
+      "minimum": 10.660382
+    },
+    "lance": {
+      "count": 1,
+      "minimum": 0.232
+    },
+    "visual_ports": {
+      "count": 24,
+      "minimum": 4.824129
+    },
+    "trim_hardware": {
+      "count": 4,
+      "minimum": 7.275495
+    },
+    "trim_wake": {
+      "count": 4,
+      "minimum": 7.034781
+    },
+    "drive_slit": {
+      "count": 6,
+      "minimum": 39.415192
+    }
+  },
+  "helmet": {
+    "eye": [
+      -0.004287,
+      3.707,
+      -9.912018
+    ],
+    "gap_m": 1.017874,
+    "base_mesh": "AftSail_inset",
+    "base_hit_m": 6.099914
+  },
+  "walk_stops": [
+    [
+      -1.9976,
+      2.1,
+      15.4
+    ],
+    [
+      1.9976,
+      2.1,
+      15.4
+    ]
+  ],
+  "sight_lines": 1001,
+  "scanner_m": {
+    "body_radius": 1.1577888930080238,
+    "scan_radius": 1.4658908554186427,
+    "height": 1.004
+  },
+  "scan_jobs": 54,
+  "repairs": {
+    "Bow": {
+      "area": "Bow",
+      "at": [
+        5,
+        -0.22935715,
+        19.282738
+      ],
+      "outlet": [
+        1.8241999,
+        2.12,
+        14.8
+      ],
+      "loss": 42,
+      "patch": {
+        "station": [
+          1.7126335,
+          2.1,
+          13.894846
+        ],
+        "walk": 70,
+        "active": 83,
+        "end": 623,
+        "elapsed": 610,
+        "restored": true
+      }
+    },
+    "Hull": {
+      "area": "Hull",
+      "at": [
+        5,
+        -0.13148412,
+        4.6596956
+      ],
+      "outlet": [
+        3.08,
+        2.12,
+        4.6596956
+      ],
+      "loss": 9,
+      "patch": {
+        "station": [
+          2.5365126,
+          2.1,
+          3.83746
+        ],
+        "walk": 23,
+        "active": 31,
+        "end": 571,
+        "elapsed": 563,
+        "restored": true
+      }
+    },
+    "Keel": {
+      "area": "Keel",
+      "at": [
+        5,
+        -3.6124198,
+        7.420544
+      ],
+      "outlet": [
+        3.0122924,
+        2.12,
+        7.420544
+      ],
+      "loss": 42,
+      "patch": {
+        "station": [
+          3.1426961,
+          -5,
+          6.4779205
+        ],
+        "walk": 36,
+        "active": 50,
+        "end": 590,
+        "elapsed": 576,
+        "restored": true
+      }
+    },
+    "Stern": {
+      "area": "Stern",
+      "at": [
+        5,
+        -1.5877874,
+        -15.194119
+      ],
+      "outlet": [
+        3.08,
+        2.12,
+        -8.4
+      ],
+      "loss": 42,
+      "patch": {
+        "station": [
+          2.7540371,
+          2.1,
+          -7.511009
+        ],
+        "walk": 40,
+        "active": 56,
+        "end": 596,
+        "elapsed": 580,
+        "restored": true
+      }
+    },
+    "Drive": {
+      "area": "Drive",
+      "at": [
+        5,
+        -1.5542029,
+        -16.592194
+      ],
+      "outlet": [
+        3.08,
+        2.12,
+        -8.4
+      ],
+      "loss": 9,
+      "patch": {
+        "station": [
+          2.7540371,
+          2.1,
+          -7.511009
+        ],
+        "walk": 40,
+        "active": 50,
+        "end": 590,
+        "elapsed": 580,
+        "restored": true
+      }
+    },
+    "ForeSail": {
+      "area": "ForeSail",
+      "at": [
+        2.3935637,
+        9.097665,
+        14.102987
+      ],
+      "outlet": [
+        1.936419,
+        2.12,
+        14.102987
+      ],
+      "loss": 31,
+      "patch": {
+        "station": [
+          1.7955878,
+          2.1,
+          13.077311
+        ],
+        "walk": 66,
+        "active": 178,
+        "end": 718,
+        "elapsed": 606,
+        "restored": true
+      }
+    },
+    "AftSail": {
+      "area": "AftSail",
+      "at": [
+        -2.0996165,
+        10.436548,
+        -0.006767586
+      ],
+      "outlet": [
+        -2.0996165,
+        2.12,
+        -0.006767586
+      ],
+      "loss": 31,
+      "patch": {
+        "station": [
+          -0.9999949,
+          2.1,
+          -0.0032232322
+        ],
+        "walk": 5,
+        "active": 123,
+        "end": 663,
+        "elapsed": 545,
+        "restored": true
+      }
+    }
+  },
+  "deck_outlets": 1383,
+  "held_scar_bound": {}
+}

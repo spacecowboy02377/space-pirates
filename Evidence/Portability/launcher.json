@@ -1,0 +1,142 @@
+{
+  "build": {
+    "publish": "Release win-x64 self-contained compressed single-file, native extraction",
+    "restoreSources": {},
+    "packages": [
+      {
+        "name": "Microsoft.AspNetCore.App.Ref",
+        "version": "[8.0.34, 8.0.34]"
+      },
+      {
+        "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+        "version": "[8.0.34, 8.0.34]"
+      },
+      {
+        "name": "Microsoft.NETCore.App.Host.win-x64",
+        "version": "[8.0.34, 8.0.34]"
+      },
+      {
+        "name": "Microsoft.NETCore.App.Ref",
+        "version": "[8.0.34, 8.0.34]"
+      },
+      {
+        "name": "Microsoft.NETCore.App.Runtime.win-x64",
+        "version": "[8.0.34, 8.0.34]"
+      },
+      {
+        "name": "Microsoft.WindowsDesktop.App.Ref",
+        "version": "[8.0.34, 8.0.34]"
+      },
+      {
+        "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+        "version": "[8.0.34, 8.0.34]"
+      }
+    ],
+    "archiveFilesChecked": 96,
+    "sha256": {
+      "archive": "3df1e16b1f9495400a5d2489f1b1f6a50142302875494daff7c341c4ae68b2b2",
+      "exe": "4c6c4a0923e77ae38256eb9e29576697b628ffc425d0f0f29526ddef2c291569",
+      "stageOManifest": "2a662684f58ee34f629240130ce5466f2acbcad679f59ba6d9a3f805ea3a4b01",
+      "flight.js": "9eed0dcb9955b29d12a6249dfb625151c8fdd9a43c1b1149fce3ab300e5e9bd4",
+      "PLAY.cmd": "3da857641b208ee7d5948b4f5fe4ad14de3234d6577d6a1470690518bbb5a25b",
+      "Playtest/Host/Bridge.cs": "ae7cfc10496b6cb495f68e0d731a612881e718eed20c0a3faeb369ce514a518b",
+      "Playtest/Host/Cutthroats.csproj": "96369b7a5fe80284444825e2c85c9067e7ee6446927d5de58e18c8e30789f92f",
+      "Playtest/Host/Program.cs": "52cb855b3e4227a72550aa51cc728f20922ed1150276b1585aca3eb641a219e7",
+      "Tools/Preflight/CHECK.cmd": "5305c1e0d8fcda8c88c8b13a830cdedd3b662c6a137f7f571110551d465403ab",
+      "Unity/Assets/Scripts/Network/VoiceCapture.cs": "aa50beb143641f106f431ff8c0879ebf49471774cdc0d1b57fc79db0435e1981",
+      "Unity/Assets/Scripts/Network/VoicePacket.cs": "514e05a64a75cb05c828785d5fea8242fc63943186194fb3d9e16d0c13d6c5f9",
+      "Unity/Assets/Scripts/Network/Wire.cs": "fe053948ce643460dee64dda2237a40e4023f06edffec21eda4abb9b7ee13565",
+      "Unity/Assets/Scripts/Session/Callsigns.cs": "97498e88855bd4531c285063fa30e7706607d066334ac1f0946e38f89614071d",
+      "Unity/Assets/Scripts/Session/Codec.cs": "3c06874ce8ab4a026c6d2ae2abdf622e67a8524636280100dc2f1d9f77375365",
+      "Unity/Assets/Scripts/Session/Direct.cs": "58487d187d50bd852ad7ef836fd47fafc68d229b6e2ececf09f4185e2f20a580",
+      "Unity/Assets/Scripts/Session/Explain.cs": "f448bcc7a687ca2fa096d3ae13f9b8cf36e1cdc39a791a9f8a82209248237aa9",
+      "Unity/Assets/Scripts/Session/FirstWatch.cs": "fb804e49adfb274cd7bdba6b88e9d2f056ecc873c664e55dd8b2aee58627b596",
+      "Unity/Assets/Scripts/Session/GameSession.cs": "fe84b754c1f235cbeb69d9432a8d3c588e347e7873db15086df13c10c0db7144",
+      "Unity/Assets/Scripts/Session/GunDirector.cs": "ee5f33b7e2de019c3ee08cf0f2e1e66378b60b729c7d4c6d2360d15301fb80e4",
+      "Unity/Assets/Scripts/Session/Instruments.cs": "8397fecdbe6bda02cca3f189489b2e2fec6845991e70e87ee4e039b1a3f140e2",
+      "Unity/Assets/Scripts/Session/Panels.cs": "cec3ae4be0fb1cbe566604b482dbac24c5f7dab110fe525ef5ec51e3639e3682",
+      "Unity/Assets/Scripts/Session/ShipLog.cs": "700cedf82f872037917d31d86ea25d86484a1c4aa9306227586633e00d71082d",
+      "Unity/Assets/Scripts/Session/SoloSlot.cs": "6bb9d4fcf5c9e1b0efb398915bde2fb7333102a0a1d76d995c2384b8b446dee1",
+      "Unity/Assets/Scripts/Session/Telemetry.cs": "1d643cacba55271209ead6fc82db719ab81c66e4e5e5807e2d8cd0848ffd323b",
+      "Unity/Assets/Scripts/Session/Triage.cs": "fd39295babe367cac51d1ed8de7e930188da2c4a279b386ec2a664d2edcef046",
+      "Unity/Assets/Scripts/Session/VoyageFile.cs": "20f29f89515d0ab1b50bd51fea56e213017c2e199d4e0650a6eb6119c6a30d29",
+      "Unity/Assets/Scripts/Simulation/CombatGeometry.cs": "1f6f945d62528b4a51aa4b506d9735693326886caac4f8bc054c2bd57f503918",
+      "Unity/Assets/Scripts/Simulation/Damage.cs": "667c3f89e39ef7238e00fb796c0a54e9c7b28d24844fe962a0719c90badae8f0",
+      "Unity/Assets/Scripts/Simulation/Exchange.cs": "35daaaee4c57147efceb7f0ae26908b14ba112fce54a1bb64ec7906528fd6768",
+      "Unity/Assets/Scripts/Simulation/Fleet.cs": "dd166a183b8ba9b78a700f6de4653a5358a9e42b1e20816f7ce8592af14e7583",
+      "Unity/Assets/Scripts/Simulation/Guns.cs": "3d51e5eebc56b8d6e85ef4cb285718a4b290b92c68be9c24a3040e599e68b2ce",
+      "Unity/Assets/Scripts/Simulation/Navigation.cs": "a10295824c92407a7aba6fc6d839a9321669e56b38c1b633e4c99aba7f33d444",
+      "Unity/Assets/Scripts/Simulation/PilotBook.cs": "dea9bfc28ea2e5992b1bbe3d69a9cbdb19aaa049a4eae5492c1bac6a380c7a99",
+      "Unity/Assets/Scripts/Simulation/Population.cs": "359cbc37972d8073c61eb7fc3a44c6dfce84aa7706cfa8570152bec5d1cf1082",
+      "Unity/Assets/Scripts/Simulation/Prize.cs": "b797bdc7feb2fb28945f5dc3295e27ce3cc217348e8bddad527f5be6f7ec3296",
+      "Unity/Assets/Scripts/Simulation/Space.cs": "6c8a2f650dee3a49c49c91279565b5a6b0937ffab04965edf1a25cbd1ccf770d",
+      "Unity/Assets/Scripts/Simulation/WalkUp.cs": "8c52a26b248d0f81770673584065c6154b79d22ef7467351ebd1b87b45da1bd2",
+      "Unity/Assets/Scripts/Simulation/Watch.cs": "dc041572ccd1824caf03c74710c2c19e853c7e54d0f12537519aaf2dae719cf1"
+    }
+  },
+  "root": "Jeu de Zoë 海港",
+  "saves": "Capitaine 漁 帳簿",
+  "cwd": "Ailleurs 別",
+  "port": 39484,
+  "host": [
+    {
+      "test": "missing-exe",
+      "via": "PLAY.cmd",
+      "exclusiveBindBefore": true,
+      "signedExit": 1,
+      "exit": 1,
+      "output": "Missing Flight player: Builds\\Playtest\\SolarCutthroats.exe\r\nRun CHECK.cmd to check the game files.\r\nIf files are missing or damaged, right-click the Flight ZIP and choose Extract All\r\nto a new writable local folder. Keep your old copy and saves separate.",
+      "exclusiveBindAfter": true,
+      "pause": false
+    },
+    {
+      "test": "missing-index",
+      "via": "PLAY.cmd",
+      "exclusiveBindBefore": true,
+      "signedExit": 1,
+      "exit": 1,
+      "output": "Missing Flight page: Builds\\Playtest\\Flight\\index.html\r\nRun CHECK.cmd to check the game files.\r\nIf files are missing or damaged, right-click the Flight ZIP and choose Extract All\r\nto a new writable local folder. Keep your old copy and saves separate.",
+      "exclusiveBindAfter": true,
+      "pause": false,
+      "direct": {
+        "exit": 1,
+        "hex": "0x1",
+        "output": "Cannot find Flight/index.html. Run the playtest packaging script."
+      }
+    },
+    {
+      "test": "blocked-extraction",
+      "via": "PLAY.cmd",
+      "exclusiveBindBefore": true,
+      "signedExit": -2147450720,
+      "exit": 2147516576,
+      "output": "Failure processing application bundle.\r\nFailed to create directory [<work>\\not-a-directory\\] for extracting bundled files.\r\nFlight stopped with exit code -2147450720.\r\nIf the files pass the check, make sure your Windows temporary folder is writable and has free space.\r\nRun CHECK.cmd to check the game files.\r\nIf files are missing or damaged, right-click the Flight ZIP and choose Extract All\r\nto a new writable local folder. Keep your old copy and saves separate.",
+      "exclusiveBindAfter": true,
+      "pause": false,
+      "direct": {
+        "exit": 2147516576,
+        "hex": "0x800080a0",
+        "output": "Failure processing application bundle.\r\nFailed to create directory [<work>\\not-a-directory\\] for extracting bundled files."
+      }
+    }
+  ],
+  "checks": {
+    "intact": {
+      "exit": 0,
+      "output": "Solar Cutthroats  /  Offline player check\r\nRead-only. No game or browser will open.\r\n[OK] PLAY.cmd, Flight player and 75 Flight files present.\r\nVerifying archive files...\r\n[OK] SHA-256: 96 files match SHA256SUMS.txt.\r\n[OK] Browser found: Edge, Chrome\r\nFlight needs a current Edge or Chrome with hardware acceleration and WebGL 2 (not tested).\r\nDouble-click PLAY.cmd in the extracted folder.\r\nKeep the console open. No game tab? Copy the entire 127.0.0.1 address from the console into Edge or Chrome. Do not open index.html."
+    },
+    "no-exe": {
+      "exit": 2,
+      "output": "Solar Cutthroats  /  Offline player check\r\nRead-only. No game or browser will open.\r\nMissing, empty or inaccessible: Builds/Playtest/SolarCutthroats.exe\r\nRight-click the Flight ZIP, choose Extract All to a new writable local folder, then run CHECK.cmd again.\r\nKeep the old copy separate. Do not overwrite your saves."
+    },
+    "no-index": {
+      "exit": 2,
+      "output": "Solar Cutthroats  /  Offline player check\r\nRead-only. No game or browser will open.\r\nMissing, empty or inaccessible: Builds/Playtest/Flight/index.html\r\nRight-click the Flight ZIP, choose Extract All to a new writable local folder, then run CHECK.cmd again.\r\nKeep the old copy separate. Do not overwrite your saves."
+    },
+    "restored": {
+      "exit": 0,
+      "output": "Solar Cutthroats  /  Offline player check\r\nRead-only. No game or browser will open.\r\n[OK] PLAY.cmd, Flight player and 75 Flight files present.\r\nVerifying archive files...\r\n[OK] SHA-256: 96 files match SHA256SUMS.txt.\r\n[OK] Browser found: Edge, Chrome\r\nFlight needs a current Edge or Chrome with hardware acceleration and WebGL 2 (not tested).\r\nDouble-click PLAY.cmd in the extracted folder.\r\nKeep the console open. No game tab? Copy the entire 127.0.0.1 address from the console into Edge or Chrome. Do not open index.html."
+    }
+  },
+  "browser": {}
+}

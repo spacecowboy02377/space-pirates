@@ -1,0 +1,20 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 0f745b1b5e7763dd323a069a8881dd27d79345f67036ac4f1ddac85bde00c477
+
+NativeFocus build exit=0
+PASS controller first, menu and fresh V
+PASS radio first, menu and fresh V
+PASS immediate pause/resume
+PASS immediate mute/unmute
+PASS join and key-down during the same poll
+PASS missing vessel after valid admission
+PASS focus loss, suspend, refocus, then resume
+PASS suspend, focus loss, resume, then refocus
+PASS background guest polls and sends one neutral
+PASS disabled controller closes its radio and helm
+FAIL bounded active solo debt survives pause: lost active time or charged pause: 7 ticks; expected 30
+FAIL host repays hitches and sends menu snapshots: lost active time or charged pause: 43 ticks; expected 68
+FAIL Esc resume excludes previous paused interval: charged a paused interval on the Esc resume frame
+PASS no carry-over of a seven-second backlog
+11 passed; 3 failed
+NativeFocus exit=1

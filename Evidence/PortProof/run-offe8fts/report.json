@@ -1,0 +1,20 @@
+{
+  "stage": "D:\\space pirates\\Evidence\\PortProof\\faults-i_afiox6\\stage",
+  "url": "http://127.0.0.1:39494",
+  "ok": false,
+  "phase": "loopback: startup",
+  "hosts": [
+    {
+      "phase": "loopback",
+      "pid": 116104,
+      "saves": "bank",
+      "stoppedByHarness": false,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "exeSha256": "eded5d1f046a25b523d603aa4b43379d884e6ec680b9adb0ddff8c1cfb4d69f2",
+  "error": "Launcher exited 1: Cannot find Flight/index.html. Run the playtest packaging script.",
+  "cleaned": true,
+  "seconds": 0.78
+}

@@ -1,0 +1,264 @@
+{
+  "current": {
+    "bounds": {
+      "02": {
+        "counts": {
+          "faces": 145854,
+          "gridFaces": 4743,
+          "positiveByBound": 141111,
+          "probes": 811053,
+          "strong": 638029,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "05": {
+        "counts": {
+          "faces": 130980,
+          "gridFaces": 4951,
+          "positiveByBound": 126029,
+          "probes": 846621,
+          "strong": 664626,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "10": {
+        "counts": {
+          "faces": 157740,
+          "gridFaces": 5086,
+          "positiveByBound": 152654,
+          "probes": 869706,
+          "strong": 684490,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "24": {
+        "counts": {
+          "faces": 167202,
+          "gridFaces": 6198,
+          "positiveByBound": 161004,
+          "probes": 1059858,
+          "strong": 832666,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "lod/02": {
+        "counts": {
+          "faces": 10596,
+          "gridFaces": 4332,
+          "positiveByBound": 6264,
+          "probes": 740772,
+          "strong": 392706,
+          "strongInverted": 0,
+          "weakNegative": 10086
+        },
+        "exceptions": {}
+      },
+      "lod/05": {
+        "counts": {
+          "faces": 6462,
+          "gridFaces": 1987,
+          "positiveByBound": 4475,
+          "probes": 339777,
+          "strong": 191616,
+          "strongInverted": 0,
+          "weakNegative": 7323
+        },
+        "exceptions": {}
+      },
+      "lod/10": {
+        "counts": {
+          "faces": 10628,
+          "gridFaces": 3520,
+          "positiveByBound": 7108,
+          "probes": 601920,
+          "strong": 335196,
+          "strongInverted": 0,
+          "weakNegative": 7710
+        },
+        "exceptions": {}
+      },
+      "lod/24": {
+        "counts": {
+          "faces": 11880,
+          "gridFaces": 3635,
+          "positiveByBound": 8245,
+          "probes": 621585,
+          "strong": 339895,
+          "strongInverted": 1,
+          "weakNegative": 9983
+        },
+        "exceptions": {
+          "Bow_laminate/1729": {
+            "dots": [
+              -0.6064659704502467,
+              0.5280955836029204,
+              -0.6064659655348006,
+              0.8440690271337815
+            ],
+            "weights": [
+              1,
+              14,
+              5
+            ]
+          }
+        }
+      }
+    },
+    "excluded": "lod/05 Hull_laminate, Bow_laminate, Stern_laminate: see paired grid in summary.json",
+    "fittedNormalGains": {
+      "chase/0.25": 18,
+      "chase/0.48": 22,
+      "cloth/0.35": 18,
+      "glass/0.62": 20,
+      "gold/0.62": 4,
+      "metal/0.62": 19,
+      "wood/0.62": 6
+    },
+    "matchedChaseBindings": {
+      "albedo": 40,
+      "normal": 40,
+      "orm": 40
+    },
+    "totals": {
+      "faces": 641342,
+      "gridFaces": 34452,
+      "positiveByBound": 606890,
+      "probes": 5891292,
+      "strong": 4079224,
+      "strongInverted": 1,
+      "weakNegative": 35102
+    }
+  },
+  "private": {
+    "bounds": {
+      "02": {
+        "counts": {
+          "faces": 145854,
+          "gridFaces": 4743,
+          "positiveByBound": 141111,
+          "probes": 811053,
+          "strong": 638029,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "05": {
+        "counts": {
+          "faces": 130980,
+          "gridFaces": 4951,
+          "positiveByBound": 126029,
+          "probes": 846621,
+          "strong": 664626,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "10": {
+        "counts": {
+          "faces": 157740,
+          "gridFaces": 5086,
+          "positiveByBound": 152654,
+          "probes": 869706,
+          "strong": 684490,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "24": {
+        "counts": {
+          "faces": 167202,
+          "gridFaces": 6198,
+          "positiveByBound": 161004,
+          "probes": 1059858,
+          "strong": 832666,
+          "strongInverted": 0,
+          "weakNegative": 0
+        },
+        "exceptions": {}
+      },
+      "lod/02": {
+        "counts": {
+          "faces": 10596,
+          "gridFaces": 4332,
+          "positiveByBound": 6264,
+          "probes": 740772,
+          "strong": 392706,
+          "strongInverted": 0,
+          "weakNegative": 10086
+        },
+        "exceptions": {}
+      },
+      "lod/05": {
+        "counts": {
+          "faces": 6462,
+          "gridFaces": 1987,
+          "positiveByBound": 4475,
+          "probes": 339777,
+          "strong": 191616,
+          "strongInverted": 0,
+          "weakNegative": 7323
+        },
+        "exceptions": {}
+      },
+      "lod/10": {
+        "counts": {
+          "faces": 10628,
+          "gridFaces": 3520,
+          "positiveByBound": 7108,
+          "probes": 601920,
+          "strong": 335196,
+          "strongInverted": 0,
+          "weakNegative": 7710
+        },
+        "exceptions": {}
+      },
+      "lod/24": {
+        "counts": {
+          "faces": 11880,
+          "gridFaces": 3635,
+          "positiveByBound": 8245,
+          "probes": 621585,
+          "strong": 339902,
+          "strongInverted": 0,
+          "weakNegative": 9813
+        },
+        "exceptions": {}
+      }
+    },
+    "excluded": "lod/05 Hull_laminate, Bow_laminate, Stern_laminate: see paired grid in summary.json",
+    "fittedNormalGains": {
+      "chase/0.25": 18,
+      "chase/0.48": 22,
+      "cloth/0.35": 18,
+      "glass/0.62": 20,
+      "gold/0.62": 4,
+      "metal/0.62": 19,
+      "wood/0.62": 6
+    },
+    "matchedChaseBindings": {
+      "albedo": 40,
+      "normal": 40,
+      "orm": 40
+    },
+    "totals": {
+      "faces": 641342,
+      "gridFaces": 34452,
+      "positiveByBound": 606890,
+      "probes": 5891292,
+      "strong": 4079231,
+      "strongInverted": 0,
+      "weakNegative": 34932
+    }
+  }
+}

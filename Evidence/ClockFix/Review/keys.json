@@ -1,0 +1,204 @@
+{
+  "completed": true,
+  "cases": [
+    {
+      "keys": [
+        "Digit3",
+        "KeyF"
+      ],
+      "sent": [
+        {
+          "op": "press",
+          "key": "deck",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "press",
+          "key": "secondary",
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "max_skip": 57,
+      "room": 0,
+      "pitch": 0,
+      "nav": 0,
+      "closed": [
+        1001,
+        "keys"
+      ]
+    },
+    {
+      "keys": [
+        "KeyE"
+      ],
+      "sent": [
+        {
+          "op": "lift",
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "n": 1
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "n": 0
+        }
+      ],
+      "max_skip": 58,
+      "room": 1,
+      "pitch": 0.8499054,
+      "nav": 0,
+      "closed": [
+        1001,
+        "keys"
+      ]
+    },
+    {
+      "keys": [
+        "KeyQ"
+      ],
+      "sent": [
+        {
+          "op": "lift",
+          "x": 0,
+          "y": -1,
+          "z": 0,
+          "n": -1
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": -1,
+          "z": 0,
+          "n": 0
+        }
+      ],
+      "max_skip": 58,
+      "room": 1,
+      "pitch": -0.8499054,
+      "nav": 0,
+      "closed": [
+        1001,
+        "keys"
+      ]
+    },
+    {
+      "keys": [
+        "Digit3",
+        "KeyE",
+        "Digit1"
+      ],
+      "sent": [
+        {
+          "op": "press",
+          "key": "deck",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "n": 1
+        },
+        {
+          "op": "press",
+          "key": "helm",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": 1,
+          "z": 0,
+          "n": 0
+        }
+      ],
+      "max_skip": 57,
+      "room": 1,
+      "pitch": 0,
+      "nav": 0,
+      "closed": [
+        1001,
+        "keys"
+      ]
+    },
+    {
+      "keys": [
+        "Digit3",
+        "KeyQ",
+        "Digit1"
+      ],
+      "sent": [
+        {
+          "op": "press",
+          "key": "deck",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": -1,
+          "z": 0,
+          "n": -1
+        },
+        {
+          "op": "press",
+          "key": "helm",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "op": "lift",
+          "x": 0,
+          "y": -1,
+          "z": 0,
+          "n": 0
+        }
+      ],
+      "max_skip": 58,
+      "room": 1,
+      "pitch": 0,
+      "nav": 0,
+      "closed": [
+        1001,
+        "keys"
+      ]
+    }
+  ],
+  "source_delta": {},
+  "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118",
+  "flight": "c8dc287a316399211e89359496c8cc2614cc6b8a1c1bbb7fbfc3943aedcbf976",
+  "dll": "386a08a5ef8786480dc6ec31f0275c2d1844a3e233538f793871d2707dcf5051",
+  "listeners": [
+    [
+      15712,
+      "127.0.0.1",
+      64306
+    ]
+  ],
+  "events": [
+    {
+      "event": "boot",
+      "pid": 15712,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:64306"
+    },
+    {
+      "event": "child exited",
+      "pid": 15712,
+      "code": 1,
+      "output": ""
+    }
+  ],
+  "post_listeners": [],
+  "locks_after_kill": [],
+  "scratch_removed": true
+}

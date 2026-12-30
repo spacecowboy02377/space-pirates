@@ -1,0 +1,24 @@
+Run 1: dotnet run --project Tests/Flotilla -c Release -- --resume-steering
+resume neutral frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=0.000
+resume idle frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=22.689
+FAIL Resuming with no input turned 22.689 degrees vs 0.000 with neutral input; caretaker steering survived authority transfer
+exit=1
+
+Run 2: dotnet run --project Tests/Flotilla -c Release --no-build -- --resume-steering
+resume neutral frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=0.000
+resume idle frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=22.689
+FAIL Resuming with no input turned 22.689 degrees vs 0.000 with neutral input; caretaker steering survived authority transfer
+exit=1
+
+Run 3: dotnet run --project Tests/Flotilla -c Release --no-build -- --resume-steering
+resume neutral frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=0.000
+resume idle frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=22.689
+FAIL Resuming with no input turned 22.689 degrees vs 0.000 with neutral input; caretaker steering survived authority transfer
+exit=1
+
+Run 4: dotnet run --project Tests/Flotilla -c Release --no-build -- --resume-steering
+resume neutral frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=0.000
+resume idle frames=600..612 id=2 ship=34 inheritedYaw=-1.000 ticksLeft=12 turnDeg=22.689
+FAIL Resuming with no input turned 22.689 degrees vs 0.000 with neutral input; caretaker steering survived authority transfer
+exit=1
+

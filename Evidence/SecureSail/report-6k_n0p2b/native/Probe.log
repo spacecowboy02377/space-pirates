@@ -1,0 +1,6 @@
+.NET 8.0.21 mode=direct SslStream server owner=1
+PASS failed TLS setup leaves no guest seat, ticket or snapshot
+FAIL Exception: game admission: TLS authentication failed.
+   at Probe.Game(Fixture fixture, Boolean relay, Boolean require12)
+   at Probe.Main(String[] args)
+listener handles closed=1/1

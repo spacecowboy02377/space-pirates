@@ -1,0 +1,386 @@
+{
+  "mode": "candidate",
+  "origin": "http://127.0.0.1:39493",
+  "checks": [
+    {
+      "label": "No implied #1; active numbered join required",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [0]",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [-1]",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [1.5]",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [2147483648]",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [99999999999999999999]",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [1e2]",
+      "ok": true
+    },
+    {
+      "label": "Hidden number not validated: -1",
+      "ok": true
+    },
+    {
+      "label": "Hidden number not validated: 0",
+      "ok": true
+    },
+    {
+      "label": "Hidden number not validated: solo",
+      "ok": true
+    },
+    {
+      "label": "Hidden number not validated: host",
+      "ok": true
+    },
+    {
+      "label": "Max Int32 reaches captain untruncated",
+      "ok": true
+    },
+    {
+      "label": "#24 rejected, no hand, focus number and explain HUD",
+      "ok": true
+    },
+    {
+      "label": "Type 1 to replace selected 24 and clear denial",
+      "ok": true
+    },
+    {
+      "label": "Fresh numbered admission is not a reclaim",
+      "ok": true
+    },
+    {
+      "label": "Visible 90 s receipt: resumed officer #1, not #38",
+      "ok": true
+    },
+    {
+      "label": "Receipt retained in options",
+      "ok": true
+    },
+    {
+      "label": "After 2701 host ticks: new hand on #38, not a transfer",
+      "ok": true
+    },
+    {
+      "label": "Hidden zero permits host crew, ordinary reconnect wins",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: [1.00000000000000001]",
+      "ok": true
+    },
+    {
+      "label": "Reject before loading: []",
+      "ok": true
+    },
+    {
+      "label": "Explicit rival launches exactly one new hull",
+      "ok": true
+    },
+    {
+      "label": "Reservation on visible wreck card; rescue countdown intact",
+      "ok": true
+    }
+  ],
+  "requests": [
+    {
+      "label": "edge",
+      "join": 2147483647,
+      "mode": "join",
+      "fresh": false,
+      "denied": "No open berth #2147483647 • no such ship. Check the captain's HUD #.",
+      "stopped": true
+    },
+    {
+      "label": "wrong",
+      "join": 24,
+      "mode": "join",
+      "fresh": false,
+      "denied": "No open berth #24 • no such ship. Check the captain's HUD #.",
+      "stopped": true
+    },
+    {
+      "label": "initial",
+      "join": 1,
+      "mode": "join",
+      "fresh": false,
+      "accepted": {
+        "id": 7,
+        "ship": 1,
+        "rank": 1,
+        "notice": "",
+        "credits": 250
+      },
+      "stopped": true
+    },
+    {
+      "label": "corrected",
+      "join": 38,
+      "mode": "join",
+      "fresh": false,
+      "accepted": {
+        "id": 7,
+        "ship": 1,
+        "rank": 1,
+        "notice": "90 s hold: resumed #1 (Officer), not #38.",
+        "credits": 250
+      },
+      "stopped": true
+    },
+    {
+      "label": "expired",
+      "join": 38,
+      "mode": "join",
+      "fresh": false,
+      "accepted": {
+        "id": 9,
+        "ship": 38,
+        "rank": 1,
+        "notice": "New hand on #38. Previous hand not restored.",
+        "credits": 250
+      },
+      "stopped": true
+    },
+    {
+      "label": "alternate",
+      "join": -1,
+      "mode": "join",
+      "fresh": false,
+      "accepted": {
+        "id": 9,
+        "ship": 38,
+        "rank": 1,
+        "notice": "",
+        "credits": 250
+      },
+      "stopped": true
+    },
+    {
+      "label": "explicit-rival",
+      "join": 0,
+      "mode": "join",
+      "fresh": false,
+      "accepted": {
+        "id": 11,
+        "ship": 44,
+        "rank": 2,
+        "notice": "New hand on #44. Previous hand not restored.",
+        "credits": 250
+      },
+      "stopped": true
+    },
+    {
+      "label": "return-to-wreck",
+      "join": 1,
+      "mode": "join",
+      "fresh": false,
+      "accepted": {
+        "id": 11,
+        "ship": 44,
+        "rank": 2,
+        "notice": "90 s hold: resumed #44 (wreck), not #1.",
+        "credits": 250
+      },
+      "stopped": true
+    }
+  ],
+  "shots": {
+    "denial": {
+      "file": "candidate-denial.jpg",
+      "sha256": "f8118c6c472f409be527905cc9e9f848f3a1a2dfaa12a1aecdaa174af017097b"
+    },
+    "correction": {
+      "file": "candidate-correction.jpg",
+      "sha256": "52f6a4009545afa9f71221b58e531258a47438c9962a34552322dece146a3617"
+    },
+    "returned": {
+      "file": "candidate-returned.jpg",
+      "sha256": "b9de8bf1e2736e0753ea687372feb62890737ae5149e55f9e6e3651c3c2c6f4c"
+    },
+    "options": {
+      "file": "candidate-options.jpg",
+      "sha256": "75d619da1d4a55aa36b4e455670a191af5ae1b99fa2e1a52efebf1857d0bd693"
+    },
+    "fresh": {
+      "file": "candidate-fresh.jpg",
+      "sha256": "11ec48053b78200e43b1437b6fdefb9d9e4e555e873908e1403bb9dd69a5e503"
+    },
+    "wreck": {
+      "file": "candidate-wreck.jpg",
+      "sha256": "9ca665c9e4b9629a393d6bb653a0d2198176737483e733ee6ec75805b52a0711"
+    }
+  },
+  "states": {
+    "ready": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 0,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [],
+      "held": 0
+    },
+    "denied": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 0,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [],
+      "held": 0
+    },
+    "held": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 0,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [],
+      "held": 1
+    },
+    "returned": {
+      "Connections": 4,
+      "Home": 1,
+      "Other": 38,
+      "frame": 0,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [
+        {
+          "id": 7,
+          "ship": 1,
+          "rank": 1,
+          "credits": 250
+        }
+      ],
+      "held": 0
+    },
+    "expired": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 2701,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [],
+      "held": 0
+    },
+    "before-rounding": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 5402,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [],
+      "held": 0
+    },
+    "before-rival": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 5402,
+      "ships": 4,
+      "target": "Sailing",
+      "drift": [],
+      "held": 0
+    },
+    "rival": {
+      "Connections": 4,
+      "Home": 1,
+      "Other": 38,
+      "frame": 5402,
+      "ships": 5,
+      "target": "Sailing",
+      "drift": [
+        {
+          "id": 11,
+          "ship": 44,
+          "rank": 2,
+          "credits": 250
+        }
+      ],
+      "held": 0
+    },
+    "wreck": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 5402,
+      "ships": 5,
+      "target": "Sailing",
+      "drift": [],
+      "held": 1
+    },
+    "finished": {
+      "Connections": 3,
+      "Home": 1,
+      "Other": 38,
+      "frame": 5402,
+      "ships": 5,
+      "target": "Sailing",
+      "drift": [],
+      "held": 1
+    }
+  },
+  "binary": 0,
+  "errors": [],
+  "blocked": [],
+  "console": [
+    "No open berth #2147483647 • no such ship. Check the captain's HUD #.",
+    "No open berth #24 • no such ship. Check the captain's HUD #."
+  ],
+  "sockets": [
+    "ws://127.0.0.1:39493/flight"
+  ],
+  "bundle": "09fbd495e42f6f50b9df9b1994447f70820208a85f088ba5c96dcf983fbc1654",
+  "browser": "159.0.8154.113",
+  "field": {
+    "active": "code",
+    "disabled": false,
+    "required": true,
+    "valid": false,
+    "validates": true,
+    "value": "",
+    "hidden": false,
+    "loading": false,
+    "note": "Held hand first. Over 90 s away (host time): new hand, no transfer.",
+    "bad": false,
+    "clean": false,
+    "visible": true
+  },
+  "refusal": {
+    "active": "joinId",
+    "disabled": false,
+    "required": true,
+    "valid": true,
+    "validates": true,
+    "value": "24",
+    "hidden": false,
+    "loading": false,
+    "note": "No open berth #24 • no such ship. Check the captain's HUD #.",
+    "bad": true,
+    "clean": true,
+    "visible": true
+  },
+  "toast": "90 s hold: resumed #1 (Officer), not #38.",
+  "pause": "On entry: 90 s hold: resumed #1 (Officer), not #38. The crew keeps sailing while options are open.",
+  "wreck": "SIGNAL LOST\nHull split\n\nOn entry: 90 s hold: resumed #44 (wreck), not #1. Your crew and equipment will return together.\n\nRESCUE IN 5 S",
+  "rebound": true
+}

@@ -1,0 +1,45 @@
+{
+  "rows": [
+    "LEVEL,Very Low,0,0,0,0,All,DistanceShadowmask,global",
+    "LEVEL,Low,0,0,0,0,All,DistanceShadowmask,global",
+    "LEVEL,Medium,0,1,0,0,All,DistanceShadowmask,global",
+    "LEVEL,High,0,2,1,0,All,DistanceShadowmask,global",
+    "LEVEL,Very High,2,2,1,0,All,DistanceShadowmask,global",
+    "LEVEL,Ultra,2,2,1,0,All,DistanceShadowmask,global",
+    "PASS complete catalog accepted; missing registration rejected",
+    "PASS missing SolarRendering/UnlitAlphaEmissive -> Installed=False",
+    "PASS missing SolarRendering/UnlitEmissive -> Installed=False"
+  ],
+  "templates": [
+    "Lit",
+    "LitAlpha",
+    "LitMapped",
+    "LitCloth",
+    "LitGlass",
+    "LitEmissive",
+    "LitEarth",
+    "LitClouds",
+    "Unlit",
+    "UnlitAlpha",
+    "UnlitEmissive",
+    "UnlitAlphaEmissive"
+  ],
+  "directLoads": {
+    "SolarRendering/UnlitEmissive": [
+      "Client/Berth.cs:176",
+      "Client/Manometer.cs:21",
+      "Client/Stations.cs:40"
+    ],
+    "SolarRendering/UnlitAlphaEmissive": [
+      "Client/BreachFX.cs:269",
+      "Client/InterceptField.cs:195",
+      "Client/IonWake.cs:164",
+      "Client/Salvos.cs:292",
+      "Client/Slipstream.cs:103",
+      "Client/Wreckage.cs:259"
+    ]
+  },
+  "sourceSHA256": "58f161ac643d48638688e45be6381bb1c251d6af58fabe04ab0690ff522ce460",
+  "testedSHA256": "406f0f3cc3c8d77bd766e2efde618624845cded5705b8c26ab22ac777dddb6e8",
+  "scope": "Standalone Mono readiness predicate; template quality fixture, synthetic AssetDatabase and registration. No native Editor or player."
+}

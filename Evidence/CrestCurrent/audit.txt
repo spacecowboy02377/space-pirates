@@ -1,0 +1,20 @@
+$ OPENBLAS_NUM_THREADS=1 DOTNET_PROCESSOR_COUNT=1 DOTNET_CLI_TELEMETRY_OPTOUT=1 python -B Tests/CrestSafety/audit.py --artifacts-path Evidence/CrestCurrent
+(node:53192) ExperimentalWarning: Importing JSON modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+02 1712 shots; 1544 impacts; {'station_crossings': 2, 'packet_contacts': 2}
+    1 deliberate grid crossings; 0 incidental crossings behind base; 0 repair envelope candidates
+    0 incoming core contacts; 0 core before base; 0 optical card overlaps
+    {'impact': 1544, 'miss': 168} gunner receipts; 50 near/far placements
+05 1708 shots; 1571 impacts; strict checks PASS
+    7 deliberate grid crossings; 0 incidental crossings behind base; 0 repair envelope candidates
+    34 incoming core contacts; 18 core before base; 62 optical card overlaps
+    {'impact': 1571, 'miss': 137} gunner receipts; 24 near/far placements
+10 2392 shots; 2096 impacts; {'station_crossings': 15, 'lance_crossings': 13, 'packet_contacts': 40}
+    33 deliberate grid crossings; 0 incidental crossings behind base; 0 repair envelope candidates
+    0 incoming core contacts; 0 core before base; 60 optical card overlaps
+    {'impact': 2096, 'miss': 296} gunner receipts; 12 near/far placements
+24 1716 shots; 1544 impacts; {'incoming_crossings': 1}
+    2 deliberate grid crossings; 0 incidental crossings behind base; 0 repair envelope candidates
+    6 incoming core contacts; 4 core before base; 0 optical card overlaps
+    {'impact': 1544, 'miss': 172} gunner receipts; 28 near/far placements
+Exit: 1

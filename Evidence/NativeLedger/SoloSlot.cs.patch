@@ -1,0 +1,50 @@
+--- a/Unity/Assets/Scripts/Session/SoloSlot.cs
++++ b/Unity/Assets/Scripts/Session/SoloSlot.cs
+@@ -1,6 +1,10 @@
+ using System;
+ using System.IO;
+-#if !UNITY_5_3_OR_NEWER
++#if UNITY_5_3_OR_NEWER
++using System.Runtime.Serialization.Json;
++using System.Xml;
++using System.Xml.Linq;
++#else
+ using System.Collections.Generic;
+ using System.Linq;
+ using System.Text.Json;
+@@ -41,9 +45,18 @@
+             if(e==null||e.design!=design||e.credits is <0 or >10000000||!Tier(e.contract)||
+                !Tier(e.kit)||!Tier(e.blade)||!Tier(e.gun)||!Tier(e.plates)||!Tier(e.rig)||!Tier(e.level))return false;
+ #if UNITY_5_3_OR_NEWER
+-            // Both the original PlayerPrefs save and this ledger are emitted by
+-            // JsonUtility. Require the entire record, not its default-filled decode.
+-            return text==Codec.Print(e);
++            string canonical=Codec.Print(e);
++            if(text==canonical)return true;
++            // A full, reformatted ledger can have an older valid .bak. Never
++            // mistake field order, whitespace or extensions for lost progress.
++            try{
++                var record=Fields(text);
++                var names=new System.Collections.Generic.HashSet<XName>();
++                foreach(var field in record.Elements())if(!names.Add(field.Name))return false;
++                foreach(var field in Fields(canonical).Elements())
++                    if(!XNode.DeepEquals(field,record.Element(field.Name)))return false;
++                return true;
++            }catch(XmlException){return false;}
+ #else
+             var fields=new HashSet<string>(StringComparer.Ordinal);
+             foreach(var property in Codec.Read<JsonElement>(text).EnumerateObject())
+@@ -51,6 +64,13 @@
+             return Required.All(fields.Contains);
+ #endif
+         }
++#if UNITY_5_3_OR_NEWER
++        static XElement Fields(string json){
++            using var reader=JsonReaderWriterFactory.CreateJsonReader(System.Text.Encoding.UTF8.GetBytes(json),
++                new XmlDictionaryReaderQuotas{MaxDepth=16,MaxStringContentLength=1024*1024});
++            return XElement.Load(reader);
++        }
++#endif
+         static bool Missing(string file){
+             // File.Exists also returns false on access errors. Only genuine absence is a new game.
+             try{File.GetAttributes(file);return false;}

@@ -1,0 +1,84 @@
+node --no-warnings --test Tests/TornShadow/lifetime.test.mjs
+TAP version 13
+# 10: 11 distinct depth materials released; 23 resources watched
+# 24: 11 distinct depth materials released; 32 resources watched
+# 02: 11 distinct depth materials released; 34 resources watched
+# 05: 11 distinct depth materials released; 25 resources watched
+# Subtest: a failed warm-up cannot leave an orphaned scene root
+not ok 1 - a failed warm-up cannot leave an orphaned scene root
+  ---
+  duration_ms: 3.255
+  location: 'file:///D:/space%20pirates/Tests/TornShadow/lifetime.test.mjs:53:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    1 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 1
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/TornShadow/lifetime.test.mjs:56:9)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.start (node:internal/test_runner/test:542:17)
+    startSubtest (node:internal/test_runner/harness:216:17)
+  ...
+# Subtest: failed replacement paint cannot release the active shadow or publish a partial tier
+not ok 2 - failed replacement paint cannot release the active shadow or publish a partial tier
+  ---
+  duration_ms: 40.73
+  location: 'file:///D:/space%20pirates/Tests/TornShadow/lifetime.test.mjs:61:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    0 !== 1
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/TornShadow/lifetime.test.mjs:76:9)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:374:18)
+    Test.postRun (node:internal/test_runner/test:715:19)
+    Test.run (node:internal/test_runner/test:673:12)
+    async startSubtest (node:internal/test_runner/harness:216:3)
+  ...
+# Subtest: 10: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 3 - 10: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 45.2864
+  ...
+# Subtest: 24: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 4 - 24: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 41.343
+  ...
+# Subtest: 02: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 5 - 02: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 8.5657
+  ...
+# Subtest: 05: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+ok 6 - 05: isolate banks and ships, reuse cuts, hand off witnessed wrecks, free private materials
+  ---
+  duration_ms: 14.5424
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 4
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 364.7498
+exit 1

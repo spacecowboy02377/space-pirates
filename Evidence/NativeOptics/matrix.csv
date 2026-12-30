@@ -1,0 +1,25 @@
+unityLevel,tier,defaultScalars,taa,lit,msaa,skyReflection,probe,ssrNoHistory,ssrHistory,algorithm,ssrSteps,ssrMin,ssrFade,contactMask,contactSamples,maxShadowDistance,cascades,resolution,aoSteps,aoFull,aoIntensity,objectBlurSamples,cameraBlur,bloom,prefilter
+Very Low,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Very Low,0,18,Low,Deferred,None,True,True,Off,Off,Approximation,0,0.39,0.63,0,0,130,2,1024,4,False,0.72,4,False,Quarter,False
+Very Low,1,18,Medium,Deferred,None,True,True,Off,ScreenSpace,Approximation,32,0.39,0.63,1,10,230,3,2048,6,False,1.05,8,False,Half,False
+Very Low,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Low,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Low,0,18,Low,Deferred,None,True,True,Off,Off,Approximation,0,0.39,0.63,0,0,130,2,1024,4,False,0.72,4,False,Quarter,False
+Low,1,18,Medium,Deferred,None,True,True,Off,ScreenSpace,Approximation,32,0.39,0.63,1,10,230,3,2048,6,False,1.05,8,False,Half,False
+Low,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Medium,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Medium,0,18,Low,Deferred,None,True,True,Off,Off,Approximation,0,0.39,0.63,0,0,130,2,1024,4,False,0.72,4,False,Quarter,False
+Medium,1,18,Medium,Deferred,None,True,True,Off,ScreenSpace,Approximation,32,0.39,0.63,1,10,230,3,2048,6,False,1.05,8,False,Half,False
+Medium,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+High,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+High,0,18,Low,Deferred,None,True,True,Off,Off,Approximation,0,0.39,0.63,0,0,130,2,1024,4,False,0.72,4,False,Quarter,False
+High,1,18,Medium,Deferred,None,True,True,Off,ScreenSpace,Approximation,32,0.39,0.63,1,10,230,3,2048,6,False,1.05,8,False,Half,False
+High,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Very High,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Very High,0,18,Low,Deferred,None,True,True,Off,Off,Approximation,0,0.39,0.63,0,0,130,2,1024,4,False,0.72,4,False,Quarter,False
+Very High,1,18,Medium,Deferred,None,True,True,Off,ScreenSpace,Approximation,32,0.39,0.63,1,10,230,3,2048,6,False,1.05,8,False,Half,False
+Very High,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Ultra,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True
+Ultra,0,18,Low,Deferred,None,True,True,Off,Off,Approximation,0,0.39,0.63,0,0,130,2,1024,4,False,0.72,4,False,Quarter,False
+Ultra,1,18,Medium,Deferred,None,True,True,Off,ScreenSpace,Approximation,32,0.39,0.63,1,10,230,3,2048,6,False,1.05,8,False,Half,False
+Ultra,2,18,High,Deferred,None,True,True,Off,ScreenSpace,PBRAccumulation,64,0.39,0.63,1,16,360,4,2048,16,True,1.05,12,False,Half,True

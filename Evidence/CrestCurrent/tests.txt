@@ -1,0 +1,89 @@
+$ OPENBLAS_NUM_THREADS=1 DOTNET_PROCESSOR_COUNT=1 DOTNET_CLI_TELEMETRY_OPTOUT=1 python -B -m unittest discover -s Tests/CrestSafety -v
+test_outboard_projection_does_not_assume_clients_open_both_skins (test_clearance.Cloth.test_outboard_projection_does_not_assume_clients_open_both_skins) ... ok
+test_beam_width_and_rear_half_are_not_a_zero_width_forward_ray (test_clearance.Geometry.test_beam_width_and_rear_half_are_not_a_zero_width_forward_ray) ... ok
+test_swept_core_is_not_a_flash_card_or_a_forward_ray (test_clearance.Geometry.test_swept_core_is_not_a_flash_card_or_a_forward_ray) ... ok
+test_triangle_interiors_not_just_corners_or_bounding_boxes (test_clearance.Geometry.test_triangle_interiors_not_just_corners_or_bounding_boxes) ... ok
+test_width_order_resolves_a_glancing_edge_before_a_face_in_the_same_tick (test_clearance.Geometry.test_width_order_resolves_a_glancing_edge_before_a_face_in_the_same_tick) ... ok
+(node:5000) ExperimentalWarning: Importing JSON modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+test_captain_walk_stops (test_fleet.Fleet.test_captain_walk_stops) ... ok
+test_damage_and_repair (test_fleet.Fleet.test_damage_and_repair) ... ok
+test_helm_and_target_views (test_fleet.Fleet.test_helm_and_target_views) ... ok
+test_intact_curtain_hits (test_fleet.Fleet.test_intact_curtain_hits) ... ok
+test_launch_probe_covers_every_non_grid_shot (test_fleet.Fleet.test_launch_probe_covers_every_non_grid_shot) ... ok
+test_lookout_fire (test_fleet.Fleet.test_lookout_fire) ... 
+  test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='02', check='station_crossings') ... FAIL
+  test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='10', check='station_crossings') ... FAIL
+test_near_far_cuts_are_measured_not_inferred (test_fleet.Fleet.test_near_far_cuts_are_measured_not_inferred) ... ok
+test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) ... 
+  test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) (ship='24', check='incoming_crossings') ... FAIL
+test_optical_components_and_registered_outcomes (test_fleet.Fleet.test_optical_components_and_registered_outcomes) ... ok
+test_outgoing_battery_fire (test_fleet.Fleet.test_outgoing_battery_fire) ... ok
+test_reference_deck_and_physical_mounts (test_fleet.Fleet.test_reference_deck_and_physical_mounts) ... ok
+test_scanner_and_exterior_scars (test_fleet.Fleet.test_scanner_and_exterior_scars) ... ok
+test_storm_lance_real_bearings (test_fleet.Fleet.test_storm_lance_real_bearings) ... 
+  test_storm_lance_real_bearings (test_fleet.Fleet.test_storm_lance_real_bearings) (ship='10', check='lance_crossings') ... FAIL
+test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) ... 
+  test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='02', check='packet_contacts') ... FAIL
+  test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='10', check='packet_contacts') ... FAIL
+test_visible_tear_covers_impact (test_fleet.Fleet.test_visible_tear_covers_impact) ... ok
+
+======================================================================
+FAIL: test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='02', check='station_crossings')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrestSafety\test_fleet.py", line 16, in check
+    self.fail(f'{len(result[field])} findings, first: {result[field][0]}')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 findings, first: {'case': 'lock', 'room': 'Lookout', 'slot': 1, 'kind': 2, 'target': [0, 0, 65], 'dial': 'Drive', 'trim': [0, 0], 'result': 'Drive', 'entry': {'tick': 3, 'metre': 32.489158, 'part': 'Bow_KeelwingMeridian/Blue black champleve', 'point': [1.253638, -0.475358, 18.370439], 'segment': [[1.1395339, -0.25305176, 15.391773], [1.5149032, -0.984375, 25.190708]], 'original': {'tick': 0, 'metre': 0.555639, 'part': 'Stern_iron', 'point': [0.02162, 1.957, -13.44645]}, 'crest_first': False}}
+
+======================================================================
+FAIL: test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='10', check='station_crossings')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrestSafety\test_fleet.py", line 16, in check
+    self.fail(f'{len(result[field])} findings, first: {result[field][0]}')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 15 findings, first: {'case': 'lock', 'room': 'Lookout', 'slot': 0, 'kind': 2, 'target': [-65, 0, 65], 'dial': 'Bow', 'trim': [0, 0], 'result': 'Bow', 'entry': {'tick': 0, 'metre': 3.816995, 'part': 'Bow_Firewake_Umber/Firewake_Umber', 'point': [-2.739806, 1.886942, 17.655209], 'segment': [[0.0, 2.0, 15.0], [-7.058298, 1.7087402, 21.840357]], 'original': {'tick': 0, 'metre': 1.451742, 'part': 'Bow_iron', 'point': [-1.042048, 1.957, 16.009872]}, 'crest_first': False}}
+
+======================================================================
+FAIL: test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) (ship='24', check='incoming_crossings')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrestSafety\test_fleet.py", line 16, in check
+    self.fail(f'{len(result[field])} findings, first: {result[field][0]}')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 findings, first: {'case': 'lock', 'room': 'Lookout', 'slot': 2, 'kind': 2, 'target': [0, 0, 65], 'dial': 'ForeSail', 'trim': [0, 0], 'result': 'AftSail', 'entry': {'tick': 4, 'metre': 44.898099, 'part': 'Stern_Hour_ChasedEdge/ChasedEdge', 'point': [0.224268, 5.581807, -20.821802], 'segment': [[0.68970317, 4.7131867, -26.298607], [-0.13275552, 6.248104, -16.620682]], 'original': {'tick': 4, 'metre': 45.084852, 'part': 'Stern_window', 'point': [0.208648, 5.610958, -20.638]}, 'crest_first': True}, 'impact': [-1.4815828, 8.789616, -0.66326094]}
+
+======================================================================
+FAIL: test_storm_lance_real_bearings (test_fleet.Fleet.test_storm_lance_real_bearings) (ship='10', check='lance_crossings')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrestSafety\test_fleet.py", line 16, in check
+    self.fail(f'{len(result[field])} findings, first: {result[field][0]}')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 13 findings, first: {'case': 'lock', 'room': 'Helm', 'slot': -1, 'kind': 4, 'target': [-65, 0, -65], 'dial': 'Bow', 'trim': [0, 0], 'result': 'Bow', 'entry': {'tick': 0, 'metre': 2.068584, 'part': 'Bow_Firewake_Umber/Firewake_Umber', 'point': [-1.350608, 2.951204, 21.742934], 'segment': [[0.0, 3.0, 23.308985], [-4.8315687, 2.8254395, 17.706707]], 'original': {'tick': 0, 'metre': 1.026825, 'part': 'Bow_blade', 'point': [-0.670429, 2.975778, 22.531613]}, 'crest_first': False}}
+
+======================================================================
+FAIL: test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='02', check='packet_contacts')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrestSafety\test_fleet.py", line 16, in check
+    self.fail(f'{len(result[field])} findings, first: {result[field][0]}')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 findings, first: {'case': 'lock', 'room': 'Lookout', 'slot': 1, 'kind': 2, 'target': [0, 0, 65], 'dial': 'Drive', 'trim': [0, 0], 'result': 'Drive', 'launch': False, 'sweep_tick': 3, 'centre_crossed': True, 'origin': [0.0, 2.0, -14.0], 'velocity': [11.582101, -23.132935, 293.86343]}
+
+======================================================================
+FAIL: test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='10', check='packet_contacts')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\CrestSafety\test_fleet.py", line 16, in check
+    self.fail(f'{len(result[field])} findings, first: {result[field][0]}')
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 40 findings, first: {'case': 'lock', 'room': 'Helm', 'slot': -1, 'kind': 4, 'target': [-65, 0, -65], 'dial': 'Bow', 'trim': [0, 0], 'result': 'Bow', 'launch': True, 'sweep_tick': 0, 'centre_crossed': True, 'origin': [0.0, 3.0, 23.308985], 'velocity': [-144.79898, -5.315796000000001, -168.19333500000002]}
+
+----------------------------------------------------------------------
+Ran 20 tests in 28.383s
+
+FAILED (failures=6)
+Exit: 1

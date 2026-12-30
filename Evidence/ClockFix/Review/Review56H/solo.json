@@ -1,0 +1,66 @@
+{
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "boot",
+      "pid": 54320,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:50535"
+    },
+    {
+      "event": "PASS no commands or saves from binary data in solo",
+      "docked": false
+    },
+    {
+      "event": "PASS pause freezes clock and controls without resume debt",
+      "tick": 6,
+      "resume_seconds": 0.40892020000046614
+    },
+    {
+      "event": "PASS purchase committed before reading UI or closing",
+      "ledger": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS orderly close drains purchase and releases lease before ACK",
+      "code": 1001,
+      "ledger": {
+        "credits": 65,
+        "kit": 1,
+        "blade": 1,
+        "gun": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "contract": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "PASS blocked writer survives reset without stranding lease or changing ledger",
+      "code": 1006
+    },
+    {
+      "event": "PASS oversized fragmented command not executed; lease freed"
+    },
+    {
+      "event": "child exited",
+      "pid": 54320,
+      "code": 1,
+      "output": ""
+    }
+  ],
+  "dll": "9a9107519705f2f9ba25a6f73ec5dea83ddee49d26a45da02bec14c9d87f94d2",
+  "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118"
+}

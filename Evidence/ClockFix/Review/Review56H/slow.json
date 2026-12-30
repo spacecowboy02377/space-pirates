@@ -1,0 +1,113 @@
+{
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "boot",
+      "pid": 52096,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:64312"
+    },
+    {
+      "event": "PASS healthy peer keeps receiving snapshots past the idle timeout",
+      "seconds": 16.07088780000049,
+      "count": 162,
+      "first": [
+        0.0,
+        6
+      ],
+      "last": [
+        16.0708,
+        489
+      ],
+      "max_gap": 0.11180000000000057
+    },
+    {
+      "event": "PASS host evicts the silent peer before its own timeout",
+      "seconds": 12.005555700000514,
+      "status": "Connection closed."
+    },
+    {
+      "event": "PASS tail command and only valid PCM arrive during host UI stall",
+      "latency": 0.1574866999999358,
+      "heard": [
+        [
+          1,
+          8192
+        ]
+      ]
+    },
+    {
+      "event": "host UI drain",
+      "seconds": 0.015738000000055763,
+      "count": 27,
+      "last": 490,
+      "channels": 1,
+      "denials": 457
+    },
+    {
+      "event": "PASS host coalesces obsolete views, not commands",
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        490
+      ],
+      "skip": 457,
+      "denials": 457,
+      "channels": 1
+    },
+    {
+      "event": "PASS fresh voice resumes without replaying stalled speech",
+      "stale": []
+    },
+    {
+      "event": "PASS online closes acknowledged with no solo writes",
+      "replies": [
+        [
+          1001,
+          "done"
+        ],
+        [
+          1001,
+          "done"
+        ],
+        [
+          1001,
+          "done"
+        ]
+      ],
+      "files": []
+    },
+    {
+      "event": "child exited",
+      "pid": 52096,
+      "code": 1,
+      "output": ""
+    }
+  ],
+  "dll": "43510917a783455baa031b1016183433f5aa7e223b0f42325bb2cb5c2d1e8185",
+  "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118"
+}

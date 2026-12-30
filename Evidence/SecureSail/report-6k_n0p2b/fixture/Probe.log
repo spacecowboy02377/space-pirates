@@ -1,0 +1,43 @@
+.NET 8.0.21 mode=test-only dual TLS fixture owner=1
+fixture loopback 127.0.0.1:54810 <-> 127.0.0.1:54802
+PASS Direct encrypted join: protocol 4, authoritative berth + world
+PASS guest cannot advance the authoritative clock
+PASS older game protocol refused without consuming a berth
+PASS host denies crew helm; notice returns to guest
+PASS authorized gun station replicated by compressed snapshot
+PASS synthetic proximity voice both ways on Poll owner
+PASS disconnect + reclaim same hand with rotated ticket
+game frames=17 snapshotBytes=5137 guestFrame=16
+fixture stopped: {"pairs":3,"forwards":719,"backwards":9148,"protocols":["TLSv1.3"],"closed":true}
+second .NET 8 game with TLS 1.2-only fixture (not Unity runtime)
+fixture loopback 127.0.0.1:54831 <-> 127.0.0.1:54830
+PASS Direct encrypted join: protocol 4, authoritative berth + world
+PASS guest cannot advance the authoritative clock
+PASS older game protocol refused without consuming a berth
+PASS host denies crew helm; notice returns to guest
+PASS authorized gun station replicated by compressed snapshot
+PASS synthetic proximity voice both ways on Poll owner
+PASS disconnect + reclaim same hand with rotated ticket
+game frames=16 snapshotBytes=5154 guestFrame=15
+fixture stopped: {"pairs":3,"forwards":719,"backwards":9168,"protocols":["TLSv1.2"],"closed":true}
+fixture loopback 127.0.0.1:54839 <-> 127.0.0.1:54838
+PASS TLS name mismatch rejected before admission
+fixture loopback 127.0.0.1:54842 <-> 127.0.0.1:54838
+PASS untrusted fixture rejected before admission
+fixture stopped: {"pairs":0,"forwards":0,"backwards":0,"protocols":[],"closed":true}
+fixture loopback 127.0.0.1:54848 <-> 127.0.0.1:54838
+PASS expired fixture rejected even with matching identity and trust anchor
+fixture stopped: {"pairs":0,"forwards":0,"backwards":0,"protocols":[],"closed":true}
+fixture loopback 127.0.0.1:54851 <-> 127.0.0.1:54838
+PASS client-only EKU rejected for TLS server
+fixture stopped: {"pairs":0,"forwards":0,"backwards":0,"protocols":[],"closed":true}
+PASS correct TLS but wrong invite refused
+PASS empty, max 128 KiB, small and fragmented frames echoed in FIFO order; nested Poll ignored
+PASS 256-frame backpressure closes without inline callback
+PASS 1 MiB cap, reconnect, one Left per admitted link
+PASS idle link alone evicted after 11974 ms; healthy heartbeat retained; unpolled guest untouched
+PASS owner Poll observes disconnect; healthy peer still exchanges data
+fixture stopped: {"pairs":5,"forwards":262381,"backwards":262442,"protocols":["TLSv1.3"],"closed":true}
+PASS all 3 game listener handles closed
+PASS no unobserved Task faults at collection
+pumps=897 callbacksChecked=31 peakPumpMs=22.753 (includes first-use game JIT)

@@ -1,0 +1,78 @@
+{
+  "method": "Isolated Roslyn and Mono, recorded native calls. No Unity import or rendering.",
+  "compiled": [
+    "RuntimeContract",
+    "EditorContract"
+  ],
+  "imports": [
+    "  OK 23 real surface files and managed Unity texture policies, including stale settings",
+    "  OK managed HDRP startup settings: deferred TAA, motion vectors, SSR, SSAO"
+  ],
+  "selections": [
+    "PASS Assets/Resources/Surface/SkyFlight.hdr yaw=0 sunward=(-0.4078442, 0.8355831, -0.3680545)",
+    "PASS Assets/Resources/Surface/Sky.hdr yaw=187.16 sunward=(-0.7405143, 0.3173047, -0.5924156)"
+  ],
+  "rejectionCounts": {
+    "SkyFlight": 23,
+    "Sky": 22
+  },
+  "rejections": [
+    "REJECT SkyFlight missing-original: Solar render check: wrong or missing HDRI cubemap Surface/Sky",
+    "REJECT SkyFlight missing-active: Solar render check: expected active Surface/SkyFlight",
+    "REJECT SkyFlight other-cube: Solar render check: expected active Surface/SkyFlight",
+    "REJECT SkyFlight same-path-different-object: Solar render check: expected active Surface/SkyFlight",
+    "REJECT SkyFlight misrouted-original: Solar render check: wrong or missing HDRI cubemap Surface/Sky",
+    "REJECT SkyFlight misrouted-optional: Solar render check: expected active Surface/SkyFlight",
+    "REJECT SkyFlight not-HDRI: Solar render check: dynamic HDRI lighting",
+    "REJECT SkyFlight static-ambient: Solar render check: dynamic HDRI lighting",
+    "REJECT SkyFlight exposure-mode: Solar render check: sky exposure",
+    "REJECT SkyFlight intensity-mode: Solar render check: sky exposure",
+    "REJECT SkyFlight gain: Solar render check: sky exposure",
+    "REJECT SkyFlight no-ACES: Solar render check: ACES and bloom",
+    "REJECT SkyFlight no-bloom: Solar render check: ACES and bloom",
+    "REJECT SkyFlight other-yaw: Solar render check: Surface/SkyFlight yaw must be 0 degrees",
+    "REJECT SkyFlight yaw-shift: Solar render check: Surface/SkyFlight yaw must be 0 degrees",
+    "REJECT SkyFlight NaN-yaw: Solar render check: Surface/SkyFlight yaw must be 0 degrees",
+    "REJECT SkyFlight other-key: Solar render check: Surface/SkyFlight directional key",
+    "REJECT SkyFlight other-key-and-haze: Solar render check: Surface/SkyFlight directional key",
+    "REJECT SkyFlight reversed-key: Solar render check: Surface/SkyFlight directional key",
+    "REJECT SkyFlight zero-key: Solar render check: Surface/SkyFlight directional key",
+    "REJECT SkyFlight point-key: Solar render check: Surface/SkyFlight directional key",
+    "REJECT SkyFlight wrong-haze: Solar render check: Surface/SkyFlight _SolarSunward",
+    "REJECT SkyFlight absent-haze: Solar render check: Surface/SkyFlight _SolarSunward",
+    "REJECT Sky missing-original: Solar render check: wrong or missing HDRI cubemap Surface/Sky",
+    "REJECT Sky missing-active: Solar render check: expected active Surface/Sky",
+    "REJECT Sky other-cube: Solar render check: expected active Surface/Sky",
+    "REJECT Sky same-path-different-object: Solar render check: expected active Surface/Sky",
+    "REJECT Sky misrouted-original: Solar render check: wrong or missing HDRI cubemap Surface/Sky",
+    "REJECT Sky not-HDRI: Solar render check: dynamic HDRI lighting",
+    "REJECT Sky static-ambient: Solar render check: dynamic HDRI lighting",
+    "REJECT Sky exposure-mode: Solar render check: sky exposure",
+    "REJECT Sky intensity-mode: Solar render check: sky exposure",
+    "REJECT Sky gain: Solar render check: sky exposure",
+    "REJECT Sky no-ACES: Solar render check: ACES and bloom",
+    "REJECT Sky no-bloom: Solar render check: ACES and bloom",
+    "REJECT Sky other-yaw: Solar render check: Surface/Sky yaw must be 187.16 degrees",
+    "REJECT Sky yaw-shift: Solar render check: Surface/Sky yaw must be 187.16 degrees",
+    "REJECT Sky NaN-yaw: Solar render check: Surface/Sky yaw must be 187.16 degrees",
+    "REJECT Sky other-key: Solar render check: Surface/Sky directional key",
+    "REJECT Sky other-key-and-haze: Solar render check: Surface/Sky directional key",
+    "REJECT Sky reversed-key: Solar render check: Surface/Sky directional key",
+    "REJECT Sky zero-key: Solar render check: Surface/Sky directional key",
+    "REJECT Sky point-key: Solar render check: Surface/Sky directional key",
+    "REJECT Sky wrong-haze: Solar render check: Surface/Sky _SolarSunward",
+    "REJECT Sky absent-haze: Solar render check: Surface/Sky _SolarSunward"
+  ],
+  "stagedImport": [
+    "PICK missing Assets/Resources/Surface/Sky.hdr 187.16 -0.740514338 0.317304671 -0.592415631",
+    "PICK both Assets/Resources/Surface/SkyFlight.hdr 0 -0.407844156 0.8355831 -0.368054479",
+    "REJECT Assets/Resources/Surface/SkyFlight.hdr: expected a 2:1 panorama",
+    "REJECT Assets/Resources/Surface/SkyFlight.hdr: expected a cubemap",
+    "PICK unloadable Assets/Resources/Surface/Sky.hdr 187.16 -0.740514338 0.317304671 -0.592415631",
+    "PICK neither - 0 -0.407844156 0.8355831 -0.368054479",
+    "REJECT Assets/Resources/Surface/SkyFlight.hdr: missing or misconfigured",
+    "REJECT Assets/Resources/Surface/Sky.hdr: missing",
+    "PICK matchedOnly Assets/Resources/Surface/SkyFlight.hdr 0 -0.407844156 0.8355831 -0.368054479",
+    "OK 23 required; optional absent/new; linear BC6H AutoCubemap, mipmapped, no convolution; 11 stale repairs"
+  ]
+}

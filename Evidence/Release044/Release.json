@@ -1,0 +1,996 @@
+{
+  "archives": [
+    "0981dcb1a8c1e584b7d709866793b3fd4e5b5af5399361f621f0d9c1ba1686aa",
+    "000ec6c55bc8c52f47e31be61af462ceaae4467d24790bd181f66eae859543a6",
+    "dc4db93861d2f0dbe471c26e7f1365ce413aa8e03307bd8af08d624277265e10"
+  ],
+  "current": {
+    "esbuild": "0.25.10",
+    "readable": {
+      "flight.js": "44a39ac8e0ce6cda79217cdce6f8ace29f9b8d90f2ba68e94566ddf92cd6695d",
+      "pcm.js": "54a02e25fe0c953061f77ca03338e0770ac7284c6f9343f26994d8cbe38fef9f"
+    },
+    "retail": {
+      "flight.js": "ad6852265739a97986d6b2f0da746fdc47e6236c3a3edd9f3c7c59e926adfe51",
+      "pcm.js": "aa43b583cb218f619e2f30e7154ea8f6af54273bf721e641946a09d259539146"
+    }
+  },
+  "diffs": {
+    "flight": {
+      "added": [
+        "HOST.cmd"
+      ],
+      "changed": [
+        "Builds/Playtest/Flight/flight.js",
+        "Builds/Playtest/Flight/index.html",
+        "Builds/Playtest/Flight/style.css",
+        "Builds/Playtest/SolarCutthroats.exe",
+        "CHECK.cmd",
+        "Docs/Architecture.md",
+        "Docs/Field-guide.md",
+        "Docs/Private-match.html",
+        "README.md"
+      ],
+      "count": 98
+    },
+    "kit": {
+      "added": [
+        "Playtest/Host/Harbour.cs",
+        "Tests/Harbour/Harbour.csproj",
+        "Tests/Harbour/Match.cs",
+        "Tests/Harbour/NuGet.Config",
+        "Tests/Harbour/Tcp.cs",
+        "Tests/Harbour/global.json",
+        "Tests/Harbour/party.mjs",
+        "Tests/RedWatch/Watch.cs",
+        "Tests/RedWatch/Watch.csproj",
+        "Tests/RedWatch/aa-test.mjs",
+        "Tests/RedWatch/browser.mjs",
+        "Tools/Harbour/HOST.cmd",
+        "Unity/Assets/Scripts/Client/CabinLighting.cs"
+      ],
+      "changed": [
+        "Docs/Architecture.md",
+        "Docs/Field-guide.md",
+        "Docs/Private-match.html",
+        "Playtest/Host/Program.cs",
+        "Playtest/src/flight.js",
+        "Playtest/src/index.html",
+        "Playtest/src/stage.js",
+        "Playtest/src/style.css",
+        "README.md",
+        "START-HERE.md",
+        "Tests/Session/DeckChecks.cs",
+        "Tests/SourceKit/check.py",
+        "Tools/Preflight/CHECK.cmd",
+        "Tools/developer_kit.py",
+        "Tools/package.py",
+        "Unity/Assets/Scripts/Client/CanvasHud.cs",
+        "Unity/Assets/Scripts/Client/OrbitalStage.cs",
+        "Unity/Assets/Scripts/Network/Wire.cs",
+        "Unity/Assets/Scripts/Session/Direct.cs",
+        "Unity/Assets/Scripts/Session/Explain.cs",
+        "Unity/Assets/Scripts/Session/GameSession.cs",
+        "Unity/Assets/Scripts/Session/Instruments.cs",
+        "Unity/Assets/Scripts/Session/Telemetry.cs",
+        "Unity/Assets/Scripts/Simulation/Exchange.cs",
+        "Unity/Assets/Scripts/Simulation/Guns.cs"
+      ],
+      "count": 431
+    },
+    "unity": {
+      "added": [
+        "Unity/Assets/Scripts/Client/CabinLighting.cs"
+      ],
+      "changed": [
+        "Docs/Architecture.md",
+        "Docs/Field-guide.md",
+        "Docs/Private-match.html",
+        "README.md",
+        "Unity/Assets/Scripts/Client/CanvasHud.cs",
+        "Unity/Assets/Scripts/Client/OrbitalStage.cs",
+        "Unity/Assets/Scripts/Network/Wire.cs",
+        "Unity/Assets/Scripts/Session/Direct.cs",
+        "Unity/Assets/Scripts/Session/Explain.cs",
+        "Unity/Assets/Scripts/Session/GameSession.cs",
+        "Unity/Assets/Scripts/Session/Instruments.cs",
+        "Unity/Assets/Scripts/Session/Telemetry.cs",
+        "Unity/Assets/Scripts/Simulation/Exchange.cs",
+        "Unity/Assets/Scripts/Simulation/Guns.cs"
+      ],
+      "count": 177
+    }
+  },
+  "executables": {
+    "current": "c4fe14c2a12529b62fcdb7d4a071b75f4d1bbffb11ca91df8b0566d50c48ff26",
+    "prior": "1506512336858c2e6e1f64b22bb2a8c8d61ceb0c48845a0872f52b690ea6d4f4"
+  },
+  "graph": {
+    "../Art/Anchors/fleet.json": {
+      "imports": [],
+      "sha256": "a09974a56aafa023091981f2021c80d50a18cbae3fabe15589145d14915984e8"
+    },
+    "../Tools/Heraldry/catalog.mjs": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "../../Playtest/src/crests.js",
+          "path": "src/crests.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "0477edc2a07477447485f05ffd5a75ac419132b0756474a6243348b89e375617"
+    },
+    "<define:__HULL_PORTRAITS__>": {
+      "imports": [],
+      "sha256": "e5b191ffbcc0288b6195fa5cb6f3ade0de338f013d57dd5bc9e6dc722a21c7e6"
+    },
+    "node_modules/three/build/three.core.js": {
+      "imports": [
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "8af04b9919f19452d7e210db378a4be62f7952f3256739464c088a660d7d7c7f"
+    },
+    "node_modules/three/build/three.module.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "./three.core.js",
+          "path": "node_modules/three/build/three.core.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./three.core.js",
+          "path": "node_modules/three/build/three.core.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "8cd1b1ed9c81fb3e433615f5277f3feeebfb7404836b1fa22c282c02da26b080"
+    },
+    "node_modules/three/examples/jsm/libs/fflate.module.js": {
+      "imports": [
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "209a4412eb48ce609edb4391992a792ffcc3983d30ee7e2b0b89a8c470f3cd8a"
+    },
+    "node_modules/three/examples/jsm/loaders/GLTFLoader.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "../utils/BufferGeometryUtils.js",
+          "path": "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "7cdb94ff2d8ddad1485ddbb3cfe91cf052cc8a33629d4049a2ca60bf8aef6959"
+    },
+    "node_modules/three/examples/jsm/loaders/RGBELoader.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "f0e87d0008d9484d31358b32befd1bf80e4301f77573cc9a7cf7d871cc3f64b4"
+    },
+    "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "a163e48319d28d14a4addbbfb4684a73d5c4c47a14266c8be761474e796b684e"
+    },
+    "src/PoseRig.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "8b5b8e90d6a991b7ce41e0483a2a4bdee080f9166bbb89ec32dcb67641f61e64"
+    },
+    "src/assets.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./firmament.js",
+          "path": "src/firmament.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./earthshine.js",
+          "path": "src/earthshine.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "three/examples/jsm/loaders/GLTFLoader.js",
+          "path": "node_modules/three/examples/jsm/loaders/GLTFLoader.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "three/examples/jsm/loaders/RGBELoader.js",
+          "path": "node_modules/three/examples/jsm/loaders/RGBELoader.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "three/examples/jsm/utils/BufferGeometryUtils.js",
+          "path": "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "3a3953f69ed02344fb4d2a218997a99c8e9f0e6815db40a08d1caf2bdb68d31b"
+    },
+    "src/audio.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "./sampler.js",
+          "path": "src/sampler.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "442ab168d2c0ebcd5d6c34747a95d00cb865d3c6c2d0efca66e4c2c55c27d9bc"
+    },
+    "src/berth.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "b563d35419d65fc7b770285cf02197090eed83e65ea914d95d7a355b0f72677f"
+    },
+    "src/breach-fx.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "c8cb24b1f23b487a9ae0daa7df3c796cc8c2db5bb746b52625298df4189dbb56"
+    },
+    "src/canvas-wind.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "../../Art/Anchors/fleet.json",
+          "path": "../Art/Anchors/fleet.json",
+          "with": {
+            "type": "json"
+          }
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "85d2dcf0bfa5b12a565a3db32344ebd2ed383c4893fa69e963906a572197403c"
+    },
+    "src/cloth-hit.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./assets.js",
+          "path": "src/assets.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "0ab2e139ac1b8ead93de761ffccd96f9751ac115e199e3960615e8fa3e716c76"
+    },
+    "src/crests.js": {
+      "imports": [
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "956784b8e9bc9bf67bbd800cb88e1ea0c02fd2d87921bd65525529b8c5d1fb3e"
+    },
+    "src/cutter.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./assets.js",
+          "path": "src/assets.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "4b68d8496f312b1233d3298c7ceb096a889d0c3a49a8928fdf6ae80cb1643d90"
+    },
+    "src/earthshine.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./firmament.js",
+          "path": "src/firmament.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./globe-pose.js",
+          "path": "src/globe-pose.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "bb8547309d7ecce157206992b2ae1dfc39db1d08145599367167a3c4b8a9ae27"
+    },
+    "src/fencing.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./PoseRig.js",
+          "path": "src/PoseRig.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "a18dd46e29b92b2aa47785a3333db2c64203c01dc2cd2c19f4360a62115f6bdb"
+    },
+    "src/firmament.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "cae4d6c0a77be47bdd1e5e3c6ea9fe0f3d11335780ccd1f62b33ca4d88e053d0"
+    },
+    "src/flight.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "./hud.js",
+          "path": "src/hud.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./audio.js",
+          "path": "src/audio.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./stage.js",
+          "path": "src/stage.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "a1c0c056b25370843ec933db6fb4a0fd3e292ff9b85bca889012d17830f72b0c"
+    },
+    "src/globe-pose.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "742545a14bc48b625164904c4e719c9a94b4eade555fcd55e7e09d677697cac4"
+    },
+    "src/grapnels.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./firmament.js",
+          "path": "src/firmament.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "6fc1c840497af520550c828e1dbf379a3b8fb70c0df371bdeb2991c89f4bd805"
+    },
+    "src/heraldry.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "three/examples/jsm/libs/fflate.module.js",
+          "path": "node_modules/three/examples/jsm/libs/fflate.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "../../Tools/Heraldry/catalog.mjs",
+          "path": "../Tools/Heraldry/catalog.mjs"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "f42521e699dfde8bf2be8ada7c83e2baff8d935a8283055c74360753e0df9d59"
+    },
+    "src/hud.js": {
+      "imports": [
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "81970b2af04071ced59e5f800f1943d508c4d0ebbaa7f323d737a3c3f346db82"
+    },
+    "src/intercept-field.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "479e332ae9a3be341548449cbd1189a3e5726ebf8d312f3fa7ef073aae8a5c03"
+    },
+    "src/livery.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "cfdee4d88208b88aca85997c7e3b87f88ed82bcfc4b7adbcc7d1e88d1f038352"
+    },
+    "src/lodes.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "d50cb5b77d59462da13b66e1ce9220abef56c223af0116467dbaf3cf087edc1b"
+    },
+    "src/manometer.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "1037cfc25ae013c76083f76d422099e5ea35b1516ce0817f68912320e002ba79"
+    },
+    "src/motion.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960"
+    },
+    "src/optics.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./motion.js",
+          "path": "src/motion.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825"
+    },
+    "src/orrery.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./assets.js",
+          "path": "src/assets.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./lodes.js",
+          "path": "src/lodes.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./firmament.js",
+          "path": "src/firmament.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./earthshine.js",
+          "path": "src/earthshine.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./globe-pose.js",
+          "path": "src/globe-pose.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "909ea5078fa27d9a104420f7b7c5ba0bb9945b126b3b136a22fee849b45131e4"
+    },
+    "src/pcm.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "./sampler.js",
+          "path": "src/sampler.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "5dc3dda5ae207eae03a9cbb6a8f5c854e548774893249d857840833cbbcdfb69"
+    },
+    "src/placards.js": {
+      "imports": [
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "53247fd0e2839ac6c964998f4aff046a9954fe4ea628756e44cf2fc00543ed6e"
+    },
+    "src/salvos.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "05eff3d4e010d6969a42f2175913bba46e40c11f069b559cd0b6f71215a3ccc0"
+    },
+    "src/sampler.js": {
+      "imports": [
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "fda489738c4835a967c5d1089aed0c3375c6e5d4ed16aebdf3b7576f61698afe"
+    },
+    "src/ships.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./cloth-hit.js",
+          "path": "src/cloth-hit.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./assets.js",
+          "path": "src/assets.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./wakes.js",
+          "path": "src/wakes.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./heraldry.js",
+          "path": "src/heraldry.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./canvas-wind.js",
+          "path": "src/canvas-wind.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./wreckage.js",
+          "path": "src/wreckage.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "0c64cc66c7e1106d7a1d454753c516445a66c5db083e385ba53e412d8d8bd74b"
+    },
+    "src/slipstream.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "e74d1f31c439cd665d9dfaa4b50fd005c4a26f9863417a36ea0d2d2999263bc2"
+    },
+    "src/stage.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./hud.js",
+          "path": "src/hud.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./globe-pose.js",
+          "path": "src/globe-pose.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./assets.js",
+          "path": "src/assets.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./firmament.js",
+          "path": "src/firmament.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./orrery.js",
+          "path": "src/orrery.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./placards.js",
+          "path": "src/placards.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./manometer.js",
+          "path": "src/manometer.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./stations.js",
+          "path": "src/stations.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./ships.js",
+          "path": "src/ships.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./optics.js",
+          "path": "src/optics.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./fencing.js",
+          "path": "src/fencing.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./berth.js",
+          "path": "src/berth.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./cutter.js",
+          "path": "src/cutter.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./breach-fx.js",
+          "path": "src/breach-fx.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./intercept-field.js",
+          "path": "src/intercept-field.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./salvos.js",
+          "path": "src/salvos.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./wreckage.js",
+          "path": "src/wreckage.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./grapnels.js",
+          "path": "src/grapnels.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./slipstream.js",
+          "path": "src/slipstream.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./livery.js",
+          "path": "src/livery.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "./stall-signs.js",
+          "path": "src/stall-signs.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "faf0ec6baee5f3e34c8e2e2317d9e0c849890cc345b8f02cf1aeee53ae70903f"
+    },
+    "src/stall-signs.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "7070ea2d950f40bc25fdfb3afa14c0672044cac6dd9659b52aac946a78681a9b"
+    },
+    "src/stations.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "b335c6a094dc484a4333061166f2a3712cc50ad48994afdee7b3c94799aaa127"
+    },
+    "src/wakes.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "kind": "import-statement",
+          "original": "../../Art/Anchors/fleet.json",
+          "path": "../Art/Anchors/fleet.json",
+          "with": {
+            "type": "json"
+          }
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "46c556657c732c4e6ac2c39a08a5e6522d0acb582a245b490fc49b88d193b6c4"
+    },
+    "src/wreckage.js": {
+      "imports": [
+        {
+          "kind": "import-statement",
+          "original": "three",
+          "path": "node_modules/three/build/three.module.js"
+        },
+        {
+          "external": true,
+          "kind": "import-statement",
+          "path": "<define:__HULL_PORTRAITS__>"
+        }
+      ],
+      "sha256": "ed9fce772d55c0f593b9587a02e676f09b67183a4b8dd5e987198a08fafdd61c"
+    }
+  },
+  "prior": {
+    "esbuild": "0.25.10",
+    "readable": {
+      "flight.js": "d018673474a3e4276b7b7ac02b09cba79a48d95c5c8ad438a004c4632709c53c",
+      "pcm.js": "54a02e25fe0c953061f77ca03338e0770ac7284c6f9343f26994d8cbe38fef9f"
+    },
+    "retail": {
+      "flight.js": "546d5b66bef48883284ddc275224708ec12a335323965a22a05cca9f2c02dd03",
+      "pcm.js": "aa43b583cb218f619e2f30e7154ea8f6af54273bf721e641946a09d259539146"
+    }
+  },
+  "reviewedGraph": "f01373924f9b772d718f17866c0c2398dae1a1dfb748fa500b6d6a4e706cebf0"
+}

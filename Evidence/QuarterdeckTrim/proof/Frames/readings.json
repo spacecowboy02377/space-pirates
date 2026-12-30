@@ -1,0 +1,5237 @@
+{
+  "browser": "159.0.8154.113",
+  "world": "12e3616a8769e29e0ca4790e81dd328c1689f00cc71183dbb68f6ed519d2115b",
+  "bundle": "b973146224e0db897c8c282d9f92878870e24a537b98d277b6255c4f5dc01b2d",
+  "arms": {
+    "before": {
+      "metrics": {
+        "size": [
+          1920,
+          1080
+        ],
+        "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "quality": 1,
+        "meshes": 7,
+        "lods": 4,
+        "parts": 635,
+        "triangles": 9960,
+        "vertices": 18660,
+        "largest": 5112,
+        "bufferBytes": 656880
+      },
+      "files": {
+        "index.html": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47",
+        "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+        "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+        "flight.js": "b973146224e0db897c8c282d9f92878870e24a537b98d277b6255c4f5dc01b2d",
+        "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+        "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+        "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+        "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+        "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+        "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+        "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+        "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+        "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+        "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+        "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+        "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+        "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+        "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+        "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+        "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+        "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+        "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+        "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+        "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+        "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+        "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+        "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+        "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+        "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+        "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+        "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+        "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+        "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+        "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+        "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+        "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+        "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+        "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+        "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+        "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+        "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+        "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+        "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7",
+        "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+        "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+        "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907"
+      },
+      "images": {
+        "Aft": {
+          "design": 5,
+          "frame": 36,
+          "view": "Aft",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            -7.1999974
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -7.650000000000001
+          ],
+          "pose": [
+            0,
+            0.7550479351427878,
+            0.6556695933445537,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                940,
+                372
+              ],
+              [
+                941,
+                -102
+              ],
+              [
+                942,
+                -346
+              ],
+              [
+                942,
+                -574
+              ],
+              [
+                980,
+                372
+              ],
+              [
+                979,
+                -102
+              ],
+              [
+                978,
+                -346
+              ],
+              [
+                978,
+                -574
+              ]
+            ],
+            "socket": [
+              [
+                746,
+                577
+              ],
+              [
+                772,
+                -298
+              ],
+              [
+                1174,
+                577
+              ],
+              [
+                1148,
+                -298
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                93
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                -774
+              ],
+              [
+                960,
+                760
+              ],
+              [
+                1190,
+                93
+              ],
+              [
+                960,
+                590
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                -778
+              ],
+              [
+                955,
+                727
+              ],
+              [
+                965,
+                727
+              ],
+              [
+                1181,
+                91
+              ],
+              [
+                1191,
+                91
+              ],
+              [
+                1201,
+                91
+              ],
+              [
+                944,
+                590
+              ],
+              [
+                955,
+                590
+              ],
+              [
+                965,
+                590
+              ],
+              [
+                976,
+                590
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 134,
+          "triangles": 434287,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 05 / #1\n250 CR · 0 HOLD\nSilk Knife\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 29 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n28.8 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Windscreen lookout / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "54485626c9d646ff34b3e7148d8c7903bbafd733a340b08f8067e412ca27fc2f",
+          "witness": {
+            "won": 28612,
+            "byKind": {
+              "station": 28612
+            },
+            "mask": "ef9728b7bafa54edc05f205176ba567b0aa35d808a514338eeb37d5cfd03e280",
+            "gl": 0
+          }
+        },
+        "Bow": {
+          "design": 10,
+          "frame": 40,
+          "view": "Bow",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            7.9999967
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            1.8999966999999993
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                924,
+                2123
+              ],
+              [
+                936,
+                1087
+              ],
+              [
+                940,
+                749
+              ],
+              [
+                943,
+                504
+              ],
+              [
+                996,
+                2123
+              ],
+              [
+                984,
+                1087
+              ],
+              [
+                980,
+                749
+              ],
+              [
+                977,
+                504
+              ]
+            ],
+            "socket": [
+              [
+                513,
+                2872
+              ],
+              [
+                748,
+                810
+              ],
+              [
+                1407,
+                2872
+              ],
+              [
+                1172,
+                810
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                1437
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                328
+              ],
+              [
+                960,
+                3857
+              ],
+              [
+                1287,
+                1437
+              ],
+              [
+                960,
+                2935
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                326
+              ],
+              [
+                947,
+                3664
+              ],
+              [
+                973,
+                3664
+              ],
+              [
+                1274,
+                1438
+              ],
+              [
+                1288,
+                1438
+              ],
+              [
+                1302,
+                1438
+              ],
+              [
+                926,
+                2946
+              ],
+              [
+                949,
+                2946
+              ],
+              [
+                971,
+                2946
+              ],
+              [
+                994,
+                2946
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 135,
+          "triangles": 426015,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 29 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n28.7 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "6b1311591ebb16b81df71f8cfebd6c83e4a70c560966ec382b0d00c35b7d3b3d",
+          "witness": {
+            "won": 2790,
+            "byKind": {
+              "station": 2790
+            },
+            "mask": "86619fe5bfed7b8ed88ffd6a73bf9a8e1df9a758797a216b5cb68325357fce9e",
+            "gl": 0
+          }
+        },
+        "Rigging": {
+          "design": 24,
+          "frame": 18,
+          "view": "Rigging",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            -3.6000006
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -7.650000000000002
+          ],
+          "pose": [
+            0,
+            0.8420327392095049,
+            0.5394264232491192,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                940,
+                670
+              ],
+              [
+                943,
+                256
+              ],
+              [
+                945,
+                78
+              ],
+              [
+                946,
+                -70
+              ],
+              [
+                980,
+                670
+              ],
+              [
+                977,
+                256
+              ],
+              [
+                975,
+                78
+              ],
+              [
+                974,
+                -70
+              ]
+            ],
+            "socket": [
+              [
+                735,
+                885
+              ],
+              [
+                803,
+                112
+              ],
+              [
+                1185,
+                885
+              ],
+              [
+                1117,
+                112
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                413
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                -188
+              ],
+              [
+                960,
+                1100
+              ],
+              [
+                1172,
+                413
+              ],
+              [
+                960,
+                899
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                -190
+              ],
+              [
+                954,
+                1059
+              ],
+              [
+                966,
+                1059
+              ],
+              [
+                1164,
+                412
+              ],
+              [
+                1173,
+                412
+              ],
+              [
+                1182,
+                412
+              ],
+              [
+                943,
+                899
+              ],
+              [
+                954,
+                899
+              ],
+              [
+                966,
+                899
+              ],
+              [
+                977,
+                899
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 137,
+          "triangles": 499201,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n29.4 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "f06b5176747f8243f956beb5abfa34f533f3aba4528676661c1e9c1b1ed76336",
+          "witness": {
+            "won": 22931,
+            "byKind": {
+              "station": 22931
+            },
+            "mask": "6e9b2491bcc3ee54e4c80e29f2280bc17d81d368e88d717d05845c87935511dc",
+            "gl": 0
+          }
+        },
+        "Repair": {
+          "design": 24,
+          "frame": 14,
+          "view": "Repair",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            1.9989467,
+            0.064900875
+          ],
+          "eye": [
+            -1.9989467,
+            1264.3999999999999,
+            -6.035099125
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": false,
+          "holes": [
+            {
+              "xy": [
+                1041,
+                645
+              ],
+              "worker": 1,
+              "done": 0,
+              "visible": true
+            },
+            {
+              "xy": [
+                620,
+                464
+              ],
+              "worker": 0,
+              "done": 0,
+              "visible": true
+            }
+          ],
+          "pins": {
+            "course": [
+              [
+                763,
+                957
+              ],
+              [
+                809,
+                486
+              ],
+              [
+                827,
+                304
+              ],
+              [
+                841,
+                161
+              ],
+              [
+                808,
+                957
+              ],
+              [
+                844,
+                486
+              ],
+              [
+                858,
+                304
+              ],
+              [
+                868,
+                161
+              ]
+            ],
+            "socket": [
+              [
+                502,
+                1230
+              ],
+              [
+                682,
+                338
+              ],
+              [
+                1021,
+                1230
+              ],
+              [
+                997,
+                338
+              ]
+            ],
+            "airlock": [
+              [
+                811,
+                657
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                864,
+                51
+              ],
+              [
+                735,
+                1528
+              ],
+              [
+                1035,
+                657
+              ],
+              [
+                759,
+                1249
+              ]
+            ],
+            "station id": [
+              [
+                864,
+                49
+              ],
+              [
+                732,
+                1470
+              ],
+              [
+                746,
+                1470
+              ],
+              [
+                1026,
+                656
+              ],
+              [
+                1036,
+                656
+              ],
+              [
+                1045,
+                656
+              ],
+              [
+                739,
+                1250
+              ],
+              [
+                752,
+                1250
+              ],
+              [
+                765,
+                1250
+              ],
+              [
+                778,
+                1250
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 159,
+          "triangles": 494184,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / TOP DECK\n88%\nSTRUCTURE\n100% / 99 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nDEPLOYING · 2.9 S • HOLD STILL\nReserve 59s · Hull · hold 3s + robot 15s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nDeploying nanite tool • Hull\nHull breached • losing air\nHull breached • losing air\nTACTICAL / 600 M\n29.5 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nDEPLOYING TOOL / 4%\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "6313eabe58d15b4edc9762d560f90bf98264b0b7ed707c90a11fc64fdf462972",
+          "png": "dcc86da46844608599e1bc5a7710b4a89a4eb7d4612dcf1361b04d4605c6102e",
+          "witness": {
+            "won": 10442,
+            "byKind": {
+              "robot": 8355,
+              "ring": 2087
+            },
+            "mask": "4e7b18ab668560c080aaf51ae7226aaf6409f6df3333f0fdc084b5a09325186a",
+            "gl": 0
+          }
+        },
+        "Hull02": {
+          "design": 2,
+          "frame": 0,
+          "view": "Hull02",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455272,
+            1289.9,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1019,
+                568
+              ],
+              [
+                916,
+                566
+              ],
+              [
+                857,
+                565
+              ],
+              [
+                798,
+                564
+              ],
+              [
+                1019,
+                564
+              ],
+              [
+                916,
+                562
+              ],
+              [
+                857,
+                561
+              ],
+              [
+                799,
+                560
+              ]
+            ],
+            "socket": [
+              [
+                1061,
+                588
+              ],
+              [
+                865,
+                585
+              ],
+              [
+                1057,
+                546
+              ],
+              [
+                873,
+                543
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                565
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                744,
+                561
+              ],
+              [
+                1093,
+                567
+              ],
+              [
+                962,
+                541
+              ],
+              [
+                1061,
+                566
+              ]
+            ],
+            "station id": [
+              [
+                744,
+                560
+              ],
+              [
+                1087,
+                567
+              ],
+              [
+                1087,
+                566
+              ],
+              [
+                962,
+                542
+              ],
+              [
+                962,
+                541
+              ],
+              [
+                962,
+                540
+              ],
+              [
+                1062,
+                567
+              ],
+              [
+                1062,
+                566
+              ],
+              [
+                1061,
+                565
+              ],
+              [
+                1061,
+                564
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 162,
+          "triangles": 584930,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 02 / #1\n250 CR · 0 HOLD\nKeelwing\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "85351dfac0a7e8adc294befea181c7d502878dae01c1b17f0b32e83ecfd4ca37",
+          "png": "67d197fbadc4cf3430803bac396d584ef8155dcef4c11acf9221f7d2be1bfddb",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Hull05": {
+          "design": 5,
+          "frame": 0,
+          "view": "Hull05",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455271,
+            1292.1,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1018,
+                597
+              ],
+              [
+                916,
+                595
+              ],
+              [
+                858,
+                594
+              ],
+              [
+                800,
+                593
+              ],
+              [
+                1018,
+                593
+              ],
+              [
+                917,
+                591
+              ],
+              [
+                859,
+                590
+              ],
+              [
+                801,
+                589
+              ]
+            ],
+            "socket": [
+              [
+                1059,
+                618
+              ],
+              [
+                866,
+                614
+              ],
+              [
+                1056,
+                574
+              ],
+              [
+                875,
+                571
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                593
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                747,
+                589
+              ],
+              [
+                1091,
+                596
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                1060,
+                595
+              ]
+            ],
+            "station id": [
+              [
+                747,
+                589
+              ],
+              [
+                1085,
+                596
+              ],
+              [
+                1085,
+                595
+              ],
+              [
+                961,
+                570
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                962,
+                568
+              ],
+              [
+                1060,
+                596
+              ],
+              [
+                1060,
+                595
+              ],
+              [
+                1060,
+                594
+              ],
+              [
+                1060,
+                593
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 156,
+          "triangles": 554798,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 05 / #1\n250 CR · 0 HOLD\nSilk Knife\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "e6030fa43820e4f66ff2bf56ac64b31a4bc2d3984f6e5a571d8a336c8c9cf643",
+          "png": "1c7a1529a02ea42ffb28dd0279dc06a7ea88474166a7317e9b5258d6eb4f69fe",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Entry05": {
+          "design": 5,
+          "frame": 0,
+          "view": "Entry05",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 137,
+          "triangles": 448205,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 05 / #1\n250 CR · 0 HOLD\nSilk Knife\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "f31b68ffd515fd960aad52305b9acd486b838aaac0f7d1abe160b4822da13bb6",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        },
+        "Hull10": {
+          "design": 10,
+          "frame": 0,
+          "view": "Hull10",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455271,
+            1292.1,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1018,
+                597
+              ],
+              [
+                916,
+                595
+              ],
+              [
+                858,
+                594
+              ],
+              [
+                800,
+                593
+              ],
+              [
+                1018,
+                593
+              ],
+              [
+                917,
+                591
+              ],
+              [
+                859,
+                590
+              ],
+              [
+                801,
+                589
+              ]
+            ],
+            "socket": [
+              [
+                1059,
+                618
+              ],
+              [
+                866,
+                614
+              ],
+              [
+                1056,
+                574
+              ],
+              [
+                875,
+                571
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                593
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                747,
+                589
+              ],
+              [
+                1091,
+                596
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                1060,
+                595
+              ]
+            ],
+            "station id": [
+              [
+                747,
+                589
+              ],
+              [
+                1085,
+                596
+              ],
+              [
+                1085,
+                595
+              ],
+              [
+                961,
+                570
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                962,
+                568
+              ],
+              [
+                1060,
+                596
+              ],
+              [
+                1060,
+                595
+              ],
+              [
+                1060,
+                594
+              ],
+              [
+                1060,
+                593
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 162,
+          "triangles": 608290,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "e6030fa43820e4f66ff2bf56ac64b31a4bc2d3984f6e5a571d8a336c8c9cf643",
+          "png": "713d540a182c8e43d1d4e68022524dccef29a031fd1eb821203c060b3f1b0780",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Entry10": {
+          "design": 10,
+          "frame": 0,
+          "view": "Entry10",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 140,
+          "triangles": 510961,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "41f90426b8e5eb1ef4f5e00bb6421c5b5d50f4f57faab507faab3eb730d0b8d5",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        },
+        "AtSocket": {
+          "design": 10,
+          "frame": 26,
+          "view": "AtSocket",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            2.1156797,
+            4.750147
+          ],
+          "eye": [
+            -2.1156797,
+            1264.3999999999999,
+            -1.3498529999999995
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": false,
+          "holes": [
+            {
+              "xy": [
+                996,
+                575
+              ],
+              "worker": 0,
+              "done": 0,
+              "visible": true
+            }
+          ],
+          "pins": {
+            "course": [
+              [
+                695,
+                1513
+              ],
+              [
+                770,
+                792
+              ],
+              [
+                796,
+                535
+              ],
+              [
+                816,
+                342
+              ],
+              [
+                753,
+                1513
+              ],
+              [
+                811,
+                792
+              ],
+              [
+                832,
+                535
+              ],
+              [
+                848,
+                342
+              ]
+            ],
+            "socket": [
+              [
+                336,
+                1978
+              ],
+              [
+                624,
+                583
+              ],
+              [
+                1025,
+                1978
+              ],
+              [
+                995,
+                583
+              ]
+            ],
+            "airlock": [
+              [
+                766,
+                1045
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                845,
+                199
+              ],
+              [
+                629,
+                2531
+              ],
+              [
+                1042,
+                1045
+              ],
+              [
+                677,
+                2014
+              ]
+            ],
+            "station id": [
+              [
+                845,
+                197
+              ],
+              [
+                628,
+                2424
+              ],
+              [
+                647,
+                2424
+              ],
+              [
+                1030,
+                1044
+              ],
+              [
+                1042,
+                1044
+              ],
+              [
+                1054,
+                1044
+              ],
+              [
+                649,
+                2018
+              ],
+              [
+                667,
+                2018
+              ],
+              [
+                684,
+                2018
+              ],
+              [
+                701,
+                2018
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 146,
+          "triangles": 438644,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n94%\nSTRUCTURE\n100% / 99 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nReserve 119s · E Seal Hull −6 · EVA OK\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nHull breached • losing air\nWatch off • manual repairs\nTACTICAL / 600 M\n29.1 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Patch Hull −6 here · R routes here too · H choose\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEROUTE (R)\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "a7b125476204aa9aef27f9b4071cd1e5c4134e9b6869b3996686194da2aec031",
+          "png": "84de469a2879852b876bf9f0e552fb5af2fed6b40193443f3526117e7492cf59",
+          "witness": {
+            "won": 2057,
+            "byKind": {
+              "ring": 2057
+            },
+            "mask": "12a8b8b5ec198fda8ff07e5dbfe0bdb9f1e83d721ec9905bed9187ad18c504bb",
+            "gl": 0
+          }
+        },
+        "Robot": {
+          "design": 10,
+          "frame": 117,
+          "view": "Robot",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            2.197052,
+            4.9328446
+          ],
+          "eye": [
+            -2.197052,
+            1264.3999999999999,
+            -1.1671554000000004
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [
+            {
+              "xy": [
+                990,
+                587
+              ],
+              "worker": 0,
+              "done": 567,
+              "visible": true
+            }
+          ],
+          "pins": {
+            "course": [
+              [
+                683,
+                1541
+              ],
+              [
+                762,
+                806
+              ],
+              [
+                790,
+                546
+              ],
+              [
+                811,
+                350
+              ],
+              [
+                741,
+                1541
+              ],
+              [
+                803,
+                806
+              ],
+              [
+                825,
+                546
+              ],
+              [
+                842,
+                350
+              ]
+            ],
+            "socket": [
+              [
+                317,
+                2017
+              ],
+              [
+                616,
+                594
+              ],
+              [
+                1015,
+                2017
+              ],
+              [
+                990,
+                594
+              ]
+            ],
+            "airlock": [
+              [
+                757,
+                1064
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                840,
+                206
+              ],
+              [
+                611,
+                2587
+              ],
+              [
+                1035,
+                1064
+              ],
+              [
+                662,
+                2055
+              ]
+            ],
+            "station id": [
+              [
+                840,
+                204
+              ],
+              [
+                610,
+                2476
+              ],
+              [
+                630,
+                2476
+              ],
+              [
+                1023,
+                1063
+              ],
+              [
+                1035,
+                1063
+              ],
+              [
+                1047,
+                1063
+              ],
+              [
+                634,
+                2059
+              ],
+              [
+                652,
+                2059
+              ],
+              [
+                669,
+                2059
+              ],
+              [
+                687,
+                2059
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 153,
+          "triangles": 441479,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n94%\nSTRUCTURE\n97% / 94 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +94 / ALT 285 m / 0.0 m/s\nEVA · 27 S • 2 TO REFILL\nReserve holds · Hull robot 15s · hands free · 2 refill\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nRobot working • hands free\nDeploying nanite tool • Hull\nHull breached • losing air\nWatch off • manual repairs\nTACTICAL / 600 M\n26.1 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nNANITES · HANDS FREE / 0%\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "504c2a16422bd2e84cc061535759d75decdbda2c93f120cd13c76c8cb7eacf95",
+          "png": "323620f4fe4f139ffd581d55c384b26877bd41b3dbebdcf4e5d568338e5276c0",
+          "witness": {
+            "won": 8422,
+            "byKind": {
+              "station": 2075,
+              "robot": 6347
+            },
+            "mask": "ec5261be05e1f1717892c1cb9f22dd9dddcd1db5c7f241d8c908b725649d844c",
+            "gl": 0
+          }
+        },
+        "Hull24": {
+          "design": 24,
+          "frame": 0,
+          "view": "Hull24",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455271,
+            1292.1,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1018,
+                597
+              ],
+              [
+                916,
+                595
+              ],
+              [
+                858,
+                594
+              ],
+              [
+                800,
+                593
+              ],
+              [
+                1018,
+                593
+              ],
+              [
+                917,
+                591
+              ],
+              [
+                859,
+                590
+              ],
+              [
+                801,
+                589
+              ]
+            ],
+            "socket": [
+              [
+                1059,
+                618
+              ],
+              [
+                866,
+                614
+              ],
+              [
+                1056,
+                574
+              ],
+              [
+                875,
+                571
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                593
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                747,
+                589
+              ],
+              [
+                1091,
+                596
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                1060,
+                595
+              ]
+            ],
+            "station id": [
+              [
+                747,
+                589
+              ],
+              [
+                1085,
+                596
+              ],
+              [
+                1085,
+                595
+              ],
+              [
+                961,
+                570
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                962,
+                568
+              ],
+              [
+                1060,
+                596
+              ],
+              [
+                1060,
+                595
+              ],
+              [
+                1060,
+                594
+              ],
+              [
+                1060,
+                593
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 160,
+          "triangles": 626334,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "e6030fa43820e4f66ff2bf56ac64b31a4bc2d3984f6e5a571d8a336c8c9cf643",
+          "png": "4a55070323fec1ac1919bca6c5a6cd3df99d41fe5e18410b63e461862fb52d1e",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Entry24": {
+          "design": 24,
+          "frame": 0,
+          "view": "Entry24",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 134,
+          "triangles": 490945,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "d86f0a6137e762914cde953939ee7e1a6c366fb323128bcaabcb68872a22ef1a",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        },
+        "Deck": {
+          "design": 2,
+          "frame": 0,
+          "view": "Deck",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": []
+          },
+          "calls": 137,
+          "triangles": 471489,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 02 / #1\n250 CR · 0 HOLD\nKeelwing\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "00ae0cdc0934a9fe08502471020ac7440ff18f8f60f5ca726c93b4ab3a2d17b7",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        }
+      }
+    },
+    "after": {
+      "metrics": {
+        "size": [
+          1920,
+          1080
+        ],
+        "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "quality": 1,
+        "meshes": 7,
+        "lods": 4,
+        "parts": 677,
+        "triangles": 10464,
+        "vertices": 19668,
+        "largest": 5328,
+        "bufferBytes": 692160
+      },
+      "files": {
+        "index.html": "7c6924fb4d49757149653994be70e14c2ef46ae74c3456d0cefb63d41e41e1ea",
+        "style.css": "4c09eb2e8b876501259a51461ace6754ea8f49a50b0c7dd5b16f1d8acbd61f47",
+        "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+        "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+        "flight.js": "b973146224e0db897c8c282d9f92878870e24a537b98d277b6255c4f5dc01b2d",
+        "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+        "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+        "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+        "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+        "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+        "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+        "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+        "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+        "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+        "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+        "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+        "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+        "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+        "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+        "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+        "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+        "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+        "hull/deck.json": "5a97439a0c1e9e94670a8d8f03952a9379368e5e2d30773d27348c318e304242",
+        "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+        "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+        "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+        "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+        "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+        "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+        "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+        "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+        "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+        "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+        "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+        "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+        "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+        "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+        "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+        "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+        "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+        "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+        "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+        "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+        "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+        "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+        "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+        "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+      },
+      "images": {
+        "Aft": {
+          "design": 5,
+          "frame": 36,
+          "view": "Aft",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            -7.1999974
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -7.650000000000001
+          ],
+          "pose": [
+            0,
+            0.7550479351427878,
+            0.6556695933445537,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                940,
+                372
+              ],
+              [
+                941,
+                -102
+              ],
+              [
+                942,
+                -346
+              ],
+              [
+                942,
+                -574
+              ],
+              [
+                980,
+                372
+              ],
+              [
+                979,
+                -102
+              ],
+              [
+                978,
+                -346
+              ],
+              [
+                978,
+                -574
+              ]
+            ],
+            "socket": [
+              [
+                746,
+                577
+              ],
+              [
+                772,
+                -298
+              ],
+              [
+                1174,
+                577
+              ],
+              [
+                1148,
+                -298
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                93
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                -774
+              ],
+              [
+                960,
+                760
+              ],
+              [
+                1190,
+                93
+              ],
+              [
+                960,
+                590
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                -778
+              ],
+              [
+                955,
+                727
+              ],
+              [
+                965,
+                727
+              ],
+              [
+                1181,
+                91
+              ],
+              [
+                1191,
+                91
+              ],
+              [
+                1201,
+                91
+              ],
+              [
+                944,
+                590
+              ],
+              [
+                955,
+                590
+              ],
+              [
+                965,
+                590
+              ],
+              [
+                976,
+                590
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                699,
+                636
+              ],
+              [
+                782,
+                700
+              ],
+              [
+                734,
+                -343
+              ],
+              [
+                808,
+                -390
+              ],
+              [
+                1221,
+                636
+              ],
+              [
+                1138,
+                700
+              ],
+              [
+                1186,
+                -343
+              ],
+              [
+                1112,
+                -390
+              ]
+            ]
+          },
+          "calls": 134,
+          "triangles": 435295,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 05 / #1\n250 CR · 0 HOLD\nSilk Knife\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 29 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n28.8 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Windscreen lookout / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "86e70a8f6f4a153daba5ee27cbb18dc75862518d56da785444362a8da3c9af0f",
+          "witness": {
+            "won": 28612,
+            "byKind": {
+              "station": 28612
+            },
+            "mask": "ef9728b7bafa54edc05f205176ba567b0aa35d808a514338eeb37d5cfd03e280",
+            "gl": 0
+          }
+        },
+        "Bow": {
+          "design": 10,
+          "frame": 40,
+          "view": "Bow",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            7.9999967
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            1.8999966999999993
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                924,
+                2123
+              ],
+              [
+                936,
+                1087
+              ],
+              [
+                940,
+                749
+              ],
+              [
+                943,
+                504
+              ],
+              [
+                996,
+                2123
+              ],
+              [
+                984,
+                1087
+              ],
+              [
+                980,
+                749
+              ],
+              [
+                977,
+                504
+              ]
+            ],
+            "socket": [
+              [
+                513,
+                2872
+              ],
+              [
+                748,
+                810
+              ],
+              [
+                1407,
+                2872
+              ],
+              [
+                1172,
+                810
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                1437
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                328
+              ],
+              [
+                960,
+                3857
+              ],
+              [
+                1287,
+                1437
+              ],
+              [
+                960,
+                2935
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                326
+              ],
+              [
+                947,
+                3664
+              ],
+              [
+                973,
+                3664
+              ],
+              [
+                1274,
+                1438
+              ],
+              [
+                1288,
+                1438
+              ],
+              [
+                1302,
+                1438
+              ],
+              [
+                926,
+                2946
+              ],
+              [
+                949,
+                2946
+              ],
+              [
+                971,
+                2946
+              ],
+              [
+                994,
+                2946
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                381,
+                3146
+              ],
+              [
+                537,
+                3485
+              ],
+              [
+                711,
+                755
+              ],
+              [
+                797,
+                699
+              ],
+              [
+                1539,
+                3146
+              ],
+              [
+                1383,
+                3485
+              ],
+              [
+                1209,
+                755
+              ],
+              [
+                1123,
+                699
+              ]
+            ]
+          },
+          "calls": 135,
+          "triangles": 427023,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 29 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n28.7 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "6499d16c031b4651dfc0dbf96f6300484d59c6ad285cd1b469cfdc1ac836b9d8",
+          "witness": {
+            "won": 2790,
+            "byKind": {
+              "station": 2790
+            },
+            "mask": "86619fe5bfed7b8ed88ffd6a73bf9a8e1df9a758797a216b5cb68325357fce9e",
+            "gl": 0
+          }
+        },
+        "Rigging": {
+          "design": 24,
+          "frame": 18,
+          "view": "Rigging",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            -3.6000006
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -7.650000000000002
+          ],
+          "pose": [
+            0,
+            0.8420327392095049,
+            0.5394264232491192,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                940,
+                670
+              ],
+              [
+                943,
+                256
+              ],
+              [
+                945,
+                78
+              ],
+              [
+                946,
+                -70
+              ],
+              [
+                980,
+                670
+              ],
+              [
+                977,
+                256
+              ],
+              [
+                975,
+                78
+              ],
+              [
+                974,
+                -70
+              ]
+            ],
+            "socket": [
+              [
+                735,
+                885
+              ],
+              [
+                803,
+                112
+              ],
+              [
+                1185,
+                885
+              ],
+              [
+                1117,
+                112
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                413
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                -188
+              ],
+              [
+                960,
+                1100
+              ],
+              [
+                1172,
+                413
+              ],
+              [
+                960,
+                899
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                -190
+              ],
+              [
+                954,
+                1059
+              ],
+              [
+                966,
+                1059
+              ],
+              [
+                1164,
+                412
+              ],
+              [
+                1173,
+                412
+              ],
+              [
+                1182,
+                412
+              ],
+              [
+                943,
+                899
+              ],
+              [
+                954,
+                899
+              ],
+              [
+                966,
+                899
+              ],
+              [
+                977,
+                899
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                680,
+                951
+              ],
+              [
+                765,
+                1027
+              ],
+              [
+                773,
+                80
+              ],
+              [
+                836,
+                48
+              ],
+              [
+                1240,
+                951
+              ],
+              [
+                1155,
+                1027
+              ],
+              [
+                1147,
+                80
+              ],
+              [
+                1084,
+                48
+              ]
+            ]
+          },
+          "calls": 137,
+          "triangles": 500209,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n29.4 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "9d881edf212d0b1362d74b56ecf8000223e5c4823098539615a5687efcf7f625",
+          "witness": {
+            "won": 22931,
+            "byKind": {
+              "station": 22931
+            },
+            "mask": "6e9b2491bcc3ee54e4c80e29f2280bc17d81d368e88d717d05845c87935511dc",
+            "gl": 0
+          }
+        },
+        "Repair": {
+          "design": 24,
+          "frame": 14,
+          "view": "Repair",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            1.9989467,
+            0.064900875
+          ],
+          "eye": [
+            -1.9989467,
+            1264.3999999999999,
+            -6.035099125
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": false,
+          "holes": [
+            {
+              "xy": [
+                1041,
+                645
+              ],
+              "worker": 1,
+              "done": 0,
+              "visible": true
+            },
+            {
+              "xy": [
+                620,
+                464
+              ],
+              "worker": 0,
+              "done": 0,
+              "visible": true
+            }
+          ],
+          "pins": {
+            "course": [
+              [
+                763,
+                957
+              ],
+              [
+                809,
+                486
+              ],
+              [
+                827,
+                304
+              ],
+              [
+                841,
+                161
+              ],
+              [
+                808,
+                957
+              ],
+              [
+                844,
+                486
+              ],
+              [
+                858,
+                304
+              ],
+              [
+                868,
+                161
+              ]
+            ],
+            "socket": [
+              [
+                502,
+                1230
+              ],
+              [
+                682,
+                338
+              ],
+              [
+                1021,
+                1230
+              ],
+              [
+                997,
+                338
+              ]
+            ],
+            "airlock": [
+              [
+                811,
+                657
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                864,
+                51
+              ],
+              [
+                735,
+                1528
+              ],
+              [
+                1035,
+                657
+              ],
+              [
+                759,
+                1249
+              ]
+            ],
+            "station id": [
+              [
+                864,
+                49
+              ],
+              [
+                732,
+                1470
+              ],
+              [
+                746,
+                1470
+              ],
+              [
+                1026,
+                656
+              ],
+              [
+                1036,
+                656
+              ],
+              [
+                1045,
+                656
+              ],
+              [
+                739,
+                1250
+              ],
+              [
+                752,
+                1250
+              ],
+              [
+                765,
+                1250
+              ],
+              [
+                778,
+                1250
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                427,
+                1319
+              ],
+              [
+                514,
+                1423
+              ],
+              [
+                655,
+                307
+              ],
+              [
+                722,
+                275
+              ],
+              [
+                1080,
+                1319
+              ],
+              [
+                975,
+                1423
+              ],
+              [
+                1029,
+                307
+              ],
+              [
+                968,
+                275
+              ]
+            ]
+          },
+          "calls": 159,
+          "triangles": 495192,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / TOP DECK\n88%\nSTRUCTURE\n100% / 99 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nDEPLOYING · 2.9 S • HOLD STILL\nReserve 59s · Hull · hold 3s + robot 15s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nDeploying nanite tool • Hull\nHull breached • losing air\nHull breached • losing air\nTACTICAL / 600 M\n29.5 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nDEPLOYING TOOL / 4%\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "6313eabe58d15b4edc9762d560f90bf98264b0b7ed707c90a11fc64fdf462972",
+          "png": "e44f41951ae068e4fbfd3fd15dea478bfdc1728f2413898387540af57740b040",
+          "witness": {
+            "won": 10442,
+            "byKind": {
+              "robot": 8355,
+              "ring": 2087
+            },
+            "mask": "4e7b18ab668560c080aaf51ae7226aaf6409f6df3333f0fdc084b5a09325186a",
+            "gl": 0
+          }
+        },
+        "Hull02": {
+          "design": 2,
+          "frame": 0,
+          "view": "Hull02",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455272,
+            1289.9,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1019,
+                568
+              ],
+              [
+                916,
+                566
+              ],
+              [
+                857,
+                565
+              ],
+              [
+                798,
+                564
+              ],
+              [
+                1019,
+                564
+              ],
+              [
+                916,
+                562
+              ],
+              [
+                857,
+                561
+              ],
+              [
+                799,
+                560
+              ]
+            ],
+            "socket": [
+              [
+                1061,
+                588
+              ],
+              [
+                865,
+                585
+              ],
+              [
+                1057,
+                546
+              ],
+              [
+                873,
+                543
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                565
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                744,
+                561
+              ],
+              [
+                1093,
+                567
+              ],
+              [
+                962,
+                541
+              ],
+              [
+                1061,
+                566
+              ]
+            ],
+            "station id": [
+              [
+                744,
+                560
+              ],
+              [
+                1087,
+                567
+              ],
+              [
+                1087,
+                566
+              ],
+              [
+                962,
+                542
+              ],
+              [
+                962,
+                541
+              ],
+              [
+                962,
+                540
+              ],
+              [
+                1062,
+                567
+              ],
+              [
+                1062,
+                566
+              ],
+              [
+                1061,
+                565
+              ],
+              [
+                1061,
+                564
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                1073,
+                593
+              ],
+              [
+                1084,
+                585
+              ],
+              [
+                853,
+                589
+              ],
+              [
+                842,
+                580
+              ],
+              [
+                1068,
+                542
+              ],
+              [
+                1080,
+                550
+              ],
+              [
+                864,
+                538
+              ],
+              [
+                850,
+                546
+              ]
+            ]
+          },
+          "calls": 162,
+          "triangles": 584930,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 02 / #1\n250 CR · 0 HOLD\nKeelwing\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "85351dfac0a7e8adc294befea181c7d502878dae01c1b17f0b32e83ecfd4ca37",
+          "png": "67d197fbadc4cf3430803bac396d584ef8155dcef4c11acf9221f7d2be1bfddb",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Hull05": {
+          "design": 5,
+          "frame": 0,
+          "view": "Hull05",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455271,
+            1292.1,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1018,
+                597
+              ],
+              [
+                916,
+                595
+              ],
+              [
+                858,
+                594
+              ],
+              [
+                800,
+                593
+              ],
+              [
+                1018,
+                593
+              ],
+              [
+                917,
+                591
+              ],
+              [
+                859,
+                590
+              ],
+              [
+                801,
+                589
+              ]
+            ],
+            "socket": [
+              [
+                1059,
+                618
+              ],
+              [
+                866,
+                614
+              ],
+              [
+                1056,
+                574
+              ],
+              [
+                875,
+                571
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                593
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                747,
+                589
+              ],
+              [
+                1091,
+                596
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                1060,
+                595
+              ]
+            ],
+            "station id": [
+              [
+                747,
+                589
+              ],
+              [
+                1085,
+                596
+              ],
+              [
+                1085,
+                595
+              ],
+              [
+                961,
+                570
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                962,
+                568
+              ],
+              [
+                1060,
+                596
+              ],
+              [
+                1060,
+                595
+              ],
+              [
+                1060,
+                594
+              ],
+              [
+                1060,
+                593
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                1071,
+                623
+              ],
+              [
+                1082,
+                614
+              ],
+              [
+                854,
+                619
+              ],
+              [
+                844,
+                609
+              ],
+              [
+                1066,
+                570
+              ],
+              [
+                1078,
+                578
+              ],
+              [
+                865,
+                567
+              ],
+              [
+                852,
+                574
+              ]
+            ]
+          },
+          "calls": 156,
+          "triangles": 554798,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 05 / #1\n250 CR · 0 HOLD\nSilk Knife\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "e6030fa43820e4f66ff2bf56ac64b31a4bc2d3984f6e5a571d8a336c8c9cf643",
+          "png": "1c7a1529a02ea42ffb28dd0279dc06a7ea88474166a7317e9b5258d6eb4f69fe",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Entry05": {
+          "design": 5,
+          "frame": 0,
+          "view": "Entry05",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                635,
+                1311
+              ],
+              [
+                730,
+                1414
+              ],
+              [
+                774,
+                304
+              ],
+              [
+                837,
+                272
+              ],
+              [
+                1285,
+                1311
+              ],
+              [
+                1190,
+                1414
+              ],
+              [
+                1146,
+                304
+              ],
+              [
+                1083,
+                272
+              ]
+            ]
+          },
+          "calls": 137,
+          "triangles": 449213,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 05 / #1\n250 CR · 0 HOLD\nSilk Knife\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "9cd3de20ae5b7b2754132fa23237b2fb36e5f470f8e4fdeb5b6b8152dbf67e3b",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        },
+        "Hull10": {
+          "design": 10,
+          "frame": 0,
+          "view": "Hull10",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455271,
+            1292.1,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1018,
+                597
+              ],
+              [
+                916,
+                595
+              ],
+              [
+                858,
+                594
+              ],
+              [
+                800,
+                593
+              ],
+              [
+                1018,
+                593
+              ],
+              [
+                917,
+                591
+              ],
+              [
+                859,
+                590
+              ],
+              [
+                801,
+                589
+              ]
+            ],
+            "socket": [
+              [
+                1059,
+                618
+              ],
+              [
+                866,
+                614
+              ],
+              [
+                1056,
+                574
+              ],
+              [
+                875,
+                571
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                593
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                747,
+                589
+              ],
+              [
+                1091,
+                596
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                1060,
+                595
+              ]
+            ],
+            "station id": [
+              [
+                747,
+                589
+              ],
+              [
+                1085,
+                596
+              ],
+              [
+                1085,
+                595
+              ],
+              [
+                961,
+                570
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                962,
+                568
+              ],
+              [
+                1060,
+                596
+              ],
+              [
+                1060,
+                595
+              ],
+              [
+                1060,
+                594
+              ],
+              [
+                1060,
+                593
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                1071,
+                623
+              ],
+              [
+                1082,
+                614
+              ],
+              [
+                854,
+                619
+              ],
+              [
+                844,
+                609
+              ],
+              [
+                1066,
+                570
+              ],
+              [
+                1078,
+                578
+              ],
+              [
+                865,
+                567
+              ],
+              [
+                852,
+                574
+              ]
+            ]
+          },
+          "calls": 162,
+          "triangles": 608290,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "e6030fa43820e4f66ff2bf56ac64b31a4bc2d3984f6e5a571d8a336c8c9cf643",
+          "png": "713d540a182c8e43d1d4e68022524dccef29a031fd1eb821203c060b3f1b0780",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Entry10": {
+          "design": 10,
+          "frame": 0,
+          "view": "Entry10",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                635,
+                1311
+              ],
+              [
+                730,
+                1414
+              ],
+              [
+                774,
+                304
+              ],
+              [
+                837,
+                272
+              ],
+              [
+                1285,
+                1311
+              ],
+              [
+                1190,
+                1414
+              ],
+              [
+                1146,
+                304
+              ],
+              [
+                1083,
+                272
+              ]
+            ]
+          },
+          "calls": 140,
+          "triangles": 511969,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "2fee49568107d008a7baa41bb696ca0fe875a9f385121827d8e68dda91d15144",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        },
+        "AtSocket": {
+          "design": 10,
+          "frame": 26,
+          "view": "AtSocket",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            2.1156797,
+            4.750147
+          ],
+          "eye": [
+            -2.1156797,
+            1264.3999999999999,
+            -1.3498529999999995
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": false,
+          "holes": [
+            {
+              "xy": [
+                996,
+                575
+              ],
+              "worker": 0,
+              "done": 0,
+              "visible": true
+            }
+          ],
+          "pins": {
+            "course": [
+              [
+                695,
+                1513
+              ],
+              [
+                770,
+                792
+              ],
+              [
+                796,
+                535
+              ],
+              [
+                816,
+                342
+              ],
+              [
+                753,
+                1513
+              ],
+              [
+                811,
+                792
+              ],
+              [
+                832,
+                535
+              ],
+              [
+                848,
+                342
+              ]
+            ],
+            "socket": [
+              [
+                336,
+                1978
+              ],
+              [
+                624,
+                583
+              ],
+              [
+                1025,
+                1978
+              ],
+              [
+                995,
+                583
+              ]
+            ],
+            "airlock": [
+              [
+                766,
+                1045
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                845,
+                199
+              ],
+              [
+                629,
+                2531
+              ],
+              [
+                1042,
+                1045
+              ],
+              [
+                677,
+                2014
+              ]
+            ],
+            "station id": [
+              [
+                845,
+                197
+              ],
+              [
+                628,
+                2424
+              ],
+              [
+                647,
+                2424
+              ],
+              [
+                1030,
+                1044
+              ],
+              [
+                1042,
+                1044
+              ],
+              [
+                1054,
+                1044
+              ],
+              [
+                649,
+                2018
+              ],
+              [
+                667,
+                2018
+              ],
+              [
+                684,
+                2018
+              ],
+              [
+                701,
+                2018
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                226,
+                2138
+              ],
+              [
+                332,
+                2330
+              ],
+              [
+                595,
+                540
+              ],
+              [
+                674,
+                496
+              ],
+              [
+                1105,
+                2138
+              ],
+              [
+                963,
+                2330
+              ],
+              [
+                1032,
+                540
+              ],
+              [
+                961,
+                496
+              ]
+            ]
+          },
+          "calls": 146,
+          "triangles": 439652,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n94%\nSTRUCTURE\n100% / 99 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nReserve 119s · E Seal Hull −6 · EVA OK\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nHull breached • losing air\nWatch off • manual repairs\nTACTICAL / 600 M\n29.1 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Patch Hull −6 here · R routes here too · H choose\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEROUTE (R)\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "a7b125476204aa9aef27f9b4071cd1e5c4134e9b6869b3996686194da2aec031",
+          "png": "de8ecb3993fa399ce2406d03ca3e97f30ff9df602edb870a90428d2fa337d10c",
+          "witness": {
+            "won": 2057,
+            "byKind": {
+              "ring": 2057
+            },
+            "mask": "12a8b8b5ec198fda8ff07e5dbfe0bdb9f1e83d721ec9905bed9187ad18c504bb",
+            "gl": 0
+          }
+        },
+        "Robot": {
+          "design": 10,
+          "frame": 117,
+          "view": "Robot",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            2.197052,
+            4.9328446
+          ],
+          "eye": [
+            -2.197052,
+            1264.3999999999999,
+            -1.1671554000000004
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [
+            {
+              "xy": [
+                990,
+                587
+              ],
+              "worker": 0,
+              "done": 567,
+              "visible": true
+            }
+          ],
+          "pins": {
+            "course": [
+              [
+                683,
+                1541
+              ],
+              [
+                762,
+                806
+              ],
+              [
+                790,
+                546
+              ],
+              [
+                811,
+                350
+              ],
+              [
+                741,
+                1541
+              ],
+              [
+                803,
+                806
+              ],
+              [
+                825,
+                546
+              ],
+              [
+                842,
+                350
+              ]
+            ],
+            "socket": [
+              [
+                317,
+                2017
+              ],
+              [
+                616,
+                594
+              ],
+              [
+                1015,
+                2017
+              ],
+              [
+                990,
+                594
+              ]
+            ],
+            "airlock": [
+              [
+                757,
+                1064
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                840,
+                206
+              ],
+              [
+                611,
+                2587
+              ],
+              [
+                1035,
+                1064
+              ],
+              [
+                662,
+                2055
+              ]
+            ],
+            "station id": [
+              [
+                840,
+                204
+              ],
+              [
+                610,
+                2476
+              ],
+              [
+                630,
+                2476
+              ],
+              [
+                1023,
+                1063
+              ],
+              [
+                1035,
+                1063
+              ],
+              [
+                1047,
+                1063
+              ],
+              [
+                634,
+                2059
+              ],
+              [
+                652,
+                2059
+              ],
+              [
+                669,
+                2059
+              ],
+              [
+                687,
+                2059
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                204,
+                2182
+              ],
+              [
+                311,
+                2379
+              ],
+              [
+                586,
+                550
+              ],
+              [
+                666,
+                506
+              ],
+              [
+                1096,
+                2182
+              ],
+              [
+                951,
+                2379
+              ],
+              [
+                1027,
+                550
+              ],
+              [
+                956,
+                506
+              ]
+            ]
+          },
+          "calls": 153,
+          "triangles": 442487,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 10 / #1\n250 CR · 0 HOLD\nShearwater\nCAPTAIN / TOP DECK\n94%\nSTRUCTURE\n97% / 94 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +94 / ALT 285 m / 0.0 m/s\nEVA · 27 S • 2 TO REFILL\nReserve holds · Hull robot 15s · hands free · 2 refill\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nRobot working • hands free\nDeploying nanite tool • Hull\nHull breached • losing air\nWatch off • manual repairs\nTACTICAL / 600 M\n26.1 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nNANITES · HANDS FREE / 0%\nWASD move · H repairs · 2 refill suit\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "504c2a16422bd2e84cc061535759d75decdbda2c93f120cd13c76c8cb7eacf95",
+          "png": "055468ac4a0153d9f77b7b531042ad00538623259a7d7122957652c99298d5c2",
+          "witness": {
+            "won": 8422,
+            "byKind": {
+              "station": 2075,
+              "robot": 6347
+            },
+            "mask": "ec5261be05e1f1717892c1cb9f22dd9dddcd1db5c7f241d8c908b725649d844c",
+            "gl": 0
+          }
+        },
+        "Hull24": {
+          "design": 24,
+          "frame": 0,
+          "view": "Hull24",
+          "crew": 1,
+          "room": 1,
+          "position": [
+            0,
+            -10
+          ],
+          "eye": [
+            62.31584480455271,
+            1292.1,
+            -2.1761172521033174
+          ],
+          "pose": [
+            -0.1797908161146708,
+            0.694828891024725,
+            0.1861788402278876,
+            0.6709884604742247
+          ],
+          "fov": 51,
+          "weather": false,
+          "near": true,
+          "signals": false,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                1018,
+                597
+              ],
+              [
+                916,
+                595
+              ],
+              [
+                858,
+                594
+              ],
+              [
+                800,
+                593
+              ],
+              [
+                1018,
+                593
+              ],
+              [
+                917,
+                591
+              ],
+              [
+                859,
+                590
+              ],
+              [
+                801,
+                589
+              ]
+            ],
+            "socket": [
+              [
+                1059,
+                618
+              ],
+              [
+                866,
+                614
+              ],
+              [
+                1056,
+                574
+              ],
+              [
+                875,
+                571
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                593
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                747,
+                589
+              ],
+              [
+                1091,
+                596
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                1060,
+                595
+              ]
+            ],
+            "station id": [
+              [
+                747,
+                589
+              ],
+              [
+                1085,
+                596
+              ],
+              [
+                1085,
+                595
+              ],
+              [
+                961,
+                570
+              ],
+              [
+                962,
+                569
+              ],
+              [
+                962,
+                568
+              ],
+              [
+                1060,
+                596
+              ],
+              [
+                1060,
+                595
+              ],
+              [
+                1060,
+                594
+              ],
+              [
+                1060,
+                593
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                1071,
+                623
+              ],
+              [
+                1082,
+                614
+              ],
+              [
+                854,
+                619
+              ],
+              [
+                844,
+                609
+              ],
+              [
+                1066,
+                570
+              ],
+              [
+                1078,
+                578
+              ],
+              [
+                865,
+                567
+              ],
+              [
+                852,
+                574
+              ]
+            ]
+          },
+          "calls": 160,
+          "triangles": 626334,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / HELM\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nSET COURSE ↵\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nW / S throttle · A / D steer · Q / E descend / climb\nLANCE READY / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEMINE\nFSET COURSE\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "e6030fa43820e4f66ff2bf56ac64b31a4bc2d3984f6e5a571d8a336c8c9cf643",
+          "png": "4a55070323fec1ac1919bca6c5a6cd3df99d41fe5e18410b63e461862fb52d1e",
+          "witness": {
+            "won": 0,
+            "byKind": {},
+            "mask": "11283ef755895422e6f28b93f3d78cad7539891cf2893c9fdccefb923c5bf70b",
+            "gl": 0
+          }
+        },
+        "Entry24": {
+          "design": 24,
+          "frame": 0,
+          "view": "Entry24",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                635,
+                1311
+              ],
+              [
+                730,
+                1414
+              ],
+              [
+                774,
+                304
+              ],
+              [
+                837,
+                272
+              ],
+              [
+                1285,
+                1311
+              ],
+              [
+                1190,
+                1414
+              ],
+              [
+                1146,
+                304
+              ],
+              [
+                1083,
+                272
+              ]
+            ]
+          },
+          "calls": 134,
+          "triangles": 491953,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 24 / #1\n250 CR · 0 HOLD\nSecondhand Ghost\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "29d6925fd48bce4194a1b5b143804f1f30e3e72fbcfaca21ecaf763d6a433c4f",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        },
+        "Deck": {
+          "design": 2,
+          "frame": 0,
+          "view": "Deck",
+          "crew": 1,
+          "room": 2,
+          "position": [
+            0,
+            0
+          ],
+          "eye": [
+            0,
+            1264.3999999999999,
+            -6.1
+          ],
+          "pose": [
+            0,
+            0.8774977134323103,
+            0.47958082000958613,
+            0
+          ],
+          "fov": 56,
+          "weather": true,
+          "near": true,
+          "signals": true,
+          "holes": [],
+          "pins": {
+            "course": [
+              [
+                938,
+                951
+              ],
+              [
+                943,
+                483
+              ],
+              [
+                945,
+                301
+              ],
+              [
+                947,
+                158
+              ],
+              [
+                982,
+                951
+              ],
+              [
+                977,
+                483
+              ],
+              [
+                975,
+                301
+              ],
+              [
+                973,
+                158
+              ]
+            ],
+            "socket": [
+              [
+                701,
+                1222
+              ],
+              [
+                803,
+                335
+              ],
+              [
+                1219,
+                1222
+              ],
+              [
+                1117,
+                335
+              ]
+            ],
+            "airlock": [
+              [
+                960,
+                653
+              ]
+            ],
+            "lookout pedestal": [
+              [
+                960,
+                49
+              ],
+              [
+                960,
+                1518
+              ],
+              [
+                1184,
+                653
+              ],
+              [
+                960,
+                1242
+              ]
+            ],
+            "station id": [
+              [
+                960,
+                47
+              ],
+              [
+                953,
+                1460
+              ],
+              [
+                967,
+                1460
+              ],
+              [
+                1175,
+                652
+              ],
+              [
+                1184,
+                652
+              ],
+              [
+                1194,
+                652
+              ],
+              [
+                941,
+                1242
+              ],
+              [
+                954,
+                1242
+              ],
+              [
+                966,
+                1242
+              ],
+              [
+                979,
+                1242
+              ]
+            ],
+            "sheet fairlead": [
+              [
+                635,
+                1311
+              ],
+              [
+                730,
+                1414
+              ],
+              [
+                774,
+                304
+              ],
+              [
+                837,
+                272
+              ],
+              [
+                1285,
+                1311
+              ],
+              [
+                1190,
+                1414
+              ],
+              [
+                1146,
+                304
+              ],
+              [
+                1083,
+                272
+              ]
+            ]
+          },
+          "calls": 137,
+          "triangles": 472497,
+          "gl": 0,
+          "step": 8,
+          "hud": "HULL 02 / #1\n250 CR · 0 HOLD\nKeelwing\nCAPTAIN / TOP DECK\n100%\nSTRUCTURE\n100% / 100 KPA\nAIR / PRESSURE\n100%\nCURTAINS\nSOL +96 / ALT 285 m / 0.0 m/s\nEVA · 30 S • 2 TO REFILL\nSTARBOARD 17°\n137 M\nIron · 2\n10 S · 84 CR\nTCYCLE\nHELM ONLY\nTACTICAL / 600 M\n30.0 S\nEVA TANK\n240 HP\nP1 ROOK\nSOLO\nE Close airlock • go below / WASD move · H repairs\nON FOOT / 70 ROUNDS / 6 FLARES / 0% SAIL\nSPACEREPAIRS\nFREFILL SUIT\nZHULL\n1HELM\n2CABIN\n3DECK\n4GUN\n5WATCH\n6KEEL\nTAB\nCHART\nI\nSTATIONS\nK\nGUNNERY\nH\nREPAIRS\nJ\nCREW\nU\nTRADE\nF1\nGUIDE\nESC\nOPTIONS",
+          "scope": "788ae0147bdf979a6575938ca2d7d4403788588f7be2010f03776c968fd1ab49",
+          "png": "839f4ec13fc7d61e07884460fd1606176598d108bc0c9a3d31cc52156a9c35fa",
+          "witness": {
+            "won": 15955,
+            "byKind": {
+              "station": 15955
+            },
+            "mask": "291c07ab3d5be57919b3ef88376baa15a2ede5d0adbff21b8393e22b6e6c4f74",
+            "gl": 0
+          }
+        }
+      }
+    }
+  }
+}

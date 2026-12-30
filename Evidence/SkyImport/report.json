@@ -1,0 +1,106 @@
+{
+  "method": "CPU source RGBE, managed Editor + player builds, recorded native boundaries. No Unity import or GPU.",
+  "images": {
+    "SkyFlight.hdr": {
+      "sha256": "b031e44a0d6ed19bc72bc1b3211a82e48f57ac20b2f5d10c9d06aad40101eabc",
+      "width": 4096,
+      "height": 2048,
+      "peakExponent": 16
+    },
+    "Sky.hdr": {
+      "sha256": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+      "width": 4096,
+      "height": 2048,
+      "peakExponent": 16
+    }
+  },
+  "audit": {
+    "references": 4,
+    "hulls": 4,
+    "harbor": 5,
+    "surface": 23,
+    "foley": 20
+  },
+  "flightSunward": [
+    -0.40784412415305743,
+    0.8355830836306544,
+    -0.36805445350397875
+  ],
+  "policy": "OK 23 required; optional absent/new; linear BC6H AutoCubemap, mipmapped, no convolution; 11 stale repairs",
+  "warnAndReject": [
+    "Assets/Resources/Surface/SkyFlight.hdr: expected a 2:1 panorama",
+    "Assets/Resources/Surface/SkyFlight.hdr: expected a cubemap",
+    "Assets/Resources/Surface/SkyFlight.hdr: missing or misconfigured",
+    "Assets/Resources/Surface/Sky.hdr: missing"
+  ],
+  "selection": {
+    "missing": {
+      "path": "Assets/Resources/Surface/Sky.hdr",
+      "yaw": 187.16,
+      "sunward": [
+        -0.740514338,
+        0.317304671,
+        -0.592415631
+      ]
+    },
+    "both": {
+      "path": "Assets/Resources/Surface/SkyFlight.hdr",
+      "yaw": 0.0,
+      "sunward": [
+        -0.407844156,
+        0.8355831,
+        -0.368054479
+      ]
+    },
+    "unloadable": {
+      "path": "Assets/Resources/Surface/Sky.hdr",
+      "yaw": 187.16,
+      "sunward": [
+        -0.740514338,
+        0.317304671,
+        -0.592415631
+      ]
+    },
+    "neither": {
+      "path": null,
+      "yaw": null,
+      "sunward": [
+        -0.407844156,
+        0.8355831,
+        -0.368054479
+      ]
+    },
+    "matchedOnly": {
+      "path": "Assets/Resources/Surface/SkyFlight.hdr",
+      "yaw": 0.0,
+      "sunward": [
+        -0.407844156,
+        0.8355831,
+        -0.368054479
+      ]
+    }
+  },
+  "matched": {
+    "peakY": 52346.21484375,
+    "solidAngleMeanY": 0.2505419667147277,
+    "keyY": 52346.21484375,
+    "wrongKeyY": 0.002057031262665987,
+    "errorsDeg_50_10_1pct": [
+      0.00035144957302571763,
+      0.0004084798594503448,
+      0.0007526624179033431
+    ]
+  },
+  "fallback": {
+    "peakY": 52858.21484375,
+    "solidAngleMeanY": 0.25052150693596015,
+    "keyY": 52858.21484375,
+    "wrongKeyY": 0.001692413236014545,
+    "errorsDeg_50_10_1pct": [
+      0.0010478449859276564,
+      0.0012100567674527274,
+      0.00026973237138129026
+    ]
+  },
+  "meanYRatio": 1.0000816687517884
+}

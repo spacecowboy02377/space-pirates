@@ -1,0 +1,69 @@
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -1,3 +1,4 @@
+ import * as T from 'three';
++import {pointOnCloth} from './cloth-hit.js';
+ import {v,point,part,group,lit,box,orb,tube} from './assets.js';
+ import {IonWake} from './wakes.js';
+@@ -6,10 +7,11 @@
+ const names=['Bow','Hull','Stern','Keel','Drive','ForeSail','AftSail'];
+ const white=new T.Color(0xfff6d5),ember=new T.Color(0xff732f),cyan=new T.Color(0x65fff3);
+-function perforate(mat,space,centers){
++function perforate(mat,centers){
+  const m=mat.clone();m.side=T.FrontSide;
+  m.onBeforeCompile=(s,renderer)=>{
+   mat.onBeforeCompile.call(m,s,renderer);
+-  s.uniforms.invShip={value:space};s.uniforms.puncture={value:centers};
+-  s.vertexShader='uniform mat4 invShip; varying vec3 hullLocal;\n'+s.vertexShader.replace('#include <project_vertex>',`hullLocal=(invShip*modelMatrix*vec4(transformed,1.)).xyz;
++  s.uniforms.puncture={value:centers};
++  // CanvasWind pins the rim. Test in sheet coordinates so pitch and split carry the hole.
++  s.vertexShader='varying vec3 hullLocal;\n'+s.vertexShader.replace('#include <project_vertex>',`hullLocal=position;
+   #include <project_vertex>`);
+   s.fragmentShader='uniform vec4 puncture[8]; varying vec3 hullLocal;\n'+s.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
+@@ -22,25 +24,14 @@
+     }`);
+  };
+- m.customProgramCacheKey=()=> 'perforated-cloth-v2';return m;
+-}
+-function pointOnCloth(root,meshes,at){
+- root.updateMatrixWorld(true);const inv=root.matrixWorld.clone().invert(),mat=new T.Matrix4(),center=v(),pt=v(),aim=point(at);aim.x*=.36;
+- let best=Infinity;
+- for(const m of meshes){const a=m.geometry.attributes.position;if(!a)continue;mat.multiplyMatrices(inv,m.matrixWorld);
+-  for(let i=0;i<a.count;i++){
+-   pt.fromBufferAttribute(a,i).applyMatrix4(mat);let score=pt.distanceToSquared(aim);
+-   if(score<best){best=score;center.copy(pt);}
+-  }
+- }
+- if(best===Infinity)center.copy(aim);return center;
++ m.customProgramCacheKey=()=> 'perforated-cloth-v3';return m;
+ }
+ class Damage {
+- constructor(root,sections){this.root=root;this.mesh=[[],[]];this.holes=[[],[]];this.inverse=new T.Matrix4();this.clones=[];this.rev='';this.anchor=new Map();
++ constructor(root,sections){this.root=root;this.mesh=[[],[]];this.rest=[[],[]];this.holes=[[],[]];this.inverse=new T.Matrix4();this.clones=[];this.rev='';this.anchor=new Map();
+   for(let j=0;j<2;j++){
+    let cut=this.holes[j];for(let i=0;i<8;i++)cut.push(new T.Vector4(0,0,0,0));
+-   const shared=new Map();function sheet(m){if(!shared.has(m))shared.set(m,perforate(m,this.inverse,cut));return shared.get(m);}
++   const shared=new Map();function sheet(m){if(!shared.has(m))shared.set(m,perforate(m,cut));return shared.get(m);}
+    sections[j+5]?.traverse(o=>{if(!o.isMesh)return;
+     if(!o.name.startsWith('Curtain_'))return;
+-    this.mesh[j].push(o);o.material=Array.isArray(o.material)?o.material.map(sheet.bind(this)):sheet.call(this,o.material);
++    this.mesh[j].push(o);this.rest[j].push(o.geometry);o.material=Array.isArray(o.material)?o.material.map(sheet.bind(this)):sheet.call(this,o.material);
+    });this.clones.push(...shared.values());
+   }
+@@ -51,5 +42,5 @@
+   const hits=world.holes.filter(q=>q.ship===id&&q.zone>=5);const next=hits.map(b=>b.id).join(',');if(this.rev===next)return;this.rev=next;
+   this.anchor.clear();for(const row of this.holes)for(const v of row)v.w=0;const cursor=[0,0];
+-  for(const b of hits){const i=b.zone-5;if(cursor[i]>=8)continue;let p=pointOnCloth(this.root,this.mesh[i],b.at);this.anchor.set(b.id,p);this.holes[i][cursor[i]++].set(p.x,p.y,p.z,.86+.044*b.loss);}
++  for(const b of hits){const i=b.zone-5;if(cursor[i]>=8)continue;let p=pointOnCloth(this.rest[i],b.at);this.anchor.set(b.id,p);this.holes[i][cursor[i]++].set(p.x,p.y,p.z,.86+.044*b.loss);}
+  }
+  dispose(){this.clones.forEach(m=>m.dispose());}
+@@ -127,5 +118,8 @@
+    const atDeck=b.ship===s.id&&(h.room===2||h.room===6)&&b.zone!==3,working=!!(b.done||b.worker),sail=b.zone>=5;
+    if(atDeck){pos=point(b.outlet);n.set(0,1,0);}
+-   else if(sail)pos.copy(boat.damage.anchor.get(b.id)??pos);
++   else if(sail){
++    const anchor=boat.damage.anchor.get(b.id),bank=boat.sections[b.zone];
++    if(anchor&&bank)pos.copy(anchor).applyMatrix4(bank.matrixWorld).applyMatrix4(boat.damage.inverse);
++   }
+    item.visible=!(sail&&!atDeck&&!working)&&!(b.ship===s.id&&h.room===7&&b.zone!==3);
+    item.position.copy(pos);item.quaternion.setFromUnitVectors(v(0,0,1),n);

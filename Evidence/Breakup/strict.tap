@@ -1,0 +1,169 @@
+TAP version 13
+# 489 rendered samples; 78 framebuffers/controls
+# hit: cut radius 1.916 -> 0 m; prior-aperture control 1143 px at 377.58,239.29; LOD control 37 px
+# air: cut radius 1.916 -> 0 m; prior-aperture control 1141 px at 379.01,239.79; LOD control 35 px
+# coast: cut radius 1.916 -> 0 m; prior-aperture control 1152 px at 369.43,239.81; LOD control 34 px
+# 1s moving split, m along incoming velocity: {
+#   speed: 35.844427462570714,
+#   plates: 35.961056831018915,
+#   hull: 0.5790940186497978,
+#   vertex: 0.500971555846895,
+#   gap: 35.837732092631086
+# }
+# hit lock 1->38, Y 146.12°, free 0.00°; wreck still in frame false
+# air lock 1->38, Y 146.16°, free 0.00°; wreck still in frame false
+# hit boarded lod: submitted repair offset 0.205 m → 0.000 m
+# hit approach9 full: submitted repair offset 0.205 m → 0.000 m
+# air boarded lod: submitted repair offset 0.205 m → 0.000 m
+# air approach9 full: submitted repair offset 0.205 m → 0.000 m
+# full 18 shell markers, max centre-to-mesh (m) 0.09796789286148871
+# lod 12 shell markers, max centre-to-mesh (m) 0.10449699285615123
+# 12 cold-view frames; 501 total draws
+# Subtest: actual staged bytes, complete deterministic trace and captures
+ok 1 - actual staged bytes, complete deterministic trace and captures
+  ---
+  duration_ms: 234.13
+  ...
+# Subtest: distinct real loss edges: same missile holes and rig, cannon disables, then lance versus reserve
+ok 2 - distinct real loss edges: same missile holes and rig, cannon disables, then lance versus reserve
+  ---
+  duration_ms: 0.4773
+  ...
+# Subtest: damage, drive and crew are present before loss; no detached survivors or stale effects
+ok 3 - damage, drive and crew are present before loss; no detached survivors or stale effects
+  ---
+  duration_ms: 1.2471
+  ...
+# Subtest: far ⇄ full swaps never reunite the seven sections, replay fragments, or duplicate a hull
+ok 4 - far ⇄ full swaps never reunite the seven sections, replay fragments, or duplicate a hull
+  ---
+  duration_ms: 0.4395
+  ...
+# Subtest: five-second gate, real relaunch press, clean replacement, second explosion and timeout
+ok 5 - five-second gate, real relaunch press, clean replacement, second explosion and timeout
+  ---
+  duration_ms: 0.2569
+  ...
+# Subtest: same-frame cut control is reversible and the render witness sees the pre-loss wound
+ok 6 - same-frame cut control is reversible and the render witness sees the pre-loss wound
+  ---
+  duration_ms: 0.2215
+  ...
+# Subtest: newly lost rig should retain witnessed punctures as cosmetic damage
+not ok 7 - newly lost rig should retain witnessed punctures as cosmetic damage
+  ---
+  duration_ms: 0.5146
+  location: 'file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:115:1'
+  failureType: 'testCodeFailure'
+  error: 'hit: a real fore-curtain wound vanished on loss'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:116:44)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:374:18)
+    Test.postRun (node:internal/test_runner/test:715:19)
+    Test.run (node:internal/test_runner/test:673:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:374:7)
+  ...
+# Subtest: motion witness: submitted painted plates and main Hull_iron vertex at 1 s
+ok 8 - motion witness: submitted painted plates and main Hull_iron vertex at 1 s
+  ---
+  duration_ms: 1.4742
+  ...
+# Subtest: large broken sections should inherit velocity alongside plates
+not ok 9 - large broken sections should inherit velocity alongside plates
+  ---
+  duration_ms: 0.3173
+  location: 'file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:131:1'
+  failureType: 'testCodeFailure'
+  error: 'hull 0.5790940186497978 vs plates 35.961056831018915 m'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:132:37)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:374:18)
+    Test.postRun (node:internal/test_runner/test:715:19)
+    Test.run (node:internal/test_runner/test:673:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:374:7)
+  ...
+# Subtest: track and free view: camera movement vs combat focus across both losses
+ok 10 - track and free view: camera movement vs combat focus across both losses
+  ---
+  duration_ms: 0.5509
+  ...
+# Subtest: Y should not turn to a different ship without a new target command
+not ok 11 - Y should not turn to a different ship without a new target command
+  ---
+  duration_ms: 0.2963
+  location: 'file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:143:1'
+  failureType: 'testCodeFailure'
+  error: 'hit: 146.11818148972927° turn'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:144:31)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:374:18)
+    Test.postRun (node:internal/test_runner/test:715:19)
+    Test.run (node:internal/test_runner/test:673:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:374:7)
+  ...
+# Subtest: active tool registration on the two live rig changes
+ok 12 - active tool registration on the two live rig changes
+  ---
+  duration_ms: 0.6504
+  ...
+# Subtest: working marker should align to the new rig on its first submitted frame
+not ok 13 - working marker should align to the new rig on its first submitted frame
+  ---
+  duration_ms: 0.4089
+  location: 'file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:157:1'
+  failureType: 'testCodeFailure'
+  error: 'hit boarded: stale rig anchor'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///D:/space%20pirates/Tests/Breakup/audit.test.mjs:158:81)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:631:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:374:18)
+    Test.postRun (node:internal/test_runner/test:715:19)
+    Test.run (node:internal/test_runner/test:673:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:374:7)
+  ...
+# Subtest: real shell marks sit within the scorch half-depth of staged full and LOD surfaces
+ok 14 - real shell marks sit within the scorch half-depth of staged full and LOD surfaces
+  ---
+  duration_ms: 3.2718
+  ...
+# Subtest: viewer first seeing the hull at +5.1 s sees the continuous pose without a repeated blast
+ok 15 - viewer first seeing the hull at +5.1 s sees the continuous pose without a repeated blast
+  ---
+  duration_ms: 1.8448
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 11
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 855.9216

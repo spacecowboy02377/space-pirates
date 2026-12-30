@@ -1,0 +1,181 @@
+{
+  "cases": [
+    {
+      "mode": "ack-first",
+      "drain_delay": 0,
+      "reader_paused": true,
+      "drain_start_ms": 0.29,
+      "closed_ms": 1.66,
+      "code": 1001,
+      "lease_gone_ms": 15.73,
+      "attempts": [
+        {
+          "request_ms": 15.77,
+          "response_ms": 31.38,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "RST",
+      "drain_delay": 0,
+      "reader_paused": true,
+      "closed_ms": 0.73,
+      "code": 1006,
+      "lease_gone_ms": 6.34,
+      "attempts": [
+        {
+          "request_ms": 0.23,
+          "response_ms": 15.72,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "overlap",
+      "drain_delay": 0.45,
+      "reader_paused": true,
+      "lease_gone_ms": 15.15,
+      "drain_start_ms": 455.42,
+      "closed_ms": 456.18,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 15.17,
+          "response_ms": 471.19,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "overlap",
+      "drain_delay": 0.8,
+      "reader_paused": true,
+      "lease_gone_ms": 16.21,
+      "drain_start_ms": 804.05,
+      "closed_ms": 804.97,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 16.23,
+          "response_ms": 819.76,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "overlap",
+      "drain_delay": 0.45,
+      "reader_paused": true,
+      "lease_gone_ms": 15.62,
+      "drain_start_ms": 455.31,
+      "closed_ms": 456.19,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 15.64,
+          "response_ms": 471.6,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    },
+    {
+      "mode": "ack-first",
+      "drain_delay": 0.45,
+      "reader_paused": true,
+      "lease_gone_ms": 15.76,
+      "drain_start_ms": 454.23,
+      "closed_ms": 454.93,
+      "code": 1001,
+      "attempts": [
+        {
+          "request_ms": 454.94,
+          "response_ms": 470.56,
+          "status": 101,
+          "lock": false
+        }
+      ],
+      "bank_intact": true,
+      "lock_after_reuse": false
+    }
+  ],
+  "completed": true,
+  "staged_only": {
+    "path": "Playtest/Host/Program.cs",
+    "before": "slots.WaitAsync(150,context.RequestAborted)",
+    "after": "slots.WaitAsync(1250,context.RequestAborted)",
+    "source_sha256": "52cb855b3e4227a72550aa51cc728f20922ed1150276b1585aca3eb641a219e7",
+    "copy_sha256": "47b71d7c3b6788c0af4d095f727aa26ad71cc1b7a12f4691bcbbde6e2fa7e65a"
+  },
+  "different_files": [
+    "Playtest/Host/Program.cs"
+  ],
+  "dll": "80ce4ed4dbf2648f2b6d5b59805ffbf463cab1dec479717599f33f093f857176",
+  "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118",
+  "listeners": [
+    [
+      25668,
+      "127.0.0.1",
+      56671
+    ]
+  ],
+  "ninth_control": [
+    {
+      "request_ms": 0.0,
+      "response_ms": 1252.68,
+      "status": 403,
+      "lock": false
+    },
+    {
+      "request_ms": 1455.12,
+      "response_ms": 2750.67,
+      "status": 403,
+      "lock": false
+    },
+    {
+      "request_ms": 2958.94,
+      "response_ms": 4223.53,
+      "status": 403,
+      "lock": false
+    },
+    {
+      "request_ms": 4425.46,
+      "response_ms": 5684.59,
+      "status": 403,
+      "lock": false
+    }
+  ],
+  "refill": 8,
+  "locks_before_kill": [],
+  "events": [
+    {
+      "event": "boot",
+      "pid": 25668,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:56671"
+    },
+    {
+      "event": "child exited",
+      "pid": 25668,
+      "code": 1,
+      "output": ""
+    }
+  ],
+  "post_listeners": [],
+  "locks_after_kill": [],
+  "scratch_removed": true
+}

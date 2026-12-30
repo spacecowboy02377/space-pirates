@@ -1,0 +1,54 @@
+SDK 8.0.408 live workspace 26 SHA256 c1e2f5f91688bc6bc8658a58d9bf62f53067ef2d8c5401a369257e76c9f9b0bf mode baseline all inputs 14cbb3c879bf92f3b844ae99256b79be80e09c35f6fdde7e94f409e8fd415456
+Compiled game source SHA256 3d52e0a694cc7b02776cfd504c62b1ed9e9581b95572834022bdfae40a388274
+walk 02/3 #B38 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 02/3 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 02/12 #B47 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 02/12 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 05/3 #B38 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 05/3 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 05/12 #B47 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 05/12 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 10/3 #B38 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 10/3 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 10/12 #B47 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 10/12 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 24/3 #B38 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 24/3 crew sees no missed deadline until placement: approach omitted from observer estimate
+walk 24/12 #B47 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL walk 24/12 crew sees no missed deadline until placement: approach omitted from observer estimate
+dry 02/3 empty=900t firstHit=901t:159.1333 hp903=157.4000/160 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 02/3 dry installer told to hold still while losing HP despite immediate refill advice
+dry 02/12 empty=900t firstHit=901t:119.1333 hp903=117.4000/120 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 02/12 dry installer told to hold still while losing HP despite immediate refill advice
+dry 05/3 empty=900t firstHit=901t:159.1333 hp903=157.4000/160 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 05/3 dry installer told to hold still while losing HP despite immediate refill advice
+dry 05/12 empty=900t firstHit=901t:119.1333 hp903=117.4000/120 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 05/12 dry installer told to hold still while losing HP despite immediate refill advice
+dry 10/3 empty=900t firstHit=901t:159.1333 hp903=157.4000/160 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 10/3 dry installer told to hold still while losing HP despite immediate refill advice
+dry 10/12 empty=900t firstHit=901t:119.1333 hp903=117.4000/120 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 10/12 dry installer told to hold still while losing HP despite immediate refill advice
+dry 24/3 empty=900t firstHit=901t:159.1333 hp903=157.4000/160 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 24/3 dry installer told to hold still while losing HP despite immediate refill advice
+dry 24/12 empty=900t firstHit=901t:119.1333 hp903=117.4000/120 tank=0 | warning=Deploying · 1.8 s • hold still | advice=Reserve 119s · 2 refill now · cancels Keel job | meter=Deploying tool
+FAIL dry 24/12 dry installer told to hold still while losing HP despite immediate refill advice
+authority 02/3 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 02/3 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 02/12 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 02/12 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 05/3 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 05/3 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 05/12 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 05/12 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 10/3 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 10/3 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 10/12 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 10/12 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 24/3 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 24/3 bare guest repair bypasses claim and advances a repeated route before next tick
+authority 24/12 elapsed=0t H=1 grant+1 denial guest-bare-patch denials=0/2 walkers=2 extraStepA=0.200m extraStepB=0.200m
+FAIL authority 24/12 bare guest repair bypasses claim and advances a repeated route before next tick
+CrewTriage cases=24 passed=0 failed=24
+Crew exit 1
+Original inputs unchanged.
+Exit 1

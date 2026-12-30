@@ -1,0 +1,29 @@
+--- a/Tests/MountLock/Lifecycle.cs
++++ b/Tests/MountLock/Lifecycle.cs
+@@ -48,7 +48,7 @@
+         m.Tick(start + 203 - m.W.frame); Decline(m, b, id, 1);
+         m.Tick(1); m.Order(b, "fire", id, 1, 1); m.Press(b, "cabin");
+         m.Until(() => m.Hand(a).hp > 0, 203, "gunner did not respawn within the second reload");
+-        m.Press(a, "gun:2"); Decline(m, a, id, 2);
++        m.Sync(); m.Press(a, "gun:2"); Decline(m, a, id, 2);
+         Check(m.Hand(a).delay == 0 && m.W.PostDelay(m.S, m.Hand(a)) > 0, "revival reset the hull clock");
+         m.Tick(start + 408 - m.W.frame); m.Order(a, "fire", id, 1, 2);
+         Check(m.S.ammo == 67, "wrong magazine after respawn");
+@@ -67,7 +67,7 @@
+         Check(back.Id == gun.Id && back.Self.delay > 0, "reconnect lost personal recovery");
+         m.Press(back, "gun:2"); Decline(m, back, target, 2);
+         Check(m.W.PostDelay(m.S, Room.Gun, 2) == 0, "refusal poisoned a different barrel");
+-        m.Press(mate, "look:0"); m.Order(mate, "fire", target, 1, 1);
++        m.Sync(); m.Press(mate, "look:0"); m.Order(mate, "fire", target, 1, 1);
+         Check(m.W.events.Last().text == "Watch 1 • Repeater", "lookout mislabel or battery alias");
+         m.Order(mate, "spot", target); m.Press(mate, "flare");
+         m.Order(m.Host, "special", target, 1);
+@@ -102,7 +102,7 @@
+         m.Tick(18); m.Order(m.Host, "board", prize.id); m.Order(rival, "yield");
+         m.Order(m.Host, "execute", prize.id); m.Order(m.Host, "appoint", prize.id, pick.Id);
+         m.Order(m.Host, "command", prize.id, 0); // release the escort; keep its broadside on the third ship
+-        m.Press(pick, "gun:1"); m.Sync();
++        m.Sync(); m.Press(pick, "gun:1"); m.Sync();
+         Check(pick.Vessel.id == prize.id && pick.Self.rank == 2 && pick.Self.delay == 0 &&
+               pick.State.PostDelay(pick.Vessel, pick.Self) > 0 && rival.Self.exiled, "prize lost its reload");
+         var mount = World.Muzzle(prize.design, 1);

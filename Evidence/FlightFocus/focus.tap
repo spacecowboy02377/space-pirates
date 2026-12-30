@@ -1,0 +1,110 @@
+TAP version 13
+# Subtest: Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+ok 1 - Options focuses Resume, wraps both ways, retains settings focus and returns to the opener
+  ---
+  duration_ms: 1306.5596
+  ...
+# Subtest: trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+ok 2 - trusted key edges and a single 80 ms renewal stream survive 1/2 FPS and dropped draws
+  ---
+  duration_ms: 665.4188
+  ...
+# Subtest: room changes discard held lift and do not replay context E as climb
+ok 3 - room changes discard held lift and do not replay context E as climb
+  ---
+  duration_ms: 320.6207
+  ...
+# Subtest: trim integrates short holds up to key-up or fire even between draws
+ok 4 - trim integrates short holds up to key-up or fire even between draws
+  ---
+  duration_ms: 337.7873
+  ...
+# Subtest: blur followed by hide and late key-up sends only one emergency neutral
+ok 5 - blur followed by hide and late key-up sends only one emergency neutral
+  ---
+  duration_ms: 402.1607
+  ...
+# Subtest: hidden clears controls without waiting for paint; repeat cannot rearm
+ok 6 - hidden clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 369.5217
+  ...
+# Subtest: blur clears controls without waiting for paint; repeat cannot rearm
+ok 7 - blur clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 372.65
+  ...
+# Subtest: focus check clears controls without waiting for paint; repeat cannot rearm
+ok 8 - focus check clears controls without waiting for paint; repeat cannot rearm
+  ---
+  duration_ms: 392.5141
+  ...
+# Subtest: pause releases even a pending capture; normal pointerup does not cancel independent steering
+ok 9 - pause releases even a pending capture; normal pointerup does not cancel independent steering
+  ---
+  duration_ms: 409.9464
+  ...
+# Subtest: orbit cancel cancels the drag and all held input
+ok 10 - orbit cancel cancels the drag and all held input
+  ---
+  duration_ms: 336.4056
+  ...
+# Subtest: orbit capture lost cancels the drag and all held input
+ok 11 - orbit capture lost cancels the drag and all held input
+  ---
+  duration_ms: 396.593
+  ...
+# Subtest: orbit blur cancels the drag and all held input
+ok 12 - orbit blur cancels the drag and all held input
+  ---
+  duration_ms: 404.0458
+  ...
+# Subtest: Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+ok 13 - Signal lost suspends Chart before the next draw, focuses rescue and needs an explicit relaunch
+  ---
+  duration_ms: 473.8699
+  ...
+# Subtest: online hull loss during Options respects the active dialog and overrides F2 until relaunch
+ok 14 - online hull loss during Options respects the active dialog and overrides F2 until relaunch
+  ---
+  duration_ms: 414.8001
+  ...
+# Subtest: ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+ok 15 - ViewAccess modal hit tests and keyboard navigation at compact, standard and wide sizes
+  ---
+  duration_ms: 546.3448
+  ...
+# Subtest: captain: stop immediately, ignore late snapshots and require manual start
+ok 16 - captain: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 439.5139
+  ...
+# Subtest: ended session: stop immediately, ignore late snapshots and require manual start
+ok 17 - ended session: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 420.218
+  ...
+# Subtest: removed seat: stop immediately, ignore late snapshots and require manual start
+ok 18 - removed seat: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 372.8414
+  ...
+# Subtest: missing controls: stop immediately, ignore late snapshots and require manual start
+ok 19 - missing controls: stop immediately, ignore late snapshots and require manual start
+  ---
+  duration_ms: 342.0897
+  ...
+# Subtest: a closing socket cannot accept new controls or voice, nor auto-recover after late events
+ok 20 - a closing socket cannot accept new controls or voice, nor auto-recover after late events
+  ---
+  duration_ms: 342.0337
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9296.6609

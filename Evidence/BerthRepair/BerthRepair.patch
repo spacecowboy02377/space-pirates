@@ -1,0 +1,435 @@
+--- a/Playtest/src/index.html
++++ b/Playtest/src/index.html
+@@ -11,7 +11,7 @@
+       <div class="split"><label>Callsign<input id="callsign" required value="Rook" maxlength="18" spellcheck="false"></label><label class="noclient">Crew · 4+ advised<span id="stepper"><button type="button" data-count="-1" aria-label="Remove hand">−</button><output id="count">4 / 12</output><button type="button" data-count="1" aria-label="Add hand">+</button></span></label><label class="client">Host address<input id="address" value="127.0.0.1" maxlength="140" spellcheck="false"></label></div>
+       <div class="split network"><label>Private code<input id="code" placeholder="8+ characters" minlength="8" type="password" maxlength="48" autocomplete="new-password"></label><label>TCP port<input id="port" value="28777" type="number" min="1024" max="65535"></label></div>
+       <label class="client">Berth<select id="join"><option value="-1">Join the host's crew</option><option value="0">Captain a rival ship</option><option value="1">Join by ship number</option></select></label>
+-      <label id="numberLabel" hidden>Ship number<input id="joinId" value="1" type="number" min="1"></label>
++      <label id="numberLabel" hidden>Ship number · captain’s HUD #, not the card<input id="joinId" type="number" inputmode="numeric" min="1" max="2147483647" step="1" disabled></label>
+       <div class="split noclient" id="waters"><button type="button" class="chosen" data-raid="1"><b>Raid</b> Rival captains</button><button type="button" data-raid="0"><b>Free sail</b> No raiders</button></div>
+       <button type="submit" id="launch" class="gold" disabled><span id="action">Set sail</span><span class="emboss">❖</span><span>⟶</span></button>
+       <small id="note" role="status">Starting… If stuck, reload or re-extract the full game.</small>
+@@ -24,7 +24,7 @@
+   <canvas id="sky" tabindex="0" aria-label="3D orbit and decks"></canvas><canvas id="scope"></canvas>
+   <div id="hud">
+     <div id="vessel" class="slab"><div class="cap"><span id="ownCode"></span><span id="wallet"></span></div><h2 id="ownName"></h2><div id="berth"></div><div id="gauges"></div></div>
+-    <div id="compass"><div id="speeds"></div><div id="alarm"></div><div id="advice"></div><div id="toast"></div></div>
++    <div id="compass"><div id="speeds"></div><div id="alarm"></div><div id="advice"></div><div id="toast" role="status"></div></div>
+     <div id="lock" class="slab"><div class="cap"><span id="bearing"></span><span id="dist"></span></div><h2 id="target"></h2><div id="detail"></div><div class="split"><button data-key="next" aria-label="Cycle targets (T)"><kbd>T</kbd>Cycle</button><button data-key="course" id="pilot">Set course ↵</button></div></div>
+     <div id="log"></div><div id="radarwrap"><canvas width="370" height="370" id="radar"></canvas><small id="radarcap"></small></div>
+     <div id="vitals" class="slab"><div id="suit"></div><div id="health"></div><small id="radio"></small></div>
+@@ -32,7 +32,7 @@
+     <div id="dockbar"><div id="guide"></div><div class="cluster"><div id="readiness"></div><div id="trigger"><button data-key="primary" class="gold" id="primary"></button><button data-key="secondary" id="secondary"></button><button data-key="sector" id="sector"></button></div><div id="stations"></div></div></div>
+     <div id="navigation" role="group" aria-label="Ship panels"></div><div class="slab" id="tray" role="region" aria-labelledby="sheet" hidden><div class="cap"><h2 id="sheet"></h2><button data-key="tab:0" aria-label="Close panel" title="Close panel">✕</button></div><div id="choices"></div></div>
+     <button id="pauseToggle" data-ui="pause"><kbd>Esc</kbd>Options</button>
+-    <div id="loss" class="slab" role="dialog" aria-modal="true" aria-label="Signal lost" hidden><div class="cap">Signal lost</div><h2></h2><p>Your crew and equipment will return together.</p><button data-key="relaunch" class="gold">Relaunch</button></div>
++    <div id="loss" class="slab" role="dialog" aria-modal="true" aria-label="Signal lost" hidden><div class="cap">Signal lost</div><h2></h2><p><span id="lossEntry"></span>Your crew and equipment will return together.</p><button data-key="relaunch" class="gold">Relaunch</button></div>
+   </div>
+   <div id="pause" class="veil" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" aria-describedby="pauseTip" hidden><div class="slab"><img src="mark.svg" alt=""><h2 id="pauseTitle">Drifting</h2><p id="pauseTip"></p><button data-ui="pause" class="gold">Resume</button><button data-ui="quality" class="quality"></button><button data-ui="sound" class="sound"></button><button data-ui="screen">Toggle full screen</button><button data-ui="leave" id="leave">Leave voyage</button></div></div>
+ </div>
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -9,14 +9,26 @@
+ const held=new Set(),captures=new Set(),trim={x:0,y:0};
+ const axes=new Set(['KeyA','KeyD','KeyS','KeyW','KeyQ','KeyE']);
+ const axis=(a,b)=>Number(held.has(b))-Number(held.has(a));
+-let renewal,opener,trimAt=0,blurred=false,hudHidden=false;
++let renewal,opener,trimAt=0,blurred=false,hudHidden=false,entryNotice='';
+ const send=(d)=>{if(ws?.readyState===1)ws.send(d instanceof Uint8Array?d:JSON.stringify(d));};
+ const sound=new Foley(send,(s)=>readout.message(s));
+ function settings(){quality=Number.isFinite(quality)?Math.max(0,Math.min(quality|0,2)):1;all('.quality').forEach(e=>e.textContent='Graphics · '+choices[quality]);all('.sound').forEach(e=>e.textContent=muted?'Sound off':'Sound on');sound.setMute(muted);localStorage.setItem('sc-quality',quality);localStorage.setItem('sc-muted',muted?'1':'0');}
+ function note(msg,bad=false){if(ws===null&&!bad)return;say('note',msg);$('note').classList.toggle('bad',bad);}
+-function hint(){note(!alive?'Connecting to local flight deck…':mode==='host'?'Private match • Share your address and code with friends':mode==='join'?'Use the same code and port as your host':'Solo equipment saves at port.  F1 opens the field guide.');}
+-function report(message){errors=message;console.error(message);leave(false);note(message,true);}
+-function modeSelect(m){mode=m;$('menu').className=m;all('[data-mode]').forEach(b=>b.classList.toggle('chosen',b.dataset.mode===mode));$('code').required=m!=='solo';$('code').disabled=m==='solo';$('port').disabled=m==='solo';$('address').required=m==='join';$('numberLabel').hidden=m!=='join'||$('join').value!=='1';say('action',m==='join'?'Join voyage':m==='host'?'Open match':'Set sail');hint();}
++function numbered(){return mode==='join'&&$('join').value==='1';}
++function hint(){
++ const berth=numbered()?'Held hand first. Over 90 s away (host time): new hand, no transfer.':'Use the same code and port as your host';
++ note(!alive?'Connecting to local flight deck…':mode==='host'?'Private match • Share your address and code with friends':mode==='join'?berth:'Solo equipment saves at port.  F1 opens the field guide.');
++}
++function report(message){
++ errors=message;console.error(message);leave(false);note(message,true);
++ if(numbered()&&message.startsWith('No open berth')){$('joinId').focus();$('joinId').select();}
++}
++function modeSelect(m){
++ mode=m;$('menu').className=m;all('[data-mode]').forEach(b=>b.classList.toggle('chosen',b.dataset.mode===mode));
++ $('code').required=m!=='solo';$('code').disabled=m==='solo';$('port').disabled=m==='solo';$('address').required=m==='join';
++ $('numberLabel').hidden=$('joinId').disabled=!numbered();$('joinId').required=numbered();
++ say('action',m==='join'?'Join voyage':m==='host'?'Open match':'Set sail');hint();
++}
+ function select(id){
+  const model=ships.find(v=>v[0]===id);if(!model)return;design=id;const [n,name,kind,speed,color]=model;
+  const code=String(n).padStart(2,'0');const img=$('portrait');img.src=`cards/${code}.jpg`;img.alt=name+' above Earth';img.classList.remove('swap');void img.offsetHeight;img.classList.add('swap');
+@@ -49,9 +61,13 @@
+   hand=self;ship=vessel;state=packet;
+   const lost=signalLost(),down=recovering();
+   if(!inGame){inGame=true;loading=false;$('menu').hidden=true;$('loading').hidden=true;$('game').hidden=false;$('sky').focus();readout.reset();recentFrame=0;frames=fps=0;
++   entryNotice=packet.online&&!packet.host?packet.notice||'':'';
++   // A wreck hides the normal toast behind the rescue dialog.
++   say('lossEntry',lost&&entryNotice?`On entry: ${entryNotice} `:'');
+    sound.start();scene.reset();uiRefresh=true;
+    if(foreground()&&!down)publishMove();}
+   if(lost!==wasLost||down!==wasRecovering){
++   if(wasLost&&!lost)say('lossEntry','');
+    if(down)resetInput();
+    syncPanels();paintHud(lastTime);
+    if(!down&&!pause)$('sky').focus();
+@@ -93,8 +109,20 @@
+  }
+ }
+ async function launch(e){
+- e.preventDefault();if(loading||inGame||!alive)return;const n=++run;loading=true;errors='';$('loading').hidden=false;say('loadTitle','Raising solar curtains');say('progress','Connecting to the shipyard…');
+- const join=Number($('join').value);let config={op:'start',mode,design,crew,raid,address:$('address').value,code:$('code').value,port:Number($('port').value),name:$('callsign').value,join:join===1?Number($('joinId').value):join};localStorage.setItem('sc-client',config.name);
++ e.preventDefault();if(loading||inGame||!alive)return;
++ const berth=$('join').value,field=$('joinId');
++ let join=-1;
++ if(numbered()){
++  join=field.valueAsNumber;
++  if(!/^[0-9]{1,10}$/.test(field.value)||!Number.isInteger(join)||join<1||join>2147483647){
++   note('Enter the HUD ship number: 1–2147483647, digits only.',true);field.focus();field.select();return;
++  }
++ }else if(mode==='join'){
++  if(berth==='0')join=0; // Only the explicit rival option may launch a hull.
++  else if(berth!=='-1'){note('Choose a berth.',true);return;}
++ }
++ const n=++run;loading=true;errors='';$('loading').hidden=false;say('loadTitle','Raising solar curtains');say('progress','Connecting to the shipyard…');
++ const config={op:'start',mode,design,crew,raid,address:$('address').value,code:$('code').value,port:Number($('port').value),name:$('callsign').value,join};localStorage.setItem('sc-client',config.name);
+  try{
+   const musicless=sound.begin();
+   scene??=new Ocean($('sky'),$('scope'),quality);
+@@ -178,7 +206,8 @@
+  if(!state.online)send({op:'pause'});
+  if(pause){
+   say('pauseTitle',state.online?'Ship still live':'Drifting');
+-  say('pauseTip',state.online?'The crew keeps sailing while options are open.':'Solo simulation paused. Loadouts save at Anchorage.');
++  const tip=state.online?'The crew keeps sailing while options are open.':'Solo simulation paused. Loadouts save at Anchorage.';
++  say('pauseTip',entryNotice?`On entry: ${entryNotice} ${tip}`:tip);
+   say('leave',state.online&&state.host?'End hosted match':'Leave voyage');
+   all('#pause [data-ui="pause"]')[0]?.focus();
+  }else{
+@@ -269,6 +298,7 @@
+ });
+ window.addEventListener('resize',()=>{starfield();scene?.resize();});
+ $('join').onchange=()=>modeSelect(mode);$('commission').onsubmit=launch;
++$('joinId').oninput=()=>{if(numbered())hint();};
+ $('loss').tabIndex=-1;
+ $('launch').disabled=true;$('callsign').value=localStorage.getItem('sc-client')||'Rook';
+ function frame(now){
+--- a/Playtest/Host/Bridge.cs
++++ b/Playtest/Host/Bridge.cs
+@@ -15,9 +15,11 @@
+     Instruments panel;
+     SoloSlot slot;
+     bool solo,paused;
+-    string status="",resume="";
+-#if DIRECT
+-    string lastError="",lastAddress="";
++    string status="";
++    const string InvalidShip="Choose a berth or enter a ship number from 1 to 2147483647.";
++#if DIRECT
++    string lastError="";
++    readonly GameSession.ReturnTickets tickets=new();
+ #endif
+     int version,dirty;
+     bool climb,descend;
+@@ -31,7 +33,7 @@
+         public string address{get;set;}
+         public int design{get;set;}
+         public int crew{get;set;}
+-        public int join{get;set;}
++        public int? join{get;set;}
+         public int port{get;set;}
+         public bool raid{get;set;}
+         public bool fresh{get;set;}
+@@ -66,16 +68,17 @@
+     void Note(string text){status=text;version++;dirty=1;}
+     void Close(){
+         try{Save();}finally{slot?.Dispose();slot=null;}
+-        if(game!=null&&!string.IsNullOrEmpty(game.Resume))resume=game.Resume;
+ #if DIRECT
+         net?.Dispose();net=null;lastError="";
+ #endif
+         voice.Clear();panel=null;game=null;paused=false;solo=false;climb=descend=false;Note("");
+     }
+     void StartRun(Start cfg){
+-        Close();if(cfg==null||cfg.mode is not ("solo" or "host" or "join")){Note("Choose a voyage");return;}
++        if(cfg==null||cfg.mode is not ("solo" or "host" or "join")){Note("Choose a voyage");return;}
++        if(cfg.mode=="join"&&cfg.join is null or < -1){Note(InvalidShip);return;}
++        Close();
+         if(cfg.design is not (2 or 5 or 10 or 24)){Note("Choose a vessel");return;}
+-        var p=new Passage{name=cfg.name,design=cfg.design,join=cfg.join,crew=Math.Clamp(cfg.crew,3,12),raid=cfg.raid};
++        var p=new Passage{name=cfg.name,design=cfg.design,join=cfg.join??-1,crew=Math.Clamp(cfg.crew,3,12),raid=cfg.raid};
+         try{
+             game=new GameSession();solo=cfg.mode=="solo";panel=new Instruments(game,solo);
+             if(solo){
+@@ -87,11 +90,11 @@
+             }else{
+ #if DIRECT
+                 string address=(cfg.address??"").Trim();int port=cfg.port==0?Direct.Port:cfg.port;
+-                if(cfg.mode=="host"){game.Begin(p);lastAddress="";}
++                if(cfg.mode=="host")game.Begin(p);
+                 else{
+                     if(address.Length==0||address.Length>200)throw new ArgumentException("Enter the captain's address");
+-                    if(!cfg.fresh&&lastAddress==address+":"+port)p.resume=resume;
+-                    lastAddress=address+":"+port;Note("Joining the crew…");
++                    tickets.Offer(game,p,address,port); // fresh is a solo-save choice only.
++                    Note("Joining the crew…");
+                 }
+                 net=new Direct(game,p,address,port,cfg.code);game.GotVoice=Hear;
+ #else
+@@ -152,7 +155,7 @@
+                     break;
+                 default:if(!paused&&game!=null){game.Input(o);if(o.op=="dock"||o.op=="quest"||o.op=="buy")Save();}break;
+             }
+-        }catch(JsonException){Note("Invalid control message");}
++        }catch(JsonException e){Note(e.Path=="$.join"?InvalidShip:"Invalid control message");}
+     }
+     Task Frame(CancellationToken ct){
+         var data=new {ui=panel?.View(),world=game?.State,id=game?.Id??0,online=game!=null&&!solo,host=game?.Hosting??false,channels=game?.Connections??0,
+--- a/Unity/Assets/Scripts/Session/GameSession.cs
++++ b/Unity/Assets/Scripts/Session/GameSession.cs
+@@ -19,13 +19,30 @@
+         // The guest must not promise an available mount before a host snapshot arrives.
+         public bool WeaponPending {get;private set;}
+         public string Resume {get;private set;}="";
++        public string EntryNotice {get;private set;}="";
++        int requestedShip,previousHand;
++        Action<Welcome> remember;
++
++        // Local to one tab or Unity client. Only acceptance can replace a ticket, never an
++        // attempted address, denial, callsign edit, solo restart or new ship number.
++        public sealed class ReturnTickets {
++            readonly Dictionary<(string,int),(string key,int id)> tickets=new Dictionary<(string,int),(string,int)>();
++            public void Offer(GameSession client,Passage p,string address,int port){
++                if(string.Equals(address,"localhost",StringComparison.OrdinalIgnoreCase))address="127.0.0.1";
++                if(System.Net.IPAddress.TryParse(address,out var ip))address=(ip.IsIPv4MappedToIPv6?ip.MapToIPv4():ip).ToString();
++                var endpoint=(address,port);
++                tickets.TryGetValue(endpoint,out var saved);
++                p.resume=saved.key;client.previousHand=saved.id;
++                client.remember=w=>tickets[endpoint]=(w.key,w.id);
++            }
++        }
+         public Hand Self=>State?.Player(Id);
+         public Ship Vessel=>Self==null?null:State.Find(Self.ship);
+         public int Connections=>seats.Count;
+         public long BytesSent {get;private set;}
+         sealed class Seat {
+             public int peer,id,until,received,window;
+-            public string pass;
++            public string pass,consumed;
+             public Hand hand;
+         }
+         readonly Dictionary<int,Seat> seats=new Dictionary<int,Seat>();
+@@ -43,7 +60,24 @@
+             if(s==null)throw new ArgumentException("Select 02, 05, 10 or 24");
+             Ledger.Load(saved,Self,s);State.Populate(p.raid);
+         }
+-        public void Request(Passage p){if(!Hosting)Send?.Invoke(0,Pack(Hello,p));}
++        public void Request(Passage p){
++            if(Hosting)return;
++            requestedShip=!string.IsNullOrEmpty(p?.resume)?p.join:0;
++            EntryNotice="";
++            Send?.Invoke(0,Pack(Hello,p));
++        }
++        // The first accepted snapshot is authoritative. A ticket alone proves neither
++        // a live hold nor the hand's current ship (capture, succession and rescue can move it).
++        void ConfirmBerth(){
++            var h=Self;
++            if(previousHand>0&&Id!=previousHand)
++                EntryNotice=$"New hand on #{h.ship}. Previous hand not restored.";
++            else if(requestedShip>0&&h.ship!=requestedShip){
++                string role=h.exiled?"awaiting rescue":Vessel.Lost()?"wreck":h.rank==2?"Captain":h.rank==1?"Officer":"Deckhand";
++                EntryNotice=$"90 s hold: resumed #{h.ship} ({role}), not #{requestedShip}.";
++            }
++            if(EntryNotice!="")Warn(EntryNotice);
++        }
+         public void Disconnect(int peer){
+             if(!Hosting){State=null;Id=0;WeaponPending=false;Warn("Disconnected from captain • rejoin to resume");return;}
+             if(!seats.TryGetValue(peer,out var seat))return;
+@@ -96,9 +130,31 @@
+         void Reject(int peer,string text){
+             var bytes=Encoding.UTF8.GetBytes("!"+text);bytes[0]=Denied;Send?.Invoke(peer,bytes);
+         }
++        string ClosedBerth(int id){
++            if(id<=0)return "No open berth • choose another ship or launch your own";
++            string where=$"No open berth #{id} • ";
++            var s=State.Find(id);
++            if(s==null)return where+"no such ship. Check the captain's HUD #.";
++            if(s.Lost())return where+"ship lost. Ask for the relaunch #.";
++            if(s.mode==Mode.Prize)return where+(s.rescueHull?"reserved for rescue.":"prize needs a captain.");
++            if(s.mode==Mode.Surrendered)return where+"surrender in progress. Wait for terms.";
++            if(s.ai)return where+"no human captain. Check the HUD #.";
++            int held=State.people.Count(h=>h.ship==id&&!h.exiled&&h.relief);
++            return where+(held>0?$"{held} held for reconnect. Try later.":"full (12/12). Ask for another #.");
++        }
+         void WelcomePeer(int peer,Passage p){
+             if(p==null||peer<=0||seats.ContainsKey(peer))return;
+             if(seats.Count>=31){Reject(peer,"Too many connections");return;}
++            // A retry can race disconnect or repeat a reclaim whose welcome was lost.
++            // Remember only the immediately consumed key per seat, for refusal, never access.
++            if(!string.IsNullOrEmpty(p.resume)){
++                if(seats.Values.Any(s=>s.pass==p.resume)){
++                    Reject(peer,"Hand still connected • retry after disconnect");return;
++                }
++                if(seats.Values.Any(s=>s.consumed==p.resume)||vacancies.Values.Any(s=>s.until>=State.frame&&s.consumed==p.resume)){
++                    Reject(peer,"Hand already resumed • use that session or wait for its hold to expire");return;
++                }
++            }
+             Hand h=null;string name=Clean(p.name);int id=++identities;
+             if(!string.IsNullOrEmpty(p.resume)&&vacancies.TryGetValue(p.resume,out var former)){
+                 if(former.until>=State.frame&&former.hand.bot&&State.people.Contains(former.hand)){
+@@ -112,13 +168,14 @@
+                 }
+                 vacancies.Remove(p.resume);
+             }
++            string used=h==null?null:p.resume;
+             if(h==null&&p.join!=0)h=State.Enlist(id,name,p.join==-1?Self.ship:p.join);
+             if(h==null&&p.join==0){
+                 var ship=State.Launch(id,name,p.design,p.crew);
+                 if(ship!=null){ship.protection=6;h=State.Player(id);}
+             }
+-            if(h==null){Reject(peer,"No open berth • choose another ship or launch your own");return;}
+-            var seat=new Seat{peer=peer,id=id,hand=h,pass=Guid.NewGuid().ToString("N")};seats[peer]=seat;
++            if(h==null){Reject(peer,ClosedBerth(p.join));return;}
++            var seat=new Seat{peer=peer,id=id,hand=h,consumed=used,pass=Guid.NewGuid().ToString("N")};seats[peer]=seat;
+             State.Say(State.Find(h.ship),"dock",name+" signed on");
+             Send(peer,Pack(Accepted,new Welcome{id=id,key=seat.pass,protocol=Protocol}));
+             Send(peer,Snapshot(State));
+@@ -141,7 +198,7 @@
+                 case Accepted:
+                     var w=Unpack<Welcome>(packet);
+                     if(w==null||w.id<=1||w.protocol!=Protocol){Warn("Incompatible voyage version");return;}
+-                    Id=w.id;Resume=w.key;break;
++                    Id=w.id;Resume=w.key;remember?.Invoke(w);remember=null;break;
+                 case Denied:if(packet.Length<600)Refused(Encoding.UTF8.GetString(packet,1,packet.Length-1));break;
+                 case Frame:
+                     if(Id==0)return;
+@@ -150,7 +207,9 @@
+                     if(State!=null&&state.frame<State.frame)return;
+                     // Peers learn of a successful retry from the authoritative vessel, not the key press.
+                     var before=actionDenied?Vessel:null;
++                    bool entering=State==null;
+                     State=state;WeaponPending=false;ExpireReload();
++                    if(entering&&Vessel!=null)ConfirmBerth();
+                     if(before!=null){
+                         var after=Vessel;
+                         if(after!=null&&(before.docked!=after.docked||before.id==after.id&&after.flares<before.flares&&Explain.FieldRefusal(Notice)))Warn("");
+--- a/Unity/Assets/Scripts/Client/Flight.cs
++++ b/Unity/Assets/Scripts/Client/Flight.cs
+@@ -31,7 +31,15 @@
+         public bool Muted {get;private set;}
+         public bool InFocus {get;private set;}
+         public float Fps {get;private set;}
+-        public string Callsign="Rook",Address="127.0.0.1",Code="",JoinId="",PortText="28777";
++        public string Callsign="Rook",Address="127.0.0.1",Code="",PortText="28777";
++        string joinId="";
++        public string JoinId {
++            get=>joinId;
++            set{
++                if(value!=joinId&&Session==null&&(Error.StartsWith("No open berth")||Error.StartsWith("Enter the HUD")))Error="";
++                joinId=value;
++            }
++        }
+         public int ShipIndex,Size=4,ModeIndex,JoinType;
+         public bool Raid=true;
+         Direct link;
+@@ -45,7 +53,7 @@
+         double owedTicks,nextMove;
+         float nextUI,hideAt,frameAccum;
+         int nextMoveFrame,lastNotice,frames,stamp=-1;
+-        string previousAddress,resume;
++        readonly GameSession.ReturnTickets tickets=new GameSession.ReturnTickets();
+         V lastMove;
+         readonly HashSet<KeyCode> held=new HashSet<KeyCode>();
+         readonly HashSet<KeyCode> interrupted=new HashSet<KeyCode>();
+@@ -71,7 +79,17 @@
+             hud=new CanvasHud(this);audioBus=new Soundings(transform);Lens.enabled=true;
+         }
+         public void StartGame(){
+-            EndGame();var p=new Passage{name=Callsign,design=Designs[ShipIndex],crew=Size,raid=Raid};
++            int join=-1;
++            if(ModeIndex==2){
++                if(JoinType==1)join=0;
++                else if(JoinType==2){
++                    if(string.IsNullOrEmpty(JoinId)||JoinId.Length>10||
++                        !int.TryParse(JoinId,System.Globalization.NumberStyles.None,System.Globalization.CultureInfo.InvariantCulture,out join)||join<1){
++                        Error="Enter the HUD ship number: 1–2147483647, digits only.";return;
++                    }
++                }else if(JoinType!=0){Error="Choose a berth.";return;}
++            }
++            EndGame();var p=new Passage{name=Callsign,design=Designs[ShipIndex],crew=Size,raid=Raid,join=join};
+             try{
+                 Session=new GameSession();Panel=new Instruments(Session,ModeIndex==0);
+                 if(ModeIndex==0){
+@@ -83,12 +101,7 @@
+                 }else{
+                     if(!int.TryParse(PortText,out int port))throw new ArgumentException("Enter a port number");
+                     if(ModeIndex==1)Session.Begin(p);
+-                    else{
+-                        p.join=JoinType==0?-1:0;
+-                        if(JoinType==2&&(!int.TryParse(JoinId,out p.join)||p.join<=0))throw new ArgumentException("Enter a valid ship ID");
+-                        if(previousAddress==Address+":"+port)p.resume=resume;
+-                        previousAddress=Address+":"+port;
+-                    }
++                    else tickets.Offer(Session,p,Address,port);
+                     link=new Direct(Session,p,Address,port,Code);
+                 }
+                 PlayerPrefs.SetString("solar.flight.callsign",GameSession.Clean(Callsign));
+@@ -99,7 +112,8 @@
+             Error="";Lens.enabled=true;Info=Panel.View();stage=new OrbitalStage(Lens);audioBus.Start();
+             if(Online){voice=gameObject.AddComponent<ProximityVoice>();Session.GotVoice=voice.Receive;}
+             SyncControls();
+-            Announce("T   target     F   volley     Space   lance     F1   field guide");
++            if(Session.EntryNotice!="")Announce(Session.EntryNotice);
++            else Announce("T   target     F   volley     Space   lance     F1   field guide");
+         }
+         void Transmit(byte[] packet){
+             // The radio can run first if script execution order is overridden.
+@@ -139,7 +153,6 @@
+         }
+         public void EndGame(){
+             try{Save(true);}finally{slot?.Dispose();slot=null;}
+-            if(!string.IsNullOrEmpty(Session?.Resume))resume=Session.Resume;
+             if(voice!=null){voice.Transmit=null;voice.enabled=false;Destroy(voice);voice=null;}
+             link?.Dispose();link=null;
+             stage?.Dispose();stage=null;audioBus?.Stop();if(Lens!=null)Lens.enabled=false;
+@@ -198,6 +211,9 @@
+             if(link!=null&&!Session.Hosting&&Session.State==null&&(stage!=null||!string.IsNullOrEmpty(link.Error))){
+                 string reason=stage!=null?"Disconnected • join again to reclaim your berth":link.Error;
+                 EndGame();Error=reason;return;
++            }
++            if(link!=null&&!Session.Hosting&&Session.State==null&&Session.Notice!=""){
++                string reason=Session.Notice;EndGame();Error=reason;return;
+             }
+             SyncNotice();
+             if(link!=null&&link.Error!=""&&link.Error!=Error){Error=link.Error;if(Playing)Announce(Error);}
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -72,8 +72,12 @@
+                 for(int i=0;i<3;i++)if(Button(new[]{"Host crew","Own ship","By ship ID"}[i],x+141*i,y+509,134,32,f.JoinType==i))f.JoinType=i;
+             }
+             if(f.ModeIndex>0){
+-                f.Code=Field("PRIVATE CODE  /  8+",f.Code,x,y+550,200,48,true);f.PortText=Field("TCP PORT",f.PortText,x+216,y+550,93,5);
+-                if(f.ModeIndex==2&&f.JoinType==2)f.JoinId=Field("SHIP ID",f.JoinId,x+328,y+550,88,8);
++                f.Code=Field("PRIVATE CODE  /  8+",f.Code,x,y+550,184,48,true);f.PortText=Field("TCP PORT",f.PortText,x+198,y+550,76,5);
++                if(f.ModeIndex==2&&f.JoinType==2){
++                    // Do not truncate an overflowing paste to a valid shorter ship ID.
++                    f.JoinId=Field("HUD SHIP #",f.JoinId,x+288,y+550,128,11);
++                    Text("Held hand first. Over 90 s away (host time): new hand, no transfer.",x,y+598,510,20,14,muted);
++                }
+             }else Text("Solo loadouts save at port  /  F1 for controls",x,y+555,450,32,15,muted,2);
+             bool waiting=f.Session!=null;
+             if(Button(waiting?"CANCEL JOIN":f.ModeIndex==2?"JOIN VOYAGE":"SET SAIL     ›",x,y+619,416,54,true,gold,20)){if(waiting)f.EndGame();else f.StartGame();}
+@@ -86,7 +90,11 @@
+         }
+         void Pause(){
+             Box(0,0,w,h,new Color(.01f,.018f,.04f,.74f));float x=w/2-210,y=h/2-213;Box(x,y,420,426,ink);Box(x,y,420,2,gold);
+-            Text(f.Paused?"Drifting":"Ship still live",x+25,y+22,370,71,38,white,1);
++            string receipt=f.Session.EntryNotice;
++            if(receipt!=""){
++                Text("Ship still live",x+25,y+8,370,46,31,white,1);
++                Text("On entry: "+receipt,x+25,y+54,370,49,15,gold);
++            }else Text(f.Paused?"Drifting":"Ship still live",x+25,y+22,370,71,38,white,1);
+             if(Button("Resume   /   Esc",x+25,y+110,370,50,true))f.Pause();
+             if(Button("Graphics: "+new[]{"Lean","High","Cinema"}[f.Quality],x+25,y+172,370,47))f.Settings();
+             if(Button(f.Muted?"Unmute":"Mute audio",x+25,y+231,370,47))f.Mute();

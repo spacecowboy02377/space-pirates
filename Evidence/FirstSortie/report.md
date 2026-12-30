@@ -1,0 +1,52 @@
+# First sortie · Flight-04-3
+
+**First Watch can send a beginner home empty.** At rest beside an available deposit with no contract and an empty hold, its headline action was **P**, not **M**. Following it produced a real **0 cr** return. Mining, settlement and upgrades all worked without a contract once I ignored that prompt. A separate keyboard trap made the contracted route appear stuck. Neither was a hard lock.
+
+[Before/after screenshots](comparison.png) · [Private patch](../../Tests/FirstSortie/FirstSortie.patch) · [Replay and checks](../../Tests/FirstSortie/README.md) · [Run index](results.json)
+
+## Tested route and outcome
+
+Windows, Flight browser player from `Builds/Milestones/Flight-04-3.zip`, fresh Solo → Free sail, [02 Keelwing](release-free-mkuq3_91/screenshots/01-menu.jpg), Rook at the helm, 250 cr, 0 hold, First Watch **On**. `J` confirmed [two AI hands](release-free-mkuq3_91/screenshots/03-crew.jpg) or [three](release-iron-4xu9vmyb/screenshots/03-crew.jpg) alongside the captain. Headless Chrome 159.0.8154.113 used real key presses, holds and clicks. No game actions through scripts inside the page, save edits, state injection, clock shortcuts or network matches.
+
+| Numbered release | Cargo and payment observed in the Voyage log | Purchase and menu re-entry |
+|---|---|---|
+| 3 hands · 1280×720 · no contract | [Iron 84, share 84, bonus 0](release-free-mkuq3_91/screenshots/25-receipt.jpg) → 334 cr | [Pressure suit 0, 85 cr](release-free-mkuq3_91/screenshots/26-offer.jpg) → [fitted](release-free-mkuq3_91/screenshots/27-fitted.jpg) → [level 1, 249 cr](release-free-mkuq3_91/screenshots/28-reloaded.jpg) |
+| 4 hands · 1440×810 · Iron run | [Iron 84, share 84, bonus 175](release-iron-4xu9vmyb/screenshots/25-receipt.jpg) → 509 cr | [Hull plating 0, 110 cr](release-iron-4xu9vmyb/screenshots/26-offer.jpg) → [fitted](release-iron-4xu9vmyb/screenshots/27-fitted.jpg) → [level 1, 399 cr](release-iron-4xu9vmyb/screenshots/28-reloaded.jpg) |
+
+`F1` → Voyage log showed one **paying** crew member in both cases. Bots appear on the crew list but do not take a share (`Simulation/Exchange.cs`, `SettlementReady` and `Dock`). Persistence here means Esc → Leave voyage → Set sail on the same hull → dock and revisit the same vendor in that run. It is not a cold restart claim.
+
+## Findings, highest impact first
+
+### FS-01 · High / tutorial — the empty-hold turnaround
+
+**Reproduce.** Skip the opening dock suggestion; there is no active contract. Open [F1](release-free-mkuq3_91/screenshots/04-guide.jpg), press [End](release-free-mkuq3_91/screenshots/05-guide-end.jpg) to read Trade, then close F1. Press `N` for Iron · 2 (10 s, 84 cr). A premature `M` at 137 m correctly says [“Close to 54 m • Enter to set course”](release-free-mkuq3_91/screenshots/16-too-early.jpg), while First Watch still tells you to dock for a contract. Press `Enter` and wait for the pilot to brake.
+
+**Observed.** [40 m, 0.0 m/s, 0 HOLD](release-free-mkuq3_91/screenshots/18-stopped.jpg): the command strip offers Mine but First Watch says “P to sail back to Anchorage.” `M` [starts cutting](release-free-mkuq3_91/screenshots/19-cutting.jpg); another `M` [cancels the bar](release-free-mkuq3_91/screenshots/20-cancelled.jpg), still 0 hold, back to the same P instruction. Expected: teach the next legal mining action, not a return with nothing to sell.
+
+**Consequence, tested rather than inferred.** On another fresh save, just `Enter` on the initial auto-lock, without `N`, gave [the same empty stop](release-detour-re940i72/screenshots/07-empty-stop.jpg). I took [P](release-detour-re940i72/screenshots/08-early-return.jpg) then `O` at 93 m: [Base 0 cr, still 250 cr](release-detour-re940i72/screenshots/09-empty-bank.jpg). `O` to cast off, then `N`, `Enter` and a completed cut recovered the trip. It was not lost progress or a broken payout.
+
+**Workaround.** At the stopped rock, tap `M` **once** and stay still. If cancelled, [start again](release-free-mkuq3_91/screenshots/21-restart.jpg). Wait for [Iron secured and 84 HOLD](release-free-mkuq3_91/screenshots/22-secured.jpg) before [P](release-free-mkuq3_91/screenshots/23-home.jpg). At the helm within 99 m of Anchorage, out of combat, `O` docks and settles automatically. `G` and walk `W` to the centre armourer; move `A` to the shipwright for hull upgrades.
+
+**Cause and private fix.** In `Unity/Assets/Scripts/Session/FirstWatch.cs`, `Shipment` (49–59) routes `h.contract==0` directly to `Home`; `Telemetry.cs:77–89` prioritises this lesson. `Simulation/Exchange.cs:64–80,95–99,186–202` requires no contract: start within 54 m at ≤8 m/s, remain within 54 m and below 9 m/s, and pressing M again stops the cut. The patch reuses the signed run’s safe approach checks only for an empty, non-combat ship with an available deposit and an explicit selection or observed course. It preserves the opening O lesson on an idle auto-lock. Verified [selected](candidate-free-dmow1vcw/screenshots/16-too-early.jpg), [stopped](candidate-free-dmow1vcw/screenshots/18-stopped.jpg), [cancelled](candidate-free-dmow1vcw/screenshots/20-cancelled.jpg), [plotted without N](candidate-detour-vd12zjpg/screenshots/07-empty-stop.jpg) and [loaded](candidate-free-dmow1vcw/screenshots/22-secured.jpg). Deliberately taking P early still pays nothing; the patch changes advice, not controls or money.
+
+### FS-02 · Medium / keyboard — Enter reselects the rock instead of sailing
+
+**Reproduce.** Follow the opening contract route: `O`, `G`, `W` to centre, `D` to Factor. `U` closed Trade; [E reopened it](release-iron-4xu9vmyb/screenshots/09-factor.jpg) as [advertised](release-iron-4xu9vmyb/screenshots/08-factor-closed.jpg). Click [Iron run +175](release-iron-4xu9vmyb/screenshots/10-signed.jpg), `O` to cast off, `N`, `Tab` for Chart. Click Anchorage to change the lock, `Shift+Tab` into the rows, Down twice to Iron · 2, then [Enter](release-iron-4xu9vmyb/screenshots/12-chart-lock.jpg). Keep the row focused and follow “Enter to set a course for the selected iron deposit.”
+
+**Observed.** [The second Enter](release-iron-4xu9vmyb/screenshots/13-chart-enter.jpg) leaves Set course, 137 m, 0.0 m/s. The [passive input record](release-iron-4xu9vmyb/ui.json) shows two `target:2` activations. **Left arrow, then Enter** gave exactly one `course`, [Cancel and motion](release-iron-4xu9vmyb/screenshots/14-chart-helm.jpg). The small footer is correct. The headline is not, for this focus state.
+
+**Cause and private fix.** `Playtest/src/flight.js` → `panelKey` deliberately lets the focused button own Enter/Space; Left returns focus to the canvas. Only then does the helm binding apply. `Session/Instruments.cs:259–280` distinguishes target from course. `FirstWatch.Iron` cannot see DOM focus, and `Playtest/src/hud.js:69` previously printed the advice verbatim. Add [“← to helm, then Enter …”](candidate-iron-65fsg1xu/screenshots/13-chart-enter.jpg) when a non-course panel control owns Enter. [Helm dispatch still works](candidate-iron-65fsg1xu/screenshots/14-chart-helm.jpg). Do not send a second command or steal focus. This finding is specific to the browser UI.
+
+### FS-03 · Low / discoverability — F1 omits cancellation and the sale-to-upgrade step
+
+**Observed.** The [Trade entry](release-iron-4xu9vmyb/screenshots/05-guide-end.jpg) gives the right keys but omits M-to-cancel, the range and speed checks, automatic sale on docking and O-to-cast-off. After a [paid run](release-iron-4xu9vmyb/screenshots/24-bank.jpg) the only next step in First Watch is O to cast off, [even at the shipwright](release-iron-4xu9vmyb/screenshots/26-offer.jpg). Other Trade labels do show the stalls; purchases are not blocked.
+
+**Cause and private fix.** `Session/Panels.cs:108` contains the single Trade row; `FirstWatch.cs:53` supplies the unconditional departure cue. Split Trade and Port in F1, spell out the cut and docking checks, and suggest [G for upgrades or O to cast off](candidate-iron-65fsg1xu/screenshots/24-bank.jpg), then [name the two upgrade stalls](candidate-iron-65fsg1xu/screenshots/26-offer.jpg). F1 → End showed both new rows without horizontal overflow at [720p](candidate-free-dmow1vcw/screenshots/05-guide-end.jpg) and [810p](candidate-iron-65fsg1xu/screenshots/05-guide-end.jpg). `Exchange.cs:38–44,56–62,145–184` confirms the stall, purchase and docking checks. The browser bindings and `Unity/Assets/Scripts/Client/Flight.cs:252–256,281–284` agree on the core keys. `Playtest/Host/Bridge.cs:122–133` and `Instruments.cs:305–308` explain why E works at the Factor but climbs at the helm. No Unity Editor test.
+
+## Verification and limits
+
+- **15 completed rehearsals:** 3 from the numbered ZIP, 7 unmodified current-source controls and 5 privately patched builds. All completed the mine → sale → purchase → same-hull re-entry flow. `check.py --baseline` required the original cue failures; `check.py` without the flag required corrected advice. All 335 full-frame screenshots decoded at their recorded size; no browser errors were recorded. The comparison uses eight unscaled crops checked against the original captures.
+- Current and candidate were fresh, offline builds of the actual C# host and Flight UI on the ZIP’s art, not mocked screens. The proposed diff applied with zero fuzz to **private copies only**. Input files changed between some runs; all three patch preimages stayed identical. Matched source replays: [Chart control](current-iron-tszsp12d/screenshots/13-chart-enter.jpg) → [patched](candidate-iron-88o0g7c6/screenshots/13-chart-enter.jpg), [empty stop control](current-detour-b_d33zou/screenshots/07-empty-stop.jpg) → [patched](candidate-detour-a7665rwt/screenshots/07-empty-stop.jpg). The run index lists source matches, and each run’s `host.json` records hashes; `ui.json` records timed keys, visible HUD and button focus. Screenshot numbers name decision points, not strict chronology.
+- Each run used a new browser context and its own empty `Evidence/FirstSortie/<run>/private/saves`. Only the owned loopback listener on `127.0.0.1:39783` was contacted. All disposable trees were removed and the port was released. No change to the numbered ZIP, installed or staged builds, shared source, guides, launchers or user saves. No multiplayer, Unity runtime or combat coverage is claimed.
+
+**Recommendation:** prioritise the empty-hold cue. Keep the keyboard guard and settlement rules intact. The patch is for source review, not a replacement release.

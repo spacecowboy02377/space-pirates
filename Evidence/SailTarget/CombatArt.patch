@@ -1,0 +1,13 @@
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -14,5 +14,9 @@
+             SailDamage tears;
+             CanvasWind canvasWind;
+-            public Vector3 Wound(Breach b)=>tears.Point(b);
++            public Vector3 Wound(Breach b){
++                var p=tears.Point(b);
++                var bank=pieces[(int)b.zone];
++                return b.zone>=Area.ForeSail&&bank!=null?root.InverseTransformPoint(bank.TransformPoint(p)):p;
++            }
+             readonly Transform[] pieces=new Transform[7];
+             readonly Vector3[] place=new Vector3[7];

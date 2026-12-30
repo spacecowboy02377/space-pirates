@@ -1,0 +1,142 @@
+{
+  "patch_sha256": "410b0616e81b38989abe216d3cd5c6461204477a8abbad4d631ab91a3ca9604a",
+  "rig_before": "a5cf8dcce0c63ea0b14584cd07e7dc547077d6a5be64fa276b886d2e854e4b5d",
+  "rig_after": "e30d9cffb057399d3f76a01dcafec579f0a6f74da14939f50b646c4e9b450ef6",
+  "tiers": {
+    "near": {
+      "shrouds_hitting_cloth": {
+        "02": {
+          "existing": 6,
+          "proposal": 0
+        },
+        "05": {
+          "existing": 9,
+          "proposal": 0
+        },
+        "10": {
+          "existing": 2,
+          "proposal": 0
+        },
+        "24": {
+          "existing": 5,
+          "proposal": 0
+        }
+      },
+      "banks": 16,
+      "shrouds": 60,
+      "levels": 386,
+      "bays": 1040,
+      "cost": {
+        "existing": {
+          "triangles": 601776,
+          "vertices": 495173,
+          "draws": 175,
+          "mesh_bytes": 27378960,
+          "scf2_bytes": 31206419,
+          "rgba8_base_bytes": 34775040
+        },
+        "proposal": {
+          "triangles": 610560,
+          "vertices": 505089,
+          "draws": 175,
+          "mesh_bytes": 27907632,
+          "scf2_bytes": 31735091,
+          "rgba8_base_bytes": 34775040
+        }
+      },
+      "triangle_change_pct": 1.45968,
+      "shots": 7744,
+      "control_contacts": 386,
+      "proposed_contacts": 0,
+      "sight_samples": 3668,
+      "walk_margin_m": 0.53791,
+      "cloth_bound_m": 0.222738,
+      "phase_mean": {
+        "existing": 10.313407250000001,
+        "proposal": 10.282210749999999
+      },
+      "coverage_min": 0.95614,
+      "coverage_mean": 0.98720325
+    },
+    "far": {
+      "shrouds_hitting_cloth": {
+        "02": {
+          "existing": 6,
+          "proposal": 0
+        },
+        "05": {
+          "existing": 9,
+          "proposal": 0
+        },
+        "10": {
+          "existing": 2,
+          "proposal": 0
+        },
+        "24": {
+          "existing": 5,
+          "proposal": 0
+        }
+      },
+      "banks": 16,
+      "shrouds": 60,
+      "levels": 0,
+      "bays": 0,
+      "cost": {
+        "existing": {
+          "triangles": 43520,
+          "vertices": 43124,
+          "draws": 65,
+          "mesh_bytes": 2331072,
+          "scf2_bytes": 2766685,
+          "rgba8_base_bytes": 3671040
+        },
+        "proposal": {
+          "triangles": 42084,
+          "vertices": 41236,
+          "draws": 65,
+          "mesh_bytes": 2231832,
+          "scf2_bytes": 2669449,
+          "rgba8_base_bytes": 3671040
+        }
+      },
+      "triangle_change_pct": -3.29963,
+      "shots": 7744,
+      "control_contacts": 335,
+      "proposed_contacts": 0,
+      "sight_samples": 3668,
+      "walk_margin_m": 0.54618,
+      "cloth_bound_m": 0.221702,
+      "phase_mean": {
+        "existing": 6.6905305,
+        "proposal": 6.54200825
+      },
+      "coverage_min": 0.95981,
+      "coverage_mean": 0.98810475
+    }
+  },
+  "proposed_lod": {
+    "projections": 108,
+    "coverage_min": 0.95354,
+    "coverage_mean": 0.9716967592592592,
+    "max_common_sail_mae": 4.679
+  },
+  "cuts": 2978,
+  "animated_panels": 20,
+  "evidence_sha256": {
+    "direct-comparison.json": "e3527b3b360eba784f843b882c8b3d4575faa6e31f192320afe963ba150fb214",
+    "bench/Art/ShipLOD/metrics.json": "c0c7241b350e8857300d21e2defb15b056e109fa92d3bcf46c127e57811905ab",
+    "Distance.png": "32ddad712bf39a0c1a002589d5540e273a204c5d0839291e6e89bca9ade2dbd9",
+    "Load-paths.png": "e30ed50f57b84193c13e3eebd4e12e1cd13246ae48148e349212bf52a55bb281",
+    "joints.json": "0f5457f1f0f3298096102ba6b529b69b8ed92acc407dbb50f6f2e48b67740966",
+    "replay.json": "3851dd4756ca1198a4c90db06d782322650314a1efe14822f08b16ce66bee076",
+    "safety-near.json": "5e9cbb72dfc0ab4d16ec5b91362cee76debed2f7e0eea441589bd13922c55990",
+    "safety-far.json": "311f60ec32dd5d0c7b2ee25cb0148292eba43cf5f06d23c9e31a82a2e67b62b9",
+    "sights.json": "5a0cacd180d01d91a65482e4ca029efaffa9693546b68eec714856938af2abfd",
+    "traces.json.gz": "e01284e73f6e88dabda9f841534ce9a32c6d9d71bef93acad797eb8f66d8a94c",
+    "loader.json": "87115f2d00db77bbd1cfa5c5dfd28c40c69bc830b4127bdbdd1df51721e90e41",
+    "02-comparison.png": "9f28aa68efc2a3580b30d6bc8cd89045a53ef400f2c5d1c9f2afc5240c5e85d4",
+    "05-comparison.png": "d03b05ff7c657f55f900d755de740f78d6b8435b6e3ff9009539bcb0d6b1eca2",
+    "10-comparison.png": "c6852bbca01edc521d7e27dfa3b3aff98c37d2185064d41b8b1c077ffca3e718",
+    "24-comparison.png": "79a9b82669d836c8aa67d5d067e0d06ca41afaefe81bf12566b09a607c8eb06a"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "mode": "bridge",
+  "passed": true,
+  "failures": [],
+  "apiCompile": "C# 9 -warnaserror+",
+  "inputsSha256": "9eab924c37b16aa835c6c79d5d523d34dd9661b70a8823355f39b73e674b3baa",
+  "baselineSha256": "1b042ab92f7299df100154b5ee01fed20856a442568ba78d70189c86ba71f47d",
+  "tests": {
+    "check.py": "e0112601b8aba561cfa9630c4a1f652bfd22a3134037cd4187e8e2aed5d8107b",
+    "Owners.cs": "71ed4806bcb6727af53aeed57c8bd7ef323bd1be41f842a7b23e5c129f836f06",
+    "pre-wiring.zip": "317a51e3ae1e5a378028436cf78ac1b5334f49ae47bb2d23010d02f03fe6e595",
+    "integration.diff": "aa4b862e363f5e2b06efc450edb8392935676672c0b6bf8b114c887b95909a54"
+  },
+  "cases": {
+    "malformed": {
+      "clean": true,
+      "rejections": 34,
+      "unowned": 0,
+      "errors": []
+    },
+    "owners": {
+      "clean": true,
+      "rejections": 6,
+      "unowned": 0,
+      "errors": []
+    },
+    "cost": {
+      "clean": true,
+      "allocated": {
+        "coldEightTiers": 145600136,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25604488
+      },
+      "delta": {
+        "coldEightTiers": -2256,
+        "warmEightTiersX8": 0,
+        "warmFixturesX16": -2560
+      }
+    },
+    "yard": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 6855,
+      "retired": 6535,
+      "peak": 764,
+      "cache": 320,
+      "matchesBaseline": "Evidence/LifeFix/unwired/yard.json"
+    },
+    "normal": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 853267,
+      "retired": 852823,
+      "peak": 3669,
+      "cache": 444,
+      "matchesBaseline": "Evidence/LifeFix/unwired/normal.json"
+    },
+    "marathon": {
+      "clean": true,
+      "orphans": [
+        0
+      ],
+      "debris": 0,
+      "created": 176753,
+      "retired": 176309,
+      "peak": 3669,
+      "cache": 444,
+      "matchesBaseline": "Evidence/LifeFix/unwired/marathon.json"
+    },
+    "raid": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 7956,
+      "retired": 7628,
+      "peak": 2281,
+      "cache": 328,
+      "matchesBaseline": "Evidence/LifeFix/unwired/raid.json"
+    },
+    "fleet": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 1482,
+      "retired": 1351,
+      "peak": 699,
+      "cache": 131
+    },
+    "far": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 4016,
+      "retired": 3845,
+      "peak": 1214,
+      "cache": 171
+    },
+    "png": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 1329,
+      "retired": 1198,
+      "peak": 698,
+      "cache": 131
+    },
+    "crest": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 1929,
+      "retired": 1798,
+      "peak": 699,
+      "cache": 131
+    },
+    "stage": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 1296,
+      "retired": 1165,
+      "peak": 698,
+      "cache": 131
+    },
+    "wake": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 1944,
+      "retired": 1813,
+      "peak": 698,
+      "cache": 131
+    },
+    "berth": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 753,
+      "retired": 622,
+      "peak": 698,
+      "cache": 131
+    },
+    "finish": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 666,
+      "retired": 535,
+      "peak": 698,
+      "cache": 131
+    },
+    "livery": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 2190,
+      "retired": 2059,
+      "peak": 698,
+      "cache": 131
+    },
+    "lode": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 2061,
+      "retired": 1930,
+      "peak": 698,
+      "cache": 131
+    },
+    "swap": {
+      "clean": true,
+      "orphans": [
+        0
+      ],
+      "debris": 0,
+      "created": 1113,
+      "retired": 910,
+      "peak": 1138,
+      "cache": 203
+    },
+    "rootFirst": {
+      "clean": true,
+      "orphans": [
+        0
+      ],
+      "debris": 0,
+      "created": 1397,
+      "retired": 1187,
+      "peak": 1418,
+      "cache": 210
+    },
+    "reset": {
+      "clean": true,
+      "orphans": [
+        0,
+        0,
+        0
+      ],
+      "debris": 0,
+      "created": 54915,
+      "retired": 54784,
+      "peak": 3669,
+      "cache": 131
+    }
+  }
+}

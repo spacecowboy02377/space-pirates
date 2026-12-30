@@ -1,0 +1,87 @@
+{
+  "tier": "pvp",
+  "started_utc": "20261229T143052Z",
+  "seconds": 43.21,
+  "passed": 7,
+  "failed": 0,
+  "timeout": 300,
+  "results": [
+    {
+      "name": "SeatIntent",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.39,
+      "log": "SeatIntent.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "AuthorityShift",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.12,
+      "log": "AuthorityShift.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "PrizeFix",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 2.66,
+      "log": "PrizeFix.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "PrizeAudit",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 4.74,
+      "log": "PrizeAudit.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "Succession",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 16.7,
+      "log": "Succession.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "ReadyTiming",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 3.63,
+      "log": "ReadyTiming.log",
+      "diagnostics": [],
+      "scenarios": {}
+    },
+    {
+      "name": "StationRace",
+      "args": [],
+      "status": "PASS",
+      "phase": "run",
+      "exit_code": 0,
+      "seconds": 8.98,
+      "log": "StationRace.log",
+      "diagnostics": [],
+      "scenarios": {}
+    }
+  ]
+}

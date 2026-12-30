@@ -1,0 +1,46 @@
+--- a/Art/Shipyard/Tests/LoaderContract.cs
++++ b/Art/Shipyard/Tests/LoaderContract.cs
+@@ -49,6 +49,9 @@
+         public bool LoadImage(byte[] b,bool unreadable){return b.Length>1000 && b[0]==137 && b[1]==80 && b[2]==78 && b[3]==71;}
+     }
+     public class Material:Object {
++        public void SetFloat(string key,float value){
++            if(key!="_AlbedoAffectEmissive"||value!=1f)throw new Exception("unexpected canvas setting");
++        }
+         public bool copied; public string key; public Dictionary<string,Texture2D> maps=new Dictionary<string,Texture2D>();
+         public Material(string k){key=k;} public Material(Material m){key=m.key;copied=true;}
+         public bool HasProperty(string k){return k=="_BaseMap"||k=="_BaseColorMap"||k=="_MainTex";}
+@@ -57,6 +60,10 @@
+ }
+ namespace Solar {
+     public static class Finish {
++        public static Material GetLinear(string key,Color tint,float m,float s,Color light){
++            if(light.r<0||light.g<0||light.b<0)throw new Exception("negative radiance");
++            return Get(key,tint,m,s,light);
++        }
+         public static Material Get(string key,Color tint,float metallic,float smoothness,Color emission){
+             if(!new[]{"metal","wood","gold","glass","cloth"}.Contains(key)||metallic<0||metallic>1||smoothness<0||smoothness>1)throw new Exception("invalid finish"); return new Material(key);
+         }
+--- a/Tests/Heraldry/Contract.cs
++++ b/Tests/Heraldry/Contract.cs
+@@ -76,6 +76,9 @@
+         public bool LoadImage(byte[] data,bool release)=>data.Length>0;
+     }
+     public class Material:Object {
++        public void SetFloat(string key,float value){
++            if(key!="_AlbedoAffectEmissive"||value!=1f)throw new Exception("unexpected canvas setting");
++        }
+         public Color tint;public float metal,smooth;
+         public Material(){} public Material(Material m){}
+         public bool HasProperty(string key)=>false;
+@@ -84,6 +87,10 @@
+ }
+ namespace Solar {
+     public static class Finish {
++        public static Material GetLinear(string key,Color tint,float m,float s,Color light){
++            if(light.r<0||light.g<0||light.b<0)throw new Exception("negative radiance");
++            return Get(key,tint,m,s,light);
++        }
+         public static Material Get(string key,Color tint,float metallic,float smoothness,Color emission) =>
+             new Material{tint=tint,metal=metallic,smooth=smoothness};
+     }

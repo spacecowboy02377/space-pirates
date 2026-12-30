@@ -1,0 +1,40 @@
+Command (Tests/MarketFix): export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1; dotnet build ../Simulation/Simulation.csproj -c Release --artifacts-path 'D:/space pirates/Evidence/MarketFix/final/Simulation' --disable-build-servers -v:q -p:NuGetAudit=false -p:RestoreConfigFile='D:/space pirates/Tests/TradeAudit/NuGet.Config' && dotnet 'D:/space pirates/Evidence/MarketFix/final/Simulation/bin/Simulation/release/Simulation.dll' 
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.90
+PASS  Four distinct fleets: 3-12 crew, 2 officers, 2:1 captain health & 3:2 officer ratio
+PASS  Breach leaks for 18s; three-second placement then robot independent of position
+PASS  Keel needs crawl access inside, exposed vents need suit, interruptions release patch
+PASS  Suit lasts 30s, cabin refills, one leak is eventually fatal, structural split is immediate
+PASS  Helm belongs to captain, crews walk, yaw & climb are bounded, helm returns stop stale axis
+PASS  A powered orbit takes 2-5 min across all designs; sail tear slows ship and turn
+PASS  Boarding windows require a disabled engine, a healthy engine can recover
+PASS  Captain can fire one special but cannot operate remote cannons; aimed shots wound real sectors
+PASS  All projectile types curve, lookout can mark and intercept but is supply limited
+PASS  Combat docking denial, walk to proper vendor & spend only owned credits
+PASS  Surveyable gold deposits take real extraction time, pay at dock not in flight, then refresh
+PASS  Navigator crosses horizon, stops inside mining reach and returns to port
+PASS  Board, accept, demote rival then appoint officer and break fealty with morale loss
+PASS  Mutiny requires explicit hostile choice; promotion by captain kill, no third officer
+PASS  Scuttle yields less, lookout can repel a boarder, sword not available from another ship
+PASS  Raid spawns four hulls � crew hold, man separate ports and fire on order
+PASS  AI watch helps with real nanites and obeys captain standby
+PASS  AI opens fire after grace period; defeated human crew return together, retaining gear
+PASS  Repeated defeats recycle fleet slots without duplicating crew
+PASS  Prize captains obey a live flagship course until they desert
+PASS  A bounty removes defenders but they relaunch as one party, without an extra prize
+PASS  Disconnect releases tools, passes captaincy to a human and preserves combat lockout
+PASS  Open leak drops cabin pressure, interior sealing repressurises without creating new air
+PASS  Cannon operators face the breech, never stand inside it
+PASS  Market remains in docking range but clears the launch plane and inbound pilot
+PASS  The Moon goes around Earth's centre at constant radius rather than tracing a polar small circle
+PASS  Bulkheads block strikes; boarders can take a hatch, not an enemy station or remote repair
+PASS  Ship's watch leaves hidden gun stations to fight a boarding party and returns once safe
+PASS  Boarding does not allow a hand to halt their own captain's helm or interfere with another raider's yields
+PASS  Top-deck bounds keep a pirate inside the cutwater and out of the stern galleries on all 4 hulls
+PASS  Small manoeuvring ducts spool with commanded yaw and coast to idle without applying thrust
+31 scenarios complete
+Exit: 0

@@ -1,0 +1,785 @@
+[
+  {
+    "test": "host",
+    "packets": 1040,
+    "first": {
+      "sec": 0.0426,
+      "frame": 0,
+      "paused": false,
+      "tank": 30,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": true,
+      "peer": 0
+    },
+    "last": {
+      "sec": 34.77927,
+      "frame": 1042,
+      "paused": false,
+      "tank": 0,
+      "hp": 116.933044,
+      "install": 1065,
+      "done": 0,
+      "open": false,
+      "peer": 1041
+    },
+    "paused": [],
+    "frozen": 0,
+    "stallDuration": 0,
+    "blockedFrames": 0,
+    "blockedPolls": 0,
+    "maxPollGap": 0.07343169999999866,
+    "maxConcurrent": 1,
+    "lostSeconds": 0.0033,
+    "peerStarted": 0.7342445,
+    "peerWorking": 3.7332845,
+    "peerSealed": 18.7426015,
+    "maxPeerLag": 2,
+    "deploy": {
+      "sec": 0.70319,
+      "frame": 20,
+      "paused": false,
+      "tank": 29.333334,
+      "hp": 240,
+      "install": 110,
+      "done": 0,
+      "open": true,
+      "peer": 18
+    },
+    "work": {
+      "sec": 3.70176,
+      "frame": 110,
+      "paused": false,
+      "tank": 26.333334,
+      "hp": 240,
+      "install": 110,
+      "done": 560,
+      "open": true,
+      "peer": 108
+    },
+    "close": {
+      "sec": 18.71354,
+      "frame": 560,
+      "paused": false,
+      "tank": 11.333333,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 558
+    },
+    "empty": {
+      "sec": 30.04085,
+      "frame": 900,
+      "paused": false,
+      "tank": 0,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 900
+    },
+    "firstHP": {
+      "sec": 30.07172,
+      "frame": 901,
+      "paused": false,
+      "tank": 0,
+      "hp": 239.13333,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 900
+    },
+    "peak": [
+      {
+        "from": 8.27698,
+        "to": 8.35884,
+        "steps": 2,
+        "delta": 0.08186000000000071
+      },
+      {
+        "from": 12.3109,
+        "to": 12.37606,
+        "steps": 2,
+        "delta": 0.06516000000000055
+      },
+      {
+        "from": 12.46552,
+        "to": 12.55448,
+        "steps": 2,
+        "delta": 0.08896000000000015
+      }
+    ],
+    "checkpoints": [
+      {
+        "sec": 1.67606,
+        "frame": 49,
+        "paused": false,
+        "tank": 28.366667,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 48
+      },
+      {
+        "sec": 3.49912,
+        "frame": 104,
+        "paused": false,
+        "tank": 26.533333,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 102
+      },
+      {
+        "sec": 6.9751,
+        "frame": 208,
+        "paused": false,
+        "tank": 23.066668,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 207
+      },
+      {
+        "sec": 11.9984,
+        "frame": 359,
+        "paused": false,
+        "tank": 18.033333,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 357
+      },
+      {
+        "sec": 14.96608,
+        "frame": 448,
+        "paused": false,
+        "tank": 15.066667,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 447
+      },
+      {
+        "sec": 18.97571,
+        "frame": 568,
+        "paused": false,
+        "tank": 11.066667,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": 567
+      },
+      {
+        "sec": 30.19724,
+        "frame": 905,
+        "paused": false,
+        "tank": 0,
+        "hp": 235.66666,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": 903
+      }
+    ]
+  },
+  {
+    "test": "solo",
+    "packets": 951,
+    "first": {
+      "sec": 0.03607,
+      "frame": 0,
+      "paused": false,
+      "tank": 30,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": -1
+    },
+    "last": {
+      "sec": 34.78733,
+      "frame": 951,
+      "paused": false,
+      "tank": 0,
+      "hp": 195.7999,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": -1
+    },
+    "paused": [
+      {
+        "sec": 1.13638,
+        "frame": 32,
+        "paused": true,
+        "tank": 28.933332,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 2.14229,
+        "frame": 32,
+        "paused": true,
+        "tank": 28.933332,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 3.14552,
+        "frame": 32,
+        "paused": true,
+        "tank": 28.933332,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 4.15867,
+        "frame": 32,
+        "paused": true,
+        "tank": 28.933332,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      }
+    ],
+    "frozen": 3.0529599999999997,
+    "stallDuration": 0,
+    "blockedFrames": 0,
+    "blockedPolls": 0,
+    "maxPollGap": 0,
+    "maxConcurrent": 1,
+    "lostSeconds": -0.0017,
+    "peerStarted": null,
+    "peerWorking": null,
+    "peerSealed": null,
+    "maxPeerLag": 0,
+    "deploy": null,
+    "work": null,
+    "close": null,
+    "empty": {
+      "sec": 33.08323,
+      "frame": 900,
+      "paused": false,
+      "tank": 0,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": -1
+    },
+    "firstHP": {
+      "sec": 33.11514,
+      "frame": 901,
+      "paused": false,
+      "tank": 0,
+      "hp": 239.13333,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": -1
+    },
+    "peak": [
+      {
+        "from": 12.45895,
+        "to": 12.54752,
+        "steps": 3,
+        "delta": 0.0885700000000007
+      },
+      {
+        "from": 8.11089,
+        "to": 8.14999,
+        "steps": 2,
+        "delta": 0.039100000000001245
+      },
+      {
+        "from": 8.28517,
+        "to": 8.35192,
+        "steps": 2,
+        "delta": 0.06674999999999898
+      }
+    ],
+    "checkpoints": [
+      {
+        "sec": 1.13638,
+        "frame": 32,
+        "paused": true,
+        "tank": 28.933332,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 3.14552,
+        "frame": 32,
+        "paused": true,
+        "tank": 28.933332,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 6.99643,
+        "frame": 117,
+        "paused": false,
+        "tank": 26.1,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 11.99188,
+        "frame": 267,
+        "paused": false,
+        "tank": 21.1,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 14.9903,
+        "frame": 357,
+        "paused": false,
+        "tank": 18.1,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 18.984,
+        "frame": 477,
+        "paused": false,
+        "tank": 14.1,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      },
+      {
+        "sec": 30.19081,
+        "frame": 813,
+        "paused": false,
+        "tank": 2.9,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": -1
+      }
+    ]
+  },
+  {
+    "test": "hitches",
+    "packets": 1003,
+    "first": {
+      "sec": 0.036,
+      "frame": 0,
+      "paused": false,
+      "tank": 30,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": true,
+      "peer": 0
+    },
+    "last": {
+      "sec": 34.77279,
+      "frame": 1042,
+      "paused": false,
+      "tank": 0,
+      "hp": 116.933044,
+      "install": 1065,
+      "done": 0,
+      "open": false,
+      "peer": 1041
+    },
+    "paused": [],
+    "frozen": 0,
+    "stallDuration": 1.278634,
+    "blockedFrames": 0,
+    "blockedPolls": 0,
+    "maxPollGap": 1.1695800000000003,
+    "maxConcurrent": 1,
+    "lostSeconds": 0.0035,
+    "peerStarted": 0.7276452,
+    "peerWorking": 3.7266486,
+    "peerSealed": 18.7360116,
+    "maxPeerLag": 2,
+    "deploy": {
+      "sec": 0.69654,
+      "frame": 20,
+      "paused": false,
+      "tank": 29.333334,
+      "hp": 240,
+      "install": 110,
+      "done": 0,
+      "open": true,
+      "peer": 18
+    },
+    "work": {
+      "sec": 3.69516,
+      "frame": 110,
+      "paused": false,
+      "tank": 26.333334,
+      "hp": 240,
+      "install": 110,
+      "done": 560,
+      "open": true,
+      "peer": 108
+    },
+    "close": {
+      "sec": 18.70678,
+      "frame": 560,
+      "paused": false,
+      "tank": 11.333333,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 558
+    },
+    "empty": {
+      "sec": 30.03431,
+      "frame": 900,
+      "paused": false,
+      "tank": 0,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 900
+    },
+    "firstHP": {
+      "sec": 30.065,
+      "frame": 901,
+      "paused": false,
+      "tank": 0,
+      "hp": 239.13333,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 900
+    },
+    "peak": [
+      {
+        "from": 5.15822,
+        "to": 5.18978,
+        "steps": 24,
+        "delta": 0.03155999999999981
+      },
+      {
+        "from": 3.97267,
+        "to": 5.15822,
+        "steps": 8,
+        "delta": 1.18555
+      },
+      {
+        "from": 5.18978,
+        "to": 5.2198,
+        "steps": 5,
+        "delta": 0.03002000000000038
+      }
+    ],
+    "checkpoints": [
+      {
+        "sec": 1.66948,
+        "frame": 49,
+        "paused": false,
+        "tank": 28.366667,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 48
+      },
+      {
+        "sec": 3.4925,
+        "frame": 104,
+        "paused": false,
+        "tank": 26.533333,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 102
+      },
+      {
+        "sec": 6.99639,
+        "frame": 209,
+        "paused": false,
+        "tank": 23.033333,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 207
+      },
+      {
+        "sec": 11.99167,
+        "frame": 359,
+        "paused": false,
+        "tank": 18.033333,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 357
+      },
+      {
+        "sec": 14.95959,
+        "frame": 448,
+        "paused": false,
+        "tank": 15.066667,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 447
+      },
+      {
+        "sec": 18.96901,
+        "frame": 568,
+        "paused": false,
+        "tank": 11.066667,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": 567
+      },
+      {
+        "sec": 30.16,
+        "frame": 904,
+        "paused": false,
+        "tank": 0,
+        "hp": 236.53333,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": 903
+      }
+    ]
+  },
+  {
+    "test": "backpressure",
+    "packets": 647,
+    "first": {
+      "sec": 0.03598,
+      "frame": 0,
+      "paused": false,
+      "tank": 30,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": true,
+      "peer": 0
+    },
+    "last": {
+      "sec": 34.80286,
+      "frame": 1043,
+      "paused": false,
+      "tank": 0,
+      "hp": 116.066376,
+      "install": 1065,
+      "done": 0,
+      "open": false,
+      "peer": 1041
+    },
+    "paused": [],
+    "frozen": 0,
+    "stallDuration": 13.2626213,
+    "blockedFrames": 396,
+    "blockedPolls": 836,
+    "maxPollGap": 0.07233230000000113,
+    "maxConcurrent": 1,
+    "lostSeconds": 0.0002,
+    "peerStarted": 0.727644,
+    "peerWorking": 3.7266867,
+    "peerSealed": 18.7359611,
+    "maxPeerLag": 2,
+    "deploy": {
+      "sec": 0.69658,
+      "frame": 20,
+      "paused": false,
+      "tank": 29.333334,
+      "hp": 240,
+      "install": 110,
+      "done": 0,
+      "open": true,
+      "peer": 18
+    },
+    "work": {
+      "sec": 14.53923,
+      "frame": 435,
+      "paused": false,
+      "tank": 15.5,
+      "hp": 240,
+      "install": 110,
+      "done": 560,
+      "open": true,
+      "peer": 435
+    },
+    "close": {
+      "sec": 18.70656,
+      "frame": 560,
+      "paused": false,
+      "tank": 11.333333,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 558
+    },
+    "empty": {
+      "sec": 30.03433,
+      "frame": 900,
+      "paused": false,
+      "tank": 0,
+      "hp": 240,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 900
+    },
+    "firstHP": {
+      "sec": 30.06485,
+      "frame": 901,
+      "paused": false,
+      "tank": 0,
+      "hp": 239.13333,
+      "install": 0,
+      "done": 0,
+      "open": false,
+      "peer": 900
+    },
+    "peak": [
+      {
+        "from": 1.26006,
+        "to": 14.53923,
+        "steps": 398,
+        "delta": 13.27917
+      },
+      {
+        "from": 0.03598,
+        "to": 0.06875,
+        "steps": 1,
+        "delta": 0.03277000000000001
+      },
+      {
+        "from": 0.06875,
+        "to": 0.09916,
+        "steps": 1,
+        "delta": 0.030409999999999993
+      }
+    ],
+    "checkpoints": [
+      {
+        "sec": 1.26006,
+        "frame": 37,
+        "paused": false,
+        "tank": 28.766666,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 36
+      },
+      {
+        "sec": 1.26006,
+        "frame": 37,
+        "paused": false,
+        "tank": 28.766666,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 36
+      },
+      {
+        "sec": 1.26006,
+        "frame": 37,
+        "paused": false,
+        "tank": 28.766666,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 36
+      },
+      {
+        "sec": 1.26006,
+        "frame": 37,
+        "paused": false,
+        "tank": 28.766666,
+        "hp": 240,
+        "install": 110,
+        "done": 0,
+        "open": true,
+        "peer": 36
+      },
+      {
+        "sec": 14.95926,
+        "frame": 448,
+        "paused": false,
+        "tank": 15.066667,
+        "hp": 240,
+        "install": 110,
+        "done": 560,
+        "open": true,
+        "peer": 447
+      },
+      {
+        "sec": 18.96888,
+        "frame": 568,
+        "paused": false,
+        "tank": 11.066667,
+        "hp": 240,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": 567
+      },
+      {
+        "sec": 30.15986,
+        "frame": 904,
+        "paused": false,
+        "tank": 0,
+        "hp": 236.53333,
+        "install": 0,
+        "done": 0,
+        "open": false,
+        "peer": 903
+      }
+    ]
+  }
+]

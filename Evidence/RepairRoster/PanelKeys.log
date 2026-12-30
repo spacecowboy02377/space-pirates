@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: incoming melee and surrender replace obsolete actions before the next draw
+ok 1 - incoming melee and surrender replace obsolete actions before the next draw
+  ---
+  duration_ms: 1831.496
+  ...
+# Subtest: health, cooldown and Ready respond to packets without repainting on unchanged ticks
+ok 2 - health, cooldown and Ready respond to packets without repainting on unchanged ticks
+  ---
+  duration_ms: 217.7754
+  ...
+# Subtest: Shift+Tab enters visible actions; Tab and arrows wrap through Close without steering
+ok 3 - Shift+Tab enters visible actions; Tab and arrows wrap through Close without steering
+  ---
+  duration_ms: 207.9608
+  ...
+# Subtest: native Enter and Space activate once per press, not a course or gun; pointer stays a single action
+ok 4 - native Enter and Space activate once per press, not a course or gun; pointer stays a single action
+  ---
+  duration_ms: 233.8428
+  ...
+# Subtest: key identity survives repaint, reorder and renaming; a missing action parks focus without authorising its successor
+ok 5 - key identity survives repaint, reorder and renaming; a missing action parks focus without authorising its successor
+  ---
+  duration_ms: 218.3982
+  ...
+# Subtest: scroll without losing control; visible focus and named help at compact, standard and wide sizes
+ok 6 - scroll without losing control; visible focus and named help at compact, standard and wide sizes
+  ---
+  duration_ms: 312.8568
+  ...
+# Subtest: hidden HUD, modals, and recovery cannot accidentally activate a row
+ok 7 - hidden HUD, modals, and recovery cannot accidentally activate a row
+  ---
+  duration_ms: 254.5742
+  ...
+# Subtest: compact: sequential Tab keeps full focus in view during a live activity and long labels
+ok 8 - compact: sequential Tab keeps full focus in view during a live activity and long labels
+  ---
+  duration_ms: 247.7881
+  ...
+# Subtest: inert or disabled controls are skipped; a changed panel cannot retain a matching but unrelated key
+ok 9 - inert or disabled controls are skipped; a changed panel cannot retain a matching but unrelated key
+  ---
+  duration_ms: 216.5214
+  ...
+# Subtest: holding Space cannot transfer consent across Tab, pause, hotkey or HUD hide; repeated Enter cannot rearm
+ok 10 - holding Space cannot transfer consent across Tab, pause, hotkey or HUD hide; repeated Enter cannot rearm
+  ---
+  duration_ms: 237.4812
+  ...
+# Subtest: all row arrows are safe for aim; E/Q edges reach lift and resume stays bound to the original order
+ok 11 - all row arrows are safe for aim; E/Q edges reach lift and resume stays bound to the original order
+  ---
+  duration_ms: 431.5569
+  ...
+# Subtest: visible setup focus, then the canvas announces how to enter a panel
+ok 12 - visible setup focus, then the canvas announces how to enter a panel
+  ---
+  duration_ms: 256.8766
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4834.5197

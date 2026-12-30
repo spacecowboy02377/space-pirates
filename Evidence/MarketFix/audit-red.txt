@@ -1,0 +1,9 @@
+Command (Tests/MarketFix): export DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 DOTNET_NOLOGO=1; dotnet 'D:/space pirates/Evidence/MarketFix/baseline/bin/TradeAudit/release/TradeAudit.dll' fresh-berth-shipwright-funding mining-deadlines
+
+8 fresh admissions to one docked ship: spent=1385, max hull=True, host credits=250
+FAIL fresh-berth-shipwright-funding: one guest at a time signing on fresh bought every hull upgrade (1385 cr) without a voyage
+  tick 1800 of 1800: progress=59.999428, owner=1, cargo delta=0
+  32 nodes, seconds:ticks 10:300, 20:600, 30:900, 40:1200, 50:1500, 60:1801
+FAIL mining-deadlines: 5 nodes exceeded posted extraction time: 7,13,19,25,31
+2 cases: 0 passed, 2 failed, 0 errors
+Exit: 1

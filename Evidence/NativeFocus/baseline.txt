@@ -1,0 +1,69 @@
+Offline .NET SDK 8.0.408 | managed callbacks, synthetic input/audio, in-memory Wire
+Flight.cs sha256 2995a33ae90913a52845e0802339792d84fdd7d26aa41536e51cba804544be7f
+
+HelmPause build exit=0
+PASS solo Esc neutralizes axes, blocks keys, respects clock | menu=True paused=True axes=0 ticks=0
+FAIL solo menu clears trim | trim.x=0.01
+FAIL solo Esc resume requires fresh held input | axes=1.7320508 trim.x=0.120000005
+PASS solo fresh W works | z=1
+PASS host Esc neutralizes axes, blocks keys, respects clock | menu=True paused=False axes=0 ticks=3
+FAIL host menu clears trim | trim.x=0.01
+FAIL host Esc resume requires fresh held input | axes=1.7320508 trim.x=0.120000005
+PASS host fresh W works | z=1
+FAIL button resume accepts fresh W within previous resend interval | z=0
+FAIL button resume ignores controls first held in menu | z=-1 trim.y=0.1
+FAIL menu drops partial audio and stops held V | capture=True status=Talking extra packets=3
+FAIL fresh V inside menu cannot transmit | capture=True extra packets=1
+FAIL resume cannot inherit menu V | capture=True extra packets=2
+PASS fresh V after resume reaches peer | new packets=1
+FAIL OnApplicationFocus immediate neutralization without another Update | axes=1 trim.x=0.02
+FAIL OnApplicationFocus continued updates ignore input | axes=1 trim.x=0.120000005 hidden=True
+FAIL OnApplicationFocus return needs fresh controls | axes=1 trim.x=0.22
+PASS OnApplicationFocus drops incomplete audio, no auto-reopen | capture=False packets=0
+PASS OnApplicationFocus fresh movement and V work | x=1 packets=1
+FAIL OnApplicationPause immediate neutralization without another Update | axes=1 trim.x=0.02
+FAIL OnApplicationPause continued updates ignore input | axes=1 trim.x=0.120000005 hidden=True
+FAIL OnApplicationPause return needs fresh controls | axes=1 trim.x=0.22
+PASS OnApplicationPause drops incomplete audio, no auto-reopen | capture=False packets=0
+PASS OnApplicationPause fresh movement and V work | x=1 packets=1
+PASS EndGame releases radio and clears flags | capture=False menu=False trim.x=0
+PASS new voyage discards prior fractional tick and V | frame=0 capture=False
+FAIL new voyage ignores inherited movement and arrows | axes=1 trim.x=0.02
+PASS new voyage accepts fresh W and V | axes=1 capture=True
+PASS guest menu zeros remote input and keeps polling | remote z=0 guest frame=3
+FAIL guest resume does not replay W remotely | remote z=1
+FAIL guest blur immediately neutralizes remote axes | remote z=1
+PASS solo pause preserves fractional tick but adds no paused time | frame=1
+PASS incomplete snapshot without self rejected | playing=False
+FAIL no capture while waiting for valid snapshot | capture=True
+FAIL admission excludes pre-join speech and keys | packets=1 firstSample=0.25 axes=1
+  at Solar.Flight.Press(String key)
+FAIL snapshot lacking local vessel stays non-interactive | playing=True ui=False capture=True F exception=True
+FAIL same-number complete snapshot restores UI | playing=True ship=True ui=False
+PASS newer complete snapshot restores UI | frame=3 ui=True
+16 passed; 22 failed
+HelmPause exit=1
+
+RadioWatch build exit=0
+PASS mute-held
+PASS mute-queue
+PASS mute-between-updates
+PASS listener-pause
+PASS app-pause
+PASS focus
+PASS market-x6
+PASS board-yield-accept
+PASS board-yield-exile
+PASS 12-hands-rejoin
+PASS host-loss
+PASS 12-hands-boarding
+PASS playtest-bridge
+PASS berth-expiry
+PASS bridge-loss-order
+PASS bridge-queue-expiry
+PASS keyup-duplex
+PASS quick-repress
+PASS stalled-partial
+OPEN controller-menu: Flight online pause menu: capture=True, extra frames=2
+OPEN controller-join: capture before admission=True, frames across join=1
+RadioWatch exit=1

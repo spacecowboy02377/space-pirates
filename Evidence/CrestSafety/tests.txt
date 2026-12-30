@@ -1,0 +1,39 @@
+python -B -m unittest discover -s Tests/CrestSafety -v
+Exit code: 1
+Summary only; see results.json for the individual contacts.
+
+test_beam_width_and_rear_half_are_not_a_zero_width_forward_ray (test_clearance.Geometry.test_beam_width_and_rear_half_are_not_a_zero_width_forward_ray) ... ok
+test_triangle_interiors_not_just_corners_or_bounding_boxes (test_clearance.Geometry.test_triangle_interiors_not_just_corners_or_bounding_boxes) ... ok
+test_captain_walk_stops (test_fleet.Fleet.test_captain_walk_stops) ... 
+  test_captain_walk_stops (test_fleet.Fleet.test_captain_walk_stops) (ship='10', check='deck_contacts') ... FAIL
+  test_captain_walk_stops (test_fleet.Fleet.test_captain_walk_stops) (ship='10', check='flight_walk_contacts') ... FAIL
+test_damage_and_repair (test_fleet.Fleet.test_damage_and_repair) ... ok
+test_helm_and_target_views (test_fleet.Fleet.test_helm_and_target_views) ... ok
+test_intact_curtain_hits (test_fleet.Fleet.test_intact_curtain_hits) ... ok
+test_lookout_fire (test_fleet.Fleet.test_lookout_fire) ... 
+  test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='02', check='station_crossings') ... FAIL
+  test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='05', check='station_crossings') ... FAIL
+  test_lookout_fire (test_fleet.Fleet.test_lookout_fire) (ship='10', check='station_crossings') ... FAIL
+test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) ... 
+  test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) (ship='02', check='incoming_crossings') ... FAIL
+  test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) (ship='05', check='incoming_crossings') ... FAIL
+  test_normal_incoming_fire (test_fleet.Fleet.test_normal_incoming_fire) (ship='24', check='incoming_crossings') ... FAIL
+test_outgoing_battery_fire (test_fleet.Fleet.test_outgoing_battery_fire) ... ok
+test_reference_deck_and_physical_mounts (test_fleet.Fleet.test_reference_deck_and_physical_mounts) ... ok
+test_scanner_and_exterior_scars (test_fleet.Fleet.test_scanner_and_exterior_scars) ... 
+  test_scanner_and_exterior_scars (test_fleet.Fleet.test_scanner_and_exterior_scars) (ship='10', check='scanner_contacts') ... FAIL
+  test_scanner_and_exterior_scars (test_fleet.Fleet.test_scanner_and_exterior_scars) (ship='02', check='scar_contacts') ... FAIL
+  test_scanner_and_exterior_scars (test_fleet.Fleet.test_scanner_and_exterior_scars) (ship='05', check='scar_contacts') ... FAIL
+test_storm_lance_real_bearings (test_fleet.Fleet.test_storm_lance_real_bearings) ... 
+  test_storm_lance_real_bearings (test_fleet.Fleet.test_storm_lance_real_bearings) (ship='05', check='lance_crossings') ... FAIL
+  test_storm_lance_real_bearings (test_fleet.Fleet.test_storm_lance_real_bearings) (ship='10', check='lance_crossings') ... FAIL
+test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) ... 
+  test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='02', check='packet_contacts') ... FAIL
+  test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='05', check='packet_contacts') ... FAIL
+  test_swept_projectiles_and_launch_packets (test_fleet.Fleet.test_swept_projectiles_and_launch_packets) (ship='10', check='packet_contacts') ... FAIL
+test_visible_tear_covers_impact (test_fleet.Fleet.test_visible_tear_covers_impact) ... 
+  test_visible_tear_covers_impact (test_fleet.Fleet.test_visible_tear_covers_impact) (ship='02', check='tear_misses') ... FAIL
+
+Ran 14 tests in 18.404s
+
+FAILED (failures=17)

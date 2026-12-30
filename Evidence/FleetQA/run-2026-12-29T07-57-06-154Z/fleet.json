@@ -1,0 +1,2321 @@
+{
+  "run": "run-2026-12-29T07-57-06-154Z",
+  "chrome": "159.0.8154.113",
+  "flightPort": "39185",
+  "contexts": 3,
+  "frames": {
+    "01-crews": {
+      "Piper": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Officer / Lower deck",
+        "health": "160 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +87 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": ""
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 0 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Under sail · 100% hull",
+        "dist": "52 m",
+        "sector": "ZIon drive",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceStorm lance",
+        "secondary": "FOrder volley",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +87 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": ""
+      },
+      "Sable": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Keelwing",
+        "detail": "Under sail · 100% hull",
+        "dist": "52 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceStorm lance",
+        "secondary": "FOrder volley",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +89 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Officer  160",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "02-boarded": {
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Boarding",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 0 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Disabled · 100% hull",
+        "dist": "52 m",
+        "sector": "ZIon drive",
+        "readiness": "Sable / 240 HP / 14.0 m · Ready",
+        "primary": "SpaceCutlass",
+        "secondary": "FSidearm",
+        "alarm": "Boarding • 30 s",
+        "toast": "",
+        "speeds": "SOL +88 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Atlas boarded Secondhand GhostSecondhand Ghost • Drive hitDrive damagedDisabled • boarding possible"
+      },
+      "Piper": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Officer / Lower deck",
+        "health": "160 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +88 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost • Drive hitStorm lance"
+      },
+      "Sable": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPSable",
+        "radio": "V Hold to talk · 118 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Keelwing",
+        "detail": "Under sail · 100% hull",
+        "dist": "52 m",
+        "sector": "ZHull",
+        "readiness": "Atlas / 240 HP / 14.0 m · Ready",
+        "primary": "SpaceCutlass",
+        "secondary": "FSidearm",
+        "alarm": "Hostile aboard",
+        "toast": "",
+        "speeds": "SOL +90 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Atlas boarded Secondhand GhostDrive damagedDisabled • boarding possible",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "sword",
+            "text": "Arc cutlass",
+            "sub": "4.8 m",
+            "selected": false
+          },
+          {
+            "key": "sidearm",
+            "text": "Sidearm",
+            "sub": "35 m",
+            "selected": false
+          },
+          {
+            "key": "yield",
+            "text": "Surrender",
+            "sub": "To boarders",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "HOSTILES • SAME DECK FIRST",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas • 14.0 m",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Officer  160",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "03-terms": {
+      "Piper": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Officer / Lower deck",
+        "health": "160 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +89 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost • Drive hitStorm lance"
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Boarding",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 112 FPS · 2 LINK",
+        "wallet": "250 cr · 0 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Surrendered · 100% hull",
+        "dist": "52 m",
+        "sector": "ZIon drive",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceReview terms",
+        "secondary": "FCrew",
+        "alarm": "Enemy surrendered • 30 s",
+        "toast": "",
+        "speeds": "SOL +89 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost offers surrenderDeploying nanite tool • DriveAtlas boarded Secondhand GhostSecondhand Ghost • Drive hit",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "",
+            "text": "DECIDE THEIR FATE   /   30 s",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "accept",
+            "text": "Accept their crew",
+            "sub": "Full loot",
+            "selected": true
+          },
+          {
+            "key": "execute",
+            "text": "Claim bounty",
+            "sub": "Execute",
+            "selected": false
+          },
+          {
+            "key": "board",
+            "text": "Withdraw to vessel",
+            "sub": "B",
+            "selected": false
+          }
+        ]
+      },
+      "Sable": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Keelwing",
+        "detail": "Under sail · 100% hull",
+        "dist": "52 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceReview crew",
+        "secondary": "FCrew",
+        "alarm": "Colours struck • 30 s",
+        "toast": "",
+        "speeds": "SOL +91 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost offers surrenderDeploying nanite tool • DriveAtlas boarded Secondhand GhostDrive damaged",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "",
+            "text": "HOSTILES • SAME DECK FIRST",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas • 14.0 m",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Officer  160",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "04-recruited": {
+      "Piper": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Officer / Lower deck",
+        "health": "160 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +91 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand GhostSecondhand Ghost • Drive hitStorm lance"
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 117 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "Only the captain steers",
+        "speeds": "SOL +91 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand GhostSecondhand Ghost • Drive hitStorm lance",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Prize · 100% hull",
+        "dist": "52 m",
+        "sector": "ZIon drive",
+        "readiness": "15.3 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceAssign captain",
+        "secondary": "FCrew",
+        "alarm": "Prize secured",
+        "toast": "",
+        "speeds": "SOL +91 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand GhostSecondhand Ghost • Drive hitStorm lance",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "appoint",
+            "text": "Promote Latch",
+            "sub": "Give prize",
+            "selected": true
+          },
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Prize",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "ELIGIBLE FOR COMMAND",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": true
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "05-nominee": {
+      "Piper": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Officer / Lower deck",
+        "health": "160 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "Only the captain steers",
+        "speeds": "SOL +92 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand GhostSecondhand Ghost • Drive hitStorm lance"
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 110 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "Only the captain steers",
+        "speeds": "SOL +91 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand GhostSecondhand Ghost • Drive hitStorm lance",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Prize · 100% hull",
+        "dist": "52 m",
+        "sector": "ZIon drive",
+        "readiness": "14.8 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceAssign captain",
+        "secondary": "FCrew",
+        "alarm": "Prize secured",
+        "toast": "",
+        "speeds": "SOL +92 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand GhostSecondhand Ghost • Drive hitStorm lance",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "appoint",
+            "text": "Promote Piper",
+            "sub": "Give prize",
+            "selected": true
+          },
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Prize",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "ELIGIBLE FOR COMMAND",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Officer  160",
+            "selected": true
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "06-appointed": {
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Under sail · 100% hull",
+        "dist": "52 m",
+        "sector": "ZIon drive",
+        "readiness": "10.9 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceFleet orders",
+        "secondary": "FNext rival",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +98 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand Ghost",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Under sail",
+            "selected": false
+          },
+          {
+            "key": "command:35",
+            "text": "Recall Secondhand Ghost",
+            "sub": "To flagship",
+            "selected": false
+          },
+          {
+            "key": "release:35",
+            "text": "Release helm",
+            "sub": "Stay allied",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +98 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand Ghost",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "161 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "Under flagship orders • J for crew",
+        "toast": "",
+        "speeds": "SOL +92 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Pilot engaged",
+        "log": "Piper takes command under AtlasSecondhand Ghost offers surrenderDeploying nanite tool • Drive"
+      }
+    },
+    "07-destination": {
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −79 m",
+        "dist": "252 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "Under flagship orders • J for crew",
+        "toast": "",
+        "speeds": "SOL +5 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Pilot engaged",
+        "log": "Piper takes command under Atlas"
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +96 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Secondhand Ghost captured • appoint a captainCaptured Secondhand Ghost",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −79 m",
+        "dist": "214 m",
+        "sector": "ZIon drive",
+        "readiness": "9.8 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +95 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Under sail",
+            "selected": false
+          },
+          {
+            "key": "command:35",
+            "text": "Order Secondhand Ghost",
+            "sub": "Gold · 33",
+            "selected": false
+          },
+          {
+            "key": "release:35",
+            "text": "Release helm",
+            "sub": "Stay allied",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "08-under-orders": {
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −66 m",
+        "dist": "226 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 99% sail",
+        "primary": "SpaceMine",
+        "secondary": "FStop course",
+        "alarm": "Under flagship orders • J for crew",
+        "toast": "Flagship course • desert in Crew to break away",
+        "speeds": "SOL -69 / ALT 272 m / 36.5 m/s",
+        "pilot": "Cancel ↵",
+        "radarcap": "Pilot engaged",
+        "log": "Flagship orders receivedPiper takes command under Atlas"
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −79 m",
+        "dist": "214 m",
+        "sector": "ZIon drive",
+        "readiness": "8.4 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +87 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Under sail",
+            "selected": false
+          },
+          {
+            "key": "command:35",
+            "text": "Order Secondhand Ghost",
+            "sub": "Gold · 33",
+            "selected": false
+          },
+          {
+            "key": "release:35",
+            "text": "Release helm",
+            "sub": "Stay allied",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +87 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "09-released": {
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −54 m",
+        "dist": "196 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL -89 / ALT 260 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Helm released • still in fleetFlagship orders received",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "break",
+            "text": "Desert fleet",
+            "sub": "−20% power",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-7",
+            "text": "Salvager 7 • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-8",
+            "text": "Salvager 8 • AI",
+            "sub": "Officer  160",
+            "selected": false
+          }
+        ]
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +55 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −79 m",
+        "dist": "214 m",
+        "sector": "ZIon drive",
+        "readiness": "4.9 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +53 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Under sail",
+            "selected": false
+          },
+          {
+            "key": "command:35",
+            "text": "Order Secondhand Ghost",
+            "sub": "Gold · 33",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "10-free-helm": {
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +48 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −54 m",
+        "dist": "195 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 100% sail",
+        "primary": "SpaceMine",
+        "secondary": "FStop course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL -90 / ALT 260 m / 8.4 m/s",
+        "pilot": "Cancel ↵",
+        "radarcap": "Pilot engaged",
+        "log": "Helm released • still in fleetFlagship orders received"
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr / −79 m",
+        "dist": "214 m",
+        "sector": "ZIon drive",
+        "readiness": "4.3 s / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +48 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Under sail",
+            "selected": false
+          },
+          {
+            "key": "command:35",
+            "text": "Order Secondhand Ghost",
+            "sub": "Gold · 33",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "11-deposit": {
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Under sail · 100% hull / −78 m",
+        "dist": "192 m",
+        "sector": "ZIon drive",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceFleet orders",
+        "secondary": "FNext rival",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +17 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "target:35",
+            "text": "Flag: Secondhand Ghost",
+            "sub": "Under sail",
+            "selected": false
+          },
+          {
+            "key": "command:35",
+            "text": "Recall Secondhand Ghost",
+            "sub": "To flagship",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +17 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr",
+        "dist": "22 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL -75 / ALT 207 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "break",
+            "text": "Desert fleet",
+            "sub": "−20% power",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-7",
+            "text": "Salvager 7 • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-8",
+            "text": "Salvager 8 • AI",
+            "sub": "Officer  160",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "12-deserted": {
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +16 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Gold · 33",
+        "detail": "20 s · 185 cr",
+        "dist": "22 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceMine",
+        "secondary": "FSet course",
+        "alarm": "Deserter • −20% until victory",
+        "toast": "",
+        "speeds": "SOL -76 / ALT 207 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "Deserter • minus 20% power until victory",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:2",
+            "text": "Piper",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-7",
+            "text": "Salvager 7 • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-8",
+            "text": "Salvager 8 • AI",
+            "sub": "Officer  160",
+            "selected": false
+          }
+        ]
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Under sail · 100% hull / −78 m",
+        "dist": "192 m",
+        "sector": "ZIon drive",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceStorm lance",
+        "secondary": "FOrder volley",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +16 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "13-rivals": {
+      "Sable": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Deckhand / Lower deck",
+        "health": "120 HPSable",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 105 hold",
+        "target": "Iron · 2",
+        "detail": "10 s · 84 cr",
+        "dist": "137 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceRepair",
+        "secondary": "FRefill suit",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +21 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "mutiny",
+            "text": "Raise mutiny",
+            "sub": "Hostile",
+            "selected": false
+          },
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": true
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      },
+      "Piper": {
+        "ownCode": "Hull 24 / #35",
+        "ownName": "Secondhand Ghost",
+        "berth": "Captain / Helm",
+        "health": "240 HPPiper",
+        "radio": "V Hold to talk · 120 FPS",
+        "wallet": "250 cr · 0 hold",
+        "target": "Keelwing",
+        "detail": "Under sail · 100% hull / +78 m",
+        "dist": "192 m",
+        "sector": "ZHull",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceStorm lance",
+        "secondary": "FOrder volley",
+        "alarm": "Deserter • −20% until victory",
+        "toast": "",
+        "speeds": "SOL -84 / ALT 207 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": ""
+      },
+      "Atlas": {
+        "ownCode": "Hull 02 / #1",
+        "ownName": "Keelwing",
+        "berth": "Captain / Helm",
+        "health": "240 HPAtlas",
+        "radio": "V Hold to talk · 120 FPS · 2 LINK",
+        "wallet": "250 cr · 105 hold",
+        "target": "Secondhand Ghost",
+        "detail": "Under sail · 100% hull / −78 m",
+        "dist": "192 m",
+        "sector": "ZIon drive",
+        "readiness": "Ready / 70 rounds / 6 flares / 0% sail",
+        "primary": "SpaceStorm lance",
+        "secondary": "FOrder volley",
+        "alarm": "",
+        "toast": "",
+        "speeds": "SOL +21 / ALT 285 m / 0.0 m/s",
+        "pilot": "Set course ↵",
+        "radarcap": "Tactical / 600 m",
+        "log": "",
+        "panel": "Crew",
+        "rows": [
+          {
+            "key": "",
+            "text": "YOUR CREW",
+            "sub": "",
+            "selected": false
+          },
+          {
+            "key": "pick:1",
+            "text": "Atlas",
+            "sub": "Captain  240",
+            "selected": false
+          },
+          {
+            "key": "pick:-2",
+            "text": "Latch • AI",
+            "sub": "Officer  160",
+            "selected": false
+          },
+          {
+            "key": "pick:-3",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:3",
+            "text": "Sable",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-4",
+            "text": "Vale • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-5",
+            "text": "Latch • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          },
+          {
+            "key": "pick:-6",
+            "text": "Cinder • AI",
+            "sub": "Deckhand  120",
+            "selected": false
+          }
+        ]
+      }
+    }
+  },
+  "errors": []
+}

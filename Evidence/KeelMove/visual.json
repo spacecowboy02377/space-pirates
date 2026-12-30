@@ -1,0 +1,494 @@
+{
+  "kind": "Offline Stage-Q bundle, paired Bridge.Frame replay",
+  "bundle": "52f762c773433b3fdfd2415bf102eff321f494e371ddd6c9c58595d12ef6fe62",
+  "patch": "ee94307a881e851fa4857fbc3d51f5eb4efca603b89542f3211aeb1253e98783",
+  "files": {
+    "index.html": "912f48f9935692f1a9ce4ab367b7938bc3c8c1cd2a228b7407be0e0b102a125d",
+    "style.css": "3ca8ee5395645f68d2f288672e1b96d6b4de6f88eab340e34c6cd1a15d3e47dd",
+    "cards/02.jpg": "30f43d1163de20cd7289eb061b585277a9315599bf9af48a49c88fd47f309678",
+    "mark.svg": "cc127b3f90bf7e16bc57d16efc5b7996026f68c87050a333f7948e3926d435cd",
+    "flight.js": "52f762c773433b3fdfd2415bf102eff321f494e371ddd6c9c58595d12ef6fe62",
+    "fonts/barlow-condensed.woff2": "1db1bfc7c7e6edde1d77eadf04a87b4faa074e79a3b3cf8134fa6d1e0553e3a7",
+    "fonts/ibm-plex-mono.woff2": "8e78b2a9c6e08d97f5a6b1a8a3d1fd6859ee314e52eb23e5097e108e41128dbc",
+    "fonts/cinzel.woff2": "afa879d49745aa40b08b884c6586024d5f2ea115f48ade330a5a4471b54bd907",
+    "cards/05.jpg": "7599419e66135d99b0ee0f97aa9cacbf9a128bb0ab88fd65a1f8abd05dc0f7a7",
+    "cards/10.jpg": "167bdbe13349929181b8041db9204f5ab68ca348efe87585a04f3268e99d2b89",
+    "cards/24.jpg": "1e2d437952722d026f0077a3b5e278500df606d8eca72f5b3707c4b4abf7967f",
+    "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+    "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+    "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+    "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+    "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+    "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+    "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+    "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+    "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+    "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+    "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+    "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+    "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+    "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+    "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+    "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+    "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+    "fx/cannon.wav": "bc77caf676afd57f86310837f2a4eb592e4c6befde7debc381e6b07fd08c1374",
+    "fx/missile.wav": "7e30406bad5e3a6a02a9da0ea20ff685e311a3ec05d571baaa288488cd8de02f",
+    "fx/laser.wav": "b341b77c44778bcc591e9e54361ee21117ae00b0a652f495646eaeafdae58589",
+    "fx/bullet.wav": "c5deb174758b099851fe248f0d0782b2353b1f5816c16b4e7d5d50750ad9453d",
+    "fx/impact.wav": "f11f5bad9c3bd632bde410d8e2ffea7c0d817483267fa7ddc3a483e1e9453f3f",
+    "fx/tear.wav": "eaf252037190c560bc1c60c843d57e400f7ad89f936255a5671c17a974a26a6a",
+    "fx/explosion.wav": "5d299b2215bfd571a0c38e6fe2face791b671b0ea7ff3689f0c20087766399fd",
+    "fx/breach.wav": "c5c9fbdd50a71224fb17a350ddb239d3471552050c3346e1b5d0e695ae507398",
+    "fx/cutlass.wav": "ba9869442e2c2cb8e20bd0a7a5e04d2eb92c6b7475d68b7f0949197dea0c19e1",
+    "fx/flare.wav": "5d38f6a031ed717e604f07e8c1e2b24d339a3ec782850ce8084d10ca5a4191e5",
+    "fx/click.wav": "f3858faa4a7214f131e34f85a04653748a2568f5f70b0db6d7060335d3eec88f",
+    "fx/buy.wav": "05c615d1ceddcd7e58b0a2e410933598e659c34d13156483f89ca16654c57782",
+    "fx/ore.wav": "530b775b3606ad69808b1c28ed28112fb2db26183d8acacfe57c28014d479799",
+    "fx/patch.wav": "b56e7ef1c60efe7582f7286ccef73a4099926bf2bf9418a1f71ed6c09e17b0cc",
+    "fx/seal.wav": "8039308ea7f76bf26335e4e83559ddadec15743f51b5aced47d89f649756704e",
+    "fx/dock.wav": "4290922d29155073af2ddc279c09f16379ea36086f7570bc6e30e804c87cb1fd",
+    "fx/hurt.wav": "e6e0f8227eb3340dc0e7ddca081b9c994d3ae90d1dc57170015109d1627662b5",
+    "fx/alarm.wav": "ae590ecf3f805997d78022dfa2cd9986c5f8a1f133d8858e255532e1246e4541",
+    "fx/wind.wav": "ecbbf244b38b3991982c74997668a73bb318bba8e2a04388c698dd9018a2e077",
+    "fx/engine.wav": "d209f4cd8eb2e459e8c51245f17f7d5c4dbb8c120230415b295e03403dbc3241",
+    "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+    "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+    "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+    "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+    "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+    "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+    "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+    "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+    "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+    "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+    "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+    "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+    "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+    "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+    "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+    "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+    "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+    "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+    "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+    "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+    "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+    "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+  },
+  "frames": [
+    {
+      "file": "before-left-entry.jpg",
+      "id": "before",
+      "side": "left",
+      "phase": "entry",
+      "pins": [
+        [
+          518,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 0,
+      "x": 0,
+      "site": 3.2,
+      "worker": 0,
+      "digest": "df0fa8fbf8f13df296ff5a85c8a133a74f0cbec196ce0b0b1d4faf4f34979d2c"
+    },
+    {
+      "file": "before-left-walk.jpg",
+      "id": "before",
+      "side": "left",
+      "phase": "walk",
+      "pins": [
+        [
+          394,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": -2.4000003,
+      "site": 3.2,
+      "worker": 0,
+      "digest": "5e73ac7687ed7a9fbf574f6c08b52a0094f011af9186cb068123d3702ec34477",
+      "controls": [
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "file": "before-left-use.jpg",
+      "id": "before",
+      "side": "left",
+      "phase": "use",
+      "pins": [
+        [
+          394,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": -2.4000003,
+      "site": 3.2,
+      "worker": 0,
+      "digest": "6d2d92a74cd2da73057b38ffd8463226e20f6dd84ac6f0c3795996832403fd73"
+    },
+    {
+      "file": "after-left-entry.jpg",
+      "id": "after",
+      "side": "left",
+      "phase": "entry",
+      "pins": [
+        [
+          518,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 0,
+      "x": 0,
+      "site": 3.2,
+      "worker": 0,
+      "digest": "8ac8b15762234d5cf40b84d9387595c941f54d19dde60e37e21295bcdfcc7260"
+    },
+    {
+      "file": "after-left-walk.jpg",
+      "id": "after",
+      "side": "left",
+      "phase": "walk",
+      "pins": [
+        [
+          642,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "E Patch Keel / WASD move · R patch",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": 2.4000003,
+      "site": 3.2,
+      "worker": 0,
+      "digest": "c7ca5f43317ce9e01548f587c80ff4eac7e0139d884dfea04150b816e2ea4bd6",
+      "controls": [
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "file": "after-left-use.jpg",
+      "id": "after",
+      "side": "left",
+      "phase": "use",
+      "pins": [],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · H repairs · 2 refill suit",
+      "meter": "DEPLOYING TOOL / 0%",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": 2.4000003,
+      "site": 3.2,
+      "worker": 1,
+      "digest": "f8d2cd20ab1542af3a05152b90d9a9b56ce06a24fe1662b81d7b709d51931fdd"
+    },
+    {
+      "file": "before-right-entry.jpg",
+      "id": "before",
+      "side": "right",
+      "phase": "entry",
+      "pins": [
+        [
+          848,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 0,
+      "x": 0,
+      "site": -3.2,
+      "worker": 0,
+      "digest": "735274db9b5dabbc3916c9808ec6a70e32444108dd5c66e73acdd39358d713bb"
+    },
+    {
+      "file": "before-right-walk.jpg",
+      "id": "before",
+      "side": "right",
+      "phase": "walk",
+      "pins": [
+        [
+          972,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": 2.4000003,
+      "site": -3.2,
+      "worker": 0,
+      "digest": "eb8153df96124dbbf5dc3da036ad1f745293650e0b1b3cd32776e04101681425",
+      "controls": [
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "file": "before-right-use.jpg",
+      "id": "before",
+      "side": "right",
+      "phase": "use",
+      "pins": [
+        [
+          972,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": 2.4000003,
+      "site": -3.2,
+      "worker": 0,
+      "digest": "3556adee5a302e3813cb6bf7f494ad2048c700cbf3846893250fd9b0e184ae5a"
+    },
+    {
+      "file": "after-right-entry.jpg",
+      "id": "after",
+      "side": "right",
+      "phase": "entry",
+      "pins": [
+        [
+          848,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · R deploy · 2 refill suit",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 0,
+      "x": 0,
+      "site": -3.2,
+      "worker": 0,
+      "digest": "d6e7174a2c55a5bd83c6dfb9aee28e424c9b780ea7a81ae23021ab9ea8948271"
+    },
+    {
+      "file": "after-right-walk.jpg",
+      "id": "after",
+      "side": "right",
+      "phase": "walk",
+      "pins": [
+        [
+          724,
+          473
+        ]
+      ],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "E Patch Keel / WASD move · R patch",
+      "meter": "",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": -2.4000003,
+      "site": -3.2,
+      "worker": 0,
+      "digest": "0e5046760c887b14cfdd52766657e9314b851441160bf32a924f2b079be6fb35",
+      "controls": [
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "op": "move",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "file": "after-right-use.jpg",
+      "id": "after",
+      "side": "right",
+      "phase": "use",
+      "pins": [],
+      "berth": "CAPTAIN / KEEL EVA",
+      "guide": "WASD move · H repairs · 2 refill suit",
+      "meter": "DEPLOYING TOOL / 0%",
+      "width": 1366,
+      "height": 768,
+      "frame": 15,
+      "x": -2.4000003,
+      "site": -3.2,
+      "worker": 1,
+      "digest": "b8248054e424c37871f95c4871f5b80a8f5f2b57070636481b665febdd321d71"
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.113",
+  "passed": true
+}

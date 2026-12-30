@@ -1,0 +1,33 @@
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -74,10 +74,15 @@
+             Text("02    CHOOSE A VOYAGE",x,y+374,440,24,14,gold,2);
+             for(int i=0;i<3;i++)if(Button(new[]{"Solo","Host match","Join crew"}[i],x+i*141,y+403,134,34,f.ModeIndex==i))f.ModeIndex=i;
+             f.Callsign=Field("CALLSIGN",f.Callsign,x,y+450,196,18);
++            void Hands(float left,float top,bool compact){
++                float step=compact?30:44;
++                Text(compact?"HANDS  /  3–12":"HANDS  /  4+ ADVISED",left,top,compact?128:216,17,12,muted,2);
++                if(Button("−",left,top+19,step,29))f.Size=Max(3,f.Size-1);
++                if(Button("+",x+416-step,top+19,step,29))f.Size=Min(12,f.Size+1);
++                Text(f.Size+" / 12",left+step+4,top+18,compact?60:106,30,compact?14:18,white,2,TextAnchor.MiddleCenter);
++            }
+             if(f.ModeIndex!=2){
+-                Text("HANDS  /  4+ ADVISED",x+215,y+450,216,17,12,muted,2);
+-                if(Button("−",x+215,y+469,44,29))f.Size=Max(3,f.Size-1);if(Button("+",x+372,y+469,44,29))f.Size=Min(12,f.Size+1);
+-                Text(f.Size+" / 12",x+263,y+468,106,30,18,white,2,TextAnchor.MiddleCenter);
++                Hands(x+215,y+450,false);
+                 if(Button(f.Raid?"Raid   /   Rival captains":"Free sail   /   No raiders",x,y+509,416,32))f.Raid=!f.Raid;
+             }else{
+                 f.Address=Field("HOST ADDRESS",f.Address,x+214,y+450,204,120);
+@@ -85,7 +90,10 @@
+             }
+             if(f.ModeIndex>0){
+                 f.Code=Field("PRIVATE CODE  /  8+",f.Code,x,y+550,184,48,true);f.PortText=Field("TCP PORT",f.PortText,x+198,y+550,76,5);
+-                if(f.ModeIndex==2&&f.JoinType==2){
++                if(f.ModeIndex==2&&f.JoinType==1){
++                    Hands(x+288,y+550,true);
++                    Text("4+ recommended",x+288,y+598,128,20,14,muted,0,TextAnchor.MiddleCenter);
++                }else if(f.ModeIndex==2&&f.JoinType==2){
+                     // Do not truncate an overflowing paste to a valid shorter ship ID.
+                     f.JoinId=Field("HUD SHIP #",f.JoinId,x+288,y+550,128,11);
+                     Text("Held hand first. Over 90 s away (host time): new hand, no transfer.",x,y+598,510,20,14,muted);

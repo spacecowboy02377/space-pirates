@@ -1,0 +1,64 @@
+[build] ["dotnet", "build", "D:\\space pirates\\Tests\\WorldSoak\\WorldSoak.csproj", "-c", "Release", "-v:q", "-m:1", "--configfile", "D:\\space pirates\\Tools\\Regression\\NuGet.Config", "-p:NuGetAudit=false", "--disable-build-servers", "-p:UseSharedCompilation=false", "-p:UseAppHost=false", "--artifacts-path", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-9jvqpe35\\b", "-o", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-9jvqpe35\\out"]
+
+
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.92
+
+[build: PASS, exit 0]
+[run] ["dotnet", "D:\\space pirates\\Evidence\\Regression\\deep-20261229T094355Z-euq0eej0\\w-9jvqpe35\\out\\WorldSoak.dll"]
+WorldSoak | .NET 8.0.21 Release | logical CPUs 1 | real World.Step + Codec.Snapshot/Decode | offline
+02 control inputs | brake frame 2395, P frame 2485, range 2561.94 m, tangent 17.91 m | +180 s nav 0, range 72.68 m, throttle 0.000, speed 0.000 m/s
+02 control inputs | brake frame 2485, P frame 2575, range 2557.17 m, tangent 160.76 m | +180 s nav 0, range 72.57 m, throttle 0.000, speed 0.000 m/s
+Route grid | hulls 02/05/10/24 | local yaw 0..315 every 45 deg | stop factors 0,+/-0.99,+/-1.01 | timeout 180 s + 2 s settle
+Late clock diagnostic only | frame preset to day 7, four 300-tick windows: 600 repeated float timestamps, max Moon step 4.17 m
+Rule | passed/total | first miss
+PASS P from opposite side (controls only) | 4/4
+PASS P after sailing 3 s farther (control) | 4/4
+PASS port / exact antipode | 32/32
+PASS port / 99% stop, far side | 64/64
+PASS port / 101% stop, far side | 64/64
+PASS ore / exact antipode | 32/32
+PASS ore / 99% stop, far side | 64/64
+PASS ore / 101% stop, far side | 64/64
+PASS ship / exact antipode | 32/32
+PASS ship / 99% stop, far side | 64/64
+PASS ship / 101% stop, far side | 64/64
+PASS disabled / exact antipode | 32/32
+PASS disabled / 99% stop, far side | 64/64
+PASS disabled / 101% stop, far side | 64/64
+PASS remaining cardinal and near-pole to port | 224/224
+PASS -Y cardinal to port (near antipode) | 32/32
+PASS moving intercept at 60 s (slower quarry) | 32/32
+PASS launch to every seeded deposit | 128/128
+PASS compact polar orbit: signed lap and return | 32/32
+PASS floor speed vs last 1 s displacement | 4/4
+PASS floor brake recovery | 4/4
+PASS floor after radial ship contact | 4/4
+PASS floor after separation | 4/4
+PASS ceiling speed vs last 1 s displacement | 4/4
+PASS ceiling brake recovery | 4/4
+PASS ceiling after radial ship contact | 4/4
+PASS ceiling after separation | 4/4
+PASS free-sail defaults | 4/4
+PASS raid nearest target by default | 4/4
+PASS retarget then neutral input | 4/4
+PASS manual yaw interrupts course | 4/4
+PASS home overrides held yaw | 4/4
+PASS brake cancels course and settles | 4/4
+PASS docked target cleared | 4/4
+PASS lost target cleared | 4/4
+PASS replacement hull does not inherit pursuit | 4/4
+PASS no dead course action on recharging ore | 4/4
+PASS N selects active replacement | 4/4
+PASS in-flight depletion clears steering | 4/4
+PASS station anchor agrees with HUD, chart and pilot | 4/4
+PASS three market booths, position and prompt | 12/12
+PASS cast off without inherited market input | 4/4
+PASS dynamic aim, heading, Moon and wind | 3640/3640
+Far-side arrival totals | exact or 99%: 384/384; 101%: 256/256
+2793748 ticks; 3849925 ship-frames; 784 snapshot roundtrips, max 2102 B; minimum surface gaps Earth 95.000 m, Moon 1033.000 m
+END
+
+[run: PASS, exit 0]

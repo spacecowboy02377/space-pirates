@@ -1,0 +1,172 @@
+{
+  "run": "20261229T085755.025501Z",
+  "completed": true,
+  "failures": [],
+  "events": [
+    {
+      "event": "private player",
+      "exe": "D:/space pirates/Evidence/BridgeFix/green/SolarCutthroats.exe",
+      "saves": "D:/space pirates/Evidence/BridgeFix/green-storage-20261229T085755.025501Z/Saves",
+      "dll_sha256": "1e427475f5e649c025b482a94bbd935719896f5d8a40e3e6b13fd740f90da12b"
+    },
+    {
+      "event": "boot",
+      "pid": 42884,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:55937"
+    },
+    {
+      "event": "PASS first dock seeds a fallback"
+    },
+    {
+      "event": "PASS purchase rotates the prior dock"
+    },
+    {
+      "event": "child exited",
+      "pid": 42884,
+      "code": 1,
+      "output": ""
+    },
+    {
+      "event": "PASS forced exit keeps last distinct purchase in backup",
+      "current": {
+        "credits": 65,
+        "kit": 1,
+        "blade": 1,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "previous": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      }
+    },
+    {
+      "event": "boot",
+      "pid": 26756,
+      "banner": "SOLAR CUTTHROATS   /   http://127.0.0.1:55939"
+    },
+    {
+      "event": "PASS restart recovers and repairs truncated ledger; first HUD paint reports backup",
+      "loaded": {
+        "credits": 165,
+        "kit": 1,
+        "blade": 0,
+        "gun": 0,
+        "contract": 0,
+        "design": 2,
+        "plates": 0,
+        "rig": 0,
+        "level": 0,
+        "crawl": false
+      },
+      "status": "",
+      "notice": "Recovered solo design 02 from backup."
+    },
+    {
+      "event": "PASS compatible BOM ledger left byte-for-byte intact; missing backup seeded"
+    },
+    {
+      "event": "PASS compatible BOM ledger left byte-for-byte intact; corrupt backup seeded"
+    },
+    {
+      "event": "PASS missing primary recovers same hull only",
+      "notice": "Recovered solo design 02 from backup.",
+      "status": ""
+    },
+    {
+      "event": "PASS wrong design primary recovers same hull only",
+      "notice": "Recovered solo design 02 from backup.",
+      "status": ""
+    },
+    {
+      "event": "PASS incomplete primary recovers same hull only",
+      "notice": "Recovered solo design 02 from backup.",
+      "status": ""
+    },
+    {
+      "event": "PASS invalid UTF-8 primary recovers same hull only",
+      "notice": "Recovered solo design 02 from backup.",
+      "status": ""
+    },
+    {
+      "event": "PASS out-of-range primary recovers same hull only",
+      "notice": "Recovered solo design 02 from backup.",
+      "status": ""
+    },
+    {
+      "event": "PASS null primary recovers same hull only",
+      "notice": "Recovered solo design 02 from backup.",
+      "status": ""
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=False)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "b'{'",
+      "backup": "b'torn'"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=True)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "b'{'",
+      "backup": "b'torn'"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=False)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "None",
+      "backup": "b'bad backup'"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=True)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "None",
+      "backup": "b'bad backup'"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=False)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "b'{\"design\":2}'",
+      "backup": "None"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=True)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "b'{\"design\":2}'",
+      "backup": "None"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=False)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "b'null'",
+      "backup": "b'{\"credits\": 165, \"kit\": 1, \"blade\": 0, \"gun\": 0, \"contract\": 0, \"design\": 10, \"plates\": 0, \"rig\": 0, \"level\": 0, \"crawl\": false}'"
+    },
+    {
+      "event": "PASS no usable copy: refuse without changing files (fresh=True)",
+      "status": "Cannot recover the solo save for design 02. Check Captain-02.json and its .bak before retrying.",
+      "primary": "b'null'",
+      "backup": "b'{\"credits\": 165, \"kit\": 1, \"blade\": 0, \"gun\": 0, \"contract\": 0, \"design\": 10, \"plates\": 0, \"rig\": 0, \"level\": 0, \"crawl\": false}'"
+    },
+    {
+      "event": "PASS failed start leaves slot usable after manual repair"
+    },
+    {
+      "event": "child exited",
+      "pid": 26756,
+      "code": 1,
+      "output": ""
+    }
+  ]
+}

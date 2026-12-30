@@ -1,0 +1,10 @@
+SDK 8.0.408 04.3 26 matched development ZIP; SHA256 bbb4284b3d8aa36d892e9e6c6cd04c108879da8ca06ceb528849150981597825 mode baseline all inputs 13001f365968c5e49582ddd607aefb5a5246f073f9e093c42fe8303f6250a3cb
+Compiled game source SHA256 d94ac74f025d1faf99f751fd0d2cee9ea6b06702e9a24b68bc439ed756ff341e
+walk 02/3 #B38 t=3237 lossIn=564t actualWalkLeft=59t due=3836t loss=3801t mode=Suffocated | worker=Reserve 18s · Approach Bow · 3s + robot 15s · too late | deck=Reserve 18s · Crew to Bow · 3s + robot 15s | H=Reserve 18s · Crew to Bow · 3s + robot 15s | helm=Reserve 18s · Crew to Bow · 3s + robot 15s
+FAIL System.InvalidOperationException: crew sees no missed deadline until placement: approach omitted from observer estimate
+   at Crew.Need(Boolean ok, String message)
+   at Crew.LateWalk(Int32 hull, Int32 size)
+   at Crew.Main(String[] args)
+Crew exit 1
+Original inputs unchanged.
+Exit 1

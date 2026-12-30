@@ -1,0 +1,1598 @@
+{
+  "env": {
+    "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "w": 1920,
+    "h": 1080,
+    "three": "174",
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "timer": true,
+    "hdr": true
+  },
+  "meta": {
+    "archive": "dc4db93861d2f0dbe471c26e7f1365ce413aa8e03307bd8af08d624277265e10",
+    "stage": "ad6852265739a97986d6b2f0da746fdc47e6236c3a3edd9f3c7c59e926adfe51",
+    "rebuiltExact": true,
+    "source": "f3b3a46ad32ad269d749d1b8e425f4c75b1a8b8c7c7dfca4e2d7e0c1536e1825",
+    "variant": "044a9b975c0899b9c2eaf525cf119653ea2041849ede05ccbc8fb103380bcd07",
+    "patch": "2a5580b8ca1f7ea149e6ed8040a633d5f869ab0d3e615d3ef537e3136ecfd154",
+    "bundle": "bed5e9ef3748f32a5ee7d415354dce281561492fed775c423fa90a17fbeecf80",
+    "tape": "0973867b5ec31d31175d7e62079c878f12e4844f8d434567f7f649f3a0490bc7",
+    "files": [
+      "style.css",
+      "cards/02.jpg",
+      "mark.svg",
+      "fonts/barlow-condensed.woff2",
+      "fonts/cinzel.woff2",
+      "fonts/ibm-plex-mono.woff2",
+      "mark.svg",
+      "hull/02.glb",
+      "hull/05.glb",
+      "hull/10.glb",
+      "hull/24.glb",
+      "hull/Officer.glb",
+      "hull/Captain.glb",
+      "hull/Crew.glb",
+      "hull/Port.glb",
+      "hull/Market.glb",
+      "hull/lod/02.glb",
+      "hull/lod/05.glb",
+      "hull/lod/10.glb",
+      "hull/lod/24.glb",
+      "hull/cabin.json",
+      "hull/deck.json",
+      "hull/robot.json",
+      "surface/Sky.hdr",
+      "surface/Earth.png",
+      "surface/Clouds.png",
+      "surface/Night.png",
+      "surface/Moon.png",
+      "surface/cloth.png",
+      "surface/cloth_N.png",
+      "surface/cloth_M.png",
+      "surface/metal.png",
+      "surface/metal_N.png",
+      "surface/metal_M.png",
+      "surface/gold.png",
+      "surface/gold_N.png",
+      "surface/gold_M.png",
+      "surface/wood.png",
+      "surface/wood_N.png",
+      "surface/wood_M.png",
+      "surface/glass.png",
+      "surface/glass_N.png",
+      "surface/glass_M.png",
+      "surface/rock.png",
+      "surface/rock_N.png",
+      "surface/rock_M.png"
+    ],
+    "motion": "bdd92428cbf4ab8d3680da0c25053da548e8dab5893d42b58fde5a40a28de960",
+    "pose": "2d160b8634f934e2cedf39dc268a210957fed05e97c5be8659c1ff770ebb618f",
+    "browser": "159.0.8154.113"
+  },
+  "rows": [
+    {
+      "frame": 28,
+      "tick": 95,
+      "design": 2,
+      "split": false,
+      "room": 1,
+      "step": 29,
+      "hold": 1,
+      "shutter": 0.3,
+      "level": 1,
+      "work": [
+        208,
+        768786
+      ],
+      "second": [
+        208,
+        768786
+      ],
+      "poses": 0,
+      "panels": 8,
+      "eye": [
+        33.092531056824996,
+        1290.0292592369601,
+        107.4772731719523
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 54304,
+        "ge8": 6694,
+        "max": 135
+      },
+      "chain": {
+        "pixels": 70655,
+        "ge8": 7399,
+        "max": 135
+      },
+      "inherited": {
+        "pixels": 24904,
+        "ge8": 852,
+        "max": 51
+      },
+      "haloOnly": {
+        "pixels": 4051,
+        "ge8": 6,
+        "max": 11
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 1153389,
+        "ge8": 129383,
+        "max": 164
+      },
+      "blur": {
+        "pixels": 897542,
+        "ge8": 79181,
+        "max": 187
+      },
+      "blurB": {
+        "pixels": 893873,
+        "ge8": 74234,
+        "max": 186
+      },
+      "kinds": [
+        "field",
+        "rigid",
+        "curtains"
+      ],
+      "counts": [
+        1751395,
+        218191,
+        104014
+      ],
+      "prior": {
+        "pixels": 267491,
+        "ge8": 147178,
+        "max": 154
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 218191,
+          "flow": 218191,
+          "fast": 184821,
+          "prior": 0,
+          "aa": 76173,
+          "blurA": 51071,
+          "blurB": 46836,
+          "changed": 6040,
+          "carry": 849,
+          "eligible": 216592,
+          "leakA": 5515,
+          "leakB": 0,
+          "peakA": 123,
+          "peakB": 0,
+          "sumA": 179222,
+          "sumB": 0
+        },
+        {
+          "n": 104014,
+          "flow": 104013,
+          "fast": 95154,
+          "prior": 0,
+          "aa": 13259,
+          "blurA": 1375,
+          "blurB": 1349,
+          "changed": 14,
+          "carry": 0,
+          "eligible": 103967,
+          "leakA": 19,
+          "leakB": 0,
+          "peakA": 28,
+          "peakB": 0,
+          "sumA": 563,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 32,
+      "tick": 97,
+      "design": 2,
+      "split": false,
+      "room": 0,
+      "step": 1,
+      "hold": 0,
+      "shutter": 0,
+      "level": 1,
+      "work": [
+        174,
+        286321
+      ],
+      "second": [
+        174,
+        286321
+      ],
+      "poses": 0,
+      "panels": 0,
+      "eye": [
+        -0.1463214392796921,
+        1254.5983784903246,
+        111.1951921087732
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "chain": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "inherited": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "haloOnly": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blur": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blurB": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "kinds": [
+        "field",
+        "otherCrew",
+        "captain"
+      ],
+      "counts": [
+        2030196,
+        35549,
+        7855
+      ],
+      "prior": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 34910,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 34910,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 7855,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 7855,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 45,
+      "tick": 103,
+      "design": 2,
+      "split": false,
+      "room": 0,
+      "step": 14,
+      "hold": 1,
+      "shutter": 0.3,
+      "level": 1,
+      "work": [
+        250,
+        358268
+      ],
+      "second": [
+        251,
+        367964
+      ],
+      "poses": 1,
+      "panels": 0,
+      "eye": [
+        -3.6076001363386383,
+        1253.8210574121476,
+        119.54877152145778
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 22592
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 16622,
+        "ge8": 645,
+        "max": 31
+      },
+      "chain": {
+        "pixels": 32497,
+        "ge8": 5249,
+        "max": 157
+      },
+      "inherited": {
+        "pixels": 13736,
+        "ge8": 204,
+        "max": 57
+      },
+      "haloOnly": {
+        "pixels": 6330,
+        "ge8": 4321,
+        "max": 157
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 1242695,
+        "ge8": 196315,
+        "max": 170
+      },
+      "blur": {
+        "pixels": 502922,
+        "ge8": 24509,
+        "max": 168
+      },
+      "blurB": {
+        "pixels": 501720,
+        "ge8": 23811,
+        "max": 168
+      },
+      "kinds": [
+        "field",
+        "otherCrew",
+        "captain"
+      ],
+      "counts": [
+        2035842,
+        31307,
+        6451
+      ],
+      "outsideActor": 0,
+      "exceptions": [],
+      "prior": {
+        "pixels": 994283,
+        "ge8": 220535,
+        "max": 203
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 28542,
+          "flow": 28542,
+          "fast": 21492,
+          "prior": 0,
+          "aa": 12008,
+          "blurA": 1233,
+          "blurB": 1221,
+          "changed": 1,
+          "carry": 0,
+          "eligible": 28542,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 6451,
+          "flow": 803,
+          "fast": 2,
+          "prior": 0,
+          "aa": 683,
+          "blurA": 4643,
+          "blurB": 4640,
+          "changed": 3,
+          "carry": 19,
+          "eligible": 6451,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 70,
+      "tick": 116,
+      "design": 2,
+      "split": false,
+      "room": 2,
+      "step": 1,
+      "hold": 0,
+      "shutter": 0,
+      "level": 1,
+      "work": [
+        112,
+        399985
+      ],
+      "second": [
+        112,
+        399985
+      ],
+      "poses": 0,
+      "panels": 0,
+      "eye": [
+        -12.482731639024548,
+        1256.479247391192,
+        140.89927746372197
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          false,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "chain": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "inherited": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "haloOnly": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blur": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blurB": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "kinds": [
+        "field",
+        "otherCrew",
+        "captain"
+      ],
+      "counts": [
+        2068702,
+        0,
+        4898
+      ],
+      "prior": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 4898,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 4898,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 82,
+      "tick": 122,
+      "design": 2,
+      "split": false,
+      "room": 2,
+      "step": 13,
+      "hold": 1,
+      "shutter": 0.3,
+      "level": 1,
+      "work": [
+        147,
+        572474
+      ],
+      "second": [
+        148,
+        582170
+      ],
+      "poses": 1,
+      "panels": 0,
+      "eye": [
+        -16.063642058289282,
+        1255.5586042438501,
+        148.50321289840738
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          false,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 15664
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 10287,
+        "ge8": 539,
+        "max": 25
+      },
+      "chain": {
+        "pixels": 23119,
+        "ge8": 3476,
+        "max": 159
+      },
+      "inherited": {
+        "pixels": 11350,
+        "ge8": 41,
+        "max": 25
+      },
+      "haloOnly": {
+        "pixels": 3994,
+        "ge8": 2694,
+        "max": 159
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 1498690,
+        "ge8": 210717,
+        "max": 189
+      },
+      "blur": {
+        "pixels": 522054,
+        "ge8": 11011,
+        "max": 168
+      },
+      "blurB": {
+        "pixels": 521674,
+        "ge8": 10585,
+        "max": 168
+      },
+      "kinds": [
+        "field",
+        "otherCrew",
+        "captain"
+      ],
+      "counts": [
+        2069044,
+        0,
+        4556
+      ],
+      "outsideActor": 0,
+      "exceptions": [],
+      "prior": {
+        "pixels": 508445,
+        "ge8": 165366,
+        "max": 204
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 4556,
+          "flow": 640,
+          "fast": 0,
+          "prior": 0,
+          "aa": 424,
+          "blurA": 3041,
+          "blurB": 3042,
+          "changed": 0,
+          "carry": 12,
+          "eligible": 4556,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 102,
+      "tick": 132,
+      "design": 2,
+      "split": false,
+      "room": 1,
+      "step": 1,
+      "hold": 0,
+      "shutter": 0,
+      "level": 1,
+      "work": [
+        144,
+        458938
+      ],
+      "second": [
+        144,
+        458938
+      ],
+      "poses": 0,
+      "panels": 8,
+      "eye": [
+        -0.48603417997399845,
+        1286.524073213313,
+        187.89719667791266
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "chain": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "inherited": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "haloOnly": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blur": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blurB": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "kinds": [
+        "field",
+        "rigid",
+        "curtains"
+      ],
+      "counts": [
+        1729204,
+        192956,
+        151440
+      ],
+      "prior": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 192956,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 192956,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 151440,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 151440,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 112,
+      "tick": 137,
+      "design": 2,
+      "split": false,
+      "room": 1,
+      "step": 1,
+      "hold": 0,
+      "shutter": 0,
+      "level": 1,
+      "work": [
+        169,
+        515974
+      ],
+      "second": [
+        169,
+        515974
+      ],
+      "poses": 0,
+      "panels": 8,
+      "eye": [
+        -31.79546701909294,
+        1251.8165054862202,
+        232.54438819167763
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "chain": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "inherited": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "haloOnly": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blur": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blurB": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "kinds": [
+        "field",
+        "rigid",
+        "curtains"
+      ],
+      "counts": [
+        1823315,
+        120798,
+        129487
+      ],
+      "prior": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 120798,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 120798,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 129487,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 129487,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "tick": 141,
+      "design": 2,
+      "split": false,
+      "room": 1,
+      "step": 1,
+      "hold": 0,
+      "shutter": 0,
+      "level": 1,
+      "work": [
+        145,
+        459154
+      ],
+      "second": [
+        145,
+        459154
+      ],
+      "poses": 0,
+      "panels": 8,
+      "eye": [
+        -8.306732636235601,
+        1284.4539777886,
+        201.39221294163582
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "chain": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "inherited": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "haloOnly": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blur": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "blurB": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "kinds": [
+        "field",
+        "rigid",
+        "curtains"
+      ],
+      "counts": [
+        1729228,
+        193426,
+        150946
+      ],
+      "prior": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 193426,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 193426,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 150946,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 150946,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 136,
+      "tick": 149,
+      "design": 2,
+      "split": true,
+      "room": 1,
+      "step": 17,
+      "hold": 1,
+      "shutter": 0.3,
+      "level": 1,
+      "work": [
+        171,
+        649402
+      ],
+      "second": [
+        171,
+        649402
+      ],
+      "poses": 0,
+      "panels": 0,
+      "eye": [
+        -13.786264761564945,
+        1282.901963125507,
+        210.76060229192882
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 38184,
+        "ge8": 7632,
+        "max": 149
+      },
+      "chain": {
+        "pixels": 44220,
+        "ge8": 7643,
+        "max": 149
+      },
+      "inherited": {
+        "pixels": 6366,
+        "ge8": 0,
+        "max": 6
+      },
+      "haloOnly": {
+        "pixels": 1606,
+        "ge8": 5,
+        "max": 14
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 1260263,
+        "ge8": 137105,
+        "max": 167
+      },
+      "blur": {
+        "pixels": 439317,
+        "ge8": 116889,
+        "max": 237
+      },
+      "blurB": {
+        "pixels": 439526,
+        "ge8": 113736,
+        "max": 235
+      },
+      "kinds": [
+        "field",
+        "rigid",
+        "curtains"
+      ],
+      "counts": [
+        1738680,
+        192883,
+        142037
+      ],
+      "prior": {
+        "pixels": 296583,
+        "ge8": 117059,
+        "max": 136
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 0,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 192883,
+          "flow": 192881,
+          "fast": 192881,
+          "prior": 0,
+          "aa": 56789,
+          "blurA": 88021,
+          "blurB": 84936,
+          "changed": 7458,
+          "carry": 0,
+          "eligible": 191679,
+          "leakA": 5496,
+          "leakB": 0,
+          "peakA": 151,
+          "peakB": 0,
+          "sumA": 209971,
+          "sumB": 0
+        },
+        {
+          "n": 142037,
+          "flow": 142037,
+          "fast": 142037,
+          "prior": 0,
+          "aa": 10655,
+          "blurA": 28039,
+          "blurB": 28004,
+          "changed": 148,
+          "carry": 0,
+          "eligible": 141997,
+          "leakA": 101,
+          "leakB": 0,
+          "peakA": 31,
+          "peakB": 0,
+          "sumA": 2517,
+          "sumB": 0
+        }
+      ]
+    },
+    {
+      "frame": 166,
+      "tick": 164,
+      "design": 2,
+      "split": true,
+      "room": 1,
+      "step": 47,
+      "hold": 1,
+      "shutter": 0.3,
+      "level": 1,
+      "work": [
+        171,
+        649186
+      ],
+      "second": [
+        171,
+        649186
+      ],
+      "poses": 0,
+      "panels": 0,
+      "eye": [
+        -14.898058410592617,
+        1282.5746696159974,
+        212.65690472995982
+      ],
+      "hud": {
+        "html": false,
+        "scope": 0,
+        "radar": 0,
+        "labels": [
+          true,
+          true
+        ]
+      },
+      "mismatches": {
+        "raw": 0,
+        "velocity": 0
+      },
+      "aa": {
+        "pixels": 0,
+        "ge8": 0,
+        "max": 0
+      },
+      "aaHdr": 0,
+      "oneStep": {
+        "pixels": 32970,
+        "ge8": 4701,
+        "max": 172
+      },
+      "chain": {
+        "pixels": 38755,
+        "ge8": 4998,
+        "max": 172
+      },
+      "inherited": {
+        "pixels": 12311,
+        "ge8": 289,
+        "max": 28
+      },
+      "haloOnly": {
+        "pixels": 921,
+        "ge8": 0,
+        "max": 2
+      },
+      "offAB": 0,
+      "temporal": {
+        "pixels": 1301909,
+        "ge8": 157008,
+        "max": 190
+      },
+      "blur": {
+        "pixels": 260292,
+        "ge8": 69116,
+        "max": 206
+      },
+      "blurB": {
+        "pixels": 260056,
+        "ge8": 65982,
+        "max": 200
+      },
+      "kinds": [
+        "field",
+        "rigid",
+        "curtains"
+      ],
+      "counts": [
+        1767832,
+        207334,
+        98434
+      ],
+      "prior": {
+        "pixels": 260278,
+        "ge8": 118714,
+        "max": 147
+      },
+      "groups": [
+        {
+          "n": 0,
+          "flow": 0,
+          "fast": 0,
+          "prior": 2,
+          "aa": 0,
+          "blurA": 0,
+          "blurB": 0,
+          "changed": 0,
+          "carry": 0,
+          "eligible": 0,
+          "leakA": 0,
+          "leakB": 0,
+          "peakA": 0,
+          "peakB": 0,
+          "sumA": 0,
+          "sumB": 0
+        },
+        {
+          "n": 207334,
+          "flow": 207331,
+          "fast": 207331,
+          "prior": 0,
+          "aa": 58767,
+          "blurA": 59547,
+          "blurB": 56571,
+          "changed": 4623,
+          "carry": 289,
+          "eligible": 205896,
+          "leakA": 4095,
+          "leakB": 0,
+          "peakA": 148,
+          "peakB": 0,
+          "sumA": 162800,
+          "sumB": 0
+        },
+        {
+          "n": 98434,
+          "flow": 98434,
+          "fast": 98434,
+          "prior": 0,
+          "aa": 10454,
+          "blurA": 9569,
+          "blurB": 9411,
+          "changed": 78,
+          "carry": 0,
+          "eligible": 98419,
+          "leakA": 79,
+          "leakB": 0,
+          "peakA": 67,
+          "peakB": 0,
+          "sumA": 2606,
+          "sumB": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+Rendering (Python)
+test_deferred_clouds_need_equal_depth (test_shaders.ShaderTests.test_deferred_clouds_need_equal_depth) ... ok
+test_earth_binds_night_alongside_mapped_rock (test_shaders.ShaderTests.test_earth_binds_night_alongside_mapped_rock) ... ok
+test_glass_writes_motion_target (test_shaders.ShaderTests.test_glass_writes_motion_target) ... ok
+test_hdri_uses_exposure_for_the_view_not_the_probe (test_shaders.ShaderTests.test_hdri_uses_exposure_for_the_view_not_the_probe) ... ok
+test_hdrp_vertex_and_pixel_shaders (test_shaders.ShaderTests.test_hdrp_vertex_and_pixel_shaders) ... ok
+test_unknown_lit_keyword_is_rejected (test_shaders.ShaderTests.test_unknown_lit_keyword_is_rejected) ... ok
+test_unknown_transform_is_rejected (test_shaders.ShaderTests.test_unknown_transform_is_rejected) ... ok
+test_authored_surfaces (test_surfaces.SurfaceChecks.test_authored_surfaces) ... ok
+test_clouds_cannot_be_opaque_or_fully_clipped (test_surfaces.SurfaceChecks.test_clouds_cannot_be_opaque_or_fully_clipped) ... ok
+test_missing_smoothness_channel (test_surfaces.SurfaceChecks.test_missing_smoothness_channel) ... ok
+test_planet_maps_and_cloud_cutout (test_surfaces.SurfaceChecks.test_planet_maps_and_cloud_cutout) ... ok
+test_sky_must_be_complete (test_surfaces.SurfaceChecks.test_sky_must_be_complete) ... ok
+test_sky_must_be_equirectangular (test_surfaces.SurfaceChecks.test_sky_must_be_equirectangular) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 8.605s
+
+OK
+
+FinishFix (live)
+TAP version 13
+# Subtest: first repair, lower and upper deck use one upload key per finish source in either order
+ok 1 - first repair, lower and upper deck use one upload key per finish source in either order
+  ---
+  duration_ms: 59.4161
+  ...
+# Subtest: unchanged fittings sample the same repeat-wrapped texels and tangent-space normals
+ok 2 - unchanged fittings sample the same repeat-wrapped texels and tangent-space normals
+  ---
+  duration_ms: 58.3979
+  ...
+# Subtest: authored maps and animated transforms remain owned by the material
+ok 3 - authored maps and animated transforms remain owned by the material
+  ---
+  duration_ms: 0.2584
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1233.4082
+
+FinishFix (trial)
+TAP version 13
+# Subtest: first repair, lower and upper deck use one upload key per finish source in either order
+ok 1 - first repair, lower and upper deck use one upload key per finish source in either order
+  ---
+  duration_ms: 64.6011
+  ...
+# Subtest: unchanged fittings sample the same repeat-wrapped texels and tangent-space normals
+ok 2 - unchanged fittings sample the same repeat-wrapped texels and tangent-space normals
+  ---
+  duration_ms: 54.7874
+  ...
+# Subtest: authored maps and animated transforms remain owned by the material
+ok 3 - authored maps and animated transforms remain owned by the material
+  ---
+  duration_ms: 0.2949
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1269.2965

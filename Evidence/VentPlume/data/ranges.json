@@ -1,0 +1,1216 @@
+{
+  "version": "159.0.8154.113",
+  "setup": {
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timer": true,
+    "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "size": [
+      1280,
+      720
+    ],
+    "hdr": true,
+    "lods": 4
+  },
+  "inputs": {
+    "bundle": "c76fa929df8c9d980257e2aaabce05d7d333fcbf474c92b6595d8fc3ccf62373",
+    "naive": "215380535e70c3a6543c9673e80773160446f135e2e6efd8055e7fd87366ee49",
+    "tape": "ca5bcb4431560d1f09236f08cccb6133eeb7e88454ced511d871d17ccbee09bd",
+    "art": {
+      "hull/02.glb": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+      "hull/05.glb": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+      "hull/10.glb": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+      "hull/24.glb": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+      "hull/Officer.glb": "f2314f993bba8bdc75225adfe73988da58880acb128679191064a09bf283d95b",
+      "hull/Captain.glb": "6cd5bc558809a2aec51c61760dd47791fbaf8d00eb408cff1b9547c047bd5e4d",
+      "hull/Crew.glb": "a8f4dd1980a3e5deca52b3a588c727224b758210fd7668ce5c14f2e2390cea04",
+      "hull/Port.glb": "7144788f835ae0f849c2ba7ebaedcba20b9d82384e3cc39176d8b7f9a63025cc",
+      "hull/Market.glb": "1ac6e4a3d42a33e14df7ba6f3cbcbeef9dbe60c4ff6ded242a2186709d185ce8",
+      "hull/lod/02.glb": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+      "hull/lod/05.glb": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+      "hull/lod/10.glb": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+      "hull/lod/24.glb": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+      "hull/cabin.json": "2a5e8556c60193ef9277b03c5beab3679f2f2f775e812a9e1042884ad346dad3",
+      "hull/deck.json": "346328839ca0fc2facdc935c8e7858ee465f89f1cae1aad4c564979880fdfb67",
+      "hull/robot.json": "211e83ce7196e0ad86e69a6441f3c5b6556232909d1c15b08c4aa3e2dbb389bb",
+      "surface/Sky.hdr": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd",
+      "surface/Earth.png": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1",
+      "surface/Clouds.png": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22",
+      "surface/Night.png": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51",
+      "surface/Moon.png": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b",
+      "surface/cloth.png": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89",
+      "surface/cloth_N.png": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55",
+      "surface/cloth_M.png": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec",
+      "surface/metal.png": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29",
+      "surface/metal_N.png": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b",
+      "surface/metal_M.png": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39",
+      "surface/gold.png": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2",
+      "surface/gold_N.png": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3",
+      "surface/gold_M.png": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b",
+      "surface/wood.png": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c",
+      "surface/wood_N.png": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7",
+      "surface/wood_M.png": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f",
+      "surface/glass.png": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce",
+      "surface/glass_N.png": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031",
+      "surface/glass_M.png": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524",
+      "surface/rock.png": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0",
+      "surface/rock_N.png": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e",
+      "surface/rock_M.png": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+    }
+  },
+  "samples": [],
+  "ranges": [
+    {
+      "metres": 150,
+      "projection": {
+        "at": [
+          736.3983006960785,
+          375.96123625402214
+        ],
+        "end": [
+          737.8440946567207,
+          490.2425419318575
+        ],
+        "pos": [
+          -141.44442347935512,
+          -405.0985880842227,
+          1180.6570811921786
+        ],
+        "normal": [
+          0.11914522209094151,
+          0.33036611010420647,
+          -0.9363026483715161
+        ],
+        "eye": [
+          -6.988361888316678,
+          -419.1385977032075,
+          1177.6541397794117
+        ],
+        "range": 143.05223584049847,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 2040,
+        "clear": 975,
+        "peak": 231
+      },
+      "trialSignal": {
+        "changed": 2040,
+        "clear": 975,
+        "peak": 231
+      },
+      "change": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      }
+    },
+    {
+      "metres": 160,
+      "projection": {
+        "at": [
+          729.6408608494636,
+          374.30966295193366
+        ],
+        "end": [
+          730.9768003880531,
+          480.60270732187365
+        ],
+        "pos": [
+          -151.42699651239735,
+          -405.1235800772833,
+          1180.7202520351962
+        ],
+        "normal": [
+          0.12696413703148648,
+          0.3300435122711064,
+          -0.9353883620804796
+        ],
+        "eye": [
+          -6.988446689645142,
+          -419.14207016850173,
+          1177.6529305062718
+        ],
+        "range": 153.04958041435813,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 1774,
+        "clear": 816,
+        "peak": 235
+      },
+      "trialSignal": {
+        "changed": 1774,
+        "clear": 816,
+        "peak": 235
+      },
+      "change": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      }
+    },
+    {
+      "metres": 175,
+      "projection": {
+        "at": [
+          721.1044496413666,
+          372.2184397396825
+        ],
+        "end": [
+          722.3029914590444,
+          468.3860510876008
+        ],
+        "pos": [
+          -166.4022588367755,
+          -405.1608198073251,
+          1180.8150905064256
+        ],
+        "normal": [
+          0.13864784623921006,
+          0.32952259315523447,
+          -0.9339120062048016
+        ],
+        "eye": [
+          -6.988547015814893,
+          -419.14651524475283,
+          1177.6513825249788
+        ],
+        "range": 168.04618142099866,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 224,
+          "calls": 70,
+          "triangles": 169654
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 1482,
+        "clear": 687,
+        "peak": 228
+      },
+      "trialSignal": {
+        "changed": 1667,
+        "clear": 811,
+        "peak": 235
+      },
+      "change": {
+        "changed": 1390,
+        "clear": 580,
+        "peak": 132
+      }
+    },
+    {
+      "metres": 190,
+      "projection": {
+        "at": [
+          714.0462578736353,
+          370.48540483666045
+        ],
+        "end": [
+          715.1323366360742,
+          458.2484611742907
+        ],
+        "pos": [
+          -181.379199099119,
+          -405.1977455191588,
+          1180.9099788420194
+        ],
+        "normal": [
+          0.15027394993970214,
+          0.3289578228479261,
+          -0.9323113700672498
+        ],
+        "eye": [
+          -6.988624001016255,
+          -419.15024150744927,
+          1177.650084867836
+        ],
+        "range": 183.04333223656218,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 224,
+          "calls": 70,
+          "triangles": 169654
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 1301,
+        "clear": 607,
+        "peak": 235
+      },
+      "trialSignal": {
+        "changed": 1696,
+        "clear": 839,
+        "peak": 233
+      },
+      "change": {
+        "changed": 1438,
+        "clear": 724,
+        "peak": 223
+      }
+    },
+    {
+      "metres": 205,
+      "projection": {
+        "at": [
+          708.1139769491853,
+          369.0263328895438
+        ],
+        "end": [
+          709.1063114232786,
+          449.69941530254806
+        ],
+        "pos": [
+          -196.3578091393351,
+          -405.23433969129877,
+          1181.0048627435408
+        ],
+        "normal": [
+          0.16183804452746772,
+          0.3283498928355012,
+          -0.9305884134344463
+        ],
+        "eye": [
+          -6.988684361240375,
+          -419.1534102483375,
+          1177.6489813655924
+        ],
+        "range": 198.04090944964298,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 224,
+          "calls": 70,
+          "triangles": 169654
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 1223,
+        "clear": 490,
+        "peak": 228
+      },
+      "trialSignal": {
+        "changed": 1747,
+        "clear": 868,
+        "peak": 227
+      },
+      "change": {
+        "changed": 1618,
+        "clear": 795,
+        "peak": 221
+      }
+    },
+    {
+      "metres": 219.99,
+      "projection": {
+        "at": [
+          703.0619890072181,
+          367.78232371743826
+        ],
+        "end": [
+          703.9750316493008,
+          442.39599814925026
+        ],
+        "pos": [
+          -211.32809117456523,
+          -405.2705614396883,
+          1181.0996254731997
+        ],
+        "normal": [
+          0.17332820814747055,
+          0.3276999878683503,
+          -0.9287464940507015
+        ],
+        "eye": [
+          -6.988732531196682,
+          -419.15613617568556,
+          1177.6480320715189
+        ],
+        "range": 213.02882530399683,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 224,
+          "calls": 70,
+          "triangles": 169654
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 956,
+        "clear": 430,
+        "peak": 233
+      },
+      "trialSignal": {
+        "changed": 1734,
+        "clear": 936,
+        "peak": 226
+      },
+      "change": {
+        "changed": 1618,
+        "clear": 876,
+        "peak": 224
+      }
+    },
+    {
+      "metres": 220,
+      "projection": {
+        "at": [
+          703.0588680896847,
+          367.78155489929617
+        ],
+        "end": [
+          703.9718618980417,
+          442.3914793663051
+        ],
+        "pos": [
+          -211.33807857094732,
+          -405.2705854838797,
+          1181.0996886594123
+        ],
+        "normal": [
+          0.17333585034129695,
+          0.3276995403395785,
+          -0.9287452256930788
+        ],
+        "eye": [
+          -6.988732560016141,
+          -419.1561378676033,
+          1177.6480314823148
+        ],
+        "range": 213.03882401043688,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 192,
+          "calls": 70,
+          "triangles": 169638
+        },
+        {
+          "count": 48,
+          "calls": 70,
+          "triangles": 169566
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 955,
+        "clear": 433,
+        "peak": 233
+      },
+      "trialSignal": {
+        "changed": 1737,
+        "clear": 936,
+        "peak": 226
+      },
+      "change": {
+        "changed": 1624,
+        "clear": 871,
+        "peak": 224
+      }
+    },
+    {
+      "metres": 220.01,
+      "projection": {
+        "at": [
+          703.0557474800686,
+          367.7807861566863
+        ],
+        "end": [
+          703.9686924596998,
+          442.38696102021294
+        ],
+        "pos": [
+          -211.3480659680614,
+          -405.2706095279091,
+          1181.0997518455758
+        ],
+        "normal": [
+          0.1733434925038127,
+          0.32769909279229814,
+          -0.928743957282999
+        ],
+        "eye": [
+          -6.988732588831588,
+          -419.156139559364,
+          1177.6480308931655
+        ],
+        "range": 213.04882271699697,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 48,
+          "calls": 70,
+          "triangles": 169566
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 1757,
+        "clear": 937,
+        "peak": 227
+      },
+      "change": {
+        "changed": 1757,
+        "clear": 937,
+        "peak": 227
+      }
+    },
+    {
+      "metres": 290,
+      "projection": {
+        "at": [
+          686.8262499345935,
+          363.78400095045794
+        ],
+        "end": [
+          687.4875200367551,
+          418.7495635031133
+        ],
+        "pos": [
+          -281.2675199655037,
+          -405.43467226044277,
+          1181.5399222030626
+        ],
+        "normal": [
+          0.22599766264409302,
+          0.3241276401594131,
+          -0.9186219730466367
+        ],
+        "eye": [
+          -6.988866148717435,
+          -419.1650769354029,
+          1177.6449184851583
+        ],
+        "range": 283.03198992229306,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 0,
+          "calls": 69,
+          "triangles": 169542
+        },
+        {
+          "count": 48,
+          "calls": 70,
+          "triangles": 169566
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 967,
+        "clear": 521,
+        "peak": 225
+      },
+      "change": {
+        "changed": 967,
+        "clear": 521,
+        "peak": 225
+      }
+    },
+    {
+      "metres": 347,
+      "projection": {
+        "at": [
+          678.7119168873573,
+          361.80001544232823
+        ],
+        "end": [
+          679.2487276789902,
+          406.8026922107486
+        ],
+        "pos": [
+          -338.2352590978264,
+          -405.56144735295476,
+          1181.8931420020656
+        ],
+        "normal": [
+          0.2674848340984635,
+          0.32061202433338076,
+          -0.9086582379421698
+        ],
+        "eye": [
+          -6.988920123497287,
+          -419.1696566546318,
+          1177.6433236149485
+        ],
+        "range": 340.02848883964083,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 48,
+          "calls": 34,
+          "triangles": 17162
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 620,
+        "clear": 379,
+        "peak": 222
+      },
+      "change": {
+        "changed": 620,
+        "clear": 379,
+        "peak": 222
+      }
+    },
+    {
+      "metres": 370,
+      "projection": {
+        "at": [
+          676.1838725544792,
+          361.18820458438995
+        ],
+        "end": [
+          676.6820139895142,
+          403.05847181444864
+        ],
+        "pos": [
+          -361.2283178418548,
+          -405.61071087505815,
+          1182.0337201270147
+        ],
+        "normal": [
+          0.28382714070733106,
+          0.3190526203003661,
+          -0.9042386740664057
+        ],
+        "eye": [
+          -6.988935104064714,
+          -419.17110009626776,
+          1177.6428209417604
+        ],
+        "range": 363.02738538730233,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 48,
+          "calls": 34,
+          "triangles": 17162
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 617,
+        "clear": 325,
+        "peak": 222
+      },
+      "change": {
+        "changed": 617,
+        "clear": 325,
+        "peak": 222
+      }
+    },
+    {
+      "metres": 405,
+      "projection": {
+        "at": [
+          672.9159347821491,
+          360.4054565604103
+        ],
+        "end": [
+          673.3641147769151,
+          398.20116103804776
+        ],
+        "pos": [
+          -396.2241315361523,
+          -405.68348974971053,
+          1182.24502867682
+        ],
+        "normal": [
+          0.3082255189727948,
+          0.3165364205402972,
+          -0.8971074205051962
+        ],
+        "eye": [
+          -6.988953141077802,
+          -419.1729785051362,
+          1177.6421667928496
+        ],
+        "range": 398.0259494350984,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 48,
+          "calls": 34,
+          "triangles": 17162
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 153,
+        "clear": 83,
+        "peak": 199
+      },
+      "change": {
+        "changed": 153,
+        "clear": 83,
+        "peak": 199
+      }
+    },
+    {
+      "metres": 425,
+      "projection": {
+        "at": [
+          671.3022745889542,
+          360.023677391706
+        ],
+        "end": [
+          671.7257804134148,
+          395.7953110027479
+        ],
+        "pos": [
+          -416.22506356669845,
+          -405.7238630653224,
+          1182.3642047874953
+        ],
+        "normal": [
+          0.32190273685619203,
+          0.31502560678599667,
+          -0.8928255681114918
+        ],
+        "eye": [
+          -6.988961486916082,
+          -419.1739114730887,
+          1177.6418418902256
+        ],
+        "range": 418.0252362323175,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 48,
+          "calls": 34,
+          "triangles": 17162
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 66,
+        "clear": 25,
+        "peak": 145
+      },
+      "change": {
+        "changed": 66,
+        "clear": 25,
+        "peak": 145
+      }
+    },
+    {
+      "metres": 439.99,
+      "projection": {
+        "at": [
+          670.1937704684019,
+          359.7637936419016
+        ],
+        "end": [
+          670.6003196209722,
+          394.1397932849052
+        ],
+        "pos": [
+          -431.21728852835076,
+          -405.753533369711,
+          1182.4527164920662
+        ],
+        "normal": [
+          0.33202384727093265,
+          0.3138604472012553,
+          -0.8895233468133571
+        ],
+        "eye": [
+          -6.988967002708306,
+          -419.1745545437408,
+          1177.6416179432597
+        ],
+        "range": 433.0147446422319,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 48,
+          "calls": 34,
+          "triangles": 17162
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "change": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      }
+    },
+    {
+      "metres": 440,
+      "projection": {
+        "at": [
+          670.1930574452966,
+          359.76362718453936
+        ],
+        "end": [
+          670.5995956883673,
+          394.1387276780174
+        ],
+        "pos": [
+          -431.2272904405551,
+          -405.75355299327515,
+          1182.4527752991032
+        ],
+        "normal": [
+          0.33203056152541127,
+          0.31385966081549443,
+          -0.889521118088774
+        ],
+        "eye": [
+          -6.98896700619893,
+          -419.1745549579628,
+          1177.6416177990086
+        ],
+        "range": 433.02474432558375,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "change": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      }
+    },
+    {
+      "metres": 455,
+      "projection": {
+        "at": [
+          669.1605305402685,
+          359.52363815293535
+        ],
+        "end": [
+          669.5512666700274,
+          392.59466310887245
+        ],
+        "pos": [
+          -446.2307897529845,
+          -405.7827320237593,
+          1182.5406152839287
+        ],
+        "normal": [
+          0.342044845454766,
+          0.3126668016153845,
+          -0.8861403922999058
+        ],
+        "eye": [
+          -6.988971983325399,
+          -419.17515558692537,
+          1177.6414086322034
+        ],
+        "range": 448.0242851812055,
+        "fov": 34
+      },
+      "work": [
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        },
+        {
+          "count": 0,
+          "calls": 33,
+          "triangles": 17138
+        }
+      ],
+      "aa": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "stockSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "trialSignal": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      },
+      "change": {
+        "changed": 0,
+        "clear": 0,
+        "peak": 0
+      }
+    }
+  ],
+  "errors": []
+}

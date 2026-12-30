@@ -1,0 +1,115 @@
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -124,5 +124,8 @@
+         }
+         bool Unattended(Breach b)=>b.worker==0&&b.done==0&&!W.people.Exists(p=>p.walk==b.id);
+-        bool ReadyToPatch()=>H.job==0&&H.walk==0&&H.hp>0&&!H.exiled&&H.aboard==0&&!S.docked&&!S.Lost()&&Damage().Any(Unattended);
++        // R follows list order (leaks first), not the nearest socket or Triage's safety advice.
++        Breach RepairTarget(int id=0)=>Damage().FirstOrDefault(b=>(id==0||b.id==id)&&Unattended(b));
++        Breach ReadyRepair()=>H.job==0&&H.walk==0&&H.hp>0&&!H.exiled&&H.aboard==0&&!S.docked&&!S.Lost()?RepairTarget():null;
++        bool ReadyToPatch()=>ReadyRepair()!=null;
+         bool Spent()=>W.nodes.Exists(n=>n.id==locked&&n.cool>0);
+         void SelectOre()=>locked=Ore().FirstOrDefault()?.id??-1;
+@@ -262,5 +265,5 @@
+         void Repair(int id){
+             if(H.job!=0||H.walk!=0){game.Warn("Finish deploying or move to interrupt");return;}
+-            var b=Damage().FirstOrDefault(v=>(id==0||v.id==id)&&Unattended(v));
++            var b=RepairTarget(id);
+             if(b==null){game.Warn("No unattended damage");return;}
+             Do("patch",b.id,1);
+@@ -318,5 +321,19 @@
+                 }
+             }
+-            Fill(r,t);return r;
++            RepairGuide(r,t);Fill(r,t);return r;
++        }
++        void RepairGuide(Readout r,Ship t){
++            if(Pending||H.walk!=0||H.job!=0||H.aboard!=0||S.docked||S.mode==Mode.Surrendered||
++                H.room!=Room.Cabin&&H.room!=Room.Deck&&H.room!=Room.Underbelly||Terms(t)||Prize(t))return;
++            if(!W.holes.Exists(b=>b.ship==S.id))return;
++            if(Tab==4&&r.foe==0&&r.triage!="")r.advice=r.triage;
++            var route=RepairTarget();
++            var touch=W.Nearby(H,S);
++            var here=touch.type==Touch.Patch?W.holes.Find(b=>b.id==touch.slot):null;
++            if(here==null&&(route==null||r.foe!=0))return;
++            if(here!=null)r.useLabel=(H.room==Room.Cabin?"Seal ":"Patch ")+Triage.Label(W,here)+" here";
++            string local=r.useLabel==""?"WASD move":"E "+r.useLabel;
++            r.tip=local+(route==null?" · Crew en route":route==here?" · R routes here too":" · R route "+Triage.Label(W,route));
++            if(r.tip.Length<=58)r.tip+=route==null?" · H repairs":" · H choose";
+         }
+         string Deadline(Ship ship)=>Ceiling(Max(0,ship.termsUntil-W.frame)/30f)+" s";
+@@ -345,6 +362,6 @@
+             else if(H.room==Room.Market){r.primary="Trade";r.secondary="Return";r.secondaryKey="helm";r.tip="WASD • walk to a merchant, then choose an item";}
+             else if(H.room!=Room.Helm){
+-                bool ready=ReadyToPatch();r.primary=ready?"Repair":"Repairs";r.secondary="Refill suit";r.secondaryKey="cabin";
+-                r.tip="WASD move   ·   "+(ready?"R deploy":"H repairs")+"   ·   2 refill suit";
++                r.primary=ReadyToPatch()?"Route (R)":"Repairs";r.secondary="Refill suit";r.secondaryKey="cabin";
++                r.tip="WASD move   ·   H repairs   ·   2 refill suit";
+             }
+             else if(r.spent){r.primary=H.mine!=0?"Stop mining":"Next ore";r.secondary="Chart";r.secondaryKey="tab:1";r.tip="Deposit recharging   ·   N nearest ore   ·   P return to port";}
+@@ -388,5 +405,5 @@
+                 else {r.secondary="Crew";r.secondaryKey="tab:5";}
+             }
+-            if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+((b.install-W.frame)*World.Dt).ToString("0.0")+" s • hold still";}
++            if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+Clock((b.install-W.frame)*World.Dt)+" • hold still";}
+             else if(H.walk!=0)r.warning="Routing to breach • move to cancel";
+         }
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -52,14 +52,22 @@
+                 case 4:
+                     if(r.triage!="")r.Row("",r.triage);
+-                    if(ReadyToPatch())r.Row("repair","Deploy tool","R",1);
++                    var route=ReadyRepair();
++                    if(route!=null)r.Row("repair","Route "+Triage.Label(W,route),"R · first free",1);
+                     if(H.rank==2)r.Row("assist","Repair watch",S.hold?"Standby":"Auto");
+-                    r.Row("cabin","Refill at cabin","2");r.Row("deck","Outside / skin","3");r.Row("belly","Exposed keel","6");
+-                    r.Row("","3 S TO PLACE   /   15 S AUTONOMOUS");
++                    r.Row("cabin","Cabin · seal / refill","2");r.Row("deck","Deck · full patch","3");r.Row("belly","Keel · full patch","6");
++                    if(route!=null)r.Row("","E at socket · pick a row to route");
++                    r.Row("","ON SITE · 3s STILL + 15s ROBOT");
+                     if(!Damage().Any())r.Row("","NO DAMAGE REPORTED");
+                     foreach(var b in Damage()){
+-                        string info=b.worker!=0?"Placing "+Ceiling((b.install-W.frame)*World.Dt)+"s":b.done!=0?"Filling "+Ceiling((b.done-W.frame)*World.Dt)+"s":b.open?"Air leak":b.skin?"Outer skin":"Exposed";
+-                        bool free=Unattended(b);
+-                        if(!free&&b.worker==0&&b.done==0)info="Crew en route";
+-                        r.Row(free&&H.walk==0&&H.job==0&&H.aboard==0?"repair:"+b.id:"",Areas[(int)b.zone]+"  −"+Ceiling(b.loss),info,b.open?2:0);
++                        bool free=Unattended(b);string info;
++                        if(b.worker!=0)info=(b.worker==H.id?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
++                        else if(b.done!=0)info="Robot "+Triage.Seconds(b.done-W.frame);
++                        else if(!free)info=H.walk==b.id?"You en route":"Crew en route";
++                        else {
++                            info=b.open?"Air leak":b.skin?"Outer skin":"Exposed";
++                            var room=Triage.Access(S,H,b);
++                            if(route!=null)info+=" · "+(room==Room.Cabin?2:room==Room.Deck?3:6);
++                        }
++                        r.Row(free&&route!=null?"repair:"+b.id:"",Triage.Label(W,b),info,b.open?2:0);
+                     }
+                     break;
+--- a/Unity/Assets/Scripts/Session/Triage.cs
++++ b/Unity/Assets/Scripts/Session/Triage.cs
+@@ -31,8 +31,8 @@
+ 
+         static string Deadline(int ticks)=>ticks<0?"Reserve holds":"Reserve "+(ticks<Hz?"<1":(ticks/Hz).ToString())+"s";
+-        static string Seconds(int ticks)=>((Math.Max(1,ticks)+Hz-1)/Hz)+"s";
++        internal static string Seconds(int ticks)=>((Math.Max(1,ticks)+Hz-1)/Hz)+"s";
+         static string Name(Breach b)=>Instruments.Areas[(int)b.zone];
+ 
+-        static Room Access(Ship s,Hand h,Breach b){
++        internal static Room Access(Ship s,Hand h,Breach b){
+             if(World.Accessible(s,h,b))return h.room;
+             if(b.open&&(b.zone!=Area.Keel||s.crawl))return Room.Cabin;
+@@ -112,5 +112,5 @@
+         }
+ 
+-        static string Label(World w,Breach target){
++        internal static string Label(World w,Breach target){
+             // The panel keeps insertion order within each open/done group and
+             // rounds losses up. Identical rows need an ordinal, not a hidden ID.
+@@ -123,5 +123,5 @@
+             }
+             string part=Name(target)+(!target.open&&target.skin?" skin":"");
+-            return part+(points<1000?" −"+points:"")+(matches>1?" ("+index+"/"+matches+")":"");
++            return part+(points<1000?" −"+points:"")+(index>0&&matches>1?" ("+index+"/"+matches+")":"");
+         }
+ 

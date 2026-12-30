@@ -1,0 +1,66 @@
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -71,24 +71,44 @@
+                     break;
+                 case 4:
+                     if(r.triage!="")r.Row("",r.triage);
++                    // Leave room for the socket ordinal and hand in the narrow roster.
++                    const int shortSite=18;
+                     var route=ReadyRepair();
+-                    if(route!=null)r.Row("repair","Route "+Triage.Label(W,route),"R · first free",1);
++                    if(route!=null){
++                        var site=Triage.Label(W,route);
++                        r.Row("repair",(site.Length>shortSite?"To ":"Route ")+site,"R · first free",1);
++                    }
+                     if(H.rank==2)r.Row("assist","Repair watch",S.hold?"Standby":"Auto");
+                     r.Row("cabin","Cabin · seal / refill","2");r.Row("deck","Deck · full patch","3");r.Row("belly","Keel · full patch","6");
+                     if(route!=null)r.Row("","E at socket · pick a row to route");
+-                    r.Row("","ON SITE · 3s STILL + 15s ROBOT");
++                    r.Row("","3s + 15s ROBOT HANDS FREE");
+                     if(!Damage().Any())r.Row("","NO DAMAGE REPORTED");
+                     foreach(var b in Damage()){
+-                        bool free=Unattended(b);string info;
+-                        if(b.worker!=0)info=(b.worker==H.id?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
+-                        else if(b.done!=0)info="Robot "+Triage.Seconds(b.done-W.frame);
+-                        else if(!free)info=H.walk==b.id?"You en route":"Crew en route";
+-                        else {
++                        bool free=Unattended(b);string title=Triage.Label(W,b),info;
++                        if(b.worker!=0){
++                            if(title.Length>shortSite)title=title.Replace(" curtain","");
++                            title+=" "+Callsigns.Pirate(W.Player(b.worker),0);
++                            info=(b.worker==H.id?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
++                        }else if(b.done!=0){
++                            title+=" · Weaving";
++                            info="Robot "+Triage.Seconds(b.done-W.frame);
++                        }else if(!free){
++                            // A local E approach can overlap a routed hand until one reaches the socket.
++                            var walkers=W.people.FindAll(p=>p.walk==b.id);
++                            bool compact=title.Length>shortSite&&walkers.Count==1;
++                            info=H.walk==b.id?"You en route":"Crew en route";
++                            foreach(var p in walkers){
++                                string eta="~"+Triage.Seconds(Triage.WalkTicks(p,b,p.room));
++                                title+=(compact?" ":" · ")+Callsigns.Pirate(p,0);
++                                if(compact)info=(p==H?"You walk ":"Crew walk ")+eta;
++                                else title+=" "+eta;
++                            }
++                        }else {
+                             info=b.open?"Air leak":b.skin?"Outer skin":"Exposed";
+                             var room=Triage.Access(S,H,b);
+                             if(route!=null)info+=" · "+(room==Room.Cabin?2:room==Room.Deck?3:6);
+                         }
+-                        r.Row(free&&route!=null?"repair:"+b.id:"",Triage.Label(W,b),info,b.open?2:0);
++                        r.Row(free&&route!=null?"repair:"+b.id:"",title,info,b.open?2:0);
+                     }
+                     break;
+                 case 5:Crew(r,t);break;
+--- a/Unity/Assets/Scripts/Session/Triage.cs
++++ b/Unity/Assets/Scripts/Session/Triage.cs
+@@ -47,7 +47,7 @@
+ 
+         // Act("patch") takes the first step immediately; an existing walk resumes
+         // next tick. Placement starts strictly inside 1.1 m (not E's 1.7 m).
+-        static int WalkTicks(Hand h,Breach b,Room room){
++        internal static int WalkTicks(Hand h,Breach b,Room room){
+             float gap=Distance(h,b,room)-1.1f;
+             int steps=gap<0?0:1+(int)Math.Floor(gap/(6*World.Dt));
+             return steps+(h.walk==b.id?1:0);

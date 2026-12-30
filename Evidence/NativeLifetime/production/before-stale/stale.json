@@ -1,0 +1,154 @@
+{
+  "scenario": "stale",
+  "clean": false,
+  "unowned": 4,
+  "errors": [
+    "SCF late mesh: Use after release 94 / Mesh FleetMesh.cs:190 / Curtain_WingAftStarboard",
+    "SCF paint: Use after release 511 / Material FleetMesh.cs:155 / Fleet/02_Canvas_12",
+    "SCF bitmap: Dead texture on 951 / Material FleetMesh.cs:155 / Fleet/02_Canvas_12",
+    "SCF finish: Use after release 1399 / Material Finish.cs:54 / Solar / metal",
+    "HBR first finish: Cache ownership drift",
+    "HBR first finish: residual handles after reset 1",
+    "HBR last finish: Dead material on Market",
+    "HBR last finish: residual handles after reset 1",
+    "Signs first finish: Cache ownership drift",
+    "Signs first finish: residual handles after reset 2",
+    "Signs last finish: Dead material on Moonside trade seals",
+    "Signs last finish: residual handles after reset 2",
+    "Enamel: Cache ownership drift",
+    "Enamel: residual handles after reset 4",
+    "Enamel row: Dead texture on 1805 / Material Livery.cs:98 / Signal enamel",
+    "Enamel row: residual handles after reset 4",
+    "Shared growth bands: Dead texture on 1834 / Material Lodes.cs:66 / ",
+    "Shared growth bands: residual handles after reset 4"
+  ],
+  "rejections": 0,
+  "details": [],
+  "allocated": {},
+  "cache": {},
+  "calls": {
+    "frames": 30,
+    "highIncludingBorrowed": 294,
+    "direct": 333,
+    "cascaded": 1476,
+    "duplicateRoots": 0,
+    "duplicateAssets": 1,
+    "created": 1813,
+    "retired": 1809,
+    "borrowed": 34,
+    "sites": [
+      {
+        "site": "GameObject",
+        "created": 408,
+        "retired": 408,
+        "live": 0,
+        "peak": 54
+      },
+      {
+        "site": "Material Finish.cs:54",
+        "created": 96,
+        "retired": 96,
+        "live": 0,
+        "peak": 14
+      },
+      {
+        "site": "Material FleetMesh.cs:155",
+        "created": 12,
+        "retired": 12,
+        "live": 0,
+        "peak": 3
+      },
+      {
+        "site": "Material Livery.cs:98",
+        "created": 3,
+        "retired": 3,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Lodes.cs:66",
+        "created": 2,
+        "retired": 2,
+        "live": 0,
+        "peak": 2
+      },
+      {
+        "site": "Mesh FleetMesh.cs:190",
+        "created": 184,
+        "retired": 184,
+        "live": 0,
+        "peak": 46
+      },
+      {
+        "site": "Mesh Harbor.cs:99",
+        "created": 3,
+        "retired": 2,
+        "live": 1,
+        "peak": 2
+      },
+      {
+        "site": "Mesh Livery.cs:133",
+        "created": 2,
+        "retired": 2,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Lodes.cs:119",
+        "created": 2,
+        "retired": 2,
+        "live": 0,
+        "peak": 2
+      },
+      {
+        "site": "Mesh StallSigns.cs:57",
+        "created": 3,
+        "retired": 2,
+        "live": 1,
+        "peak": 2
+      },
+      {
+        "site": "MeshFilter",
+        "created": 336,
+        "retired": 336,
+        "live": 0,
+        "peak": 46
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 335,
+        "retired": 335,
+        "live": 0,
+        "peak": 46
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:149",
+        "created": 12,
+        "retired": 12,
+        "live": 0,
+        "peak": 3
+      },
+      {
+        "site": "Texture2D Livery.cs:91",
+        "created": 6,
+        "retired": 4,
+        "live": 2,
+        "peak": 4
+      },
+      {
+        "site": "Texture2D Lodes.cs:57",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Transform",
+        "created": 408,
+        "retired": 408,
+        "live": 0,
+        "peak": 54
+      }
+    ]
+  }
+}

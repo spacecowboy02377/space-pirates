@@ -1,0 +1,5 @@
+DOTNET_CLI_TELEMETRY_OPTOUT=1 DOTNET_CLI_WORKLOAD_UPDATE_NOTIFY_DISABLE=1 dotnet run --project Tests/TradeAudit -c Release --artifacts-path 'D:/space pirates/Evidence/ArcSafety/.runs/r01/before-TradeAudit' -p:UseSharedCompilation=false -p:NuGetAudit=false -- spotter-cannot-instantly-dock flagship-cannot-dock-behind-escort-fire
+FAIL spotter-cannot-instantly-dock: rival marked for 14s, marking ship lock=0.0, docked same tick=True
+FAIL flagship-cannot-dock-behind-escort-fire: captain ordered fire: escort lock=32.0, victim lock=32.0, flagship lock=0.0, docked=True
+2 cases: 0 passed, 2 failed, 0 errors
+exit 1

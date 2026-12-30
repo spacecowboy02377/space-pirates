@@ -1,0 +1,344 @@
+{
+  "bridge": "cf6a18667c811f09a1d3c1fb46ec30dee0d598b620579d0b0ab76ed4dca00118",
+  "direct": "2f9db5a9823753341b8309857d8f13d39e8f8cfbd087d8787d6be2a045b1ef0b",
+  "offline": "99dd02d50e37496c7b7a3f3b218fe69b061c7053616a8f532ad4138035b14a56",
+  "script": "d0d86d188d5b3cf785889cde926c0337c71735eea40ba66631f9d0cdd3e8a6b8",
+  "total": 67,
+  "suites": [
+    {
+      "suite": "recovery",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [
+        [
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.2
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 14.8
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 14.8
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.2
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 14.8
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 14.5
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.8
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.3
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.3
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.9
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.2
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.6
+          }
+        ]
+      ],
+      "checks": [
+        "PASS transport reset clears movement and tab, retains bank",
+        "PASS stop while paused resets keys and pause on same socket",
+        "PASS normal WebSocket close acknowledged",
+        "PASS normal HTTP and socket reload allows fresh flight",
+        "PASS immediate eighth-slot reuse without retry",
+        "PASS all eight slots reusable after churn",
+        "PASS forced player exit drops live sockets",
+        "PASS stale same-design dock cannot erase a committed suit",
+        "PASS second purchase cannot undo a suit on an existing save",
+        "PASS shipwright upgrade survives crash and does not cross designs",
+        "PASS crash reload retains suit and contract but resets hold, progress, pose and keys",
+        "PASS consumable reset; pressure suit remains functional",
+        "PASS forced player exit drops live sockets",
+        "PASS docked sale and contract payout persist exactly once"
+      ],
+      "started": [
+        35560,
+        49772,
+        59672
+      ],
+      "exited": [
+        35560,
+        49772,
+        59672
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "repro",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [
+        [
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 27.7
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.8
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.5
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.2
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.8
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 16.0
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 14.7
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.7
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.1
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 14.7
+          },
+          {
+            "drop": "RST",
+            "refused": 0,
+            "ms": 15.8
+          },
+          {
+            "drop": "close",
+            "refused": 0,
+            "ms": 15.8
+          }
+        ]
+      ],
+      "checks": [
+        "PASS 05: suit survives second tab",
+        "PASS 10: suit survives second tab",
+        "PASS close 1000 acknowledged",
+        "PASS close 1001 acknowledged",
+        "PASS forced player exit drops live sockets",
+        "PASS 05: suit survives forced restart",
+        "PASS 10: suit survives forced restart",
+        "PASS immediate eighth-slot reuse without retry",
+        "PASS all eight slots reusable after churn"
+      ],
+      "started": [
+        1288,
+        60940
+      ],
+      "exited": [
+        1288,
+        60940
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "transport",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [],
+      "checks": [
+        "PASS concurrent upgrades respect eight-tab limit",
+        "PASS parallel close echoes code and reason",
+        "PASS purchase sent immediately before close is banked before acknowledgement",
+        "PASS existing Flight loopback contract"
+      ],
+      "started": [
+        50272
+      ],
+      "exited": [
+        50272
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "leases",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [],
+      "checks": [
+        "PASS simultaneous starts: one owner, seven explicit refusals",
+        "PASS pause retains lease even against a retry",
+        "PASS other hull saves while original remains paused in space",
+        "PASS independent process cannot bypass lease with fresh",
+        "PASS killed owner releases lease with purchase intact",
+        "PASS start on another hull releases prior lease",
+        "PASS acknowledged close releases design for immediate reuse"
+      ],
+      "started": [
+        29764,
+        64368
+      ],
+      "exited": [
+        29764,
+        64368
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "storage",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [],
+      "checks": [
+        "PASS first dock seeds a fallback",
+        "PASS purchase rotates the prior dock",
+        "PASS forced exit keeps last distinct purchase in backup",
+        "PASS restart recovers and repairs truncated ledger; first HUD paint reports backup",
+        "PASS compatible BOM ledger left byte-for-byte intact; missing backup seeded",
+        "PASS compatible BOM ledger left byte-for-byte intact; corrupt backup seeded",
+        "PASS missing primary recovers same hull only",
+        "PASS wrong design primary recovers same hull only",
+        "PASS incomplete primary recovers same hull only",
+        "PASS invalid UTF-8 primary recovers same hull only",
+        "PASS out-of-range primary recovers same hull only",
+        "PASS null primary recovers same hull only",
+        "PASS no usable copy: refuse without changing files (fresh=False)",
+        "PASS no usable copy: refuse without changing files (fresh=True)",
+        "PASS no usable copy: refuse without changing files (fresh=False)",
+        "PASS no usable copy: refuse without changing files (fresh=True)",
+        "PASS no usable copy: refuse without changing files (fresh=False)",
+        "PASS no usable copy: refuse without changing files (fresh=True)",
+        "PASS no usable copy: refuse without changing files (fresh=False)",
+        "PASS no usable copy: refuse without changing files (fresh=True)",
+        "PASS failed start leaves slot usable after manual repair"
+      ],
+      "started": [
+        50508,
+        51960
+      ],
+      "exited": [
+        50508,
+        51960
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "io",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [],
+      "checks": [
+        "PASS blocked replace reports failure without damaging either copy",
+        "PASS failed write does not suppress a retry",
+        "PASS unrecoverable mid-run damage is not overwritten",
+        "PASS a different externally restored ledger is not clobbered",
+        "PASS restoring the original copies allows retry without duplicate charges"
+      ],
+      "started": [
+        57200
+      ],
+      "exited": [
+        57200
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "multiplayer",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [],
+      "checks": [
+        "PASS private multiplayer joins on occupied solo design with independent loadout",
+        "PASS solo guide enabled only in solo Instruments",
+        "PASS multiplayer shopping leaves solo primary and backup untouched",
+        "PASS leaving multiplayer does not release the solo owner"
+      ],
+      "started": [
+        4512,
+        64012
+      ],
+      "exited": [
+        4512,
+        64012
+      ],
+      "exit_code": 0
+    },
+    {
+      "suite": "upgrade",
+      "passed": true,
+      "completed": true,
+      "failures": [],
+      "churn": [],
+      "checks": [
+        "PASS post-crash upgrade reads unmodified old player ledger",
+        "PASS first unchanged dock seeds legacy fallback",
+        "PASS new purchase extends old loadout, keeping original in .bak"
+      ],
+      "started": [
+        14356,
+        56600
+      ],
+      "exited": [
+        14356,
+        56600
+      ],
+      "exit_code": 0
+    }
+  ]
+}
