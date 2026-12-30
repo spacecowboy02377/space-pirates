@@ -1,0 +1,357 @@
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -5,6 +5,7 @@
+ import {attachCrest} from './heraldry.js';
+ import {CanvasWind} from './canvas-wind.js';
+ import {WreckWitness} from './wreckage.js';
++import {Riven} from './riven.js';
+ const names=['Bow','Hull','Stern','Keel','Drive','ForeSail','AftSail'];
+ const white=new T.Color(0xfff6d5),ember=new T.Color(0xff732f),cyan=new T.Color(0x65fff3);
+ function perforate(mat,centers){
+@@ -70,6 +71,7 @@
+   if(this.wake)this.wake.mount(hull);else this.wake=new IonWake(hull,this.s);
+  }
+  unrig(){
++  this.riven?.dispose();this.riven=null;
+   this.canvasWind?.dispose();this.damage.dispose();this.crest?.dispose();this.model.removeFromParent();
+  }
+  snap(s){
+@@ -83,6 +85,7 @@
+   const extra=Math.max(0,Math.min(.09,(performance.now()-this.prev)/1000));
+   root.position.lerp(this.next.clone().addScaledVector(point(a.v),extra),alpha);root.quaternion.slerp(this.rotation,alpha);
+   root.visible=!hidden&&(!lost||a.wreck>0);
++  if(this.riven&&(!root.visible||a.mode!==3||a.wreck>=30)){this.riven.dispose();this.riven=null;}
+   if(!root.visible){
+    if(lost&&(this.canvasWind?.panels.length||a.wreck<=0&&this.damage.rev))this.dress(cloth,Infinity,dt);
+    return;
+@@ -97,6 +100,7 @@
+   if(center)root.worldToLocal(this.model.position.set(-center.x,center.y,center.z));
+   else this.model.position.setScalar(0);
+   const split=a.mode===3?Math.min(11,30-a.wreck):0;
++  if(split>0&&!this.distant)this.riven??=new Riven(this.sections,this.design);
+   for(let k=0;k<this.sections.length;k++){
+    const part=this.sections[k];if(!part)continue;part.visible=!overhead||k<5;
+    const [pos,rot]=this.start[k];part.position.copy(pos);part.quaternion.copy(rot);
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -13,6 +13,7 @@
+             bool distant;
+             SailDamage tears;
+             CanvasWind canvasWind;
++            Riven riven;
+             readonly Wreckage.Witness witness;
+             public Vector3 Wound(Breach b){
+                 var p=tears.Point(b);
+@@ -37,6 +38,7 @@
+                 vessel.transform.SetParent(root,false);
+                 if(model!=null){
+                     wake.Rebind(vessel.transform);canvasWind?.Dispose();tears.Dispose();
++                    riven?.Dispose();riven=null;
+                     model.gameObject.SetActive(false);Obj.Destroy(model.gameObject);
+                 }
+                 distant=far;model=vessel.transform;
+@@ -51,6 +53,7 @@
+                 var center=witness.Sample(w,s,dt);
+                 var cloth=s.Lost()?witness.cuts??w:w;
+                 Pose(root,s,dt);root.gameObject.SetActive(!hidden&&(!s.Lost()||s.wreck>0));
++                if(riven!=null&&(!root.gameObject.activeSelf||s.mode!=Mode.Split||s.wreck>=30)){riven.Dispose();riven=null;}
+                 if(!root.gameObject.activeSelf&&!s.Lost())return;
+                 bool far=eye>(distant?225:290);
+                 if(root.gameObject.activeSelf&&far!=distant)Rig(far);
+@@ -61,6 +64,7 @@
+                 else tears.Apply(cloth,s.id);
+                 if(!root.gameObject.activeSelf)return;
+                 float split=s.mode==Mode.Split?Min(8,30-s.wreck):0;
++                if(split>0&&!distant)riven??=new Riven(pieces,design);
+                 for(int i=0;i<7;i++){
+                     var p=pieces[i];if(p==null)continue;
+                     float sail=i<5||s.mode!=Mode.Split?0:Sin(w.Time()*1.8f+i)*.8f+s.pitch*2;
+@@ -70,7 +74,7 @@
+                 }
+                 wake.Draw(s,dt);
+             }
+-            public void Dispose(){wake.Dispose();canvasWind?.Dispose();tears.Dispose();if(root!=null){root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}}
++            public void Dispose(){riven?.Dispose();riven=null;wake.Dispose();canvasWind?.Dispose();tears.Dispose();if(root!=null){root.gameObject.SetActive(false);Obj.Destroy(root.gameObject);}}
+         }
+         GameObject droneTemplate;
+         void Impacts(World world,Ship s,bool inside,bool port){
+diff --git a/Playtest/src/riven.js b/Playtest/src/riven.js
+new file mode 100644
+--- /dev/null
++++ b/Playtest/src/riven.js
+@@ -0,0 +1,130 @@
++import * as T from 'three';
++
++// Static close wrecks only. Shipyard closes each joint with iron 2 mm inside
++// the shell. Sink those isolated faces, leaving the original outline in place.
++const at=(x,y,z)=>new T.Vector3(x,y,z),ink=[
++  0,0,1, 1,1,3, 3,4,7, 6,8,14, 12,16,25, 26,34,49, 54,68,84, 114,134,148,
++  3,1,1, 10,3,2, 23,7,3, 55,19,6, 94,40,10, 165,79,25, 237,139,56, 255,225,151
++];
++function paint(){
++ const rgba=new Uint8Array(64);
++ for(let i=0;i<16;i++)rgba.set([...ink.slice(i*3,i*3+3),255],4*i);
++ const map=new T.DataTexture(rgba,16,1);map.magFilter=map.minFilter=T.LinearFilter;map.needsUpdate=true;
++ const mat=new T.MeshBasicMaterial({map});mat.color.setScalar(1.6);return mat;
++}
++class Frame {
++ constructor(){this.p=[];this.uv=[];this.idx=[];}
++ quad(a,b,c,d,u,v){
++  const i=this.p.length/3;
++  // Reflect Unity's X and winding once at upload.
++  for(const p of [a,b,c,d])this.p.push(-p.x,p.y,p.z);
++  for(const k of [u,u,v,v])this.uv.push((k+.5)/16,.5);
++  if(this.n>0)this.idx.push(i,i+2,i+1,i,i+3,i+2);else this.idx.push(i,i+1,i+2,i,i+2,i+3);
++ }
++ // Buckled flanges, recessed webs and a sheared end. The web projects
++ // behind the rim, so an oblique view sees thickness rather than a decal.
++ member(a,b,w,copper=false){
++  const edge=at(a.y-b.y,b.x-a.x,0).normalize().multiplyScalar(w),back=at(0,0,-this.n*w);
++  const shear=b.clone().sub(a).normalize().multiplyScalar(copper?0:w*.78*Math.sin(8*b.y+6*b.x));
++  const p=a.clone().sub(edge),q=b.clone().sub(edge).add(shear),r=b.clone().add(edge).sub(shear),s=a.clone().add(edge);
++  const u=p.clone().lerp(s,.21).addScaledVector(back,-.22),v=q.clone().lerp(r,.21).addScaledVector(back,-.22);
++  const x=q.clone().lerp(p,.09),y=v.clone().lerp(u,.13),z=r.clone().lerp(s,.06);
++  this.quad(p,x,y,u,copper?10:1,copper?13:5.8);
++  this.quad(u,y,z,s,copper?12:3.7,copper?9:1);
++  this.quad(x,q,v,y,copper?11:9,copper?14:12.4);
++  this.quad(y,v,r,z,copper?13:11,copper?10:8);
++  const l=p.clone().add(back),m=q.clone().add(back),j=r.clone().add(back),k=s.clone().add(back);
++  this.quad(l,m,q,p,0,2);this.quad(s,r,j,k,2,0);
++  this.quad(q,m,j,r,11,9);
++ }
++ frames(z,n,seed,beam,rim){
++  const p=(x,y,d)=>at(x,y,z-n*d);
++  // Seat each frame on the closest actual web, not a nominal hull width.
++  const seat=([x,y,d])=>{
++   let best,score=Infinity;
++   for(const [,,,lip,end] of rim){
++    const a=lip.clone().lerp(end,(z-n*d-lip.z)/(end.z-lip.z)),e=(a.x-x)**2+(a.y-y)**2;
++    if(e<score){score=e;best=a;}
++   }
++   return at(best.x*1.037,(best.y+1)*1.037-1,best.z);
++  };
++  const cut=(a,b,w,c=false)=>this.member(seat(a),p(...b),w,c);
++  // Deep transverse girders, broken knee braces, then the hanging ribs.
++  for(const k of [-1,1]){
++   cut([k*beam*.76,.54,1.21],[k*.32,.44+.23*k,1.19],.16);
++   cut([k*beam*.58,-2.33,1.19],[k*.53,-2.22,1.05],.14);
++   cut([k*beam*.53,-2.25,1.02],[k*.96,-.95+.43*k,.95],.105);
++  }
++  for(let i=-2;i<=2;i++){
++   const x=i*.264*beam,t=seed+i*5.05,s=Math.sin(t),j=.52*Math.cos(t),gap=-.88+.48*s;
++   cut([x,1.55,.75],[x+j,gap+.26,.53+.18*s],.14+.034*s);
++   cut([x*.83,-3.32+.22*Math.abs(i),.8],[x-j*.83,gap-.36,.62-.19*s],.128-.036*s);
++  }
++  // Two ruptured copper feeds. Keep the broken tips uneven, not a grille.
++  for(const k of [-1,1]){
++   const a=[k*1.95,.02-.4*k,.41],b=[k*.94,-.46-.38*k,.38];
++   cut([k*beam*.78,.34-.4*k,.46],a,.064,true);
++   this.member(p(...a).lerp(p(...b),-.04),p(...b),.064,true);
++   this.member(p(...b).lerp(p(...a),.04),p(k*.42+.2*Math.sin(seed),-1.15-.55*k,.29),.056,true);
++  }
++ }
++ face(pos,z,n,seed){
++  this.n=n;const rows=new Map(),cap=[];
++  for(let i=0;i<pos.count;i++)if(Math.abs(pos.getZ(i)-(z-n*.002))<1e-6){
++   cap.push(i);if(pos.getX(i)>0)rows.set(pos.getY(i),pos.getX(i));
++  }
++  // A future non-Shipyard model should retain its original cap.
++  if(rows.size<3||cap.length!==8*(rows.size-1))return;
++  const ring=[...rows].sort(([a],[b])=>a-b).map(([y,x])=>at(x,y,0));
++  ring.push(...ring.slice().reverse().map(p=>at(-p.x,p.y,0)));
++  const pt=(p,r,d)=>at(p.x*r,(p.y+1)*r-1,z-n*d);
++  for(const i of cap)pos.setXYZ(i,pos.getX(i)*.61,(pos.getY(i)+1)*.61-1,z-n*1.64);
++  const rim=[];
++  for(let i=0;i<ring.length;i++){
++   const a=ring[i],b=ring[(i+1)%ring.length],steps=2*Math.ceil(a.distanceTo(b)/1.48);
++   for(let j=0;j<steps;j++){
++    const p=a.clone().lerp(b,j/steps),t=seed+rim.length*2.39996;
++    const r=.775+.085*Math.sin(t*1.49)+.057*Math.cos(t*.62),depth=.155+.105*Math.cos(t*4.7);
++    rim.push([pt(p,1,.002),pt(p,r+.033,depth),pt(p,r,depth+.016),pt(p,r,depth+.17),pt(p,.61,1.64)]);
++   }
++  }
++  for(let i=0;i<rim.length;i++){
++   const a=rim[i],b=rim[(i+1)%rim.length],t=seed+i*4.32,q=.5+.5*Math.sin(t),hot=8.3+6*q*q;
++   this.quad(a[0],b[0],b[1],a[1],1.4+q*1.96,1);
++   this.quad(a[1],b[1],b[2],a[2],8,hot);
++   this.quad(a[2],b[2],b[3],a[3],hot,9);
++   this.quad(a[3],b[3],b[4],a[4],1+q*2,0);
++  }
++  this.frames(z,n,seed,Math.max(...rows.values()),rim);
++ }
++ mesh(){
++  const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(this.p,3));
++  g.setAttribute('uv',new T.Float32BufferAttribute(this.uv,2));g.setIndex(this.idx);return g;
++ }
++}
++export class Riven {
++ constructor(parts,design){
++  this.owned=[];
++  for(let i=0;i<3;i++){
++   const part=parts[i],iron=part?.getObjectByName(part.name+'_iron');if(!iron)continue;
++   const clean=iron.geometry,back=new T.BufferGeometry(),frame=new Frame();
++   back.setAttribute('position',clean.attributes.position.clone());
++   if(i!==2)frame.face(back.attributes.position,7,i===0?-1:1,design+13*i);
++   if(i!==0)frame.face(back.attributes.position,-7,i===2?1:-1,design+13*i+5);
++   if(!frame.p.length){back.dispose();continue;}
++   back.setIndex(clean.index);
++   for(const [key,a] of Object.entries(clean.attributes))if(key!=='position')back.setAttribute(key,a);
++   const ribs=new T.Mesh(frame.mesh(),this.mat??=paint());ribs.name='Riven';
++   this.owned.push({iron,clean,back,ribs});iron.geometry=back;part.add(ribs);
++  }
++ }
++ dispose(){
++  for(const {iron,clean,back,ribs} of this.owned){
++   iron.geometry=clean;
++   // Three deletes every attached buffer on disposal. Return borrowed attributes first.
++   back.setIndex(null);for(const key in clean.attributes)if(key!=='position')back.deleteAttribute(key);
++   back.dispose();ribs.removeFromParent();ribs.geometry.dispose();
++  }
++  this.mat?.map.dispose();this.mat?.dispose();
++ }
++}
+diff --git a/Unity/Assets/Scripts/Client/Riven.cs b/Unity/Assets/Scripts/Client/Riven.cs
+new file mode 100644
+--- /dev/null
++++ b/Unity/Assets/Scripts/Client/Riven.cs
+@@ -0,0 +1,140 @@
++using System;
++using System.Collections.Generic;
++using UnityEngine;
++using UnityEngine.Rendering;
++using UnityEngine.Rendering.HighDefinition;
++using Obj=UnityEngine.Object;
++using static System.MathF;
++namespace Solar {
++    // Static close wrecks only. Sink the isolated iron faces 2 mm inside each
++    // joint. All new geometry lies behind the actual Shipyard section outline.
++    sealed class Riven : IDisposable {
++        static readonly byte[] Ink={
++            0,0,1, 1,1,3, 3,4,7, 6,8,14, 12,16,25, 26,34,49, 54,68,84, 114,134,148,
++            3,1,1, 10,3,2, 23,7,3, 55,19,6, 94,40,10, 165,79,25, 237,139,56, 255,225,151
++        };
++        Texture2D map;Material mat;
++        void Paint(){
++            var data=new Color32[16];
++            for(int i=0;i<16;i++)data[i]=new Color32(Ink[i*3],Ink[i*3+1],Ink[i*3+2],255);
++            map=new Texture2D(16,1,TextureFormat.RGBA32,false,true);
++            map.filterMode=FilterMode.Bilinear;map.wrapMode=TextureWrapMode.Clamp;
++            map.SetPixels32(data);map.Apply(false,true);
++            mat=new Material(Resources.Load<Material>("SolarRendering/UnlitEmissive"));
++            mat.SetColor("_UnlitColor",Color.black);mat.SetTexture("_EmissiveColorMap",map);
++            HDMaterial.SetEmissiveColor(mat,Color.white*1.6f);mat.SetFloat("_EmissiveExposureWeight",0);HDMaterial.ValidateMaterial(mat);
++        }
++        sealed class Frame {
++            internal readonly List<Vector3> p=new List<Vector3>();
++            readonly List<Vector2> uv=new List<Vector2>();
++            readonly List<int> idx=new List<int>();int normal;
++            void Quad(Vector3 a,Vector3 b,Vector3 c,Vector3 d,float u,float v){
++                int i=p.Count;p.Add(a);p.Add(b);p.Add(c);p.Add(d);
++                var s=new Vector2((u+.5f)/16,.5f);var t=new Vector2((v+.5f)/16,.5f);uv.Add(s);uv.Add(s);uv.Add(t);uv.Add(t);
++                int l=normal>0?1:3;idx.Add(i);idx.Add(i+l);idx.Add(i+2);idx.Add(i);idx.Add(i+2);idx.Add(i+4-l);
++            }
++            void Member(Vector3 a,Vector3 b,float w,bool copper){
++                var edge=new Vector3(a.y-b.y,b.x-a.x,0).normalized*w;var back=new Vector3(0,0,-normal*w);
++                var shear=(b-a).normalized*(copper?0:w*.78f*Sin(8*b.y+6*b.x));
++                var l=a-edge;var q=b-edge+shear;var r=b+edge-shear;var s=a+edge;
++                var u=l+(s-l)*.21f-back*.22f;var v=q+(r-q)*.21f-back*.22f;
++                var x=q+(l-q)*.09f;var y=v+(u-v)*.13f;var z=r+(s-r)*.06f;
++                Quad(l,x,y,u,copper?10:1,copper?13:5.8f);
++                Quad(u,y,z,s,copper?12:3.7f,copper?9:1);
++                Quad(x,q,v,y,copper?11:9,copper?14:12.4f);
++                Quad(y,v,r,z,copper?13:11,copper?10:8);
++                Quad(l+back,q+back,q,l,0,2);Quad(s,r,r+back,s+back,2,0);
++                Quad(q,q+back,r+back,r,11,9);
++            }
++            void Frames(int z,int n,int seed,float beam,List<(Vector3 root,Vector3 line,Vector3 cut,Vector3 lip,Vector3 back)> rim){
++                Vector3 P(float x,float y,float d)=>new Vector3(x,y,z-n*d);
++                // Seat the sheared beams on the actual inner webs, not a nominal hull width.
++                Vector3 Seat(float x,float y,float d){
++                    var best=Vector3.zero;float score=float.PositiveInfinity;
++                    foreach(var row in rim){
++                        var a=row.lip+(row.back-row.lip)*((z-n*d-row.lip.z)/(row.back.z-row.lip.z));
++                        float e=(a.x-x)*(a.x-x)+(a.y-y)*(a.y-y);
++                        if(e<score){score=e;best=a;}
++                    }
++                    return new Vector3(best.x*1.037f,(best.y+1)*1.037f-1,best.z);
++                }
++                for(int k=-1;k<=1;k+=2){
++                    Member(Seat(k*beam*.76f,.54f,1.21f),P(k*.32f,.44f+.23f*k,1.19f),.16f,false);
++                    Member(Seat(k*beam*.58f,-2.33f,1.19f),P(k*.53f,-2.22f,1.05f),.14f,false);
++                    Member(Seat(k*beam*.53f,-2.25f,1.02f),P(k*.96f,-.95f+.43f*k,.95f),.105f,false);
++                }
++                for(int i=-2;i<=2;i++){
++                    float x=i*.264f*beam,t=seed+i*5.05f,s=Sin(t),j=.52f*Cos(t),gap=-.88f+.48f*s;
++                    Member(Seat(x,1.55f,.75f),P(x+j,gap+.26f,.53f+.18f*s),.14f+.034f*s,false);
++                    Member(Seat(x*.83f,-3.32f+.22f*Abs(i),.8f),P(x-j*.83f,gap-.36f,.62f-.19f*s),.128f-.036f*s,false);
++                }
++                for(int k=-1;k<=1;k+=2){
++                    var a=P(k*1.95f,.02f-.4f*k,.41f);var b=P(k*.94f,-.46f-.38f*k,.38f);
++                    Member(Seat(k*beam*.78f,.34f-.4f*k,.46f),a,.064f,true);
++                    Member(a-(b-a)*.04f,b,.064f,true);
++                    Member(b+(a-b)*.04f,P(k*.42f+.2f*Sin(seed),-1.15f-.55f*k,.29f),.056f,true);
++                }
++            }
++            internal void Face(Vector3[] pos,int z,int n,int seed){
++                normal=n;var rows=new SortedDictionary<float,float>();var cap=new List<int>();
++                for(int i=0;i<pos.Length;i++)if(Abs(pos[i].z-(z-n*.002f))<1e-6f){
++                    cap.Add(i);if(pos[i].x>0)rows[pos[i].y]=pos[i].x;
++                }
++                if(rows.Count<3||cap.Count!=8*(rows.Count-1))return;
++                var ring=new List<Vector3>();foreach(var row in rows)ring.Add(new Vector3(row.Value,row.Key,0));
++                for(int i=ring.Count-1;i>=0;i--)ring.Add(new Vector3(-ring[i].x,ring[i].y,0));
++                Vector3 At(Vector3 a,float r,float d)=>new Vector3(a.x*r,(a.y+1)*r-1,z-n*d);
++                foreach(int i in cap)pos[i]=At(pos[i],.61f,1.64f);
++                var rim=new List<(Vector3 root,Vector3 line,Vector3 cut,Vector3 lip,Vector3 back)>();
++                for(int i=0;i<ring.Count;i++){
++                    var a=ring[i];var b=ring[(i+1)%ring.Count];int steps=2*(int)Ceiling((a-b).magnitude/1.48f);
++                    for(int j=0;j<steps;j++){
++                        var x=a+(b-a)*((float)j/steps);float t=seed+rim.Count*2.39996f;
++                        float r=.775f+.085f*Sin(t*1.49f)+.057f*Cos(t*.62f),depth=.155f+.105f*Cos(t*4.7f);
++                        rim.Add((At(x,1,.002f),At(x,r+.033f,depth),At(x,r,depth+.016f),At(x,r,depth+.17f),At(x,.61f,1.64f)));
++                    }
++                }
++                for(int i=0;i<rim.Count;i++){
++                    var a=rim[i];var b=rim[(i+1)%rim.Count];float t=seed+i*4.32f,q=.5f+.5f*Sin(t),hot=8.3f+6*q*q;
++                    Quad(a.root,b.root,b.line,a.line,1.4f+q*1.96f,1);
++                    Quad(a.line,b.line,b.cut,a.cut,8,hot);
++                    Quad(a.cut,b.cut,b.lip,a.lip,hot,9);
++                    Quad(a.lip,b.lip,b.back,a.back,1+q*2,0);
++                }
++                float beam=0;foreach(float width in rows.Values)beam=Max(beam,width);
++                Frames(z,n,seed,beam,rim);
++            }
++            internal void Fill(Mesh m){m.SetVertices(p);m.SetUVs(0,uv);m.SetTriangles(idx,0);m.RecalculateBounds();}
++        }
++        sealed class End {internal MeshFilter iron;internal Mesh clean,back,ribs;internal GameObject node;}
++        readonly List<End> owned=new List<End>(3);
++        internal Riven(Transform[] parts,int design){
++            try {
++                for(int i=0;i<3;i++){
++                    var part=parts[i];if(part==null)continue;
++                    var iron=part.Find(part.name+"_iron")?.GetComponent<MeshFilter>();if(iron==null)continue;
++                    var clean=iron.sharedMesh;var pos=clean.vertices;var frame=new Frame();
++                    if(i!=2)frame.Face(pos,7,i==0?-1:1,design+13*i);
++                    if(i!=0)frame.Face(pos,-7,i==2?1:-1,design+13*i+5);
++                    if(frame.p.Count==0)continue;
++                    if(mat==null)Paint();
++                    var e=new End{iron=iron,clean=clean};owned.Add(e);
++                    e.back=Obj.Instantiate(clean);e.back.vertices=pos;iron.sharedMesh=e.back;
++                    e.ribs=new Mesh();frame.Fill(e.ribs);
++                    e.node=new GameObject("Riven");e.node.transform.SetParent(part,false);
++                    e.node.AddComponent<MeshFilter>().sharedMesh=e.ribs;
++                    var renderer=e.node.AddComponent<MeshRenderer>();renderer.sharedMaterial=mat;
++                    renderer.shadowCastingMode=ShadowCastingMode.Off;renderer.receiveShadows=false;
++                }
++            }catch{Dispose();throw;}
++        }
++        public void Dispose(){
++            foreach(var e in owned){
++                if(e.iron!=null)e.iron.sharedMesh=e.clean;
++                if(e.node!=null){e.node.SetActive(false);Obj.Destroy(e.node);}
++                Obj.Destroy(e.ribs);Obj.Destroy(e.back);
++            }
++            Obj.Destroy(mat);Obj.Destroy(map);
++        }
++    }
++}

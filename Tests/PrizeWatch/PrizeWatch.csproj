@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <UseAppHost>false</UseAppHost>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)NuGet.Config</RestoreConfigFile>
+    <!-- Compile the frozen 04.3 inputs, never the live working tree. -->
+    <Frozen>$(MSBuildThisFileDirectory)../../Evidence/PrizeWatch/frozen/Unity/Assets/Scripts</Frozen>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs;Match.cs;Suite.cs;Scenarios.cs" />
+    <Compile Include="$(Frozen)/Simulation/*.cs" />
+    <Compile Include="$(Frozen)/Session/*.cs" Exclude="$(Frozen)/Session/Direct.cs" />
+  </ItemGroup>
+</Project>

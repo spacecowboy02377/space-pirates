@@ -1,0 +1,24 @@
+diff --git a/Unity/Assets/Scripts/Simulation/Watch.cs b/Unity/Assets/Scripts/Simulation/Watch.cs
+--- a/Unity/Assets/Scripts/Simulation/Watch.cs
++++ b/Unity/Assets/Scripts/Simulation/Watch.cs
+@@ -66,6 +66,12 @@
+                 var c=Captain(s.id);
+                 if(c==null)continue;
+                 if(s.caretaker&&c.bot&&HandOver(s,c))continue;
++                // A drifting escort still has a working battery. Relay hold as well as aim.
++                if(c.bot&&s.leader!=0){
++                    var flagship=Find(s.leader);
++                    s.focus=flagship?.focus??0;
++                    if(s.focus!=0)s.aim=flagship.aim;
++                }
+                 if(c.bot&&c.hp>0)Skipper(s,c);
+                 if(s.mode==Mode.Surrendered)continue;
+                 var target=Find(s.focus);
+@@ -156,7 +162,6 @@
+             if(c.room!=Room.Helm&&c.aboard==0)Return(c);
+             c.decision=0;
+             if(s.leader!=0){
+-                var flagship=Find(s.leader);s.focus=flagship?.focus??0;
+                 // The standing order is the retry token. A release or new destination cancels it.
+                 if(s.order==-1&&Dock(c,s)){
+                     s.order=0; // Dock cleared nav; cast off once after successful service.

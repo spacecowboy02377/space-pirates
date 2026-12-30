@@ -1,0 +1,62 @@
+--- a/Tools/ShipLOD/build.py
++++ b/Tools/ShipLOD/build.py
+@@ -2,11 +2,48 @@
+ import argparse
+ import sys
+ sys.dont_write_bytecode = True
+-from fleet import ART, NAMES, exchange, pair
+-from forge import Yard
++from fleet import ART, NAMES, exchange, np, pair
++from forge import Yard, rows
+ from canvas import cloth
+ from atlas import bake, distant_canvas
+ from reduce import rigid
++
++
++def separate_frames(p, n, uv, tangent, f):
++    # A projected tube can fold over in the atlas. Opposite sides must not
++    # interpolate the same tangent.w; retain the smooth geometry normals.
++    st = uv[f].astype('f8')
++    delta = st[:, 1:] - st[:, :1]
++    sign = np.sign(np.linalg.det(delta))
++    wrong = tangent[f, 3] != sign[:, None]
++    frame = tangent[f].copy()
++    frame[:, :, 3] = sign[:, None]
++    # At a fold even XYZ can point against a local slope. In the affected
++    # fans only, bisect the two projected tangent directions at such corners.
++    xyz = p[f].astype('f8')
++    du, dv = np.linalg.solve(delta, xyz[:, 1:] - xyz[:, :1]).transpose(1, 0, 2)
++    normal = rows(n.astype('f8'))[f]
++    u = du[:, None] - normal * (normal * du[:, None]).sum(axis=2, keepdims=True)
++    v = np.cross(dv[:, None], normal) * sign[:, None, None]
++    old = frame[:, :, :3]
++    opposed = ((old * u).sum(axis=2) < 0) | ((old * v).sum(axis=2) < 0)
++    # A heavily skewed triangle may have a consistent sign but every
++    # tangent pointing against U. Isolate it without changing its neighbors.
++    backwards = ((old * du[:, None]).sum(axis=2) < 0).all(axis=1)
++    affected = np.isin(f, f[wrong]).any(axis=1) | backwards
++    if not affected.any():
++        return p, n, uv, tangent, f
++    fix = opposed & affected[:, None]
++    axis = rows(u[fix]) + rows(v[fix])
++    usable = np.linalg.norm(axis, axis=1) > 1e-7
++    axis[~usable] = u[fix][~usable]
++    old[fix] = rows(axis)
++
++    # Never weld distinct source vertices, even if their positions coincide.
++    corners = np.column_stack([f.ravel(), frame.reshape(-1, 4)])
++    keys, index = np.unique(corners, axis=0, return_inverse=True)
++    source = keys[:, 0].astype(f.dtype)
++    return p[source], n[source], uv[source], keys[:, 1:].astype(tangent.dtype), index.reshape(f.shape).astype(f.dtype)
+ 
+ 
+ def build(key):
+@@ -29,7 +66,7 @@
+             if finish not in yard.materials:
+                 yard.materials[finish] = (*materials[index][:-1],'')
+             rigid(yard.batch(group,finish), yard.design, mat, row)
+-    blocks = [(batch,*batch.finish()) for batch in yard.batches.values() if batch.f]
++    blocks = [(batch,*separate_frames(*batch.finish())) for batch in yard.batches.values() if batch.f]
+     for folder,ext,encoder in [('Fleet','.bytes',exchange.unity),('Web','.glb',exchange.web)]:
+         path = ART / folder / (key+ext)
+         path.parent.mkdir(parents=True, exist_ok=True)

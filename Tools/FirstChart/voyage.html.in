@@ -1,0 +1,278 @@
+<!doctype html>
+{{stamp}}
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>First voyage · Solar Cutthroats</title>
+<style>
+{{fonts}}
+:root {
+  color-scheme:dark;
+  --sea:#040e1a; --deep:#061222; --paper:#081824; --slate:#0e2536; --line:#36505e;
+  --ink:#e1e8e8; --cream:#f6f1e4; --dim:#b4c9d5; --gold:#f4c98a; --aqua:#76ede4;
+  --title:Cinzel,Georgia,serif; --action:Barlow,'Arial Narrow',sans-serif;
+  --text:'Segoe UI',Calibri,Arial,sans-serif; --code:Plex,Consolas,monospace;
+}
+* {box-sizing:border-box}
+body {margin:0;background:var(--sea);color:var(--ink);font:normal 1rem/1.5 var(--text)}
+a {color:var(--aqua);text-underline-offset:.25em}
+a:hover {color:var(--cream)}
+button,summary {cursor:pointer}
+button {font:inherit;color:inherit;border:0;background:none;padding:0}
+:focus-visible {outline:3px solid var(--cream);outline-offset:3px}
+p,h1,h2,h3,figure,ol {margin:0}
+strong {font-weight:650;color:var(--cream)}
+.shell {width:min(94%,82rem);margin-inline:auto}
+.mast {display:flex;align-items:center;gap:1rem;padding:clamp(1rem,2.6vh,1.65rem) 0}
+.mast img {width:4.1rem;height:auto}
+.meta,.reading b,.check b,footer h3 {font:400 .75rem/1.5 var(--code);text-transform:uppercase;color:var(--gold);letter-spacing:.115em}
+h1,h2 {font:600 clamp(1.55rem,2.55vw,2.25rem)/1.16 var(--title);color:var(--cream);text-wrap:balance}
+h1 {margin-top:.15em;letter-spacing:.02em}
+.brief {margin-left:auto;text-align:right;font-size:1rem;color:var(--dim)}
+.brief .meta {margin-bottom:.35em;color:var(--aqua)}
+nav {display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,3rem)}
+.leg .meta {display:flex;align-items:center;gap:.8rem;font-size:.72rem;color:var(--dim);margin:0 0 .4rem}
+.leg .meta:after {content:'';height:1px;background:var(--line);flex:1}
+.track {display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.track a,.turn a {min-height:46px;display:flex;align-items:center;justify-content:center;gap:.46em;color:var(--ink);text-decoration:none;text-transform:uppercase;font:600 1.08rem/1 var(--action);letter-spacing:.055em}
+.track a {background:var(--paper);border-bottom:2px solid var(--line);padding:.35rem .1rem}
+.track a span {font:normal .74rem/1 var(--code);letter-spacing:0;color:var(--dim)}
+.track a[aria-current] {background:#2b2925;color:var(--gold);border-color:var(--gold)}
+.track a[aria-current] span {color:var(--gold)}
+.track a:hover,.track a:focus-visible,.turn .prev:hover {color:var(--aqua);background:#153344;border-color:var(--aqua);z-index:2}
+.notes {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.88rem 0;color:var(--dim);font:400 .82rem/1.5 var(--code)}
+.notes b {color:var(--gold);font-weight:400}
+html:not(.charted) .notes {display:none}
+article {display:grid;grid-template-columns:minmax(0,1.72fr) minmax(21.5rem,1fr);grid-template-areas:'picture heading' 'picture orders' 'picture turn';grid-template-rows:auto 1fr auto;column-gap:clamp(1.25rem,2.8vw,2.65rem);padding-bottom:1.6rem}
+article + article {padding-top:1.8rem;border-top:1px solid var(--line)}
+.charted article:not(.current) {display:none}
+.charted article.current {padding-top:0;border:0}
+.heading {grid-area:heading;padding-top:.2rem}
+.heading .meta {color:var(--aqua);margin-bottom:.52rem}
+.heading .meta span {color:var(--line);margin-inline:.5rem}
+h2 {font-size:clamp(1.45rem,2.03vw,1.88rem)}
+h2:focus {outline:none}
+figure {grid-area:picture;align-self:start;min-width:0;background:var(--paper);border:1px solid var(--line)}
+.scene {position:relative;background:#020715;container-type:inline-size}
+.scene img {width:100%;height:auto;display:block}
+figcaption {border-top:1px solid var(--line)}
+.reading {display:grid;grid-template-columns:52% 1fr;align-items:center;gap:1.15rem;min-height:7.2rem;padding:.7rem 1.2rem}
+.reading+.reading {border-top:1px solid var(--line)}
+.reading p {font-size:.96rem;color:var(--dim);margin-top:.24rem;line-height:1.42}
+.reading b {color:var(--gold)}
+.crop {display:grid;place-items:center;min-width:0}
+.crop img {display:block;max-width:100%;height:auto;width:auto;max-height:6.45rem;outline:1px solid var(--line)}
+.spot {display:none}
+.charted .spot {display:block;position:absolute;cursor:pointer;color:var(--aqua);outline:2px solid currentColor;box-shadow:0 0 0 4px #020914e6,inset 0 0 0 1px #020914}
+.charted .spot:has([aria-pressed=true]) {color:var(--gold)}
+.pin {position:absolute;display:grid;place-items:center;width:44px;height:44px;top:50%;top:clamp(calc(23px - var(--offset)),50%,calc(56.25cqw - 23px - var(--offset)));transform:translateY(-50%)}
+.west .pin {right:100%}
+.east .pin {left:100%}
+.north .pin {top:auto;bottom:100%;left:50%;transform:translateX(-50%)}
+.spot .pin span {color:inherit;background:var(--sea);width:1.9rem;height:1.9rem;border:2px solid currentColor;box-shadow:0 0 0 2px #020914;font-size:1.02rem}
+.pin[aria-pressed=true] span {background:var(--gold);color:#140d03;border-color:var(--gold)}
+.spot:hover,.spot:focus-within {outline-color:white}
+.spot:hover .pin span,.spot:focus-within .pin span {border-color:white}
+.pin:focus-visible {outline:0}
+.pin:focus-visible span {outline:3px solid white;outline-offset:4px}
+.charted [data-detail=A] .reading[data-letter=B],.charted [data-detail=B] .reading[data-letter=A] {display:none}
+.charted .reading+.reading {border:0}
+.orders {grid-area:orders;padding:1.25rem 0 1rem;font-size:clamp(1rem,1.22vw,1.09rem);line-height:1.52}
+ol {list-style:none;padding:0;display:grid;gap:.95rem}
+li {display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start}
+li span,.pin span {width:1.55rem;height:1.55rem;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;font:400 .92rem var(--code);color:var(--gold)}
+.charted li span {border-color:var(--aqua);color:var(--aqua)}
+.charted [data-detail=A] li:first-child span,.charted [data-detail=B] li:last-child span {border-color:var(--gold);background:var(--gold);color:#140d03}
+.cue {width:44px;height:44px;margin:calc(.775rem - 22px);display:grid;place-items:center}
+.cue:hover span,.cue:focus-visible span {outline:2px solid var(--cream);outline-offset:3px}
+.cue:focus-visible {outline:none}
+kbd {font:400 .86em var(--code);color:var(--aqua);display:inline-block;line-height:1.27;min-width:1.55em;text-align:center;background:#0e2734;border:1px solid #547581;border-bottom-width:2px;padding:.1em .32em}
+.check {border-top:1px solid var(--line);margin-top:1.2rem;padding-top:.9rem;color:var(--dim);font-size:.96em}
+.check b {color:var(--aqua);margin-right:.35rem}
+.orders details {margin-top:.45rem}
+summary {min-height:44px;display:flex;align-items:center;gap:.5em;font-size:.94rem;color:var(--gold);font-weight:600;list-style:none}
+summary::-webkit-details-marker {display:none}
+summary:before {content:'+';font:normal 1.25rem var(--code)}
+details[open] summary:before {content:'−'}
+summary:hover {color:var(--aqua)}
+details p {font-size:.94rem;color:var(--dim);padding-bottom:.5rem}
+.turn {grid-area:turn;display:grid;grid-template-columns:1fr 1.65fr;gap:.6rem}
+.turn a {padding:.65rem .5rem;border:1px solid var(--line);background:var(--slate);font-size:1.07rem;min-height:48px}
+.turn .next {color:#1c1710;background:linear-gradient(105deg,#e2ac65,#ffe1a6 58%,#f0bd78);border-color:var(--gold);gap:1rem}
+.turn .next:hover {background:#ffe6b8}
+.turn a span {font:400 1.3rem var(--code)}
+footer {border-top:1px solid var(--line);padding-top:.5rem;margin-bottom:1rem;color:var(--dim)}
+.links {display:flex;gap:.35rem 1.4rem;align-items:center;flex-wrap:wrap}
+.links a {display:inline-flex;align-items:center;min-height:44px;font-size:.93rem}
+.links .meta {color:var(--dim);font-size:.7rem}
+.source {display:flex;justify-content:space-between;align-items:center;gap:.5rem 1rem;flex-wrap:wrap;font-size:.83rem}
+.source summary {color:var(--dim);font-size:.82rem;font-weight:400}
+.source details[open] {width:100%}
+.source pre {white-space:pre-wrap;overflow-wrap:anywhere;padding:.75rem 0;font-size:.85rem}
+@media (min-width:53.01rem) and (max-height:51rem) {
+  .mast {padding:.72rem 0}
+  .mast img {width:3.35rem}
+  h1 {font-size:1.85rem}
+  .notes {padding:.52rem 0}
+  .reading {min-height:6.5rem;padding:.5rem .9rem}
+  .orders {padding-top:1rem;padding-bottom:.65rem}
+  .heading {padding-top:0}
+}
+@media (max-width:68rem) {
+  .track a {flex-direction:column;gap:.29rem;font-size:1rem;min-height:53px}
+  .track a span {font-size:.71rem}
+  article {grid-template-columns:minmax(0,1.38fr) minmax(20rem,1fr)}
+  .reading {grid-template-columns:1fr;gap:.75rem;min-height:10rem}
+  .orders {padding-top:.95rem}
+  .links {column-gap:1rem}
+}
+@media (max-width:53rem) {
+  .shell {width:min(92%,42rem)}
+  .mast img {width:3.15rem}
+  .mast {gap:.7rem;flex-wrap:wrap}
+  .brief {font-size:.9rem;text-align:left;width:100%;margin:0}
+  .brief .meta {display:inline;font-size:.72rem;letter-spacing:.05em}
+  .brief .meta:after {content:' / '}
+  nav {grid-template-columns:1fr;gap:.55rem}
+  .leg .meta {font-size:.67rem;margin-bottom:.2rem}
+  .track a {min-height:48px;font-size:1rem;letter-spacing:.025em}
+  .notes {padding:.75rem 0;font-size:.74rem}
+  .notes .keys {display:none}
+  article {grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:'heading' 'picture' 'orders' 'turn';padding-bottom:1.1rem}
+  .heading {margin-bottom:.8rem}
+  .heading .meta {font-size:.7rem;margin-bottom:.3rem}
+  .reading {min-height:0;padding:.8rem;gap:.45rem}
+  .spot .pin span {width:1.6rem;height:1.6rem;font-size:.9rem}
+  .reading p {font-size:.9rem}
+  .orders {padding:.95rem 0 .5rem}
+  .links .meta {width:100%;margin-top:.5rem}
+  .links {row-gap:0}
+  .source {padding-top:.6rem}
+}
+@media (max-width:24rem) {
+  .track a {font-size:.89rem;letter-spacing:0}
+  .mast img {width:2.6rem}
+  .mast .meta {font-size:.68rem}
+  .turn a {font-size:.98rem}
+  .heading h2 {font-size:1.33rem}
+  .brief {font-size:.86rem}
+  .reading {padding:.65rem}
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+@media print {
+  :root {color-scheme:light;--ink:#15212a;--sea:white;--paper:white;--dim:#233948;--cream:#101820;--aqua:#065b61;--gold:#774305}
+  .shell {width:100%}
+  .mast,nav,.notes,.turn,footer,details {display:none}
+  .charted article:not(.current),article {display:block;padding:0;break-before:page;break-inside:avoid}
+  .charted .reading {display:grid!important}
+  article:first-child {break-before:auto}
+  .orders {font-size:12pt}
+  .scene {width:80%;margin:auto}
+  .reading {grid-template-columns:50% 1fr;min-height:auto;padding:.5rem}
+  .crop img {max-height:5rem}
+  kbd {background:white}
+}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="mast">
+  <img src="{{seal}}" width="68" height="68" alt="">
+  <div><div class="meta">Solar Cutthroats</div><h1>First voyage</h1></div>
+  <div class="brief"><div class="meta">Captain’s first 5 minutes</div>Bank an iron run, then take a rival intact.</div>
+</header>
+<nav aria-label="Voyage steps">{{route}}</nav>
+<div class="notes"><span>Flight Test <b>/</b> Click a marker to zoom</span><span class="keys">← → Change step</span></div>
+<main>{{articles}}</main>
+<footer>
+  <div class="links">
+    <span class="meta">In your Docs folder</span>
+    <a href="Field-guide.md">Field guide</a>
+    <a href="Shipyard.html">Shipyard</a>
+    <a href="Stations.html#stations">Battle stations</a>
+    <a href="Damage-control.html">Damage control</a>
+    <a href="Stations.html#boarding">Boarding checklist</a>
+    <a href="Private-match.html">Private match</a>
+  </div>
+  <div class="source"><p>Flight Test screenshots from different voyages. Hulls, names and balances vary. The guide works offline on its own.</p>
+  <details><summary>Credits &amp; licences</summary>
+    <p>Earth and Moon imagery in the original game adapted from NASA Earth Observatory, Goddard Space Flight Center and the Scientific Visualization Studio. No NASA affiliation or endorsement.</p>
+    {{notices}}</details></div>
+</footer>
+</div>
+<script>
+(() => {
+  'use strict';
+  const steps = Array.from(document.querySelectorAll('article'));
+  const route = Array.from(document.querySelectorAll('nav a'));
+  let current;
+  function inspect(step,letter) {
+    step.dataset.detail = letter;
+    for(const button of step.querySelectorAll('button[aria-controls]')) {
+      button.setAttribute('aria-pressed',String(button.getAttribute('aria-controls')===step.id+'-'+letter));
+    }
+  }
+  for(const step of steps) {
+    const letters = step.querySelectorAll('li > span');
+    step.querySelectorAll('.spot').forEach((spot,i)=>{
+      spot.addEventListener('click',()=>inspect(step,spot.dataset.letter));
+      const cue = document.createElement('button');
+      cue.className = 'cue';
+      cue.setAttribute('aria-controls',step.id+'-'+spot.dataset.letter);
+      cue.setAttribute('aria-label','Show detail '+spot.dataset.letter);
+      letters[i].replaceWith(cue);
+      cue.append(letters[i]);
+      cue.addEventListener('click',()=>{
+        inspect(step,spot.dataset.letter);
+        const box = step.querySelector('figcaption').getBoundingClientRect();
+        if(box.top<0 || box.bottom>innerHeight) window.scrollBy(0,box.top-12);
+      });
+    });
+    inspect(step,'A');
+  }
+  function show(index,focus) {
+    current = index < 0 ? 0 : index;
+    steps.forEach((step,i)=>{
+      step.classList.toggle('current',i===current);
+      if(i===current) route[i].setAttribute('aria-current','step');
+      else route[i].removeAttribute('aria-current');
+    });
+    const heading = steps[current].querySelector('h2');
+    document.title = `${heading.textContent} · First voyage · Solar Cutthroats`;
+    if(focus) heading.focus({preventScroll:true});
+    const narrow = matchMedia('(max-width:53rem)').matches;
+    const top = narrow && focus && current!==0 ? document.querySelector('.notes').offsetTop : 0;
+    window.scrollTo(0,top);
+  }
+  const locate = hash => steps.findIndex(step=>'#'+step.id===hash);
+  function visit(index) {
+    if(index<0 || index>=steps.length) return;
+    if(index!==current) history.pushState(null,'','#'+steps[index].id);
+    show(index,true);
+  }
+  const modified = event => event.altKey || event.ctrlKey || event.metaKey || event.shiftKey;
+  document.addEventListener('click',event=>{
+    const link = event.target.closest('a[href^="#"]');
+    if(!link || modified(event) || event.defaultPrevented || event.button!==0) return;
+    event.preventDefault();
+    visit(locate(link.hash));
+  });
+  document.addEventListener('keydown',event=>{
+    if(modified(event)||event.defaultPrevented||event.isComposing) return;
+    const actions = {ArrowRight:current+1,ArrowLeft:current-1,Home:0,End:steps.length-1};
+    if(!Object.hasOwn(actions,event.key)) return;
+    event.preventDefault();
+    visit(actions[event.key]);
+  });
+  history.scrollRestoration = 'manual';
+  window.addEventListener('hashchange',()=>show(locate(location.hash),true));
+  show(locate(location.hash),false);
+  document.documentElement.classList.add('charted');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+--- a/FleetOrders.cs
++++ b/FleetOrders.cs
+@@ -23,3 +23,3 @@
+         var captain=mate??Crew.First(p=>p.bot && p.hp>0);
+-        ui.View(); Panel("pick:"+captain.id); Panel("appoint");
++        ui.View(); Panel("pick:"+captain.id); Panel("appoint:"+captain.id+":"+rival.id);
+         Need(W.Captain(rival.id)==captain && captain.bot!=human && rival.leader==S.id && rival.order==S.id && rival.ai!=human,"wrong prize appointment");

@@ -1,0 +1,23 @@
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -129,5 +129,7 @@
+             var g=f.Session;var u=f.Info;var s=g.Vessel;var p=g.Self;var world=g.State;float x=22,y=22;
+             Box(x,y,310,203,ink);Box(x,y,3,203,aqua);
+-            Text(s.name,x+17,y+9,278,38,25,white,1);Text("#"+s.id+"   /   "+u.rankName+"   /   "+u.roomName,x+17,y+46,280,24,15,aqua,2);
++            Text(s.name,x+17,y+9,278,38,25,white,1);
++            string berth="#"+s.id+"   /   "+u.rankName+"   /   "+u.roomName;
++            Text(berth,x+17,y+46,280,24,berth.Length>40?12:15,aqua,berth.Length>31?0:2);
+             Gauge("STRUCTURE",s.hull,100,CeilToInt(s.hull)+"%",x+17,y+79,272,s.hull<40?danger:white);
+             Gauge("AIR / CABIN",s.air,100,CeilToInt(s.air)+"%  "+CeilToInt(s.pressure)+" kPa",x+17,y+117,272,u.leaks>0?danger:aqua);
+@@ -149,5 +151,10 @@
+             int count=0;for(int j=world.events.Count-1;j>=0&&count<4;j--){var e=world.events[j];if(e.ship!=s.id&&e.ship!=p.aboard||world.frame-e.frame>200)continue;
+                 if(lastSignals[count]!=e){lastSignals[count]=e;lastLines[count]=Callsigns.SignalText(e);}
+-                Box(22,240+count*29,303,28,shade);Text(lastLines[count],32,240+count*29,293,28,14,e.kind=="breach"?danger:white);count++;}
++                string notice=lastLines[count]??"";var tint=e.kind=="breach"?danger:white;
++                float top=240+count*29;Box(22,top,303,28,shade);
++                // Long signals get the full plate and room for two lines, without shortening names.
++                if(Callsigns.Cells(notice)>33)Text(notice,22,top,303,28,12,tint,2,TextAnchor.MiddleCenter);
++                else Text(notice,32,top,293,28,14,tint);
++                count++;}
+             if(Event.current.type==EventType.Repaint){
+                 if(!u.recovering&&(u.tab==0||u.defending||p.room==Room.Cabin||p.room==Room.Deck||p.room==Room.Boarding||p.room==Room.Underbelly))

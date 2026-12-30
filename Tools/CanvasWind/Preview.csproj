@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <DefineConstants>UNITY_2022_3;UNITY_5_3_OR_NEWER;UNITY_STANDALONE_WIN</DefineConstants>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Simulation/*.cs;$(Scripts)/Session/*.cs;$(Scripts)/Network/*.cs;$(Scripts)/Art/*.cs;$(Scripts)/Rendering/*.cs" />
+    <Compile Include="$(Scripts)/Client/*.cs" Exclude="$(Scripts)/Client/CombatArt.cs;$(Scripts)/Client/OrbitalStage.cs" />
+    <Compile Include="obj/preview/*.cs" />
+    <Reference Include="$(Managed)/UnityEngine/UnityEngine.*Module.dll" Private="false" />
+    <Reference Include="../../Tests/UnityCompile/bin/Release/netstandard2.1/Unity.*.dll" Private="false" />
+  </ItemGroup>
+</Project>

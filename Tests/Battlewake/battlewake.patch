@@ -1,0 +1,145 @@
+--- a/Unity/Assets/Scripts/Simulation/Damage.cs
++++ b/Unity/Assets/Scripts/Simulation/Damage.cs
+@@ -110,7 +110,7 @@
+                     var p=Player(h.worker);
+                     if(p==null||!Accessible(s,p,h)||h.inside!=(p.room==Room.Cabin)){
+                         if(p!=null)p.job=0;h.worker=h.install=0;
+-                    }else if(h.install<=frame){p.job=h.worker=0;h.done=frame+450;Say(s,"click","Robot working • hands free");}
++                    }else if(h.install<=frame){p.job=h.worker=0;h.done=frame+450;Say(s,"robot","Robot working • hands free",p.id);}
+                 }else if(h.done!=0&&h.done<=frame){
+                     h.done=h.install=0;h.open=false;
+                     if(!h.inside){if(h.skin)s.hull=Min(100,s.hull+h.loss);holes.RemoveAt(i);}
+--- a/Unity/Assets/Scripts/Client/Soundings.cs
++++ b/Unity/Assets/Scripts/Client/Soundings.cs
+@@ -11,6 +11,7 @@
+             readonly AudioLowPassFilter tone;
+             public double start,end;
+             public float volume,weight;
++            public string cue; // A new placement and a handoff share a clip, not a cluster.
+             public Voice(Transform parent,AudioClip loop=null){
+                 var node=new GameObject(loop==null?"Hull transient":loop.name);
+                 node.transform.SetParent(parent,false);
+@@ -55,14 +56,14 @@
+         public void Stop(){running=false;frame=-1;wind.source.Stop();drive.source.Stop();StopEffects();}
+         void Play(string name,float gain,float pan=0,float pitch=1,float cutoff=18000){
+             const float clusterTime=.075f;
+-            var clip=Clip(name);if(clip==null)return;
++            var clip=Clip(name=="robot"?"patch":name);if(clip==null)return;
+             double now=AudioSettings.dspTime;
+             Voice free=null,weakest=null,cluster=null;
+             float weight=gain,total=gain;
+             foreach(var c in channels){
+                 if(!c.Active(now)){free=c;continue;}
+                 float age=(float)(now-c.start);
+-                if(age<clusterTime&&c.source.clip==clip&&Math.Sign(c.source.panStereo)==Math.Sign(pan)){
++                if(age<clusterTime&&c.cue==name&&Math.Sign(c.source.panStereo)==Math.Sign(pan)){
+                     if(c.volume*1.2f>=gain)return;
+                     if(cluster==null||cluster.volume>c.volume)cluster=c;
+                 }
+@@ -85,7 +86,7 @@
+                 trim=Math.Min(1,1/weight);
+                 foreach(var c in channels)if(c.Active(now))c.source.volume=Math.Min(c.source.volume,c.weight*trim);
+             }
+-            free.Play(clip,gain,pan,pitch,cutoff,trim);
++            free.cue=name;free.Play(clip,gain,pan,pitch,cutoff,trim);
+         }
+ 
+         static int Danger(World w,Hand h,Ship hull){
+@@ -95,10 +96,12 @@
+             if(hull.pressure<=28||hull.air<=20)return 2;
+             return w.Leaks(hull)>0?1:0;
+         }
+-        void Bell(int level){
++        void Bell(int level,bool suit=false){
+             // The bank already contains a double warning. Share the lockout with world alerts.
+             if(frame-lastBell<36)return;
+-            alert.Play(Clip("alarm"),.05f+level*.035f,0,.8f+level*.1f,18000);
++            // Faster suit shutters sit above ship alarms. Compensate for the shorter pulse.
++            float pitch=suit?(level==3?1.34f:1.2f):.8f+level*.1f;
++            alert.Play(Clip("alarm"),(suit?.07f:.05f)+level*.035f,0,pitch,18000);
+             lastBell=frame;due=frame+(level==3?72:level==2?126:210);
+         }
+ 
+@@ -132,7 +135,7 @@
+             if(reset){StopEffects();last=newest;danger=level;due=frame+18;lastBell=-36;return;}
+             if(level>danger)due=frame;
+             danger=level;
+-            if(level>0&&frame>=due)Bell(level);
++            if(level>0&&frame>=due)Bell(level,h.Outside());
+             if(newest==last)return;
+             var ear=h.room==Room.Market?hull.p:w.Position(h);
+             var right=hull.Right();
+@@ -140,9 +143,14 @@
+                 if(e.id<=last)continue;
+                 last=e.id;if(w.frame-e.frame>12)continue;
+                 switch(e.kind){
+-                    case "click":case "buy":case "ore":case "patch":case "seal":case "dock":case "hurt":case "alarm":
++                    case "click":case "buy":case "ore":case "patch":case "robot":case "seal":case "dock":case "hurt":case "alarm":
+                         if(e.ship!=hull.id&&e.ship!=h.ship)continue;
+-                        if(e.kind=="alarm")Bell(2);else Play(e.kind,.46f);
++                        if(e.kind=="alarm")Bell(2);
++                        else if(e.kind=="robot"){
++                            // Only the installer can step away. Keep the crew's original click.
++                            if(e.who==h.id)Play("robot",.46f,0,.74f);else Play("click",.46f);
++                        }
++                        else Play(e.kind,.46f);
+                         continue;
+                     case "cannon":case "missile":case "laser":case "bullet":case "impact":
+                     case "tear":case "explosion":case "breach":case "cutlass":case "flare":
+--- a/Playtest/src/audio.js
++++ b/Playtest/src/audio.js
+@@ -86,11 +86,13 @@
+   return volume*trim;
+  }
+  play(name,volume=.5,pan=0,loop=false,pitch=1,cutoff=18000){
+-  if(!this.ctx||!this.buffers[name])return;
++  // A new placement and a handoff share a clip, not a cluster.
++  const buffer=this.buffers[name==='robot'?'patch':name];
++  if(!this.ctx||!buffer)return;
+   const start=this.ctx.currentTime,alarm=name==='alarm';
+   const gain=loop||alarm?volume:this.reserve(name,pan,volume,start);
+   if(!loop&&!gain)return;
+-  const a=this.ctx.createBufferSource(),v=this.ctx.createGain(),p=this.ctx.createStereoPanner();a.buffer=this.buffers[name];a.loop=loop;a.playbackRate.value=pitch;v.gain.value=gain;p.pan.value=pan;
++  const a=this.ctx.createBufferSource(),v=this.ctx.createGain(),p=this.ctx.createStereoPanner();a.buffer=buffer;a.loop=loop;a.playbackRate.value=pitch;v.gain.value=gain;p.pan.value=pan;
+   const tone=this.ctx.createBiquadFilter();tone.type='lowpass';tone.frequency.value=cutoff;tone.Q.value=-3;
+   const voice={a,v,tone,name,volume,pan,start};
+   if(alarm){this.alert?.stop();this.alert=a;}
+@@ -101,10 +103,12 @@
+  stopMix(){this.stopRadio();this.stopEffects();for(const t of Object.values(this.bus))t?.a.stop();this.bus={};this.frame=-1;}
+  start(){this.stopMix();for(const id of ['wind','engine'])this.bus[id]=this.play(id,0,0,true);}
+  end(){this.stopMix();this.release();}
+- bell(level){
++ bell(level,suit=false){
+   // The bank already contains two shutters; use simulation time so pausing is silent.
+   if(this.frame-this.lastBell<36)return;
+-  this.play('alarm',.05+level*.035,0,false,.8+level*.1);
++  // Faster suit shutters sit above ship alarms. Compensate for the shorter pulse.
++  const pitch=suit?(level===3?1.34:1.2):.8+level*.1;
++  this.play('alarm',(suit?.07:.05)+level*.035,0,false,pitch);
+   this.lastBell=this.frame;this.due=this.frame+(level===3?72:level===2?126:210);
+  }
+  update(w,s,h,u){
+@@ -136,15 +140,20 @@
+   }
+   if(levelNow>this.danger)this.due=w.frame;
+   this.danger=levelNow;
+-  if(levelNow&&w.frame>=this.due)this.bell(levelNow);
++  if(levelNow&&w.frame>=this.due)this.bell(levelNow,outside);
+   if(newest===this.last)return;
+   const {ear,r}=listener(hull,h);
+   for(const e of w.events){
+    if(e.id<=this.last)continue;
+    this.last=e.id;if(w.frame-e.frame>12)continue;
+-   if(localCues.has(e.kind)){
++   if(localCues.has(e.kind)||e.kind==='robot'){
+     if(e.ship!==hull.id&&e.ship!==s.id)continue;
+-    if(e.kind==='alarm')this.bell(2);else this.play(e.kind,.46);
++    if(e.kind==='alarm')this.bell(2);
++    else if(e.kind==='robot'){
++     // Only the installer can step away. Keep the crew's original click.
++     if(e.who===h.id)this.play('robot',.46,0,false,.74);else this.play('click',.46);
++    }
++    else this.play(e.kind,.46);
+     continue;
+    }
+    if(!spatialCues.has(e.kind))continue;

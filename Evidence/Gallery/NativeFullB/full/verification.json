@@ -1,0 +1,237 @@
+{
+  "passed": true,
+  "failures": [],
+  "apiCompile": "C# 9 -warnaserror+",
+  "scripts": 65,
+  "inputChangesDuringRun": [],
+  "inputsSha256": "735e7522e32ccd9baac7f288b31060d905de39073502e28d338118a53357ede3",
+  "cases": {
+    "yard": {
+      "clean": true,
+      "created": 6855,
+      "retired": 6535,
+      "cache": 320,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "normal": {
+      "clean": true,
+      "created": 857443,
+      "retired": 856999,
+      "cache": 444,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "marathon": {
+      "clean": true,
+      "created": 176824,
+      "retired": 176380,
+      "cache": 444,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "raid": {
+      "clean": true,
+      "created": 8220,
+      "retired": 7892,
+      "cache": 328,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "fleet": {
+      "clean": true,
+      "created": 1746,
+      "retired": 1615,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "far": {
+      "clean": true,
+      "created": 4280,
+      "retired": 4109,
+      "cache": 171,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "png": {
+      "clean": true,
+      "created": 1593,
+      "retired": 1462,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "crest": {
+      "clean": true,
+      "created": 2193,
+      "retired": 2062,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "stage": {
+      "clean": true,
+      "created": 1560,
+      "retired": 1429,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "wake": {
+      "clean": true,
+      "created": 2208,
+      "retired": 2077,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "berth": {
+      "clean": true,
+      "created": 834,
+      "retired": 703,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "finish": {
+      "clean": true,
+      "created": 732,
+      "retired": 601,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "livery": {
+      "clean": true,
+      "created": 2454,
+      "retired": 2323,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "lode": {
+      "clean": true,
+      "created": 2325,
+      "retired": 2194,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "swap": {
+      "clean": true,
+      "created": 1179,
+      "retired": 976,
+      "cache": 203,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "rootFirst": {
+      "clean": true,
+      "created": 1468,
+      "retired": 1258,
+      "cache": 210,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "reset": {
+      "clean": true,
+      "created": 55194,
+      "retired": 55063,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "stations": {
+      "clean": true,
+      "created": 1437,
+      "retired": 1306,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "manometer": {
+      "clean": true,
+      "created": 1473,
+      "retired": 1342,
+      "cache": 131,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "lamps": {
+      "clean": true,
+      "created": 5182,
+      "retired": 4851,
+      "cache": 331,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "gallery": {
+      "clean": true,
+      "created": 5117,
+      "retired": 4799,
+      "cache": 318,
+      "debris": 0,
+      "duplicates": 0,
+      "unowned": 0
+    },
+    "malformed": {
+      "clean": true,
+      "rejections": 34,
+      "unowned": 0,
+      "errors": []
+    },
+    "owners": {
+      "clean": true,
+      "rejections": 6,
+      "unowned": 0,
+      "errors": []
+    },
+    "uploads": {
+      "clean": true,
+      "rejections": 11,
+      "unowned": 0,
+      "errors": []
+    },
+    "stale": {
+      "clean": true,
+      "rejections": 0,
+      "unowned": 0,
+      "errors": []
+    },
+    "dispose": {
+      "clean": true,
+      "rejections": 0,
+      "unowned": 0,
+      "errors": []
+    },
+    "cost": {
+      "clean": true,
+      "managedBytes": {
+        "coldEightTiers": 145605104,
+        "warmEightTiersX8": 5648784,
+        "warmFixturesX16": 25597192
+      }
+    }
+  }
+}

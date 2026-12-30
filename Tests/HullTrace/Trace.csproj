@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework><OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><NuGetAudit>false</NuGetAudit>
+    <UseAppHost>false</UseAppHost><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Game Condition="'$(Game)'==''">../../Unity/Assets/Scripts</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Trace.cs;$(Game)/Simulation/*.cs;$(Game)/Session/*.cs" Exclude="$(Game)/Session/Direct.cs" />
+  </ItemGroup>
+</Project>

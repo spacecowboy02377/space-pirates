@@ -1,0 +1,16 @@
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -84,8 +84,11 @@
+             if(room==Room.Helm)return new V(0,2,-10);
+             return default;
+         }
+-        internal Hand PostOwner(int ship,Room room,int k)=>
+-            people.Find(p=>p.ship==ship&&p.room==room&&p.slot==k&&p.hp>0);
++        internal Hand PostOwner(int ship,Room room,int k){
++            // Nearby also runs every frame for the station markers.
++            foreach(var p in people)if(p.ship==ship&&p.room==room&&p.slot==k&&p.hp>0)return p;
++            return null;
++        }
+         internal static bool CanRelieve(Hand h,Hand owner)=>owner==null||owner==h||owner.bot&&!h.bot;
+         public bool Station(Hand h,Ship s,int n,int k){
+             if(n<0||n>7||n==(int)Room.Boarding||h.hp<=0||s.Lost())return false;

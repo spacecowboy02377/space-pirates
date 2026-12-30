@@ -1,0 +1,123 @@
+[04.3 on-disk player • CHECK.cmd /here | exit 0]
+Solar Cutthroats  /  Offline player check
+Read-only. No game or browser will open.
+[OK] PLAY.cmd, Flight player and 75 Flight files present.
+Verifying archive files...
+[OK] SHA-256: 97 files match SHA256SUMS.txt.
+[OK] Browser found: Edge, Chrome
+Flight needs a current Edge or Chrome with hardware acceleration and WebGL 2 (not tested).
+Double-click PLAY.cmd in the extracted folder.
+Keep the console open. No game tab? Copy the entire 127.0.0.1 address from the console into Edge or Chrome. Do not open index.html.
+
+[04.3 strict notices • actual archives | exit 0]
+Checked Flight-04-3.zip: 97 payloads, 75 site files, 309 runtime files + single-file host code; 4 maps.
+
+[Clean extract • player handbook and cards | exit 0]
+PASS: 9 player documents, 81 links from README and guides
+PASS: 7 isolated cards, 29 fragment landings, 69 decoded images, 3 fonts, 0 outside requests
+
+[Same-machine clean developer build compared with retail | exit 0]
+PASS 418 portable inputs, including 176 unchanged Unity payloads and 16 exact Flight assets
+PASS 67 fleet sources and outputs present; four matching runtime portraits
+PASS 75 exact rebuilt resources. EXE 1506512336858c2e6e1f64b22bb2a8c8d61ceb0c48845a0872f52b690ea6d4f4 (matched: True)
+
+[Frozen 04.2 and 04.3 archives • import graph and rollback | exit 0]
+PASS 412 portable inputs, including 176 unchanged Unity payloads and 16 exact Flight assets
+PASS 67 fleet sources and outputs present; four matching runtime portraits
+PASS 418 portable inputs, including 176 unchanged Unity payloads and 16 exact Flight assets
+PASS 67 fleet sources and outputs present; four matching runtime portraits
+PASS 44 modules, all import edges, retail bundles and readable rollback. Changed: ['src/flight.js', 'src/hud.js']
+Rebuilt 04.3 flight.js: 546d5b66bef48883284ddc275224708ec12a335323965a22a05cca9f2c02dd03
+PASS restoring only Instruments and Panels rebuilt the 04.2 Windows host
+PASS six archives; unchanged simulation, network, artwork, audio and notices
+
+[Final zip checksums and byte counts | exit 0]
+24f68a8a809380a32a1a1386c321b6e1ccfe064f2f1e4af1f352508efe5d5cbe *Builds/Milestones/Flight-04-3.zip
+1bd6c42f32e89dcaf5ee85160ff14938652e121dc15521cd9cae3321e8474c9e *Builds/Milestones/Unity-04-3-source.zip
+08a6e7b675788c7f7b92e49673094ef5495f823cb2247af762210c0b6297232b *Builds/Milestones/Solar-Cutthroats-04-3-developer.zip
+146681165 Builds/Milestones/Flight-04-3.zip
+120365059 Builds/Milestones/Unity-04-3-source.zip
+212578643 Builds/Milestones/Solar-Cutthroats-04-3-developer.zip
+479624867 total
+
+[Three ZIPs from kit vs. original three; silent success • cmp Evidence/Packages/Release043/SolarCutthroats-Flight.zip 'Evidence/Release043/Source/Build 04.3/Builds/SolarCutthroats-Flight.zip' && cmp Evidence/Packages/Release043/SolarCutthroats-Unity.zip 'Evidence/Release043/Source/Build 04.3/Builds/SolarCutthroats-Unity.zip' && cmp Evidence/Release043/Source/Solar-Cutthroats-developer.zip 'Evidence/Release043/Source/Build 04.3/Builds/Solar-Cutthroats-developer.zip' | exit 0]
+
+
+[Release and editor project configuration • staged Unity sources | exit 0]
+Project: Unity 2022.3.57f1, HDRP 14.0.11, builder, rendering scripts, haze shader and 23 surface inputs.
+
+[Developer tree • managed player and editor APIs only | exit 0]
+OK HDRP 14.0.11: 4 package assets and 17 Lit properties
+player: HDRP 14.0.11, com.unity.burst@1.8.19, com.unity.mathematics@1.2.6
+  OK Unity.Mathematics (89 sources)
+  OK Unity.Burst (53 sources)
+  OK UnityEngine.UI (85 sources)
+  OK Unity.RenderPipelines.Core.Runtime (179 sources)
+  OK Unity.RenderPipelines.HighDefinition.Config.Runtime (1 sources)
+  OK Unity.VisualEffectGraph.Runtime (47 sources)
+  OK Unity.RenderPipelines.HighDefinition.Runtime (360 sources)
+  OK Assembly-CSharp (63 sources)
+  OK RuntimeContract (1 sources)
+  OK FlightContract (1 sources)
+editor: HDRP 14.0.11, com.unity.burst@1.8.19, com.unity.mathematics@1.2.6
+  OK Unity.Mathematics (89 sources)
+  OK Unity.Burst (53 sources)
+  OK UnityEngine.UI (85 sources)
+  OK Unity.RenderPipelines.Core.Runtime (179 sources)
+  OK Unity.RenderPipelines.HighDefinition.Config.Runtime (1 sources)
+  OK Unity.VisualEffectGraph.Runtime (47 sources)
+  OK Unity.RenderPipelines.HighDefinition.Runtime (360 sources)
+  OK Assembly-CSharp (63 sources)
+  OK RuntimeContract (1 sources)
+  OK 23 real surface files and managed Unity texture policies, including stale settings
+  OK managed HDRP startup settings: deferred TAA, motion vectors, SSR, SSAO
+  OK ImportContract (8 sources)
+  OK Solar.Editor (7 sources)
+  OK EditorContract (1 sources)
+  OK FlightContract (1 sources)
+
+[Unity ZIP • managed HUD harness | exit 0]
+CanvasHud: stale cancelled 16/16, fresh lance 16/16
+actual: 3600 repaints, 75345 centre probes, failures: {}
+
+[Flight and Unity control paths • KeyParity | exit 0]
+{"sdk":"8.0.408","node":"v20.11.0","controls":["1","2","3","4","5","6","A","ArrowDown","ArrowLeft","ArrowRight","ArrowUp","B","Backspace","C","D","E","Enter","Escape","F","F1","F2","G","H","I","J","K","L","M","N","O","P","Q","R","Right-drag","S","Space","T","Tab","U","V","W","Wheel","X","Y","Z"],"cases":146,"steps":1992,"checks":636,"failed":0,"divergentWorlds":[]}
+
+[GunSignal • shared session | exit 0]
+PASS 02 / 3 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 02 / 4 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 02 / 6 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 02 / 12 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 05 / 3 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 05 / 4 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 05 / 6 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 05 / 12 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 10 / 3 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 10 / 4 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 10 / 6 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 10 / 12 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 24 / 3 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 24 / 4 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 24 / 6 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 24 / 12 humans: F, frozen zone, two opt-ins, mark + screen, 90 ticks silent, manual missile, hold
+PASS 19 stale or forbidden matches blocked; fresh request accepted
+PASS deckhand: all seven sections; out-of-arc gun remained out of arc
+PASS host skipper to guest gunner: manual drive shot
+PASS 41 matches; 17 manual shots; 19 blocked; 16607 checks including replicated frames
+
+[Release plates • in-memory comparison | exit 0]
+#34 -> #36; stale commands 0; lance 39, one wound -42
+Two-Ships.png (1536, 958) 776336 d0e9f4d8eca7b96d009f8c3df93b762b2c6a3ae9f459f69a5847e1e1e6b1620d
+Contact.jpg (2060, 3100) 3267127 d58a9589f19fcdad33e5e45682b859ef23b5eb7c96001001b52aa73384019cc8
+
+[Spot checks • intentionally corrupt in-memory copies of the recorded observations | exit 0]
+REJECT early send
+REJECT cooldown after release
+REJECT unobserved replacement
+REJECT retargeted shot
+REJECT no damage
+REJECT missing fresh press
+REJECT portReleased
+REJECT stoppedByHarness
+REJECT servedSha256
+REJECT lost eligible audio

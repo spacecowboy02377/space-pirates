@@ -1,0 +1,131 @@
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -56,6 +56,8 @@
+         bool Spent()=>W.nodes.Exists(n=>n.id==locked&&n.cool>0);
+         void SelectOre()=>locked=Ore().FirstOrDefault()?.id??-1;
+         bool Terms(Ship t)=>H.rank==2&&t!=null&&t.mode==Mode.Surrendered&&W.CanBoard(S,t)&&W.people.Any(a=>a.ship==S.id&&a.aboard==t.id&&a.hp>0);
++        bool CanYield()=>H.rank==2&&H.hp>0&&!H.exiled&&S.mode==Mode.Drifting&&W.people.Exists(p=>p.aboard==S.id&&p.hp>0);
++        IEnumerable<Ship> Offers()=>W.ships.Where(Terms).OrderBy(x=>x.termsUntil);
+         bool Prize(Ship t)=>H.rank==2&&t!=null&&t.mode==Mode.Prize&&t.grantor==S.id&&!t.rescueHull;
+         bool Eligible(Hand q)=>q!=null&&q.ship==S.id&&q.rank!=2&&!q.exiled&&!q.rebel&&q.hp>0;
+         static string Rock(Deposit n)=>(n.gold?"Gold":"Iron")+" · "+n.id;
+@@ -105,6 +107,7 @@
+                 case "primary":
+                     if(H.exiled||S.mode==Mode.Surrendered){Tab=5;break;}
+                     if(S.Lost()){Do("relaunch");break;}
++                    if(H.hp<=0){Tab=5;break;}
+                     if(S.docked){if(H.room!=Room.Market)Do("room",5);Tab=6;break;}
+                     if(Terms(t)||Prize(t)){Tab=5;break;}
+                     if(common&&H.room!=Room.Gun){Attack(H.room==Room.Lookout&&World.Armed(H,Opponent()));break;}
+@@ -180,8 +183,8 @@
+         void Context(Readout r,Ship t,Deposit n){
+             if(H.exiled){r.warning="Rescue skiff • "+Ceiling(Max(0,H.respawn))+" s";r.tip="A fresh vessel awaits the surviving crew";r.primary="Rescue pending";r.secondary="Crew";r.secondaryKey="terms";return;}
+             if(S.mode==Mode.Surrendered){r.warning="Colours struck • "+Deadline(S);r.tip="The boarding captain must decide";r.primary="Review crew";r.secondary="Crew";r.secondaryKey="terms";return;}
+-            if(S.Lost()){r.warning=Modes[(int)S.mode]+" • ship lost";r.primary="Relaunch";r.tip="Your crew and upgrades stay together";return;}
+-            if(H.hp<=0){r.warning="Medbay · "+Ceiling(H.respawn)+" s";return;}
++            if(S.Lost()){r.warning=Modes[(int)S.mode]+" • ship lost";r.primary="Relaunch";r.secondary="Crew";r.secondaryKey="terms";r.tip="Your crew and upgrades stay together";return;}
++            if(H.hp<=0){r.warning="Medbay · "+Ceiling(H.respawn)+" s";r.primary="Review crew";r.secondary="Crew";r.secondaryKey="terms";r.tip="Recovering in the medbay";return;}
+             if(H.Outside())r.warning="EVA · "+Ceiling(H.tank)+" s • 2 to refill";
+             else if(S.mode!=Mode.Sailing)r.warning=Modes[(int)S.mode]+" • check repairs";
+             else if(r.leaks>0)r.warning=r.leaks+" air leak"+(r.leaks>1?"s":"")+(Damage().Any(b=>b.open&&Unattended(b))?" • R to repair":" • sealing");
+@@ -232,6 +235,8 @@
+                 if(H.rank==2){r.tip+="   ·   O undock";r.secondary="Cast off";r.secondaryKey="dock";}
+                 else {r.secondary="Crew";r.secondaryKey="tab:5";}
+             }
++            if(CanYield()){r.warning="Hostile aboard • J surrender";return;}
++            if(H.job==0&&H.walk==0||Terms(t)||H.Outside()&&H.tank<8||Enemies().Any())return;
+             if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+((b.install-W.frame)*World.Dt).ToString("0.0")+" s • hold still";}
+             else if(H.walk!=0)r.warning="Routing to breach • move to cancel";
+         }
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -81,6 +81,7 @@
+         }
+         void Crew(Readout r,Ship t){
+             if(Terms(t)){
++                if(H.hp<=0){r.Row("","Await recovery  /  "+Deadline(t));return;}
+                 r.Row("","DECIDE THEIR FATE   /   "+Deadline(t));
+                 int needed=W.RequiredBerths(S,t);
+                 if(needed<=12)r.Row("accept","Accept their crew","Full loot",1);
+@@ -94,13 +95,16 @@
+                 foreach(var p in Hands().Where(q=>q.ship==S.id))CrewEntry(r,p);
+                 return;
+             }
++            if(CanYield())r.Row("yield","Surrender","To boarders",2);
++            // Do not change the active weapon or cutter lock just because a crew mate boarded.
++            if(H.rank==2&&H.hp>0&&!H.exiled)foreach(var offer in Offers())
++                r.Row("target:"+offer.id,"Review terms #"+offer.id,Deadline(offer),1);
+             if(!Prize(t)&&!H.exiled){
+                 if(H.aboard!=0||t!=null&&W.CanBoard(S,t))r.Row("board",H.aboard==0?"Board "+r.target:"Return to vessel","B");
+                 if(Enemies().Any()){r.Row("sword","Arc cutlass","4.8 m");if(World.Armed(H,Opponent()))r.Row("sidearm","Sidearm","35 m");}
+             }
+             r.Row("tab:8","Voyage log","This voyage");
+             if(H.rank==2){
+-                if(S.mode==Mode.Drifting)r.Row("yield","Surrender","To boarders",2);
+                 if(Prize(t)&&Eligible(W.Player(pick)))r.Row("appoint","Promote "+W.Player(pick)?.name,"Give prize",1);
+                 if(S.leader!=0)r.Row("break","Desert fleet","−20% power",2);
+                 foreach(var x in W.ships)if((x.mode==Mode.Prize?x.grantor:x.leader)==S.id&&!x.rescueHull){
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -1,4 +1,5 @@
+ using System;
++using System.Collections.Generic;
+ using System.Linq;
+ 
+ namespace Solar {
+@@ -34,13 +35,42 @@
+             }else return;
+             r.watchAxis=gun?new V(Math.Sign(r.mount.x),-.08f,0):H.slot==2?new V(1,-.08f,0):new V(0,-.08f,H.slot==1?-1:1);
+         }
++        // Keep the current lock until the captain explicitly selects the offer in Crew.
++        bool Safety(Readout r,Ship t,bool suit){
++            bool waiting=H.hp<=0||S.mode==Mode.Surrendered;
++            Ship offer=Terms(t)?t:null;
++            if(offer==null&&H.rank==2&&W.ships.Exists(s=>s.mode==Mode.Surrendered)){
++                offer=Offers().FirstOrDefault();
++                if(!waiting&&offer!=null)r.warning=(r.foe==0?"":"Hostile • ")+"J terms • "+Deadline(offer);
++            }
++            // Combat also counts our own shots. Only announce ordnance targeting us.
++            bool incoming=!S.docked&&S.protection<=0&&W.shots.Exists(b=>b.target==S.id&&W.Find(b.owner)?.Faction()!=S.Faction());
++            bool decision=offer!=null||Prize(t);
++            if(!waiting&&!incoming&&!(suit&&(decision||r.foe!=0))){
++                if(decision&&r.leaks>0)r.advice=r.triage;
++                return decision;
++            }
++            var alerts=new List<string>(4);
++            if(suit)alerts.Add("EVA "+Math.Ceiling(H.tank)+" s · 2 refill");
++            if(r.leaks>0)alerts.Add(Triage.Deadline(Triage.ReserveTicks(W,S)));
++            if(waiting&&offer!=null)alerts.Add("Terms "+Deadline(offer));
++            if(H.hp>0&&H.hp<H.MaxHealth())alerts.Add(Math.Ceiling(H.hp)+" HP");
++            if(incoming){
++                if(!waiting&&!decision&&!suit&&r.foe==0&&S.mode==Mode.Sailing)r.warning="Incoming fire";
++                else alerts.Add("Incoming");
++            }
++            r.advice=string.Join(" · ",alerts);
++            return true;
++        }
+         void Advice(Readout r,Ship t){
+             log.Observe(W,S,H);
+             var lesson=Solo?mentor.Hint(W,S,H,r):"";
+-            if(H.exiled||S.Lost()||H.hp<=0||S.mode==Mode.Surrendered||Terms(t)||Prize(t))return;
+-            bool repair=r.leaks>0||H.job!=0||H.walk!=0||H.Outside()&&H.tank<8;
++            if(H.exiled||S.Lost())return;
++            bool suit=H.Outside()&&H.tank<8;
++            bool repair=r.leaks>0||H.job!=0||H.walk!=0||suit;
+             bool working=H.room==Room.Cabin||H.room==Room.Deck||H.room==Room.Underbelly;
+             if(repair||working||Tab==4)r.triage=Triage.Status(W,S,H);
++            if(Safety(r,t,suit))return;
+             if(Tab==3||H.room==Room.Gun||H.room==Room.Helm)r.solution=GunDirector.Hint(W,S,H,t,zone,kind);
+             if(Tab==1||Tab==6||H.contract>0&&t==null&&H.room==Room.Helm)r.route=PilotBook.Report(W,S,H,r.locked);
+             if(repair&&r.triage!="")r.advice=r.triage;
+--- a/Unity/Assets/Scripts/Session/Triage.cs
++++ b/Unity/Assets/Scripts/Session/Triage.cs
+@@ -29,7 +29,7 @@
+             return ticks;
+         }
+ 
+-        static string Deadline(int ticks)=>ticks<0?"Reserve holds":"Reserve "+(ticks<Hz?"<1":(ticks/Hz).ToString())+"s";
++        internal static string Deadline(int ticks)=>ticks<0?"Reserve holds":"Reserve "+(ticks<Hz?"<1":(ticks/Hz).ToString())+"s";
+         static string Seconds(int ticks)=>((Math.Max(1,ticks)+Hz-1)/Hz)+"s";
+         static string Name(Breach b)=>Instruments.Areas[(int)b.zone];
+ 

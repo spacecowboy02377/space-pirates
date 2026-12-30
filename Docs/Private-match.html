@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Private match · Action guide · Solar Cutthroats</title>
+<style>
+:root {
+  color-scheme: dark;
+  --space:#040e1a; --paper:#081824; --band:#102939; --line:#36505e; --edge:#6d8996;
+  --ink:#e1e8e8; --cream:#f6f1e4; --dim:#b4c9d5; --gold:#f4c98a; --aqua:#76ede4; --alert:#ff9f85;
+  --serif:Georgia,'Times New Roman',serif; --mono:Consolas,'Liberation Mono',monospace;
+  --pad:clamp(1rem,4vw,2rem);
+}
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--space); font:1.0625rem/1.45 'Segoe UI',Calibri,Arial,sans-serif; font-variant-numeric:tabular-nums }
+h1,h2,h3,p,ol,dl,dd,figure { margin:0 }
+h1,h2,h3 { font-family:var(--serif); color:var(--cream); font-weight:400; letter-spacing:-.02em; line-height:1.1 }
+h1 { font-size:2.1em } h2 { font-size:1.88em } h3 { font-size:1.42em }
+b,strong,dt { color:var(--cream); font-weight:650 }
+strong { color:var(--gold) }
+kbd,samp { font:600 .94em/1.2 var(--mono); color:var(--aqua); white-space:nowrap }
+kbd { display:inline-block; text-align:center; min-width:1.45em; padding:0 .22em; border:1px solid var(--edge); border-bottom-width:2px; border-radius:3px; background:var(--band) }
+.meta, .stamp, .call dt { font:600 .81em/1.35 var(--mono); text-transform:uppercase; letter-spacing:.09em }
+.meta { color:var(--gold) }
+.stamp { color:var(--dim); white-space:nowrap }
+a { color:var(--aqua); display:flex; align-items:center; min-height:44px; text-underline-offset:.2em; text-decoration-thickness:1px }
+a:hover { color:var(--cream); background:var(--band) }
+:focus-visible { outline:3px solid var(--gold); outline-offset:2px }
+.book { max-width:68rem; margin:auto; padding:2rem 1rem; display:grid; grid-template-columns:15rem minmax(0,1fr); gap:2rem }
+.rail { align-self:start; position:sticky; top:1.25rem }
+.brand { display:flex; flex-wrap:wrap; gap:.85rem; align-items:center }
+.brand svg { width:3.6rem; color:var(--gold) }
+.brand .meta { display:block; margin-bottom:.4em; letter-spacing:.12em }
+.brand h1 { font-size:2em }
+.jump { margin:1.5rem 0 1rem; background:var(--space); border-bottom:1px solid var(--line); counter-reset:item }
+.jump a { position:relative; counter-increment:item; gap:.8em; padding:.48em .6em; border-top:1px solid var(--line); color:var(--ink); font-weight:600; text-decoration:none }
+.jump a::before { content:counter(item,decimal-leading-zero); font:400 .87em var(--mono); color:var(--gold) }
+.jump a:hover, .jump a:focus-visible { color:var(--cream); background:var(--band); z-index:1 }
+.hint { font-size:.91em; color:var(--dim) }
+main,section,dd { min-width:0 }
+article { padding:1.35rem var(--pad) 1.5rem; background:var(--paper); border:1px solid var(--line); border-top:3px solid var(--gold) }
+article + article { margin-top:2rem; border-top-color:var(--aqua) }
+.folio,.folio div,.heading, .sample { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.45em 1em }
+.folio { margin-bottom:.65em }
+.folio div { flex:1; min-width:min(100%,12em) }
+.folio div::after { content:''; height:1px; flex:1; background:var(--line) }
+.print { display:none }
+.lead { margin-bottom:.53em }
+section { margin-top:1em; border-top:1px solid var(--edge); padding-top:.97em; scroll-margin-top:1rem }
+.heading { margin-bottom:.55em; justify-content:flex-start; gap:.5em .8em }
+.heading .meta { color:var(--aqua) }
+.steps { padding-left:1.5em }
+.steps li { padding-left:.25em }
+.steps li::marker { color:var(--gold); font:600 .94em var(--mono) }
+.steps li+li, p+p, dl+p, ol+p { margin-top:.48em }
+.rows { margin-top:.5em }
+dl>div { display:grid; grid-template-columns:12.2em 1fr; gap:.1em 1em; padding:.45em 0; border-top:1px solid var(--line) }
+dl>div:first-child { border-top:none; padding-top:0 }
+dl>div:last-child { padding-bottom:0 }
+.sample { margin:.65em 0; justify-content:flex-start; gap:.3em 1em; background:var(--band); padding:.58em .85em; border-block:1px solid var(--edge) }
+.sample samp { font-size:1.05em; color:var(--gold); letter-spacing:.06em }
+.sample span { color:var(--aqua) }
+.sample figcaption { flex:1 1 16em }
+.call { margin:.65em 0; padding:.7em .9em; background:var(--band); border-block:1px solid var(--edge) }
+.call>div { grid-template-columns:5.1em 1fr; align-items:baseline }
+.call dt { color:var(--gold) } .call div:nth-child(even) dt { color:var(--aqua) }
+.call q { color:var(--cream); font-weight:650 }
+.alert, .fault dt { color:var(--alert) }
+.fault>div { grid-template-columns:10.8em 1fr }
+.end { margin-top:1em; padding-top:.85em; border-top:1px solid var(--edge) }
+.more { display:flex; align-items:center; gap:0 1.4em; flex-wrap:wrap; margin-top:1em; font-weight:600 }
+.more a:last-child { margin-left:auto }
+@media screen {
+  section:target { border-top-color:var(--aqua) }
+  section:target h3 { color:var(--gold) }
+  .book:has(#host:target) a[href="#host"],.book:has(#joiner:target) a[href="#joiner"],
+  .book:has(#voice:target) a[href="#voice"],.book:has(#gunner:target) a[href="#gunner"],
+  .book:has(#captain:target) a[href="#captain"],.book:has(#recovery:target) a[href="#recovery"] {
+    background:var(--band); color:var(--aqua); text-decoration:underline;
+  }
+}
+@media screen and (max-width:63rem), screen and (max-height:36rem) {
+  .book { display:block; max-width:49rem; padding:0 }
+  .rail { display:contents }
+  .hint { display:none }
+  .brand { padding:1.05em var(--pad); gap:.72em; flex-wrap:nowrap }
+  .brand h1 { font-size:1.83em } .brand svg { width:2.85rem; flex:none }
+  .brand .meta { margin-bottom:.15em; letter-spacing:.07em }
+  .jump { display:grid; grid-template-columns:repeat(6,1fr); position:sticky; top:0; z-index:2; margin:0; border-bottom:1px solid var(--edge) }
+  .jump a { justify-content:center; padding:.3em .1em; font-size:.94em }
+  .jump a::before { display:none }
+  article { border-inline:none } article+article { margin-top:.85em }
+  section,#handoff { scroll-margin-top:3.25rem }
+}
+@media screen and (max-width:41rem) {
+  body { font-size:1rem }
+  .jump { grid-template-columns:repeat(3,1fr) }
+  .jump a { font-size:.94em }
+  section,#handoff { scroll-margin-top:5.8rem }
+  .folio { gap:.3em .6em } .folio div { min-width:0; flex-wrap:nowrap }
+  article { padding-block:1.1em }
+  h2 { font-size:1.68em } h3 { font-size:1.39em }
+  dl>div,.fault>div { display:block; padding:.6em 0 } dt { margin-bottom:.17em }
+  .call>div { display:grid; grid-template-columns:4.25em 1fr; gap:.35em }
+  .call dt { margin:0; letter-spacing:.04em }
+  .sample,.call { padding:.65em .72em }
+  .more { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); padding:0 var(--pad) 1em; gap:0 1em } .more a:last-child { margin-left:0 }
+}
+@media screen and (max-width:24rem) {
+  .brand h1 { font-size:1.65em } .brand svg { width:2.35rem }
+  .brand .meta { letter-spacing:.03em }
+  .folio div::after { display:none } .folio .meta,.stamp { letter-spacing:.035em }
+  .call>div { display:block } .call dt { margin-bottom:.2em }
+  .heading { gap:.3em .7em }
+}
+@media screen and (max-height:30rem) {
+  .jump { position:static } section,#handoff { scroll-margin-top:.25em }
+}
+@page { size:portrait; margin:10mm }
+@media print {
+  :root { color-scheme:light; --space:#fff; --paper:#fff; --band:#fff; --ink:#172834; --cream:#0e1c26; --dim:#294755; --line:#a5b8bd; --edge:#516872; --gold:#754817; --aqua:#005d5b; --alert:#863316 }
+  body { font:12pt/1.2 Arial,sans-serif }
+  .book { display:block; padding:0; margin:0; max-width:none }
+  .rail,.more { display:none } .print { display:inline }
+  article { padding:0; border:none } article+article { margin-top:0; break-before:page }
+  .folio { border-bottom:1.4pt solid var(--ink); padding-bottom:4pt; margin-bottom:5pt }
+  .folio div { justify-content:flex-start; gap:.6em }
+  .folio div::after { display:none }
+  .meta,.stamp,.call dt,kbd,samp { font-size:12pt; letter-spacing:0 }
+  h2 { font-size:20pt } h3 { font-size:16pt; font-weight:600 }
+  .lead { margin-bottom:4pt } .rows { margin-top:4pt }
+  section,.end { margin-top:6pt; padding-top:5pt }
+  .heading { margin-bottom:4pt }
+  .steps li+li,p+p,dl+p,ol+p { margin-top:4pt }
+  .steps li::marker { font-size:12pt }
+  dl>div { padding:3pt 0 }
+  .sample,.call { padding:4pt 0; margin:5pt 0 }
+  .call>div { grid-template-columns:4.25em 1fr }
+  kbd { border-width:1px; min-width:1.24em; line-height:1; padding:0 .12em }
+  h2,.heading { break-after:avoid } li,dl>div,p,figure,.call { break-inside:avoid }
+}
+</style>
+</head>
+<body>
+<div class="book" id="top">
+  <header class="rail">
+    <div class="brand">
+      <svg viewBox="0 0 104 104" aria-hidden="true">
+        <g fill="none" stroke="currentColor"><circle cx="52" cy="52" r="38" stroke-width="1.5"/><circle cx="52" cy="52" r="43" stroke-dasharray="1 5" stroke-width="3"/><path stroke-width="2" d="M52 1v22m0 58v22M1 52h22m58 0h22"/><ellipse cx="52" cy="52" rx="53" ry="14" transform="rotate(-30 52 52)"/></g>
+        <path fill="currentColor" fill-rule="evenodd" d="M51 24c23 0 31 25 17 34l-5 3-2 10H42l-2-10-6-3C22 48 30 24 51 24Zm-14 16c-5 10 0 19 12 8zm30 0L55 48c10 12 17 3 12-8ZM52 51l-4 8h8Z"/><path d="M28 65l43 16m4-16L32 81" stroke="currentColor" stroke-width="3"/><path d="M46 66v7m6-7v7m5-7v7" stroke="var(--paper)" stroke-width="2"/>
+      </svg>
+      <div><span class="meta">Solar Cutthroats</span><h1>Private match</h1></div>
+    </div>
+    <nav class="jump" aria-label="Action guide">
+      <a href="#host">Host</a><a href="#joiner">Joiner</a><a href="#voice">Voice</a>
+      <a href="#gunner">Gunner</a><a href="#captain">New captain</a><a href="#recovery">Recovery</a>
+    </nav>
+    <p class="hint">Print with <kbd>Ctrl</kbd> + <kbd>P</kbd><br>Portrait · flip on long edge</p>
+  </header>
+  <main>
+    <article aria-labelledby="launch">
+      <div class="folio"><div class="meta"><span class="print">Solar Cutthroats · Private match / </span>Action guide</div><span class="stamp">Flight Test · 01 / 02</span></div>
+      <h2 id="launch">Get everyone aboard</h2>
+      <section id="host" aria-labelledby="host-title">
+        <div class="heading"><span class="meta">Host</span><h3 id="host-title">Open one match</h3></div>
+        <p class="lead"><strong>Trusted LAN or private VPN only.</strong> Run <b>PLAY.cmd</b> from the same Flight-04 build on every PC. Keep tab and console open. Direct TCP, no matchmaking. Never forward ports. <b class="alert">Traffic is not encrypted.</b></p>
+        <ol class="steps">
+          <li><b>Host match</b>: choose callsign, hull and <b>Crew</b> (3–12 hands including you and AI; try four). <b>Free sail</b> skips AI raiders. <b>Raid</b> adds them.</li>
+          <li>Set a new game-only <b>Private code</b> (8–48 characters) and <b>TCP port</b> (default <samp>28777</samp>). Select <b>Open match</b>. Share your LAN or VPN IPv4 (<samp>ipconfig</samp>), port and code only with invitees.</li>
+        </ol>
+        <p><b>Instead, host without playing:</b> run <b>HOST.cmd</b> once. Choose a private IPv4, port, mode and code. All players use <b>Join crew</b>: first <b>Captain a rival ship</b>, then invite by HUD #. Enter in the host console ends play.</p>
+      </section>
+      <section id="joiner" aria-labelledby="join-title">
+        <div class="heading"><span class="meta">Joiner</span><h3 id="join-title">Choose your berth</h3></div>
+        <p>Choose <b>Join crew</b> and a distinct callsign. In <b>Host address</b>, replace <samp>127.0.0.1</samp> (this PC) with the host’s private IP. Leave the browser address alone. Enter the port and exact code separately.</p>
+        <dl class="rows">
+          <div><dt>Join the host’s crew</dt><dd>Join the host’s current ship. Not available with HOST.cmd.</dd></div>
+          <div><dt>Join by ship number</dt><dd>Use the human captain’s live <b>HUD #</b> (<samp>1–2147483647</samp>, digits only).</dd></div>
+          <div><dt>Captain a rival ship</dt><dd>Choose hull and crew. Launch as an opponent. The limit of 12 hulls includes AI and rescue reservations.</dd></div>
+        </dl>
+        <figure class="sample"><samp>HULL 02 / <span>#38</span></samp><figcaption>Example: enter <b>38</b> for Ship number, not <b>#38</b> or the design card <b>02</b>.</figcaption></figure>
+        <p>Select <b>Join voyage</b>. <strong>A held hand comes first</strong> even with a new ship choice. New crew replace AI, then fill up to 12 berths including <b>Relief</b>. Call your # and rank. <kbd>J</kbd>: P player, B bot. Limit: 32 players (host + 31 guests or 32 guests with HOST.cmd). <samp>LINK</samp> counts guests.</p>
+      </section>
+      <section id="voice" aria-labelledby="voice-title">
+        <div class="heading"><span class="meta">Voice</span><h3 id="voice-title">Ask for a reply</h3></div>
+        <p>In <kbd>Esc</kbd> options, make sure sound is on, then <b>Resume</b>. Hold <kbd>V</kbd> to talk, allow microphone access to speak, then release to stop. <b>Transmitting</b> doesn’t mean anyone heard you.</p>
+        <p><strong>Proximity voice reaches 54 m between living players.</strong> It fades with distance. Rivals can hear you. Voice can’t cross between market and ship. A lost ship can’t transmit. Never say the code over voice.</p>
+        <p>No reply? Move closer and check sound and microphone permission. Without voice, agree in person on a meeting point and ceasefire signal before sailing.</p>
+      </section>
+      <footer class="end">
+        <p><strong>First haul together.</strong> Helm: <kbd>N</kbd> for ore, <kbd>Enter</kbd> for the pilot. Call the deposit number. Crew: select it on <kbd>Tab</kbd>, press <kbd>M</kbd> within 54 m at 8 m/s or less. Wait for cargo. Helm: <kbd>P</kbd> home, <kbd>O</kbd> to dock within 99 m, clear of combat with all hands back and no boarders.</p>
+        <p><strong>Private matches don’t save.</strong> Docking pays shares for this match only. <b>Solo</b> saves credits, gear and the accepted contract per design at Anchorage, not cargo, contract progress or position.</p>
+        <p><kbd>Esc</kbd> doesn’t pause play. Guests: <b>Leave voyage</b>. <b>Host match</b>: reloading the host tab or <b>End hosted match</b> ends play for all. <b>HOST.cmd</b> resets after 90 seconds empty. Hosting never transfers.</p>
+      </footer>
+    </article>
+    <article aria-labelledby="watch">
+      <div class="folio"><div class="meta"><span class="print">Solar Cutthroats · Private match / </span>Action guide</div><span class="stamp">Flight Test · 02 / 02</span></div>
+      <h2 id="watch">Take the watch</h2>
+      <section id="gunner" aria-labelledby="gun-title">
+        <div class="heading"><span class="meta">Gunner</span><h3 id="gun-title">Call the shot</h3></div>
+        <p>Use <kbd>I</kbd> to take a battery on the called side. Check <b>YOU</b>. For a helm volley, use <kbd>K</kbd> → <b>Match</b> to copy the rival and section, then close <kbd>K</kbd>. Otherwise pick the rival on <kbd>Tab</kbd> and section in <kbd>K</kbd>.</p>
+        <dl class="call" aria-label="Example fire order">
+          <div><dt>Helm</dt><dd><q>Thirty-four, starboard, ion drive. Stand by.</q></dd></div>
+          <div><dt>Gunner</dt><dd><q>Starboard two, thirty-four, drive. Ready.</q> If blocked, call <q>No arc.</q> Switch guns in <kbd>I</kbd> or ask the helm to turn.</dd></div>
+          <div><dt>Helm</dt><dd>Wait for the readback, then call <q>Fire one.</q> No reply? Hold fire.</dd></div>
+          <div><dt>Gunner</dt><dd>Press <kbd>Space</kbd> once. <q>One away. Holding.</q> Stop on <b>Disabled</b> if taking a prize.</dd></div>
+        </dl>
+        <p>Call a ceasefire too. Helm <kbd>F</kbd> can order or halt hired guns, not players. It changes to <b>Board</b> up close on a disabled rival. At a gun, <kbd>F</kbd> changes rounds.</p>
+        <p id="handoff"><strong>Hand off the gun.</strong> Press <kbd>2</kbd> and call “Starboard two clear.” Next gunner: take that post in <kbd>I</kbd>, confirm <b>YOU</b> and read back the target before firing.</p>
+      </section>
+      <section id="captain" aria-labelledby="captain-title">
+        <div class="heading"><span class="meta">New captain</span><h3 id="captain-title">Who has the helm?</h3></div>
+        <p><b>Guest captain dropped?</b> On a sailing ship the highest-ranking living, loyal human takes over, or AI stands in. Rejoining doesn’t displace a successor. Losing the host ends the match.</p>
+        <p><b>Taking a prize?</b> Capturing captain: in <kbd>J</kbd> Crew pick an unassigned prize and a living, loyal subordinate. Example: <b>Flag: #38</b> → <b>P5 Drift</b> → <b>Promote P5 Drift / Give prize</b>. P5 keeps gear and credits.</p>
+        <p><b>Under flagship orders?</b> Steering, braking and course changes are locked. Ask the flagship to use <kbd>J</kbd> → <b>Release helm</b> to stay allied. <b>Desert fleet</b> costs 20% power until victory.</p>
+        <p><strong>Taking control.</strong> Press <kbd>1</kbd>, confirm <b>Captain / Helm</b>, call your ship number and reassign your old post. <kbd>W</kbd>/<kbd>S</kbd> set persistent throttle, <kbd>A</kbd>/<kbd>D</kbd> turn and <kbd>C</kbd> brakes. Check air and <kbd>H</kbd> Repairs.</p>
+      </section>
+      <section id="recovery" aria-labelledby="recover-title">
+        <div class="heading"><span class="meta">Recovery</span><h3 id="recover-title">Read the message first</h3></div>
+        <p><b class="alert">Disconnected from captain?</b> If the match is still running, don’t reload. Retry <b>Join crew</b> in the same tab with the same IP, port and code within <strong>90 seconds of host time</strong>. Your ticket, not your callsign, reclaims a held hand on its current ship. <kbd>J</kbd> marks held places <b>Relief</b>.</p>
+        <p><b>Asked for #38, got #1?</b> <kbd>Esc</kbd> → <b>On entry: 90 s hold</b>. To switch, leave for over 90 seconds. Rejoining then leaving restarts the hold. <b>New hand</b> means no transfer of gear or credits.</p>
+        <dl class="fault rows">
+          <div><dt>Cannot listen</dt><dd>Host: try a free TCP port (1024–65535) and share it privately.</dd></div>
+          <div><dt>Join failed / timeout</dt><dd>Check IP, port, code and build. <b>Too many connections?</b> Wait for a slot.</dd></div>
+          <div><dt>No open berth</dt><dd>Check the live # or wait for a free spot. Refusals keep your ticket.</dd></div>
+          <div><dt>Hand still connected</dt><dd>Retry after disconnect. <b>Hand already resumed?</b> Use that session.</dd></div>
+          <div><dt>Local flight deck disconnected</dt><dd>Use <b>Reload flight deck</b> or rerun <b>PLAY.cmd</b> if Flight closed. Guests lose the ticket and join afresh. Hosts start a new match.</dd></div>
+          <div><dt>Signal lost</dt><dd>Stay connected. After five seconds, <b>Relaunch</b> and call the new #.</dd></div>
+        </dl>
+      </section>
+    </article>
+    <nav class="more" aria-label="Local manuals">
+      <a href="Stations.html#crew">Crew roles</a>
+      <a href="Stations.html#stations">Station keys</a>
+      <a href="Stations.html#boarding">Boarding drill</a>
+      <a href="Field-guide.md">Field guide</a>
+      <a href="#top">Back to top ↑</a>
+    </nav>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+PASS 02 fresh key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+FAIL 02 stale key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+PASS 05 fresh key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+FAIL 05 stale key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+PASS 10 fresh key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+FAIL 10 stale key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+PASS 24 fresh key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+FAIL 24 stale key=primary, #1 Silk Knife -> #38 Silk Knife, distance=52.5, actual shot=#38 lance=18.00
+FAIL 02 host lock: inherited the old command
+FAIL 02 host sector: inherited the old command
+FAIL 02 watch: inherited the old command
+FAIL 02 gun sector: inherited the old command
+FAIL 02 round: inherited the old command
+FAIL 02 other mount: inherited the old command
+FAIL 02 return: inherited the old command
+FAIL 02 pending: inherited the old command
+FAIL 05 host lock: inherited the old command
+FAIL 05 host sector: inherited the old command
+FAIL 05 watch: inherited the old command
+FAIL 05 gun sector: inherited the old command
+FAIL 05 round: inherited the old command
+FAIL 05 other mount: inherited the old command
+FAIL 05 return: inherited the old command
+FAIL 05 pending: inherited the old command
+FAIL 10 host lock: inherited the old command
+FAIL 10 host sector: inherited the old command
+FAIL 10 watch: inherited the old command
+FAIL 10 gun sector: inherited the old command
+FAIL 10 round: inherited the old command
+FAIL 10 other mount: inherited the old command
+FAIL 10 return: inherited the old command
+FAIL 10 pending: inherited the old command
+FAIL 24 host lock: inherited the old command
+FAIL 24 host sector: inherited the old command
+FAIL 24 watch: inherited the old command
+FAIL 24 gun sector: inherited the old command
+FAIL 24 round: inherited the old command
+FAIL 24 other mount: inherited the old command
+FAIL 24 return: inherited the old command
+FAIL 24 pending: inherited the old command

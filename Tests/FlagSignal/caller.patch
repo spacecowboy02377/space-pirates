@@ -1,0 +1,153 @@
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -35,5 +35,5 @@
+         readonly GameSession game;
+         World W=>game.State; Hand H=>game.Self; Ship S=>game.Vessel;
+-        int locked,zone=1,kind,pick,priorBoard,priorPrize;
++        int locked,zone=1,kind,pick,priorBoard,priorPrize,confirmVolley;
+         public int Tab {get;private set;}
+         public int Target=>locked;
+@@ -160,5 +160,7 @@
+             priorBoard=H.aboard;
+             if(locked==0||locked==S.id||locked!=-1&&W.Find(locked)==null&&!W.nodes.Exists(n=>n.id==locked))locked=Nearest();
+-            var t=W.Find(locked);if(t!=null&&(t.Lost()||t.docked))locked=Nearest();
++            var t=W.Find(locked);if(t!=null&&(t.Lost()||t.docked)){locked=Nearest();t=W.Find(locked);}
++            // Auto-selecting a replacement is not consent to fire on it.
++            if(previous>0&&previous!=locked&&H.aboard==0)confirmVolley=t!=null&&locked!=S.focus?locked:0;
+             if(awaiting&&previous!=locked)blockedFrame=W.frame;
+             if(H.exiled||H.hp<=0||S.Lost()){Tab=0;return true;}
+@@ -190,8 +192,9 @@
+             switch(parts[0]){
+                 case "tab":if(n>=0&&n<Tabs.Length)Tab=Tab==n?0:n;break;
+-                case "target":locked=n;Select();break;
++                case "target":confirmVolley=0;locked=n;Select();break;
+                 case "ore":SelectOre();break;
+                 case "mentor":if(Solo)mentorOn=!mentorOn;break;
+                 case "next":{
++                    confirmVolley=0;
+                     var ids=Targets().Select(q=>q.id).ToList();if(ids.Count==0)ids=Ore().Select(q=>q.id).ToList();
+                     if(ids.Count>0)locked=ids[(ids.IndexOf(locked)+1)%ids.Count];break;}
+@@ -206,5 +209,19 @@
+                     else Do("course",S.nav==locked?0:locked);
+                     break;
+-                case "volley":Do("focus",locked,zone);break;
++                case "hold":
++                    // A cached strip or Gunnery row can outlive the next snapshot.
++                    if(HelmInput&&n>0)Do("focus",n,zone,World.HoldFire);
++                    break;
++                case "confirm":
++                    if(n!=locked||confirmVolley!=n)break;
++                    goto case "volley";
++                case "volley":
++                    if(!HelmInput)break;
++                    if(confirmVolley==locked){
++                        confirmVolley=0;
++                        if(S.focus!=0&&!World.Enemy(S,W.Find(S.focus)))Do("focus",S.focus,zone,World.HoldFire);
++                        game.Warn("Target changed • F again to order fire");break;
++                    }
++                    Do("focus",locked,zone,S.focus==locked?World.HoldFire:0);break;
+                 case "primary":
+                     if(S.mode==Mode.Surrendered){Tab=5;break;}
+@@ -353,5 +370,10 @@
+                 r.primary="Fleet orders";r.secondary="Next rival";r.secondaryKey="next";r.tip="J crew and orders   ·   T find a rival";
+             }
+-            if(r.secondaryKey=="volley"&&S.focus!=0)r.secondary=S.focus==locked?"Hold fire":"Switch target";
++            if(r.secondaryKey=="volley"){
++                if(S.focus==locked){r.secondary="Hold fire";r.secondaryKey="hold:"+locked;}
++                else if(t?.mode!=Mode.Sailing){r.secondary="Chart";r.secondaryKey="tab:1";}
++                else if(confirmVolley==locked){r.secondary="Confirm target";r.secondaryKey="confirm:"+locked;}
++                else if(S.focus!=0)r.secondary="Switch target";
++            }
+             if(r.secondaryKey=="course"&&!r.canPilot){r.secondary="Chart";r.secondaryKey="tab:1";}
+             if(H.room==Room.Helm&&H.mine==0&&n!=null&&n.ClaimedByOther(S))r.tip="Claimed by another crew   ·   N available deposit   ·   P return to port";
+--- a/Unity/Assets/Scripts/Session/Explain.cs
++++ b/Unity/Assets/Scripts/Session/Explain.cs
+@@ -27,5 +27,5 @@
+                     goto case "brake";
+                 case "brake":return h.rank!=2?"Only the captain can set a course or brake":s.docked?"Cast off before setting a course":"Take the helm and check the destination";
+-                case "focus":return "Captains can direct fire at a visible hostile";
++                case "focus":return o.k==World.HoldFire?"Fire order changed • check Gunnery":"Captains can direct fire at a visible hostile under sail";
+                 case "mine":
+                     string reason=World.MiningBlock(h,s,state.nodes.Find(x=>x.id==o.n));
+--- a/Unity/Assets/Scripts/Session/FirstWatch.cs
++++ b/Unity/Assets/Scripts/Session/FirstWatch.cs
+@@ -100,5 +100,5 @@
+                 ?"Let the pilot close to 200 m for a clear lance shot."
+                 :"Enter to close to 200 m for a shot at their drive.";
+-            if(s.focus==t.id&&r.secondaryKey=="volley")return "F to hold fire. Save the hull for boarding.";
++            if(s.focus==t.id&&r.secondaryKey=="hold:"+t.id)return "F to hold fire. Save the hull for boarding.";
+             if(r.zone!=(int)Area.Drive)return r.tab==3
+                 ?"Choose Ion drive under Focus to disable their engines."
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -73,5 +73,5 @@
+                     if(Solo)r.Row("mentor","First Watch",mentorOn?"On":"Off",mentorOn?1:0);
+                     r.Row("","PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.");
+-                    r.Row("","FIGHT • T selects a rival. Z chooses a section. Space fires your storm lance. Turn side-on, press F to order a volley. F again on the same lock holds fire.");
++                    r.Row("","FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.");
+                     r.Row("","BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.");
+                     r.Row("","SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.");
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -147,5 +147,6 @@
+             Text(u.tip,bx+11,by+4,563,28,15,muted,0,TextAnchor.MiddleCenter);
+             if(Button("Space   "+u.primary,bx+10,by+37,212,40,true,gold))f.Press("primary");
+-            bool engaged=s.focus!=0&&s.focus==u.locked&&u.secondaryKey=="volley";
++            bool engaged=s.focus!=0&&s.focus==u.locked&&u.secondaryKey=="hold:"+u.locked;
++            if(Event.current.type==EventType.Repaint)f.PaintedFire=u.secondaryKey=="hold:"+u.locked||u.secondaryKey=="confirm:"+u.locked?u.secondaryKey:null;
+             if(Button("F    "+u.secondary,bx+228,by+37,178,40,engaged))f.Press("secondary");
+             if(Button("Z   "+u.zoneName,bx+412,by+37,162,40))f.Press("sector");
+--- a/Unity/Assets/Scripts/Client/Flight.cs
++++ b/Unity/Assets/Scripts/Client/Flight.cs
+@@ -13,4 +13,5 @@
+         public Instruments Panel {get;private set;}
+         Readout info;World shown;
++        internal string PaintedFire;
+         public Readout Info {
+             // The guest receives a replacement world at 10 Hz. Never resolve a key
+@@ -17,5 +18,5 @@
+             // or draw Trade against a readout from the preceding snapshot.
+             get{if(info!=null&&Session?.Hosting==false&&shown!=Session.State)Info=Panel.View();return info;}
+-            private set{info=value;shown=Session?.State;}
++            private set{info=value;shown=Session?.State;if(value==null||value.recovering||!Panel.HelmInput)PaintedFire=null;}
+         }
+         public bool Playing=>Session?.Vessel!=null;
+@@ -176,6 +177,8 @@
+             if(!AtControls||!Playing||string.IsNullOrEmpty(key))return;
+             if(key=="secondary")key=Info.secondaryKey;
++            // A fresh snapshot can arrive before a painted Hold or Confirm is replaced.
++            if(key=="volley"&&!Hidden&&PaintedFire!=null)key=PaintedFire;
+             Panel.Press(key,Trim.x,Trim.y);Save();Info=Panel.View();
+-            if(key=="next"||key=="ore"||key.StartsWith("target:",StringComparison.Ordinal))Trim=default;
++            if(key=="next"||key=="ore"||key.StartsWith("target:",StringComparison.Ordinal)){Trim=default;PaintedFire=null;}
+             if(key.StartsWith("tab:",StringComparison.Ordinal))audioBus.Click();
+         }
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -33,5 +33,5 @@
+  }
+  message(text){if(text){say('toast',text);this.now=performance.now()+3200;}}
+- reset(){this.signal=0;this.log='';this.items='';this.tab=-1;this.now=0;$('log').replaceChildren();say('toast','');}
++ reset(){this.signal=0;this.log='';this.items='';this.tab=-1;this.now=0;this.fireKey='';$('log').replaceChildren();say('toast','');}
+  paint(data,ship,hand,radio,fps,trim){
+   const {world:w,ui:u}=data;
+@@ -57,5 +57,7 @@
+   const clock=u.readiness||'Ready',aim=trim.x||trim.y?`  /  AIM ${Math.round(trim.x*100)}, ${Math.round(trim.y*100)}`:'';
+   say('readiness',(hand.room===5?'Walk to a stall • U Trade • Shift+Tab for rows':`${clock}   /   ${ship.ammo} rounds   /   ${ship.flares} flare${ship.flares===1?'':'s'}   /   ${Math.round(ship.throttle*100)}% sail${aim}`));
+-  label($('primary'),'Space',u.primary);label($('secondary'),'F',u.secondary);$('secondary').classList.toggle('on',!!ship.focus&&ship.focus===u.locked&&u.secondaryKey==='volley');label($('sector'),'Z',u.zoneName);
++  const holding=!!ship.focus&&ship.focus===u.locked&&u.secondaryKey==='hold:'+u.locked;
++  this.fireKey=holding||u.secondaryKey==='confirm:'+u.locked?u.secondaryKey:'';
++  label($('primary'),'Space',u.primary);label($('secondary'),'F',u.secondary);$('secondary').classList.toggle('on',holding);label($('sector'),'Z',u.zoneName);
+   if(u.recovering)say('readiness','');
+   else if(u.duel)say('readiness',`${u.duel}   ·   ${clock}`);
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -249,5 +249,7 @@
+  if(!inGame||pause||(key==='relaunch'?!signalLost()||ship.wreck>25:recovering()))return;
+  updateTrim();
+- // Send F as intent: even an earlier press in this batch can change its meaning.
++ // Preserve a painted Hold or Confirm across a snapshot, not across a new post or lock.
++ if(key==='secondary'&&!hudHidden&&readout.fireKey)key=readout.fireKey;
++ if(/^(helm|cabin|deck|gun|look|belly|board|dock|market|next|target|ore|home)(:|$)/.test(key))readout.fireKey='';
+  if(key==='next'||key==='ore'||key.startsWith('target:'))trim.x=trim.y=0;
+  if(key.startsWith('tab:'))sound.play('click',.28);

@@ -1,0 +1,83 @@
+--- a/Art/Shipyard/rig.py
++++ b/Art/Shipyard/rig.py
+@@ -2,6 +2,16 @@
+ import random
+ from forge import *
+ from paint import fabric
++
++# Foremast then mainmast, port then starboard. Each triple is the two
++# rail stations and the offset under the fighting top, all in +Z metres.
++# Handed leads keep the skewed yards, opposing lateens and sights clear.
++CHANNELS={
++    2: (((11.51,13.98,-.18),(9.14,11.93,0)),((-9.79,-6.53,0),(-5.08,-1.77,0))),
++    5: (((11.31,13.61,0),(13.71,14.92,0)),((7.89,9.12,0),(-4.95,-3.02,0))),
++    10:(((7.68,10.65,.18),(9.79,12.82,.06)),((.84,3.08,-.18),(-3.57,-.80,.18))),
++    24:(((2.35,5.10,.06),(7.24,10.22,.06)),((-11.22,-8.77,-.06),(-5.28,-2.36,0))),
++}
+ 
+ class Rig:
+     def __init__(self,h):
+@@ -12,6 +22,45 @@
+             self.y.paints[ident]=fabric(self.d,kind)
+             self.y.mat(kind,'cloth','ffffff',.115 if self.d!=10 else .03,.36,(.14,.14,.14) if kind!='flag' else (0,0,0),ident)
+         return kind
++    def shrouds(self,g,s,crown):
++        y=self.y; h=self.h; out=X*s; iron=y(g,'iron'); tar=y(g,'inset')
++        start,end,offset=CHANNELS[self.d][g=='AftSail'][s>0]
++        crown=crown+Z*offset
++        lines=[]; count=3 if self.d==5 else 4
++        for i,z in enumerate(sample(start,end,count-1)):
++            t=i/(count-1); rail='Bow' if z>7 else 'Stern' if z<-7 else 'Hull'
++            edge=h.edge(s,z,.95*h.rise(z))
++            foot=edge+out*(.415 if self.d==5 else -.025)
++            if s<0 and (self.d==24 or self.d==2 and g=='AftSail'):
++                tip=crown+out*lerp(.28,.47,t)+Z*lerp(-.98,-.52,t)
++            elif self.d==5 and s>0 and g=='ForeSail':
++                tip=crown+out*lerp(.32,.79,t)+Z*lerp(-.44,.13,t)
++            else:
++                tip=crown+out*(.66 if self.d==10 else .74)+Z*lerp(-.63,.48,t)
++            w=norm(tip-foot); r=.054 if i in (0,count-1) else .042
++            rod(iron,foot,tip,r,5,r*.78,False); lines.append((foot,tip))
++            # Bolt only the lower deadeye to its own break station. Its mate,
++            # lanyard and standing rope leave together with this mast.
++            lower=foot+w*.126; upper=foot+w*.586
++            if self.d==5:
++                # Narrow waist: these short outboard channels must survive LOD.
++                # Inset keeps native sweep UVs where projected iron goes edge-on.
++                rod(y(rail,'inset'),edge-.035*out,foot+.035*out,.104,6)
++            for root,c in ((rail,lower),(g,upper)):
++                rod(y(root,'brass'),c-.068*out,c+.068*out,.142,7)
++                rod(y(root,'iron'),c-.085*out,c+.092*out,.107,7)
++            for dz in (-.048,.048):
++                offset=out*.085+Z*dz
++                rod(tar,lower+offset,upper+offset,.024,4,caps=False)
++        # Horizontal foot ropes, not a ladder-shaped sheet. Short drooping
++        # bays hit each stay independently and drop out in the fleet reducer.
++        low=max(a[1] for a,b in lines)+.88; high=crown[1]-.82
++        pitch=.60 if self.d==10 else .56
++        for j,level in enumerate(sample(low,high,round((high-low)/pitch))):
++            knots=[lerp(a,b,(level-a[1])/(b[1]-a[1])) for a,b in lines]
++            for a,b in zip(knots,knots[1:]):
++                if not j: rod(tar,a,b,.041,5,caps=False)
++                else: hose(tar,[a,(a+b)*.5-Y*.048*np.linalg.norm(b-a),b],.024,3)
+     def mast(self,g,z,top,rake=0,platforms=(),base=2,large=True,flag=0):
+         y=self.y; iron=y(g,'iron'); brass=y(g,'brass'); spar=y(g,'inset')
+         def at(h): return V(0,h,z+rake*(h-base)/(top-base))
+@@ -33,16 +82,7 @@
+         if large:
+             h=platforms[0] if platforms else top-3
+             for s in (-1,1):
+-                def ends(t):
+-                    sweep=(-3.86 if s<0 else -.47) if self.d in (2,24) else 1.74
+-                    foot=self.h.edge(s,z+sweep+(t-.5)*3.32,.5,.22); tip=at(h-.22)+s*X*.838+(t-.5)*Z*1.21-.453*Z
+-                    return foot,tip
+-                for i in range(5):
+-                    foot,tip=ends(i/4); rod(iron,foot,tip,.044 if i in (0,4) else .03,5)
+-                    rod(brass,foot-.47*Y,foot+.16*Y,.091,6,.128); ring(brass,foot+.23*Y,X,.132,.047,7,4)
+-                    rod(iron,foot-.15*Y,foot-1.456*Y+s*.231*X,.072,5)
+-                for t in np.arange(.06,.962,.74/(h-2)):
+-                    rod(spar,lerp(*ends(0),t),lerp(*ends(1),t),.028,4,caps=False)
++                self.shrouds(g,s,at(h)-Y*.14)
+                 line(iron,at(top-.36),self.h.edge(s,z-5.11 if self.d in (2,24) else min(17.1,z+4.61),.95),.48,.029)
+         rod(brass,at(top-.416),at(top+.348),.136,8,.026); knob(brass,at(top-.14),.17,7)
+         if flag: self.flag(g,at(top-.354),flag)

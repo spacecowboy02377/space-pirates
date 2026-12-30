@@ -1,0 +1,9 @@
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -43,5 +43,5 @@
+             if(repair||working||Tab==4)r.triage=Triage.Status(W,S,H);
+             if(Tab==3||H.room==Room.Gun||H.room==Room.Helm)r.solution=GunDirector.Hint(W,S,H,t,zone,kind);
+-            if(Tab==1||Tab==6||H.contract>0&&t==null&&H.room==Room.Helm)r.route=PilotBook.Report(W,S,H);
++            if(Tab==1||Tab==6||H.contract>0&&t==null&&H.room==Room.Helm)r.route=PilotBook.Report(W,S,H,r.locked);
+             if(repair&&r.triage!="")r.advice=r.triage;
+             else if(mentorOn&&lesson!="")r.advice=lesson;

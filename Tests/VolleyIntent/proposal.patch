@@ -1,0 +1,104 @@
+--- a/Session/Instruments.cs
++++ b/Session/Instruments.cs
+@@ -30,5 +30,5 @@
+         readonly GameSession game;
+         World W=>game.State; Hand H=>game.Self; Ship S=>game.Vessel;
+-        int locked,zone=1,kind,pick,priorBoard,priorPrize;
++        int locked,zone=1,kind,pick,priorBoard,priorPrize,confirmVolley,shownHold;
+         public int Tab {get;private set;}
+         public int Target=>locked;
+@@ -80,6 +80,9 @@
+             }
+             priorBoard=H.aboard;
++            int previous=locked;
+             if(locked==0||locked==S.id||locked!=-1&&W.Find(locked)==null&&!W.nodes.Exists(n=>n.id==locked))locked=Nearest();
+             var t=W.Find(locked);if(t!=null&&(t.Lost()||t.docked))locked=Nearest();
++            // A lost chart lock may auto-select a different ship, but never arm it on that F.
++            if(previous>0&&locked!=previous)confirmVolley=locked==S.focus?0:locked;
+             if(H.exiled||H.hp<=0||S.Lost()){Tab=0;return true;}
+             if(Prize(t)){
+@@ -106,8 +109,9 @@
+             switch(parts[0]){
+                 case "tab":if(n>=0&&n<Tabs.Length)Tab=Tab==n?0:n;break;
+-                case "target":locked=n;Select();break;
++                case "target":confirmVolley=0;locked=n;Select();break;
+                 case "ore":SelectOre();break;
+                 case "mentor":if(Solo)mentorOn=!mentorOn;break;
+                 case "next":{
++                    confirmVolley=0;
+                     var ids=Targets().Select(q=>q.id).ToList();if(ids.Count==0)ids=Ore().Select(q=>q.id).ToList();
+                     if(ids.Count>0)locked=ids[(ids.IndexOf(locked)+1)%ids.Count];break;}
+@@ -122,5 +126,11 @@
+                     else Do("course",S.nav==locked?0:locked);
+                     break;
+-                case "volley":Do("focus",locked,zone);break;
++                case "volley":
++                    if(confirmVolley==locked){
++                        confirmVolley=shownHold=0;
++                        if(S.focus!=0&&!World.Enemy(S,W.Find(S.focus)))Do("cease",S.focus,zone);
++                        game.Warn("Target changed • F again to order fire");break;
++                    }
++                    Do(S.focus==locked||shownHold==locked?"cease":"focus",locked,zone);shownHold=0;break;
+                 case "primary":
+                     if(S.mode==Mode.Surrendered){Tab=5;break;}
+@@ -205,4 +215,6 @@
+                 !World.Helm(H,S)?"Helm only":S.order!=0&&S.leader!=0?"Flagship orders":"No route";
+             Context(r,t,node);
++            // Snapshot receipt can precede the next paint of a cached Hold action.
++            shownHold=r.secondaryKey=="volley"&&S.focus==locked?locked:0;
+             if(r.recovering){log.Observe(W,S,H);return r;}
+             Telemetry(r,t);Advice(r,t);Fill(r,t);return r;
+@@ -241,4 +253,6 @@
+             }
+             if(r.secondaryKey=="volley"&&S.focus!=0)r.secondary=S.focus==locked?"Hold fire":"Switch target";
++            if(r.secondaryKey=="volley"&&confirmVolley==locked)r.secondary="Confirm target";
++            if(r.secondaryKey=="volley"&&S.focus!=locked&&t?.mode!=Mode.Sailing){r.secondary="Chart";r.secondaryKey="tab:1";}
+             if(r.secondaryKey=="course"&&!r.canPilot){r.secondary="Chart";r.secondaryKey="tab:1";}
+             if(H.room==Room.Helm&&H.mine==0&&n!=null&&n.ClaimedByOther(S))r.tip="Claimed by another crew   ·   N available deposit   ·   P return to port";
+--- a/Simulation/Guns.cs
++++ b/Simulation/Guns.cs
+@@ -67,4 +67,10 @@
+                 s.flares--;s.shield=3.6f;s.rearm=6;s.combat=32;Say(s,"flare","Interception field • 3.6 s");accepted=true;return;
+             }
++            // An advertised hold must not re-arm after a repeated or delayed input.
++            if(o.op=="cease"){
++                if(h.rank!=2||o.n<=0||(uint)o.m>6)return;
++                if(s.focus==o.n){s.focus=0;s.aim=o.m;}
++                accepted=s.focus==0;return;
++            }
+             var t=Find(o.n);
+             if(!Enemy(s,t)||!Sight(s.p,t.p))return;
+@@ -72,5 +78,5 @@
+                 t.spot=14;CommitToCombat(s);Say(s,"click",t.name+" marked • lead assist");accepted=true;return;
+             }
+-            if(o.op=="focus"&&h.rank==2&&o.m>=0&&o.m<=6){s.focus=s.focus==t.id?0:t.id;s.aim=o.m;accepted=true;return;}
++            if(o.op=="focus"&&h.rank==2&&o.m>=0&&o.m<=6&&(s.focus==t.id||t.mode==Mode.Sailing)){s.focus=s.focus==t.id?0:t.id;s.aim=o.m;accepted=true;return;}
+             if(o.op=="special"&&Helm(h,s)&&s.special<=0)accepted=Fire(h,s,t,4,o.m,o.x,o.y);
+             if(o.op=="fire"&&h.room==Room.Gun&&o.k>=0&&o.k<4)accepted=Fire(h,s,t,o.k,o.m,o.x,o.y);
+@@ -226,5 +232,5 @@
+             for(int i=shots.Count-1;i>=0;i--){
+                 var b=shots[i];var owner=Find(b.owner);var lockOn=Find(b.target);V wind=Wind(b.p,Time());
+-                if(b.kind==1&&lockOn!=null&&b.life<4.35f){V goal=(Aim(lockOn,b.area)-b.p).Unit()*Speed[b.kind];b.v+=(goal-b.v)*(.83f*Dt);}
++                if(b.kind==1&&b.life<4.35f&&owner!=null&&Enemy(owner,lockOn)){V goal=(Aim(lockOn,b.area)-b.p).Unit()*Speed[b.kind];b.v+=(goal-b.v)*(.83f*Dt);}
+                 b.v+=wind.Plane(b.v.Unit())*(Dt*Bend[b.kind]);V step=b.v*Dt;float f=1;Ship hit=null;Area zone=Area.Hull;V local=default;bool shield=false;
+                 foreach(var s in ships){
+--- a/Simulation/Prize.cs
++++ b/Simulation/Prize.cs
+@@ -185,4 +185,7 @@
+             }
+             t.leader=fleet;t.grantor=s.id;t.lastHit=t.termsUntil=t.order=t.focus=0;t.deserter=false;
++            // A prize can desert before the next watch. Retire newly allied orders now.
++            foreach(var other in ships)
++                if(other.focus!=0&&other.Faction()==fleet&&Find(other.focus)?.Faction()==fleet)other.focus=0;
+             // Inheriting escorts can turn a boarding party friendly in either direction.
+             foreach(var p in people)
+--- a/Session/Explain.cs
++++ b/Session/Explain.cs
+@@ -26,5 +26,6 @@
+                     goto case "brake";
+                 case "brake":return h.rank!=2?"Only the captain can set a course or brake":s.docked?"Cast off before setting a course":"Take the helm and check the destination";
+-                case "focus":return "Captains can direct fire at a visible hostile";
++                case "cease":return "Fire order changed • check Gunnery";
++                case "focus":return "Captains can direct fire at a visible hostile under sail";
+                 case "mine":
+                     string reason=World.MiningBlock(h,s,state.nodes.Find(x=>x.id==o.n));

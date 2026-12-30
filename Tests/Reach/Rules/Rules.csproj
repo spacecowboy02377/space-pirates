@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Suite Condition="'$(Suite)'==''">Simulation</Suite>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion Condition="'$(Suite)'!='FrameTime'">9.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <NuGetAudit>false</NuGetAudit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <StartupObject Condition="'$(Suite)'=='FrameTime'">OnlyLife</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../Unity/Assets/Scripts/Simulation/*.cs" />
+    <Compile Condition="'$(Suite)'!='Simulation'" Include="../../../Unity/Assets/Scripts/Session/*.cs" Exclude="../../../Unity/Assets/Scripts/Session/Direct.cs" />
+    <Compile Condition="'$(Suite)'!='FrameTime'" Include="../../$(Suite)/*.cs" />
+    <Compile Condition="'$(Suite)'=='FrameTime'" Include="../../FrameTime/Checks.cs;OnlyLife.cs" />
+  </ItemGroup>
+</Project>

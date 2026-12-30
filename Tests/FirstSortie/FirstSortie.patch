@@ -1,0 +1,100 @@
+--- a/Unity/Assets/Scripts/Session/FirstWatch.cs
++++ b/Unity/Assets/Scripts/Session/FirstWatch.cs
+@@ -1,10 +1,10 @@
+ namespace Solar {
+     // Optional, local HUD advice. Only observe the same snapshot as the command strip.
+     public sealed class FirstWatch {
+-        int delivery,boarded;
++        int delivery,boarded,plotted;
+         bool complete;
+ 
+-        public void Reset(){delivery=boarded=0;complete=false;}
++        public void Reset(){delivery=boarded=plotted=0;complete=false;}
+ 
+         public string Hint(World w,Ship s,Hand h,Readout r){
+             if(complete||w==null||s==null||h==null||r==null)return "";
+@@ -18,6 +18,8 @@
+             if(h.Outside()||r.foe!=0)return "";
+             if(!s.docked&&h.mine==0&&!string.IsNullOrEmpty(r.warning))return "";
+             if(!w.raiders&&h.contract>1)return "";
++            // Enter can sail to the initial auto-lock without N. Keep that intent through braking.
++            if(s.nav!=0||s.docked||r.locked!=plotted)plotted=s.nav;
+             if(h.mine!=0)return Cutting(w,s,h);
+             if(w.raiders){
+                 if(boarded!=0&&w.Find(boarded)?.Faction()==s.Faction()){
+@@ -50,11 +52,18 @@
+             // Cargo may be loot. Only an observed Iron run can earn a receipt.
+             if(h.contract==1&&h.progress>0)delivery=s.id;
+             else if(delivery!=0&&delivery==s.id){
+-                if(s.docked&&h.contract==0)return "Iron run paid. O to cast off whenever you're ready.";
++                if(s.docked&&h.contract==0)return h.room==Room.Market
++                    ?"Iron run paid. Upgrades: shipwright left, armourer centre."
++                    :"Iron run paid. G for upgrades or O to cast off.";
+                 complete=true;
+                 return "";
+             }
+             if(s.docked)return Market(h,r);
++            if(h.contract==0&&s.nav==0&&s.combat<=0&&s.cargo==0&&s.gold==0&&r.locked>0&&
++               (r.targetChoice==r.locked||plotted==r.locked)){
++                var rock=w.nodes.Find(n=>n.id==r.locked);
++                if(PilotBook.Available(rock,s))return Approach(w,s,rock);
++            }
+             if(h.contract==0||h.progress>0)return Home(s,h);
+             return Iron(w,s,r);
+         }
+@@ -112,18 +121,23 @@
+             return "Space to fire the storm lance once. Hold the broadside.";
+         }
+ 
++        static string Approach(World w,Ship s,Deposit target){
++            if(PilotBook.Cutting(w,s,target))return "";
++            if(s.nav!=0)return "Let the pilot brake within 54 m. Steering cancels the course.";
++            string ore=target.gold?"gold":"iron";
++            if(V.Distance(s.p,target.p)>54)return "Enter to set a course for the selected "+ore+" deposit.";
++            if(!PilotBook.SafeCut(w,s,target.duration))return "";
++            return PilotBook.Holding(w,s,target)?"M to mine "+ore+". Keep the ship still."
++                                              :"C to brake. Start the cut at 8 m/s or less.";
++        }
++
+         static string Iron(World w,Ship s,Readout r){
+             if(s.nav==-1)return ""; // An intentional return need not cancel a pending job.
+             int id=s.nav!=0?s.nav:r.locked;
+             var target=w.nodes.Find(n=>n.id==id);
+             if(target!=null&&!target.gold&&PilotBook.Available(target,s)){
+                 if(r.locked!=id)return "On course for iron #"+id+". Select it before mining.";
+-                if(PilotBook.Cutting(w,s,target))return "";
+-                if(s.nav!=0)return "Let the pilot brake within 54 m. Steering cancels the course.";
+-                if(V.Distance(s.p,target.p)>54)return "Enter to set a course for the selected iron deposit.";
+-                if(!PilotBook.SafeCut(w,s,target.duration))return "";
+-                return PilotBook.Holding(w,s,target)?"M to mine iron. Keep the ship still."
+-                                                  :"C to brake. Start the cut at 8 m/s or less.";
++                return Approach(w,s,target);
+             }
+             if(s.nav!=0&&target==null)return ""; // Ship intercept, not an ore run.
+             var iron=PilotBook.Nearest(w,s,false);
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -105,7 +105,8 @@
+                     r.Row("","BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.");
+                     r.Row("","SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.");
+                     r.Row("","BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.");
+-                    r.Row("","TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls.");
++                    r.Row("","TRADE • N selects ore. At the helm, Enter sets course. Within 54 m at 8 m/s or less, tap M once. M again cancels. Stay still until secured.");
++                    r.Row("","PORT • P sails home. O docks within 99 m out of combat and sells cargo. G for market; W forward, A/D across. O casts off.");
+                     r.Row("","VOICE • Hold V to talk to nearby pirates in a networked voyage. Do not share crew codes publicly.");break;
+             }
+         }
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -66,7 +66,10 @@
+   const sol=Math.round(Math.abs(u.windZ)*100);
+   say('speeds',`SOL ${sol?(u.windZ<0?'-':'+'):''}${sol}   /   ALT ${Math.round(u.altitude)} m   /   ${u.speed.toFixed(1)} m/s`);
+   say('alarm',u.warning);$('alarm').style.color=ship.docked?'var(--cyan)':'';
+-  say('advice',u.advice||'');
++  const advice=u.advice||'',focused=document.activeElement;
++  // Enter belongs to a focused panel row. Do not change what the row activates.
++  const panelOwnsEnter=u.tab&&focused?.closest?.('#tray')&&focused.dataset?.key!==u.courseKey;
++  say('advice',panelOwnsEnter&&advice.startsWith('Enter ')?'← to helm, then '+advice:advice);
+   say('guide',u.tip.replace('Click gun bracket to fire','Arrows trim · Space fires'));
+   const clock=u.readiness||'Ready',aim=trim.x||trim.y?`  /  AIM ${Math.round(trim.x*100)}, ${Math.round(trim.y*100)}`:'';
+   const trade=u.useLabel?u.useLabel+(u.tab===6?' • Shift+Tab for rows':' • E for Trade'):hand.z<2?'W • approach a stall':'A / D • move across to a stall';

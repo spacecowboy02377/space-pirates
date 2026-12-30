@@ -1,0 +1,92 @@
+TAP version 13
+# Subtest: all seven inherit Wreckage momentum: impact
+ok 1 - all seven inherit Wreckage momentum: impact
+  ---
+  duration_ms: 118.1362
+  ...
+# Subtest: all seven inherit Wreckage momentum: missed impact
+ok 2 - all seven inherit Wreckage momentum: missed impact
+  ---
+  duration_ms: 38.5533
+  ...
+# Subtest: all seven inherit Wreckage momentum: evicted signal
+ok 3 - all seven inherit Wreckage momentum: evicted signal
+  ---
+  duration_ms: 27.8644
+  ...
+# Subtest: all seven inherit Wreckage momentum: rotated trajectory
+ok 4 - all seven inherit Wreckage momentum: rotated trajectory
+  ---
+  duration_ms: 42.3123
+  ...
+# Subtest: all seven inherit Wreckage momentum: true stop
+ok 5 - all seven inherit Wreckage momentum: true stop
+  ---
+  duration_ms: 32.2161
+  ...
+# Subtest: hit: keep only witnessed cosmetic tears through near/far; relaunch clean
+ok 6 - hit: keep only witnessed cosmetic tears through near/far; relaunch clean
+  ---
+  duration_ms: 17.8768
+  ...
+# Subtest: air: keep only witnessed cosmetic tears through near/far; relaunch clean
+ok 7 - air: keep only witnessed cosmetic tears through near/far; relaunch clean
+  ---
+  duration_ms: 12.0973
+  ...
+# Subtest: first submitted tool uses the post-swap anchor even on repeated draws, not the deck socket
+ok 8 - first submitted tool uses the post-swap anchor even on repeated draws, not the deck socket
+  ---
+  duration_ms: 7.114
+  ...
+# Subtest: hidden split releases wind, keeps static damage, then clears all state on timeout
+ok 9 - hidden split releases wind, keeps static damage, then clears all state on timeout
+  ---
+  duration_ms: 8.1347
+  ...
+# Subtest: a completed repair is not replayed; contacts are private to a ship and a sail
+ok 10 - a completed repair is not replayed; contacts are private to a ship and a sail
+  ---
+  duration_ms: 6.9732
+  ...
+# Subtest: a held packet cannot extrapolate away indefinitely or restart a blast
+ok 11 - a held packet cannot extrapolate away indefinitely or restart a blast
+  ---
+  duration_ms: 5.011
+  ...
+# Subtest: coast: destroy the entire culled rig, re-enter after plate expiry, reset cold
+ok 12 - coast: destroy the entire culled rig, re-enter after plate expiry, reset cold
+  ---
+  duration_ms: 17.795
+  ...
+# Subtest: air: destroy the entire culled rig, re-enter after plate expiry, reset cold
+ok 13 - air: destroy the entire culled rig, re-enter after plate expiry, reset cold
+  ---
+  duration_ms: 13.4449
+  ...
+# { checks: 144, tools: 30, swaps: 56 }
+# { attachments: 192, swaps: 28 }
+# Subtest: a fresh hit, a held draw and a clear require no pre-render mesh compositions
+ok 14 - a fresh hit, a held draw and a clear require no pre-render mesh compositions
+  ---
+  duration_ms: 74.8916
+  ...
+# Subtest: held wounds track moving ancestors, both posed banks and first-frame tier swaps
+ok 15 - held wounds track moving ancestors, both posed banks and first-frame tier swaps
+  ---
+  duration_ms: 107.804
+  ...
+# Subtest: each live drive and trim jet follows the new mesh, not a detached or unposed section
+ok 16 - each live drive and trim jet follows the new mesh, not a detached or unposed section
+  ---
+  duration_ms: 35.2691
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 617.0781

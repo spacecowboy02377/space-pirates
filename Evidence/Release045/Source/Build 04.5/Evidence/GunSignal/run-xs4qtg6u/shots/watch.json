@@ -1,0 +1,612 @@
+{
+  "errors": [],
+  "stages": [
+    {
+      "step": "Three humans at helm, port gun and bow watch; fourth captains the rival",
+      "views": {
+        "Cirrus": {
+          "tick": 430,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Helm",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Bishop": {
+          "tick": 429,
+          "ship": 1,
+          "id": 2,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 2,
+          "explicit": 0,
+          "station": "Port 1",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Wick": {
+          "tick": 429,
+          "ship": 1,
+          "id": 3,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 2,
+          "explicit": 0,
+          "station": "Bow watch",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Rime": {
+          "tick": 429,
+          "ship": 36,
+          "id": 4,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            4
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "Signal visible at both posts without changing gunner selection",
+      "views": {
+        "Cirrus": {
+          "tick": 467,
+          "ship": 1,
+          "id": 1,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Helm",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Bishop": {
+          "tick": 465,
+          "ship": 1,
+          "id": 2,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 2,
+          "explicit": 0,
+          "station": "Port 1",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Wick": {
+          "tick": 465,
+          "ship": 1,
+          "id": 3,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 2,
+          "explicit": 0,
+          "station": "Bow watch",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Rime": {
+          "tick": 465,
+          "ship": 36,
+          "id": 4,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            4
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "Hold while Space held removed the focused row; no command escaped",
+      "views": {
+        "Cirrus": {
+          "tick": 477,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Helm",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Bishop": {
+          "tick": 474,
+          "ship": 1,
+          "id": 2,
+          "focus": 0,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 2,
+          "explicit": 0,
+          "station": "Port 1",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Wick": {
+          "tick": 474,
+          "ship": 1,
+          "id": 3,
+          "focus": 0,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 2,
+          "explicit": 0,
+          "station": "Bow watch",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Rime": {
+          "tick": 474,
+          "ship": 36,
+          "id": 4,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            4
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "Keyboard and pointer accepted the order. Neither spent ammunition or fired",
+      "views": {
+        "Cirrus": {
+          "tick": 526,
+          "ship": 1,
+          "id": 1,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Helm",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Bishop": {
+          "tick": 525,
+          "ship": 1,
+          "id": 2,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Port 1",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Wick": {
+          "tick": 525,
+          "ship": 1,
+          "id": 3,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 70,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Bow watch",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Rime": {
+          "tick": 525,
+          "ship": 36,
+          "id": 4,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            4
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": []
+        }
+      }
+    },
+    {
+      "step": "One Space, one round and one real fore-curtain wound",
+      "views": {
+        "Cirrus": {
+          "tick": 560,
+          "ship": 1,
+          "id": 1,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 69,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Helm",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Bishop": {
+          "tick": 558,
+          "ship": 1,
+          "id": 2,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 69,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Port 1",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Wick": {
+          "tick": 558,
+          "ship": 1,
+          "id": 3,
+          "focus": 36,
+          "aim": 5,
+          "ammo": 69,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Bow watch",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Rime": {
+          "tick": 558,
+          "ship": 36,
+          "id": 4,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            4
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": [
+            [
+              40,
+              5,
+              24
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "step": "Hold preserved manual lock; host left; all four back at menu",
+      "views": {
+        "Cirrus": {
+          "tick": 563,
+          "ship": 1,
+          "id": 1,
+          "focus": 0,
+          "aim": 5,
+          "ammo": 69,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Helm",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Bishop": {
+          "tick": 561,
+          "ship": 1,
+          "id": 2,
+          "focus": 0,
+          "aim": 5,
+          "ammo": 69,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Port 1",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Wick": {
+          "tick": 561,
+          "ship": 1,
+          "id": 3,
+          "focus": 0,
+          "aim": 5,
+          "ammo": 69,
+          "zone": 5,
+          "kind": 0,
+          "lock": 36,
+          "explicit": 36,
+          "station": "Bow watch",
+          "crew": [
+            1,
+            2,
+            3
+          ],
+          "crewTotal": 3,
+          "protection": 0,
+          "wounds": []
+        },
+        "Rime": {
+          "tick": 561,
+          "ship": 36,
+          "id": 4,
+          "focus": 0,
+          "aim": 1,
+          "ammo": 70,
+          "zone": 1,
+          "kind": 0,
+          "lock": 1,
+          "explicit": 0,
+          "station": "Helm",
+          "crew": [
+            4
+          ],
+          "crewTotal": 4,
+          "protection": 0,
+          "wounds": [
+            [
+              40,
+              5,
+              24
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "sizes": [
+    {
+      "width": 800,
+      "height": 520,
+      "fit": true,
+      "visible": true,
+      "hit": true,
+      "label": "Match #36 FORE CURTAIN",
+      "tip": "Volley #36 · Fore curtain / Choose Match · E leave"
+    },
+    {
+      "width": 960,
+      "height": 600,
+      "fit": true,
+      "visible": true,
+      "hit": true,
+      "label": "Match #36 FORE CURTAIN",
+      "tip": "Volley #36 · Fore curtain / Choose Match · E leave"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "fit": true,
+      "visible": true,
+      "hit": true,
+      "label": "Match #36 FORE CURTAIN",
+      "tip": "Volley #36 · Fore curtain / Choose Match · E leave"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fit": true,
+      "visible": true,
+      "hit": true,
+      "label": "Match #36 FORE CURTAIN",
+      "tip": "Volley #36 · Fore curtain / Choose Match · E leave"
+    },
+    {
+      "width": 1440,
+      "height": 810,
+      "fit": true,
+      "visible": true,
+      "hit": true,
+      "label": "Match #36 FORE CURTAIN",
+      "tip": "Volley #36 · Fore curtain / Choose Match · E leave"
+    }
+  ],
+  "orders": {
+    "Cirrus": [
+      "next",
+      "tab:3",
+      "area:5",
+      "tab:3",
+      "secondary",
+      "hold:36",
+      "secondary",
+      "hold:36"
+    ],
+    "Bishop": [
+      "gun",
+      "tab:3",
+      "match:1:2:1:36:5",
+      "tab:3",
+      "primary"
+    ],
+    "Wick": [
+      "look",
+      "tab:3",
+      "match:1:3:1:36:5",
+      "tab:3"
+    ],
+    "Rime": []
+  }
+}

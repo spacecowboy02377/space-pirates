@@ -1,0 +1,107 @@
+--- a/Unity/Assets/Scripts/Session/Explain.cs
++++ b/Unity/Assets/Scripts/Session/Explain.cs
+@@ -6,6 +6,7 @@
+         internal static bool RankClears(Hand h,string reason)=>h.rank>0&&reason==World.OfficerGearOnly||
+             h.rank==2&&!h.exiled&&(reason==CaptainSteers||reason==CaptainCourse||reason==CaptainRelease||
+                 reason==World.CaptainDock||reason==World.CaptainCastOff||reason==World.CaptainCutter);
++        internal const string ExpiredShot="Shot expired • check the station and press again";
+         internal const string Recharging="Deposit recharging • N for fresh ore";
+         internal const string FieldBusy="Intercept recharging • check K for remaining time";
+         internal const string FieldDry="No flares • dock to resupply";
+@@ -20,6 +21,8 @@
+             if(h.hp<=0)return "Recovering in the medbay";
+             if(s.leader!=0&&s.order!=0&&(o.op=="brake"||o.op=="course"))
+                 return h.rank==2?"Flagship course • ask the flagship to release your helm":CaptainRelease;
++            if((o.op=="fire"||o.op=="special")&&o.at!=null&&o.at.Occupies(h,s)&&
++               o.at.frame>=0&&state.frame-o.at.frame>StationCheck.MaxAge)return ExpiredShot;
+             switch(o.op){
+                 case "use":return "Station occupied or no longer in reach";
+                 case "room":return h.aboard!=0?"Return to your ship first":o.n==(int)Room.Helm&&h.rank!=2?CaptainSteers:o.n==5?"Dock before entering the market":"Station occupied or inaccessible";
+--- a/Unity/Assets/Scripts/Session/GameSession.cs
++++ b/Unity/Assets/Scripts/Session/GameSession.cs
+@@ -18,6 +18,9 @@
+         internal int RefusalFrame {get;private set;}=-1;
+         // The guest must not promise an available mount before a host snapshot arrives.
+         public bool WeaponPending {get;private set;}
++        // A pre-launch frame can already be in flight. Keep only the tagged shot's
++        // display window, never an order to replay or a prediction of ammunition.
++        (int ship,int revision,int frame,int presses,float previous) shot;
+         public string Resume {get;private set;}="";
+         public string EntryNotice {get;private set;}="";
+         int requestedShip,previousHand;
+@@ -88,7 +91,7 @@
+             if(EntryNotice!="")Warn(EntryNotice);
+         }
+         public void Disconnect(int peer){
+-            if(!Hosting){State=null;Id=0;WeaponPending=false;Warn("Disconnected from captain • rejoin to resume");return;}
++            if(!Hosting){State=null;Id=0;WeaponPending=false;shot=default;Warn("Disconnected from captain • rejoin to resume");return;}
+             if(!seats.TryGetValue(peer,out var seat))return;
+             seats.Remove(peer);seat.until=State.frame+30*90;
+             if(vacancies.Count<64&&State.people.Contains(seat.hand)){
+@@ -123,6 +126,7 @@
+                 if(op=="dock")return e.kind=="dock";
+                 if(op=="flare")return e.kind=="flare"&&e.who==0&&e.text.StartsWith("Interception field",StringComparison.Ordinal);
+                 if(e.who!=actor)return false;
++                if(reason==Explain.ExpiredShot)return e.victim==0&&e.kind is "cannon" or "laser" or "missile" or "bullet";
+                 if(op=="strike")return e.victim==target&&(e.kind=="bullet"||e.kind=="cutlass");
+                 if(e.kind!="buy")return false;
+                 if(op=="quest")return e.text=="Contract signed"||e.text.StartsWith("Prize exchanged for ",StringComparison.Ordinal);
+@@ -130,13 +134,18 @@
+             }
+         }
+         Refusal outstanding;
+-        Refusal Track(Hand h,string op,int target,string reason){
+-            if(op!="dock"&&op!="buy"&&op!="quest"&&op!="strike"&&op!="flare")return null;
++        Refusal Track(Hand h,string op,int target,string reason,StationCheck at=null){
++            // A negative shot receipt targets the requested station revision. An older
++            // refusal must not release a different post's in-flight trigger.
++            if(at!=null&&(op=="fire"||op=="special"))target=at.revision;
++            else if(op!="dock"&&op!="buy"&&op!="quest"&&op!="strike"&&op!="flare")return null;
+             return new Refusal{actor=h.id,hull=World.On(h),op=op,target=target,reason=reason,after=State.events.LastOrDefault()?.id??0};
+         }
+         public void Warn(string message){Notice=message;NoticeId++;actionDenied=false;outstanding=null;}
+         internal void AttackHint(int target,string reason){Warn(reason);outstanding=Track(Self,"strike",target,reason);}
+         void Refused(string reason,Refusal refusal=null){
++            if(refusal!=null&&(refusal.op=="fire"||refusal.op=="special")&&
++               refusal.hull==shot.ship&&refusal.target==shot.revision&&--shot.presses==0)shot=default;
+             Warn(reason);outstanding=refusal;actionDenied=true;RefusalFrame=State?.frame??-1;
+         }
+         void ConfirmAction(){
+@@ -184,6 +193,13 @@
+                 // Move has no target fields. Stamp a wire copy from the last received frame.
+                 if(o.op=="move")o=new Order{op=o.op,x=o.x,y=o.y,z=o.z,n=h.ship,m=h.aboard,k=MoveRole(h)};
+                 if(o.op=="room"||o.op=="use"||o.op=="fire"||o.op=="special"||o.op=="strike")WeaponPending=true;
++                if((o.op=="fire"||o.op=="special")&&o.at!=null&&Vessel is Ship s){
++                    // Two presses can straddle the final closed tick of the old reload.
++                    int older=shot.ship==o.at.ship&&shot.revision==o.at.revision?shot.presses:0;
++                    float previous=o.at.Occupies(h,s)?State.PostDelay(s,h):0;
++                    // Start the display window now; never refresh a conditional order's older stamp.
++                    shot=(o.at.ship,o.at.revision,State.frame,older+1,previous);
++                }
+                 Send?.Invoke(0,Pack(Run,o));return true;
+             }
+             if(State.Act(Id,ShipAxes(h,o))){
+@@ -271,7 +287,7 @@
+             if(State.Act(seat.id,ShipAxes(seat.hand,o))){ConfirmAction();return;}
+             if(o.op=="move")return;
+             var reason=Explain.Denied(State,seat.hand,o);
+-            var refusal=Track(seat.hand,o.op,o.n,reason);
++            var refusal=Track(seat.hand,o.op,o.n,reason,o.at);
+             if(refusal==null)Reject(peer,reason);
+             else Send?.Invoke(peer,Pack(Denied,refusal));
+         }
+@@ -295,7 +311,13 @@
+                     if(state?.people==null||state.ships==null||state.nodes==null||state.holes==null||state.events==null||state.shots==null||state.Player(Id)==null)return;
+                     if(State!=null&&state.frame<State.frame)return;
+                     bool entering=State==null||Vessel==null;
+-                    State=state;WeaponPending=false;ConfirmAction();ExpireReload();
++                    State=state;
++                    // A press accepted just after the age-nine broadcast first appears at +12.
++                    WeaponPending=shot.ship!=0&&state.frame-shot.frame<=StationCheck.MaxAge&&
++                        Self is Hand h&&h.ship==shot.ship&&h.hp>0&&!h.exiled&&Vessel is Ship s&&!s.docked&&!s.Lost()&&
++                        (h.stationRevision<shot.revision||h.stationRevision==shot.revision&&state.PostDelay(s,h)<=shot.previous);
++                    if(!WeaponPending)shot=default;
++                    ConfirmAction();ExpireReload();
+                     if(entering&&Vessel!=null)ConfirmBerth();
+                     break;
+                 case Heard:

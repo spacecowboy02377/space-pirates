@@ -1,0 +1,177 @@
+--- /dev/null
++++ b/Unity/Assets/Scripts/Session/DrillBell.cs
+@@ -0,0 +1,53 @@
++namespace Solar {
++    // One live impact per life. Never serialize drill progress or advance it from HUD draws.
++    internal sealed class DrillBell {
++        enum Step { Grace, Leak, Skin, Return, Weld, Complete, Skipped, Medbay }
++        Step step;
++        Breach wound;
++
++        internal DrillBell(GameSession game){
++            game.Input(new Order{op="assist"}); // Ordinary captain order: manual watch.
++            Tick(game);
++        }
++        internal void Tick(GameSession game){
++            var ship=game.Vessel;var hand=game.Self;
++            if(ship.Lost()){step=Step.Grace;wound=null;return;}
++            if(step==Step.Grace){
++                if(ship.protection>0)return; // Recommission grants real spawn protection.
++                wound=game.State.Hit(ship,Area.Hull,18,contact:new V(4.6f,0,3));
++                if(wound!=null)step=Step.Leak;
++            }else if(step==Step.Leak&&!wound.open){
++                // A deck-first repair is legal at sea but skips the cabin exercise.
++                step=wound.inside?Step.Skin:Step.Skipped;
++            }else if(step==Step.Skin&&wound.done!=0)step=Step.Return;
++            else if(step==Step.Return&&hand.hp<=0)step=Step.Medbay;
++            else if(step==Step.Return&&hand.room==Room.Cabin&&hand.tank==hand.TankSize())step=Step.Weld;
++            if(step==Step.Weld&&wound.done==0&&ship.hull==100)step=Step.Complete;
++        }
++        internal string Hint(World w,Ship s,Hand h,Readout r){
++            if(h.job!=0||h.walk!=0)return r.triage;
++            if(h.Outside()&&h.tank==0)return "Suit empty · 2 below now to stop losing health.";
++            if(h.Outside()&&h.tank<8)return "2 below now · refill before the suit runs dry.";
++            if(step==Step.Grace)return "Drill · new hull. Leak after "+System.Math.Ceiling(s.protection)+" s of grace.";
++            if(step==Step.Medbay)return "Medbay rescue · next time go below at hands free. Esc to retry.";
++            if(step==Step.Skipped)return "Fixed outside · cabin seal skipped. Esc to retry Drill.";
++            if(step==Step.Complete)return "Drill complete · seal, skin and refill. Esc to leave.";
++            if(step==Step.Leak){
++                if(wound.done!=0&&Triage.ReserveTicks(w,s)>=0)return r.triage;
++                if(wound.done!=0)return wound.inside
++                    ?"Blue · still venting. Robot seals in "+Triage.Seconds(wound.done-w.frame)+". Hands free."
++                    :"2 below · deck repair seals both, skipping the cabin drill.";
++                if(s.air<=20)return "Low reserve · "+Triage.Seconds(Triage.ReserveTicks(w,s))+" left. 2 below, R to seal.";
++                return h.room==Room.Cabin?"Red means venting · R to seal. Stand still for 3 s."
++                    :"Drill · 2 below to the cabin. R routes to the red leak.";
++            }
++            if(step==Step.Skin&&h.tank<8)return "Let the suit refill before going out to patch the skin.";
++            if(step==Step.Skin)return h.room==Room.Deck
++                ?"30 s suit · R to patch the skin. Go below at hands free."
++                :"Sealed · gas stays spent. 3 to deck, R for the outer skin.";
++            if(step==Step.Weld)return "Suit full · robot "+Triage.Seconds(wound.done-w.frame)+" left. You're free to take the helm.";
++            return h.room==Room.Cabin?"Suit refilling · the ship's reserve stays spent."
++                :"Hands free · 2 below now. Save your suit air.";
++        }
++    }
++}
+--- a/Unity/Assets/Scripts/Session/GameSession.cs
++++ b/Unity/Assets/Scripts/Session/GameSession.cs
+@@ -57,4 +57,9 @@
+             return safe.Length==0?"Rook":safe;
+         }
++        internal DrillBell Drill {get;private set;}
++        public void BeginDrill(Passage p){
++            Begin(new Passage{name=p.name,design=p.design,crew=p.crew});
++            Drill=new DrillBell(this);
++        }
+         public void Begin(Passage p,Ledger saved=null){
+             if(State!=null||p==null)throw new InvalidOperationException("Create a fresh session");
+@@ -108,5 +113,5 @@
+                 }
+             }
+-            State.Step();ConfirmAction();ExpireReload();
++            State.Step();Drill?.Tick(this);ConfirmAction();ExpireReload();
+             if(State.frame%90==0&&vacancies.Count>0)foreach(var key in vacancies.Where(k=>k.Value.until<State.frame).Select(k=>k.Key).ToArray())vacancies.Remove(key);
+             if(State.frame%3!=0||seats.Count==0)return;
+@@ -187,4 +192,7 @@
+                 Send?.Invoke(0,Pack(Run,o));return true;
+             }
++            if(Drill!=null&&o.op is "assist" or "dock" or "mine" or "buy" or "quest"){
++                Warn(o.op=="assist"?"Drill · repairs are yours":"Drill · no trade or port service");return false;
++            }
+             if(State.Act(Id,ShipAxes(h,o))){
+                 ConfirmAction();ExpireReload();
+@@ -215,4 +223,5 @@
+         void WelcomePeer(int peer,Passage p){
+             if(peer<=0||seats.ContainsKey(peer))return;
++            if(Drill!=null){Reject(peer,"Drill is solo only");return;}
+             if(p==null){Reject(peer,"Invalid join request • check the game version and use the same build");return;}
+             if(p.protocol!=Protocol){Reject(peer,VersionMismatch);return;}
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -68,6 +68,7 @@
+         public int Target=>locked;
+         public Instruments(GameSession session):this(session,false){}
+-        public Instruments(GameSession session,bool solo){game=session;Solo=solo;}
+-        bool Solo {get;}
++        public Instruments(GameSession session,bool solo){game=session;soloVoyage=solo;}
++        readonly bool soloVoyage;
++        bool Solo=>soloVoyage&&game.Drill==null;
+         bool mentorOn=true;
+         readonly FirstWatch mentor=new FirstWatch();
+@@ -295,4 +296,5 @@
+                     Do("focus",locked,zone,S.focus==locked?World.HoldFire:0);break;
+                 case "primary":
++                    if(game.Drill!=null&&H.room==Room.Helm){Tab=Tab==4?0:4;break;}
+                     if(S.mode==Mode.Surrendered){Tab=5;break;}
+                     if(S.docked){if(H.room!=Room.Market)Do("room",5);Tab=6;break;}
+@@ -422,5 +424,7 @@
+             // ordinary motion and reload ticks must not cancel a deliberate press.
+             r.primaryKey=$"primary:{S.id}:{H.id}:{H.stationRevision}:{(int)H.room}:{H.slot}:{locked}:{zone}:{kind}:{r.foe}:{(Pending?pendingKey:"")}:{r.primary}";
+-            RepairGuide(r,t);Fill(r,t);return r;
++            RepairGuide(r,t);
++            if(game.Drill!=null)r.triage=r.advice=game.Drill.Hint(W,S,H,r);
++            Fill(r,t);return r;
+         }
+         void RepairGuide(Readout r,Ship t){
+@@ -439,4 +443,6 @@
+         }
+         string Deadline(Ship ship)=>Ceiling(Max(0,ship.termsUntil-W.frame)/30f)+" s";
++        // In the low-suit window let Triage alone decide between holding and aborting.
++        bool ShowHold=>game.Drill==null||!H.Outside()||H.tank>=8;
+         void Context(Readout r,Ship t,Deposit n){
+             if(H.exiled||S.Lost()||H.hp<=0){
+@@ -466,4 +472,5 @@
+                 r.tip="WASD move   ·   H repairs   ·   2 refill suit";
+             }
++            else if(game.Drill!=null){r.primary="Repairs";r.secondary="Cabin";r.secondaryKey="cabin";}
+             else if(r.spent){r.primary=H.mine!=0?"Stop mining":"Next ore";r.secondary="Chart";r.secondaryKey="tab:1";r.tip="Deposit recharging   ·   N nearest ore   ·   P return to port";}
+             else if(t==null){r.primary=H.mine!=0?"Stop mining":n==null?"Dock":n.ClaimedByOther(S)?"Claim info":"Mine";r.secondary=S.nav==locked?"Stop course":"Set course";r.secondaryKey="course";}
+@@ -513,5 +520,5 @@
+                 else {r.secondary="Crew";r.secondaryKey="tab:5";}
+             }
+-            if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+Clock((b.install-W.frame)*World.Dt)+" • hold still";}
++            if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+Clock((b.install-W.frame)*World.Dt)+(ShowHold?" • hold still":"");}
+             else if(H.walk!=0)r.warning="Routing to breach • move to cancel";
+         }
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -74,5 +74,5 @@
+                     var route=ReadyRepair();
+                     if(route!=null)r.Row("repair","Route "+Triage.Label(W,route),"R · first free",1);
+-                    if(H.rank==2)r.Row("assist","Repair watch",S.hold?"Standby":"Auto");
++                    if(H.rank==2)r.Row(game.Drill==null?"assist":"","Repair watch",S.hold?"Standby":"Auto");
+                     r.Row("cabin","Cabin · seal / refill","2");r.Row("deck","Deck · full patch","3");r.Row("belly","Keel · full patch","6");
+                     if(route!=null)r.Row("","E at socket · pick a row to route");
+@@ -81,5 +81,5 @@
+                     foreach(var b in Damage()){
+                         bool free=Unattended(b);string info;
+-                        if(b.worker!=0)info=(b.worker==H.id?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
++                        if(b.worker!=0)info=(b.worker==H.id&&ShowHold?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
+                         else if(b.done!=0)info="Robot "+Triage.Seconds(b.done-W.frame);
+                         else if(!free)info=H.walk==b.id?"You en route":"Crew en route";
+@@ -169,4 +169,5 @@
+         }
+         void Trade(Readout r){
++            if(game.Drill!=null){r.Row("","Drill · no trade or port service");return;}
+             string contract=H.contract>=0&&H.contract<Contracts.Length?Contracts[H.contract]:"Invalid contract";
+             r.Row("",H.credits+" CR   /   "+(r.invalidHold?"CHECK HOLD & PAY":(S.cargo+S.gold)+" IN HOLD"));
+--- a/Playtest/Host/Bridge.cs
++++ b/Playtest/Host/Bridge.cs
+@@ -75,5 +75,5 @@
+     }
+     void StartRun(Start cfg){
+-        if(cfg==null||cfg.mode is not ("solo" or "host" or "join")){Note("Choose a voyage");return;}
++        if(cfg==null||cfg.mode is not ("solo" or "drill" or "host" or "join")){Note("Choose a voyage");return;}
+         if(cfg.mode=="join"&&cfg.join is null or < -1){Note(InvalidShip);return;}
+         Close();
+@@ -81,6 +81,7 @@
+         var p=new Passage{name=cfg.name,design=cfg.design,join=cfg.join??-1,crew=Math.Clamp(cfg.crew,3,12),raid=cfg.raid};
+         try{
+-            game=new GameSession();solo=cfg.mode=="solo";panel=new Instruments(game,solo);
+-            if(solo){
++            game=new GameSession();solo=cfg.mode is "solo" or "drill";panel=new Instruments(game,solo);
++            if(cfg.mode=="drill")game.BeginDrill(p);
++            else if(solo){
+                 slot=new SoloSlot(saves,p.design);
+                 var entry=slot.Load(cfg.fresh,out bool recovered);

@@ -1,0 +1,102 @@
+--- a/Unity/Assets/Scripts/Simulation/Fleet.cs
++++ b/Unity/Assets/Scripts/Simulation/Fleet.cs
+@@ -42,6 +42,7 @@
+         [NonSerialized] public bool recycle,wasDeserter;
+         [NonSerialized] public int until;
+         [NonSerialized] public V axes;
++        [NonSerialized] internal (int hull,Room room,float x,float z) footing;
+         // Peers can account for returning sailors, but never see the ticket or expiration clock.
+         public bool rebel,bot,exiled,relief;
+         public bool HoldsBerth()=>!bot||relief;
+@@ -76,7 +77,11 @@
+             }
+             return s;
+         }
+-        private Hand Add(Ship s,int id,string name,int rank,Room room){var h=new Hand{id=id,name=name,rank=rank,ship=s.id,room=room,bot=id<0};h.hp=h.MaxHealth();people.Add(h);return h;}
++        private Hand Add(Ship s,int id,string name,int rank,Room room){
++            var h=new Hand{id=id,name=name,rank=rank,ship=s.id,room=room,bot=id<0};h.hp=h.MaxHealth();
++            if(room==Room.Cabin&&!h.bot)StandClear(h);
++            people.Add(h);return h;
++        }
+         public Hand Enlist(int id,string name,int ship){
+             var s=Find(ship);if(s==null||s.Lost()||s.ai||s.mode==Mode.Surrendered||s.mode==Mode.Prize||id<=0||Player(id)!=null)return null;
+             var h=people.Where(x=>x.ship==ship&&x.bot&&x.rank!=2&&!x.rebel&&!x.exiled&&x.aboard==0&&!x.relief)
+@@ -103,6 +108,7 @@
+                 if(s.mode==Mode.Sailing&&Count(s.id)<3)Refill(s);
+             }
+             if(automated&&raiders&&frame%30==0)ReinforceRaid();
++            foreach(var h in people)if(!h.bot)StandClear(h);
+         }
+     }
+ }
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -29,6 +29,8 @@
+             if(h.hp<=0)return false;
+             if(s.leader!=0&&s.order!=0&&Helm(h,s)&&(o.op=="move"||o.op=="course"||o.op=="brake"))return false;
+             if(o.op=="move"){
++                // Board + steer may arrive before the next step. Reserve the landing before moving.
++                if(!h.bot&&!Walking(h)&&(h.footing.hull!=On(h)||h.footing.room!=h.room))StandClear(h,o.x,o.z);
+                 h.axes=new V(Clamp(o.x,-1,1),Clamp(o.y,-1,1),Clamp(o.z,-1,1));h.until=frame+12;
+                 if(h.axes.Length()>.01f){StopJob(h);h.walk=0;if(Helm(h,s))s.nav=0;}return true;
+             }
+@@ -109,6 +111,59 @@
+             return s.At(h.x,y,h.z);
+         }
+         static float WalkBeam(float z)=>3.35f-Max(0,z-7)*.161f;
++        // Keep crossing lanes permeable. At rest, defer to a post, installer or planted hand.
++        static bool FixedPost(Hand p)=>p.job!=0||p.room==Room.Gun||p.room==Room.Lookout||p.room==Room.Helm;
++        bool Walking(Hand p)=>p.walk!=0||p.until>=frame&&(p.axes.x!=0||p.axes.z!=0);
++        // The first two rings keep a full crew within 1.7 m of the hatch.
++        static readonly (float x,float z)[] StepsAside={
++            (0,0),(-.92f,0),(.92f,0),(-.46f,-.8f),(.46f,-.8f),(-.46f,.8f),(.46f,.8f),
++            (-1.38f,-.8f),(1.38f,-.8f),(-1.38f,.8f),(1.38f,.8f),(0,1.6f),
++            (-1.84f,0),(1.84f,0),(0,-1.6f),(-.92f,-1.6f),(.92f,-1.6f),(-.92f,1.6f),(.92f,1.6f),
++            (-1.84f,-1.6f),(1.84f,-1.6f),(-.46f,-2.4f),(.46f,-2.4f),(-1.38f,-2.4f),(1.38f,-2.4f),
++            (-2.3f,-.8f),(2.3f,-.8f),(-2.3f,.8f),(2.3f,.8f),(0,-2.4f),(0,2.4f)
++        };
++        // Two crews cannot fit at full separation within E reach. Never evict a regular pad.
++        static readonly (float x,float z)[] TightHatch={
++            (0,-1.63f),(0,1.63f),(-1.6f,-.525f),(1.6f,-.525f),(-1.6f,.525f),(1.6f,.525f),
++            (-1.36f,-1),(1.36f,-1),(-1.36f,1),(1.36f,1),(-.267f,-.46f),(.267f,-.46f)
++        };
++        void StandClear(Hand h,float steerX=0,float steerZ=0){
++            if(h.hp<=0||h.exiled||FixedPost(h)||Walking(h)){h.footing=default;return;}
++            bool port=h.room==Room.Market, weather=h.room==Room.Deck||h.room==Room.Boarding;
++            bool Clear(float x,float z,float radius=.9f){
++                foreach(var q in people){
++                    if(q==h||q.hp<=0||q.exiled||!port&&On(q)!=On(h)||Layer(q)!=Layer(h))continue;
++                    float dx=q.x-x,dz=q.z-z;
++                    if(dx*dx+dz*dz>=radius*radius)continue;
++                    if(radius<.9f||FixedPost(q))return false;
++                    if(Walking(q)&&(q.axes.x!=steerX||q.axes.z!=steerZ))continue;
++                    if(q.bot?!Walking(q):q.footing==(On(q),q.room,q.x,q.z))return false;
++                }
++                return true;
++            }
++            h.footing=(On(h),h.room,h.x,h.z);
++            if(Clear(h.x,h.z))return;
++            float ox=h.x,oz=h.z;var ship=Find(h.ship);var prompt=Nearby(h,ship);
++            // Centre hatch pads on the grating, transverse to the boarding lane.
++            bool hatch=prompt.type==Touch.Up||prompt.type==Touch.Down;
++            float centre=weather&&oz==15.4f?0:ox; // The bow tapers to a single short rail.
++            foreach(var step in StepsAside){
++                float x=hatch?-step.z:centre+step.x,z=hatch?step.x:oz+step.z;
++                if(z<(port?-9:weather?-9.2f:-16)||z>(port?5:weather?15.4f:16))continue;
++                if(Abs(x)>(port?10:weather?WalkBeam(z):3.35f)||!Clear(x,z))continue;
++                h.x=x;h.z=z;
++                var next=Nearby(h,ship);
++                if(next.type==prompt.type&&next.slot==prompt.slot){h.footing=(On(h),h.room,x,z);return;}
++            }
++            h.x=ox;h.z=oz;h.footing=default;
++            if(!hatch||Clear(ox,oz,.52f))return;
++            foreach(var pad in TightHatch){
++                if(!Clear(pad.x,pad.z,.52f))continue;
++                h.x=pad.x;h.z=pad.z;
++                if(Nearby(h,ship).type==prompt.type)return;
++            }
++            h.x=ox;h.z=oz;
++        }
+         public void Walk(Hand p,Ship s){
+             if(p.room!=Room.Deck&&p.room!=Room.Cabin&&p.room!=Room.Market&&p.room!=Room.Boarding&&p.room!=Room.Underbelly)return;
+             bool port=p.room==Room.Market,weather=p.room==Room.Deck||p.room==Room.Boarding;

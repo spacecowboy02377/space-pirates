@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <LangVersion Condition="'$(Suite)'=='StationRace' or '$(Suite)'=='MedbayUI' or '$(Suite)'=='SeatIntent'">12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <UseAppHost>false</UseAppHost>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)../Footing/NuGet.Config</RestoreConfigFile>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+    <Rules>$(Scripts)/Simulation</Rules>
+    <Placement Condition="'$(Placement)'==''">$(Rules)</Placement>
+    <Suite Condition="'$(Suite)'==''">DeckSpacing</Suite>
+    <StartupObject Condition="'$(Suite)'=='DeckSpacing'">DeckSpacing</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Rules)/*.cs" Exclude="$(Rules)/Fleet.cs;$(Rules)/Navigation.cs" />
+    <Compile Include="$(Placement)/Fleet.cs;$(Placement)/Navigation.cs" />
+    <Compile Include="$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs;$(Scripts)/Session/SoloSlot.cs;$(Scripts)/Session/VoyageFile.cs" />
+    <Compile Include="../$(Suite)/*.cs" Exclude="$(SkipFile)" />
+    <Compile Condition="'$(OverlayFile)'!=''" Include="$(OverlayFile)" />
+    <Compile Condition="'$(Suite)'=='WatchDrill'" Include="WatchDrill.cs" />
+    <Compile Condition="'$(Suite)'=='DeckSpacing'" Include="../Footing/*.cs" />
+    <Compile Condition="'$(Suite)'=='DefendWatch'" Include="../BoardBalance/Match.cs" />
+    <EmbeddedResource Condition="'$(Suite)'=='Reach'" Include="../../Art/Anchors/fleet.json" LogicalName="fleet.json" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Suite Condition="'$(Suite)'==''">WatchAudit</Suite>
+    <Scripts>$(Snapshot)/Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Simulation/*.cs;$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs" />
+    <Compile Include="../$(Suite)/*.cs" />
+    <EmbeddedResource Condition="'$(Suite)'=='Reach'" Include="../../Art/Anchors/fleet.json" LogicalName="fleet.json" />
+  </ItemGroup>
+</Project>

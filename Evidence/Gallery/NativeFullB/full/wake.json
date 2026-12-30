@@ -1,0 +1,505 @@
+{
+  "scenario": "wake",
+  "cycles": 3,
+  "activity": {
+    "draws": 1,
+    "fights": 0,
+    "betweenRounds": [],
+    "raidTicks": 0,
+    "raidHits": 0,
+    "salvos": 0,
+    "split": 0,
+    "tierChanges": 0,
+    "culls": 0,
+    "returns": 0,
+    "replacements": 0,
+    "repairs": 0,
+    "parked": 0,
+    "skinFits": 0,
+    "warmReentries": 0,
+    "cuts": 0,
+    "animatedTorn": 0,
+    "updates": 8,
+    "bufferWrites": 0,
+    "validations": 114
+  },
+  "shipyard": [],
+  "checkpoints": [
+    {
+      "label": "exit 1",
+      "cache": {
+        "Material Finish.cs:54": 55,
+        "Material FleetMesh.cs:183": 3,
+        "Mesh FleetMesh.cs:221": 46,
+        "Mesh Harbor.cs:108": 2,
+        "Mesh Heraldry.cs:145": 1,
+        "Mesh StallSigns.cs:58": 1,
+        "Texture2D FleetMesh.cs:177": 3
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    },
+    {
+      "label": "exit 2",
+      "cache": {
+        "Material Finish.cs:54": 55,
+        "Material FleetMesh.cs:183": 3,
+        "Mesh FleetMesh.cs:221": 46,
+        "Mesh Harbor.cs:108": 2,
+        "Mesh Heraldry.cs:145": 1,
+        "Mesh StallSigns.cs:58": 1,
+        "Texture2D FleetMesh.cs:177": 3
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    },
+    {
+      "label": "exit 3",
+      "cache": {
+        "Material Finish.cs:54": 55,
+        "Material FleetMesh.cs:183": 3,
+        "Mesh FleetMesh.cs:221": 46,
+        "Mesh Harbor.cs:108": 2,
+        "Mesh Heraldry.cs:145": 1,
+        "Mesh StallSigns.cs:58": 1,
+        "Texture2D FleetMesh.cs:177": 3
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    },
+    {
+      "label": "good retry",
+      "cache": {
+        "Material Finish.cs:54": 63,
+        "Material FleetMesh.cs:183": 3,
+        "Material Lodes.cs:68": 2,
+        "Mesh FleetMesh.cs:221": 46,
+        "Mesh Harbor.cs:108": 3,
+        "Mesh Heraldry.cs:145": 1,
+        "Mesh Lodes.cs:125": 8,
+        "Mesh StallSigns.cs:58": 1,
+        "Texture2D FleetMesh.cs:177": 3,
+        "Texture2D Lodes.cs:56": 1
+      },
+      "unmanagedWithoutOwner": {},
+      "left": 0,
+      "roots": []
+    }
+  ],
+  "residues": [
+    0,
+    0,
+    0
+  ],
+  "failures": [
+    "forced validation exception: wake",
+    "forced validation exception: wake",
+    "forced validation exception: wake"
+  ],
+  "stagedDebris": 0,
+  "gc": {
+    "beforeGC": 0,
+    "afterGC": 0,
+    "stages": 4,
+    "stagesAlive": 0,
+    "propertyBlocks": 4,
+    "propertyBlocksAlive": 0
+  },
+  "orphanTypes": {},
+  "cacheCount": 131,
+  "clean": true,
+  "calls": {
+    "frames": 9,
+    "highIncludingBorrowed": 764,
+    "direct": 280,
+    "cascaded": 1797,
+    "duplicateRoots": 0,
+    "duplicateAssets": 0,
+    "created": 2208,
+    "retired": 2077,
+    "borrowed": 44,
+    "sites": [
+      {
+        "site": "AudioListener",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Camera",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Flight",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "GameObject",
+        "created": 499,
+        "retired": 499,
+        "live": 0,
+        "peak": 139
+      },
+      {
+        "site": "HDAdditionalLightData",
+        "created": 56,
+        "retired": 56,
+        "live": 0,
+        "peak": 14
+      },
+      {
+        "site": "Material Berth.cs:176",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material BreachFX.cs:269",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Finish.cs:54",
+        "created": 63,
+        "retired": 0,
+        "live": 63,
+        "peak": 63
+      },
+      {
+        "site": "Material FleetMesh.cs:183",
+        "created": 3,
+        "retired": 0,
+        "live": 3,
+        "peak": 3
+      },
+      {
+        "site": "Material InterceptField.cs:195",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material IonWake.cs:164",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Livery.cs:100",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Lodes.cs:68",
+        "created": 2,
+        "retired": 0,
+        "live": 2,
+        "peak": 2
+      },
+      {
+        "site": "Material Manometer.cs:21",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material OrbitalStage.cs:48",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material OrbitalStage.cs:64",
+        "created": 12,
+        "retired": 12,
+        "live": 0,
+        "peak": 3
+      },
+      {
+        "site": "Material Salvos.cs:292",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Slipstream.cs:103",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Stations.cs:40",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Material Wreckage.cs:259",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Berth.cs:44",
+        "created": 20,
+        "retired": 20,
+        "live": 0,
+        "peak": 5
+      },
+      {
+        "site": "Mesh BreachFX.cs:273",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh CanvasWind.cs:197",
+        "created": 8,
+        "retired": 8,
+        "live": 0,
+        "peak": 8
+      },
+      {
+        "site": "Mesh FleetMesh.cs:221",
+        "created": 46,
+        "retired": 0,
+        "live": 46,
+        "peak": 46
+      },
+      {
+        "site": "Mesh Harbor.cs:108",
+        "created": 3,
+        "retired": 0,
+        "live": 3,
+        "peak": 3
+      },
+      {
+        "site": "Mesh Heraldry.cs:145",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh InterceptField.cs:199",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh IonWake.cs:142",
+        "created": 6,
+        "retired": 6,
+        "live": 0,
+        "peak": 6
+      },
+      {
+        "site": "Mesh Livery.cs:138",
+        "created": 1,
+        "retired": 1,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Lodes.cs:125",
+        "created": 8,
+        "retired": 0,
+        "live": 8,
+        "peak": 8
+      },
+      {
+        "site": "Mesh Manometer.cs:101",
+        "created": 12,
+        "retired": 12,
+        "live": 0,
+        "peak": 3
+      },
+      {
+        "site": "Mesh Salvos.cs:296",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Slipstream.cs:107",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh StageKit.cs:41",
+        "created": 76,
+        "retired": 76,
+        "live": 0,
+        "peak": 19
+      },
+      {
+        "site": "Mesh StageKit.cs:58",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh StageKit.cs:71",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Mesh StallSigns.cs:58",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Stations.cs:133",
+        "created": 8,
+        "retired": 8,
+        "live": 0,
+        "peak": 2
+      },
+      {
+        "site": "Mesh Wreckage.cs:263",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "MeshFilter",
+        "created": 385,
+        "retired": 385,
+        "live": 0,
+        "peak": 109
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 385,
+        "retired": 385,
+        "live": 0,
+        "peak": 109
+      },
+      {
+        "site": "Texture2D Berth.cs:172",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D BreachFX.cs:266",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:177",
+        "created": 3,
+        "retired": 0,
+        "live": 3,
+        "peak": 3
+      },
+      {
+        "site": "Texture2D InterceptField.cs:193",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D IonWake.cs:160",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Livery.cs:86",
+        "created": 2,
+        "retired": 2,
+        "live": 0,
+        "peak": 2
+      },
+      {
+        "site": "Texture2D Lodes.cs:56",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Manometer.cs:15",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Salvos.cs:289",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Slipstream.cs:101",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Stations.cs:36",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Texture2D Wreckage.cs:256",
+        "created": 4,
+        "retired": 4,
+        "live": 0,
+        "peak": 1
+      },
+      {
+        "site": "Transform",
+        "created": 499,
+        "retired": 499,
+        "live": 0,
+        "peak": 139
+      }
+    ]
+  }
+}

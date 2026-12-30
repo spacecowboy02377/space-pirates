@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <DefineConstants>$(DefineConstants);UNITY_5_3_OR_NEWER;ENABLE_LEGACY_INPUT_MANAGER</DefineConstants>
+    <UnityManaged Condition="'$(UnityManaged)' == ''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed/UnityEngine</UnityManaged>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../../Unity/Assets/Scripts/Network/*.cs" />
+    <Compile Include="Api.cs" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(UnityManaged)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AudioModule" HintPath="$(UnityManaged)/UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(UnityManaged)/UnityEngine.InputLegacyModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

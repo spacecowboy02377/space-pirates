@@ -1,0 +1,183 @@
+{
+  "stage": "Builds\\Playtest",
+  "url": "http://127.0.0.1:39494",
+  "ok": true,
+  "phase": "complete",
+  "hosts": [
+    {
+      "phase": "loopback",
+      "pid": 66464,
+      "saves": "bank",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "restart",
+      "pid": 11724,
+      "saves": "bank",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "first-time",
+      "pid": 67396,
+      "saves": "first-time",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "exeSha256": "c4fe14c2a12529b62fcdb7d4a071b75f4d1bbffb11ca91df8b0566d50c48ff26",
+  "loopback": [
+    "PASS bridge rejects foreign origins and does not serve game saves or source code",
+    "PASS real loopback client walks into shop, spends credits, reloads equipment, pauses",
+    "PASS timed flight: shots landed, live contacts = 1 at tick 21"
+  ],
+  "restored": {
+    "hull": 5,
+    "credits": 165,
+    "kit": 1,
+    "close": 1000,
+    "leaseReleased": true
+  },
+  "reacquired": {
+    "hull": 5,
+    "credits": 165,
+    "kit": 1,
+    "close": 1000,
+    "leaseReleased": true
+  },
+  "guides": {
+    "root": "D:\\space pirates\\Evidence\\Release045\\Source\\Build 04.5",
+    "cards": [
+      "Docs/First-voyage.html",
+      "Docs/Shipyard.html",
+      "Docs/Stations.html",
+      "Docs/Damage-control.html",
+      "Docs/Fire-control.html",
+      "Docs/Private-match.html",
+      "Docs/Handbook.html"
+    ],
+    "landings": 29
+  },
+  "player": {
+    "errors": [],
+    "hulls": [
+      {
+        "design": 2,
+        "name": "Keelwing",
+        "craft": 2,
+        "calls": 133,
+        "triangles": 519650,
+        "fourFramesMs": 28,
+        "resolution": [
+          1280,
+          720
+        ],
+        "contrast": 74.31
+      },
+      {
+        "design": 5,
+        "name": "Silk Knife",
+        "craft": 2,
+        "calls": 133,
+        "triangles": 531330,
+        "fourFramesMs": 30,
+        "resolution": [
+          1280,
+          720
+        ],
+        "contrast": 73.27
+      },
+      {
+        "design": 10,
+        "name": "Shearwater",
+        "craft": 2,
+        "calls": 135,
+        "triangles": 567098,
+        "fourFramesMs": 33,
+        "resolution": [
+          1280,
+          720
+        ],
+        "contrast": 73.89
+      },
+      {
+        "design": 24,
+        "name": "Secondhand Ghost",
+        "craft": 2,
+        "calls": 135,
+        "triangles": 555418,
+        "fourFramesMs": 30,
+        "resolution": [
+          1280,
+          720
+        ],
+        "contrast": 74.01
+      }
+    ],
+    "keys": [
+      "F2",
+      "F2",
+      "Space",
+      "f",
+      "4",
+      "2",
+      "e",
+      "1",
+      "w",
+      "h",
+      "h",
+      "Tab",
+      "Tab",
+      "F1",
+      "F1",
+      "Escape",
+      "F2",
+      "F2",
+      "Escape",
+      "F2",
+      "F2",
+      "Escape",
+      "F2",
+      "F2"
+    ],
+    "starts": [
+      2,
+      5,
+      10,
+      24
+    ],
+    "stops": 3,
+    "sockets": 1,
+    "resources": 72,
+    "browser": "159.0.4402.78",
+    "tabClosedAndReleased": true
+  },
+  "afterTabClose": {
+    "hull": 24,
+    "credits": 250,
+    "kit": 0,
+    "close": 1000,
+    "leaseReleased": true
+  },
+  "cleaned": true,
+  "seconds": 15.76
+}

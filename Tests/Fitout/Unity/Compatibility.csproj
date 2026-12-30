@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <DefineConstants>UNITY_2022_3;UNITY_5_3_OR_NEWER;UNITY_STANDALONE_WIN</DefineConstants>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+    <Scripts>../../../Unity/Assets/Scripts</Scripts>
+    <Refs>../../UnityCompile/bin/Release/netstandard2.1</Refs>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Art/Compartment.cs;$(Scripts)/Client/StageKit.cs;$(Scripts)/Rendering/Finish.cs;$(Scripts)/Simulation/Space.cs" />
+    <Reference Include="$(Managed)/UnityEngine/UnityEngine.*Module.dll" Private="false" />
+    <Reference Include="$(Refs)/Unity.RenderPipelines.*.dll" Private="false" />
+  </ItemGroup>
+</Project>

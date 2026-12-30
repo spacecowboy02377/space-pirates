@@ -1,0 +1,148 @@
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -23,7 +23,17 @@
+             if(o.op=="room")return Station(h,s,o.n,o.m);
+             if(o.op=="assist"&&h.rank==2){s.hold=!s.hold;Say(s,"click",s.hold?"Watch off • manual repairs":"Watch on • crew repairs");return true;}
+             if(o.op=="patch"){
+-                var b=holes.Find(t=>t.id==o.n);if(b==null||!Accessible(s,h,b)||b.worker!=0||b.done!=0||h.job!=0)return false;
++                var b=holes.Find(t=>t.id==o.n);
++                if(b==null||b.ship!=s.id||b.worker!=0||b.done!=0||h.job!=0)return false;
++                // A panel route is one claim. Never vacate a post for a socket already taken.
++                if(o.m==1){
++                    if(h.aboard!=0||h.walk!=0)return false;
++                    if(!Accessible(s,h,b)){
++                        var room=b.open&&(b.zone!=Area.Keel||s.crawl)?Room.Cabin:b.zone==Area.Keel?Room.Underbelly:Room.Deck;
++                        if(!Station(h,s,(int)room,0))return false;
++                    }
++                }
++                if(!Accessible(s,h,b))return false;
+                 h.axes=default;h.walk=b.id;Walk(h,s);return true;
+             }
+             if(o.op=="brake"&&Helm(h,s)){s.throttle=0;s.nav=0;h.axes=default;return true;}
+@@ -50,6 +60,9 @@
+             if(room==Room.Helm)return new V(0,2,-10);
+             return default;
+         }
++        internal Hand PostOwner(int ship,Room room,int k)=>
++            people.Find(p=>p.ship==ship&&p.room==room&&p.slot==k&&p.hp>0);
++        internal static bool CanRelieve(Hand h,Hand owner)=>owner==null||owner==h||owner.bot&&!h.bot;
+         public bool Station(Hand h,Ship s,int n,int k){
+             if(n<0||n>7||n==(int)Room.Boarding||h.hp<=0||s.Lost())return false;
+             var room=(Room)n;
+@@ -63,8 +76,9 @@
+             if(room==Room.Helm&&h.rank!=2||room==Room.Market&&!s.docked)return false;
+             if(room==Room.Gun||room==Room.Lookout){
+                 int count=room==Room.Gun?8:4;if(k<0||k>=count)return false;
+-                var occupant=people.Find(p=>p.ship==s.id&&p!=h&&p.room==room&&p.slot==k&&p.hp>0);
+-                if(occupant!=null){if(!occupant.bot||h.bot)return false;occupant.room=Room.Cabin;occupant.slot=0;occupant.x=0;}
++                var occupant=PostOwner(s.id,room,k);
++                if(!CanRelieve(h,occupant))return false;
++                if(occupant!=null&&occupant!=h){occupant.room=Room.Cabin;occupant.slot=0;occupant.x=0;}
+             }
+             StopJob(h);h.axes=default;h.walk=0;h.room=room;h.slot=k;var loc=Seat(room,k);h.x=loc.x;h.z=loc.z;
+             return true;
+--- a/Unity/Assets/Scripts/Simulation/WalkUp.cs
++++ b/Unity/Assets/Scripts/Simulation/WalkUp.cs
+@@ -30,6 +30,9 @@
+             if(h.aboard!=0)return result;
+             if(cabin){for(int k=0;k<8;k++)Consider(Touch.Battery,k,Seat(Room.Gun,k));}
+             else {for(int k=0;k<4;k++)Consider(Touch.Watch,k,Landing(k));}
++            // Suppress the nearest blocked pad, not redirect E to an overlapping neighbour.
++            if((result.type==Touch.Watch||result.type==Touch.Battery)&&
++               !CanRelieve(h,PostOwner(s.id,cabin?Room.Gun:Room.Lookout,result.slot)))return default;
+             return result;
+         }
+         bool Operate(Hand h,Ship s,Order o){
+@@ -43,6 +46,8 @@
+                 case Touch.Watch:return Station(h,s,(int)Room.Lookout,action.slot);
+                 case Touch.Patch:return Act(h.id,new Order{op="patch",n=action.slot});
+                 case Touch.Unmount:
++                    // Equal local slot numbers on different decks are not the same exit.
++                    if(o.k!=0&&o.k!=(int)h.room)return false;
+                     bool watch=h.room==Room.Lookout;
+                     V exit=watch?Landing(h.slot):Seat(Room.Gun,h.slot);
+                     if(!Station(h,s,(int)(watch?Room.Deck:Room.Cabin),0))return false;
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -115,7 +115,7 @@
+                 case "use":{
+                     var nearest=W.Nearby(H,S);
+                     if(nearest.type==Touch.Vendor)Tab=6;
+-                    else if(nearest.type!=Touch.None)Do("use",(int)nearest.type,nearest.slot);
++                    else if(nearest.type!=Touch.None)Do("use",(int)nearest.type,nearest.slot,nearest.type==Touch.Unmount?(int)H.room:0);
+                     break;}
+                 case "terms":Tab=5;break;
+                 case "sword":Attack(false);break;
+@@ -128,9 +128,9 @@
+                 case "market":if(Do("room",5))Tab=6;break;
+                 case "gun":{
+                     int side=t!=null&&V.Dot(t.p-S.p,S.Right())>0?1:0;
+-                    int k=parts.Length>1?n:H.room==Room.Gun?(H.slot+2)%8:side;
+-                    Do("room",3,k);break;}
+-                case "look":Do("room",4,parts.Length>1?n:H.room==Room.Lookout?(H.slot+1)%4:0);break;
++                    if(parts.Length>1)Do("room",3,n);else QuickPost(Room.Gun,side);
++                    break;}
++                case "look":if(parts.Length>1)Do("room",4,n);else QuickPost(Room.Lookout,0);break;
+                 case "repair":Repair(n);break;
+                 case "spot":case "mine":case "accept":case "execute":Do(key,locked);break;
+                 case "appoint":Do("appoint",locked,pick);break;
+@@ -141,6 +141,22 @@
+                 case "brake":case "assist":case "relaunch":case "mutiny":case "yield":case "break":case "flare":Do(key);break;
+             }
+         }
++        int NextPost(Room room,int start){
++            int step=room==Room.Gun?2:1;
++            if(H.room==room)start=H.slot+step;
++            // Four guns on the selected broadside, or four lookouts. Exact keys never retarget.
++            for(int i=0;i<4;i++){
++                int k=(start+i*step)%(4*step);
++                if(H.room==room&&k==H.slot)continue;
++                if(World.CanRelieve(H,W.PostOwner(S.id,room,k)))return k;
++            }
++            return -1;
++        }
++        void QuickPost(Room room,int start){
++            int seat=NextPost(room,start);
++            if(seat<0)game.Warn(room==Room.Gun?"Broadside fully crewed • I for stations":"Lookouts fully crewed");
++            else Do("room",(int)room,seat);
++        }
+         void Attack(bool gun){
+             var p=Opponent();
+             if(p==null){game.Warn("No hostile pirate aboard");return;}
+@@ -153,11 +169,7 @@
+             if(H.job!=0||H.walk!=0){game.Warn("Finish deploying or move to interrupt");return;}
+             var b=Damage().FirstOrDefault(v=>(id==0||v.id==id)&&Unattended(v));
+             if(b==null){game.Warn("No unattended damage");return;}
+-            if(!World.Accessible(S,H,b)){
+-                var access=b.open&&(b.zone!=Area.Keel||S.crawl)?Room.Cabin:b.zone==Area.Keel?Room.Underbelly:Room.Deck;
+-                if(!Do("room",(int)access))return;
+-            }
+-            Do("patch",b.id);
++            Do("patch",b.id,1);
+         }
+         public Readout View(){
+             if(!Select())return null;
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -34,7 +34,8 @@
+                     if(r.solution!="")r.Row("",r.solution);
+                     r.Row("primary",r.primary,"Space",1);r.Row(r.secondaryKey,r.secondary,"F");r.Row("next","Next target","T");
+                     if(H.aboard==0&&!S.docked&&!S.Lost()&&H.hp>0&&S.mode!=Mode.Surrendered){
+-                        r.Row("look",H.room==Room.Lookout?"Next lookout":"Take lookout","5");
++                        if(NextPost(Room.Lookout,0)>=0)r.Row("look",H.room==Room.Lookout?"Next lookout":"Take lookout","5");
++                        else r.Row("","Lookouts fully crewed");
+                         if(H.room==Room.Lookout&&!r.defending)r.Row("","Mark grants 14 s of lead assist   /   within 750 m");
+                         if(H.room!=Room.Lookout)r.Row("","LOOKOUT   /   Mark targets and intercept fire");
+                         else if(S.flares<=0)r.Row("","No flares   /   Dock to resupply");
+@@ -76,8 +77,9 @@
+             }
+         }
+         void StationItem(Readout r,int k,Room room,string title){
+-            var occupant=W.people.Find(p=>p.ship==S.id&&p.room==room&&p.slot==k&&p.hp>0);
+-            r.Row((room==Room.Gun?"gun:":"look:")+k,title,occupant==H?"YOU":occupant?.name??"Free",occupant==H?1:0);
++            var occupant=W.PostOwner(S.id,room,k);
++            var key=World.CanRelieve(H,occupant)?(room==Room.Gun?"gun:":"look:")+k:"";
++            r.Row(key,title,occupant==H?"YOU":occupant?.name??"Free",occupant==H?1:0);
+         }
+         void Crew(Readout r,Ship t){
+             if(Terms(t)){

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)NuGet.Config</RestoreConfigFile>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <Source Condition="'$(Source)' == ''">../../Unity/Assets/Scripts</Source>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Source)/Simulation/*.cs" />
+    <Compile Include="$(Source)/Session/*.cs" Exclude="$(Source)/Session/Direct.cs;$(Source)/Session/SoloSlot.cs;$(Source)/Session/VoyageFile.cs" />
+  </ItemGroup>
+</Project>

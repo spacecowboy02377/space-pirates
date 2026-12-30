@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src blob: data:; font-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#07131c">
+<title>Fitted fleet · Solar Cutthroats</title>
+<link rel="icon" href="data:,">
+<style>%%FONTS%%
+%%CSS%%</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 14v6h16v-6"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M3 7h4l1.5-3h7L17 7h4v12H3z"/><circle cx="12" cy="12.5" r="4"/></symbol>
+  <symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9a2.8 2.8 0 0 1 5.6 0c0 2.5-2.8 2.5-2.8 4.7M12 17v.2"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5M8 21H3v-5m18 0v5h-5"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="rotate" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="4.7" ry="9.5" transform="rotate(48 12 12)"/><path d="M18 9c2.4.8 4 1.8 4 3 0 2.5-4.5 4.6-10 4.6S2 14.5 2 12c0-1.5 1.5-2.5 5-3.5m-3-2 3 2-2 3"/></symbol>
+  <symbol id="diadem" viewBox="0 0 24 24"><path d="M12 2 8 11l4 9 4-9zM5 15l-3-9 7 4m10 5 3-9-7 4M7 21h10"/></symbol>
+  <symbol id="facet" viewBox="0 0 24 24"><path d="M12 2 2 9l4 11h12l4-11zM2 9h20L6 20l6-18 6 18z"/></symbol>
+  <symbol id="turnback" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 .7 6"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+</svg>
+<header>
+  <div class="inscription">
+    <svg id="mark" aria-hidden="true" viewBox="0 0 56 56"><circle cx="28" cy="28" r="19"/><path d="M3 28h50M28 1v54M13 13l30 30M13 43l30-30"/><ellipse cx="28" cy="28" rx="25" ry="9" transform="rotate(-23 28 28)"/><path class="gem" d="m28 2 4 21 13 5-13 4-4 20-4-20-13-4 13-5z"/><path d="m28 13 1.5 15L28 39l-1.5-11z" fill="#07141f" stroke="none"/></svg>
+    <span>Solar Cutthroats</span><small>Fitted fleet</small>
+  </div>
+  <div class="actions">
+    <button id="help" aria-haspopup="dialog" aria-label="Controls and credits" title="Controls and credits (?)"><svg><use href="#question"/></svg><span>Guide</span></button>
+    <button id="png" aria-label="Save transparent PNG" title="Save this view as a transparent PNG"><svg><use href="#camera"/></svg><span>PNG</span></button>
+    <button id="save" title="Save the selected fully fitted GLB with breakup clip"><svg><use href="#down"/></svg><span>Save GLB</span></button>
+  </div>
+</header>
+<main>
+  <nav aria-label="Choose a ship">%%SHIPS%%</nav>
+  <section id="desk" aria-label="3D ship inspection">
+    <div class="heading">
+      <div class="identify" aria-live="polite"><div class="eyebrow"><b id="code">02</b><i></i><span id="role">Roll-fighting frigate</span></div><h1 id="name">Keelwing</h1></div>
+      <div class="mesh">
+        <div class="tiers" role="group" aria-label="Geometry detail">
+          <button data-tier="Near" aria-pressed="true" title="Full hull · L">Near</button><button data-tier="Far" aria-pressed="false" title="Distance hull with optional trim · L">Far</button>
+        </div>
+        <span id="metrics">Reading hull</span>
+      </div>
+    </div>
+    <div id="field">
+      <svg id="sky" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <svg id="ring" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="266"/><circle cx="300" cy="300" r="238" stroke-dasharray="1 7"/><path d="M300 0v42m0 516v42M0 300h42m516 0h42"/><path id="ticks"/></svg>
+      <canvas tabindex="0" aria-label="Ship model. Drag to orbit, scroll to zoom, right drag to pan. Press question mark for keys."></canvas>
+      <img hidden id="still" alt="Static Cycles render">
+      <div id="pending" role="status">Preparing hull…</div><div hidden role="alert" id="problem"></div>
+      <div id="reticle" aria-hidden="true"></div>
+      <div class="hint" aria-hidden="true">Drag to orbit <em>·</em> Wheel to zoom</div>
+    </div>
+    <div id="settings">
+      <div class="pickers">
+        <label><span>View</span><select id="view" aria-label="View">
+          <option value="focus" disabled hidden>Close-up</option>
+          <option value="quarter">Quarter</option><option value="profile">Profile</option><option value="bow">Bow</option><option value="stern">Stern</option><option value="deck">Deck</option>
+        </select><svg><use href="#arrow"/></svg></label>
+        <label><span>Section</span><select id="section" aria-label="Section">
+          <option value="All">Whole ship</option><option>Bow</option><option>Hull</option><option>Stern</option><option>Keel</option><option>Drive</option><option value="ForeSail">Fore sail</option><option value="AftSail">Aft sail</option>
+        </select><svg><use href="#arrow"/></svg></label>
+      </div>
+      <div class="details" role="group" aria-label="Close-up views">
+        <button id="casting" title="First close-up"><svg><use href="#zoom"/></svg><span>Meridian Bird</span></button>
+        <button id="detail" title="Second close-up"><svg><use href="#zoom"/></svg><span>Astrolabe</span></button>
+      </div>
+      <div class="tools" role="group" aria-label="Display controls">
+        <button id="trim" title="Show or hide raised fittings (H)" aria-pressed="true" aria-label="Raised fittings"><svg><use href="#diadem"/></svg><span>Trim</span></button>
+        <button id="wire" title="Wireframe (W)" aria-pressed="false" aria-label="Wireframe"><svg><use href="#facet"/></svg><span>Wire</span></button>
+        <button id="spin" title="Turntable (T)" aria-pressed="false" aria-label="Turntable"><svg><use href="#rotate"/></svg><span>Spin</span></button>
+        <button id="fit" title="Fit selection (F)" aria-label="Fit selection"><svg><use href="#target"/></svg><span>Fit</span></button>
+      </div>
+    </div>
+    <div id="transport">
+      <button id="play" title="Play breakup (Space)" aria-label="Play breakup"><svg viewBox="0 0 24 24"><path id="playmark" d="M6 3v18l15-9z"/></svg></button>
+      <label for="clock">Breakup</label>
+      <div class="track"><input id="clock" aria-label="Breakup time in seconds" min="0" max="11" step="0.01" type="range" value="0"></div>
+      <output id="time" for="clock">0.0 <i>/ 11 s</i></output>
+      <button id="restore" title="Restore assembled ship (0)" aria-label="Restore assembled ship"><svg><use href="#turnback"/></svg><span>Reset</span></button>
+    </div>
+  </section>
+</main>
+<dialog id="manual" aria-labelledby="manualTitle">
+  <button id="close" aria-label="Close guide" autofocus>×</button>
+  <div class="eyebrow">Solar Cutthroats <i></i> Fitted fleet</div><h2 id="manualTitle">Inspect a ship</h2>
+  <p>Pick a hull, then drag it around. Scroll or pinch to zoom. Pan with the right mouse button or two fingers. Choose a section to see what pulls away, or use a magnifier button to inspect the fittings.</p>
+  <dl>
+    <dt>1 – 4</dt><dd>Choose a hull</dd><dt>Arrows / + −</dt><dd>Orbit / zoom</dd><dt>F / T</dt><dd>Fit the selection / turntable</dd><dt>L / H / W</dt><dd>Near or far / raised fittings / wire</dd>
+    <dt>Space / 0</dt><dd>Play or pause / restore the intact ship</dd><dt>? / Esc</dt><dd>Open / close this guide</dd>
+  </dl>
+  <p><b>Save GLB</b> exports the entire fitted model at the selected level of detail, including its textures and 11-second breakup animation. The image button saves the current pose as a transparent PNG.</p>
+  <p>These are studio views. The animation follows the seven sections in the ship’s local frame. The game adds movement, torn sails and debris. The far study includes removable castings; Flight hides them at distance.</p>
+  <details><summary>Software &amp; font licences</summary><pre>%%CREDITS%%</pre></details>
+</dialog>
+<noscript>Enable JavaScript to inspect these ships offline.</noscript>
+%%DATA%%
+<script id="index" type="application/json">%%MANIFEST%%</script>
+<script>%%VENDOR%%</script>
+<script>%%JS%%</script>
+</body>
+</html>

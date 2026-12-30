@@ -1,0 +1,293 @@
+Verified Workshop.zip 102 members d3d47fa73e1b664a99e8e86e81c3afefbc7d867a9eb0e5eae1b705a194891733
+Verified Studios.zip 5 members 6b997bb338dc40671f296e6eee77562b81784804c56ad9cf16e33a1827bc4ba3
+Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Light\Rig.hdr 2115634 bytes; linear RGB range 0.014051744409060317 18.981765771937283
+Near 02 27519328 d6b6c12882ec0c311c111e082317f77e02419c2f7dede39b5ada272234d40a2e
+Far 02 11690060 22a301e36af8b7da8a79fb99158335891514b2e8bcda9b31927ea981cda14e60
+Near 05 26523020 bad811c40982e8f09528be03b9b2654e578be3d683361e03d7113d138844a3a1
+Far 05 11458508 cbcc7bc4a1545ab48a29fde71c5673cfc9ee0af5ef5c1094dc14bebcc4b3f745
+Near 10 28393712 da28500e9e18a14eb05a86bb387d99cd724340a081984f06cd6b77a1c16659f1
+Far 10 12225940 bf46d9575fab19997040f15ea300f6b3eeb011465d65f48c52d1c537f06963ca
+Near 24 27969720 52270acc82ae6584c927500e28e41a9406937cf71cc01d076930b83f2d8afba8
+Far 24 11543316 867daca697c578ba653fa036dc6638d6c993e23630d277574432d81b5b294152
+Assets: 159439238 bytes; 62 distinct blocks
+Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Fleet.html 56303294 bytes; 2818957d4d1fcb05a6268e0343d72b67408c80e7c22d1860c365bacb6d125eb3
+Fleet.jpg 2358477 2a1a52b40ac6cf95194ba8017b7e917bc2133cd2ec93f21d77152a84800d94b9
+Castings.jpg 2457727 a3d6efbf1db9d24ef51eda5bcc9da3b1259c52da82da55635c5b60e4eb2b2d32
+Breakup.jpg 1509302 e363ece63ac3d0419a138c10f2510e503735658ca7733b6d2b9238f766d521cc
+Sources.json 3126 28b2f8ac4bf086eb5de47cfd5dbb2ab865d6ea211d4bc8c3991d3cbe7b0eb874
+Exact clean-tree reproductions: 14
+02/Near {'triangles': 151352, 'images': 21, 'relief': 5498, 'tracks': 14}
+02/Far {'triangles': 16094, 'images': 14, 'relief': 5498, 'tracks': 14}
+05/Near {'triangles': 136286, 'images': 20, 'relief': 5306, 'tracks': 14}
+05/Far {'triangles': 15722, 'images': 13, 'relief': 5306, 'tracks': 14}
+10/Near {'triangles': 163032, 'images': 21, 'relief': 5292, 'tracks': 14}
+10/Far {'triangles': 15920, 'images': 14, 'relief': 5292, 'tracks': 14}
+24/Near {'triangles': 172054, 'images': 20, 'relief': 4852, 'tracks': 14}
+24/Far {'triangles': 16732, 'images': 13, 'relief': 4852, 'tracks': 14}
+8 assets | 0 failed categories | {'triangles': 687192, 'images': 136, 'relief': 41896, 'tracks': 112}
+PASS 16 distinct RGBA exports; reference sizes, opaque content, framing and luma
+PASS 3 plates, 16 unique indexed image regions, each in the right panel and fully inside it
+(node:129612) ExperimentalWarning: Importing JSON modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+02 Near 5 chased meshes; 331 frames and 5 seeks
+02 Far 5 chased meshes; 331 frames and 5 seeks
+05 Near 5 chased meshes; 331 frames and 5 seeks
+05 Far 5 chased meshes; 331 frames and 5 seeks
+10 Near 10 chased meshes; 331 frames and 5 seeks
+10 Far 10 chased meshes; 331 frames and 5 seeks
+24 Near 5 chased meshes; 331 frames and 5 seeks
+24 Far 5 chased meshes; 331 frames and 5 seeks
+{
+  poses: 18816,
+  meshes: 290,
+  maxMetres: 0.0000025952220221436265,
+  maxRadians: 0.0000170493770221782
+}
+00:01.625  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\02.blend"
+COLD PASS 02 51 meshes 151352 triangles 21 linked images 2317 poses
+00:02.000  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\05.blend"
+COLD PASS 05 48 meshes 136286 triangles 20 linked images 2317 poses
+00:02.329  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\10.blend"
+COLD PASS 10 51 meshes 163032 triangles 21 linked images 2317 poses
+00:02.672  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\24.blend"
+COLD PASS 24 50 meshes 172054 triangles 20 linked images 2317 poses
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+00:01.859  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\Shipyard\Source\02.blend"
+05:17:06 | INFO: Data are loaded, start creating Blender stuff
+05:17:06 | INFO: Blender create Mesh node Bow_iron
+05:17:06 | INFO: Blender create Mesh node Bow_shell
+05:17:06 | INFO: Blender create Mesh node Bow_brass
+05:17:06 | INFO: Blender create Mesh node Bow_inset
+05:17:06 | INFO: Blender create Mesh node Bow_deck
+05:17:06 | INFO: Blender create Mesh node Bow_lamp
+05:17:06 | INFO: Blender create Mesh node Bow_ion
+05:17:06 | INFO: Blender create Mesh node Bow_flux
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_Burnished_gold
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_Pale_gilt
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_Blue_black_champleve
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_Cobalt_enamel
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_Lagoon_spinel
+05:17:06 | INFO: Blender create Mesh node Hull_iron
+05:17:06 | INFO: Blender create Mesh node Hull_shell
+05:17:06 | INFO: Blender create Mesh node Hull_brass
+05:17:06 | INFO: Blender create Mesh node Hull_inset
+05:17:06 | INFO: Blender create Mesh node Hull_deck
+05:17:06 | INFO: Blender create Mesh node Hull_lamp
+05:17:06 | INFO: Blender create Mesh node Stern_iron
+05:17:06 | INFO: Blender create Mesh node Stern_shell
+05:17:06 | INFO: Blender create Mesh node Stern_brass
+05:17:06 | INFO: Blender create Mesh node Stern_inset
+05:17:06 | INFO: Blender create Mesh node Stern_deck
+05:17:06 | INFO: Blender create Mesh node Stern_lamp
+05:17:06 | INFO: Blender create Mesh node Stern_ion
+05:17:06 | INFO: Blender create Mesh node Stern_flux
+05:17:06 | INFO: Blender create Mesh node Stern_window
+05:17:06 | INFO: Blender create Mesh node Keel_iron
+05:17:06 | INFO: Blender create Mesh node Keel_brass
+05:17:06 | INFO: Blender create Mesh node Keel_inset
+05:17:06 | INFO: Blender create Mesh node Drive_iron
+05:17:06 | INFO: Blender create Mesh node Drive_brass
+05:17:06 | INFO: Blender create Mesh node Drive_inset
+05:17:06 | INFO: Blender create Mesh node Drive_ion
+05:17:06 | INFO: Blender create Mesh node Drive_flux
+05:17:06 | INFO: Blender create Mesh node ForeSail_iron
+05:17:06 | INFO: Blender create Mesh node ForeSail_brass
+05:17:06 | INFO: Blender create Mesh node ForeSail_inset
+05:17:06 | INFO: Blender create Mesh node Curtain_Forescythe
+05:17:06 | INFO: Blender create Mesh node Curtain_WingForePort
+05:17:06 | INFO: Blender create Mesh node Curtain_WingForeStarboard
+05:17:06 | INFO: Blender create Mesh node AftSail_iron
+05:17:06 | INFO: Blender create Mesh node AftSail_brass
+05:17:06 | INFO: Blender create Mesh node AftSail_inset
+05:17:06 | INFO: Blender create Mesh node Colours_AftSail_-12
+05:17:06 | INFO: Blender create Mesh node Curtain_Moonwake
+05:17:06 | INFO: Blender create Mesh node Curtain_Topsail
+05:17:06 | INFO: Blender create Mesh node Curtain_Royals
+05:17:06 | INFO: Blender create Mesh node Curtain_WingAftPort
+05:17:06 | INFO: Blender create Mesh node Curtain_WingAftStarboard
+05:17:06 | INFO: glTF import finished in 0.29s
+Info: Saved as "02.blend"
+ASSEMBLED Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\02.blend 22 images incl. studio, frame 0
+00:02.437  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\Shipyard\Source\05.blend"
+05:17:06 | INFO: Data are loaded, start creating Blender stuff
+05:17:06 | INFO: Blender create Mesh node Bow_iron
+05:17:06 | INFO: Blender create Mesh node Bow_shell
+05:17:06 | INFO: Blender create Mesh node Bow_brass
+05:17:06 | INFO: Blender create Mesh node Bow_inset
+05:17:06 | INFO: Blender create Mesh node Bow_deck
+05:17:06 | INFO: Blender create Mesh node Bow_lamp
+05:17:06 | INFO: Blender create Mesh node Bow_ion
+05:17:06 | INFO: Blender create Mesh node Bow_flux
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_BlackenedBronze
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_AntiqueGold
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_BurnishedGilt
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_RoseSilk
+05:17:06 | INFO: Blender create Mesh node Crest_Bow_CyanSilk
+05:17:06 | INFO: Blender create Mesh node Hull_iron
+05:17:06 | INFO: Blender create Mesh node Hull_shell
+05:17:06 | INFO: Blender create Mesh node Hull_brass
+05:17:06 | INFO: Blender create Mesh node Hull_inset
+05:17:06 | INFO: Blender create Mesh node Hull_deck
+05:17:06 | INFO: Blender create Mesh node Hull_lamp
+05:17:06 | INFO: Blender create Mesh node Stern_iron
+05:17:06 | INFO: Blender create Mesh node Stern_shell
+05:17:06 | INFO: Blender create Mesh node Stern_brass
+05:17:06 | INFO: Blender create Mesh node Stern_inset
+05:17:06 | INFO: Blender create Mesh node Stern_deck
+05:17:06 | INFO: Blender create Mesh node Stern_lamp
+05:17:06 | INFO: Blender create Mesh node Stern_ion
+05:17:06 | INFO: Blender create Mesh node Stern_flux
+05:17:06 | INFO: Blender create Mesh node Stern_window
+05:17:06 | INFO: Blender create Mesh node Keel_iron
+05:17:06 | INFO: Blender create Mesh node Keel_brass
+05:17:06 | INFO: Blender create Mesh node Keel_inset
+05:17:06 | INFO: Blender create Mesh node Keel_lamp
+05:17:06 | INFO: Blender create Mesh node Drive_iron
+05:17:06 | INFO: Blender create Mesh node Drive_brass
+05:17:06 | INFO: Blender create Mesh node Drive_inset
+05:17:06 | INFO: Blender create Mesh node Drive_ion
+05:17:06 | INFO: Blender create Mesh node Drive_flux
+05:17:06 | INFO: Blender create Mesh node ForeSail_iron
+05:17:06 | INFO: Blender create Mesh node ForeSail_brass
+05:17:06 | INFO: Blender create Mesh node ForeSail_inset
+05:17:06 | INFO: Blender create Mesh node Curtain_Jib
+05:17:06 | INFO: Blender create Mesh node Curtain_Razor
+05:17:06 | INFO: Blender create Mesh node AftSail_iron
+05:17:06 | INFO: Blender create Mesh node AftSail_brass
+05:17:06 | INFO: Blender create Mesh node AftSail_inset
+05:17:06 | INFO: Blender create Mesh node Colours_AftSail_-11
+05:17:06 | INFO: Blender create Mesh node Curtain_Scimitar
+05:17:06 | INFO: Blender create Mesh node Curtain_Stiletto
+05:17:06 | INFO: glTF import finished in 0.26s
+Info: Saved as "05.blend"
+ASSEMBLED Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\05.blend 21 images incl. studio, frame 0
+00:02.797  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\Shipyard\Source\10.blend"
+05:17:07 | INFO: Data are loaded, start creating Blender stuff
+05:17:07 | INFO: Blender create Mesh node Bow_iron
+05:17:07 | INFO: Blender create Mesh node Bow_shell
+05:17:07 | INFO: Blender create Mesh node Bow_brass
+05:17:07 | INFO: Blender create Mesh node Bow_inset
+05:17:07 | INFO: Blender create Mesh node Bow_deck
+05:17:07 | INFO: Blender create Mesh node Bow_ion
+05:17:07 | INFO: Blender create Mesh node Bow_flux
+05:17:07 | INFO: Blender create Mesh node Bow_blade
+05:17:07 | INFO: Blender create Mesh node Bow_lamp
+05:17:07 | INFO: Blender create Mesh node Crest_Bow_Firewake_Umber
+05:17:07 | INFO: Blender create Mesh node Crest_Bow_Firewake_Bronze
+05:17:07 | INFO: Blender create Mesh node Crest_Bow_Firewake_ChasedGold
+05:17:07 | INFO: Blender create Mesh node Crest_Bow_Firewake_Carmine
+05:17:07 | INFO: Blender create Mesh node Crest_Bow_Firewake_Amber
+05:17:07 | INFO: Blender create Mesh node Hull_iron
+05:17:07 | INFO: Blender create Mesh node Hull_shell
+05:17:07 | INFO: Blender create Mesh node Hull_brass
+05:17:07 | INFO: Blender create Mesh node Hull_inset
+05:17:07 | INFO: Blender create Mesh node Hull_deck
+05:17:07 | INFO: Blender create Mesh node Stern_iron
+05:17:07 | INFO: Blender create Mesh node Stern_shell
+05:17:07 | INFO: Blender create Mesh node Stern_brass
+05:17:07 | INFO: Blender create Mesh node Stern_inset
+05:17:07 | INFO: Blender create Mesh node Stern_deck
+05:17:07 | INFO: Blender create Mesh node Stern_ion
+05:17:07 | INFO: Blender create Mesh node Stern_flux
+05:17:07 | INFO: Blender create Mesh node Stern_window
+05:17:07 | INFO: Blender create Mesh node Stern_lamp
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_Firewake_Umber
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_Firewake_Bronze
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_Firewake_ChasedGold
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_Firewake_Carmine
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_Firewake_Amber
+05:17:07 | INFO: Blender create Mesh node Keel_iron
+05:17:07 | INFO: Blender create Mesh node Keel_brass
+05:17:07 | INFO: Blender create Mesh node Keel_inset
+05:17:07 | INFO: Blender create Mesh node Drive_iron
+05:17:07 | INFO: Blender create Mesh node Drive_brass
+05:17:07 | INFO: Blender create Mesh node Drive_inset
+05:17:07 | INFO: Blender create Mesh node Drive_ion
+05:17:07 | INFO: Blender create Mesh node Drive_flux
+05:17:07 | INFO: Blender create Mesh node ForeSail_iron
+05:17:07 | INFO: Blender create Mesh node ForeSail_brass
+05:17:07 | INFO: Blender create Mesh node ForeSail_inset
+05:17:07 | INFO: Blender create Mesh node Colours_ForeSail_8
+05:17:07 | INFO: Blender create Mesh node Curtain_AmberKnife
+05:17:07 | INFO: Blender create Mesh node AftSail_iron
+05:17:07 | INFO: Blender create Mesh node AftSail_brass
+05:17:07 | INFO: Blender create Mesh node AftSail_inset
+05:17:07 | INFO: Blender create Mesh node Colours_AftSail_-3
+05:17:07 | INFO: Blender create Mesh node Curtain_SunShred
+05:17:07 | INFO: glTF import finished in 0.28s
+Info: Saved as "10.blend"
+ASSEMBLED Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\10.blend 22 images incl. studio, frame 0
+00:03.187  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\Shipyard\Source\24.blend"
+05:17:07 | INFO: Data are loaded, start creating Blender stuff
+05:17:07 | INFO: Blender create Mesh node Bow_iron
+05:17:07 | INFO: Blender create Mesh node Bow_shell
+05:17:07 | INFO: Blender create Mesh node Bow_brass
+05:17:07 | INFO: Blender create Mesh node Bow_inset
+05:17:07 | INFO: Blender create Mesh node Bow_deck
+05:17:07 | INFO: Blender create Mesh node Bow_lamp
+05:17:07 | INFO: Blender create Mesh node Bow_window
+05:17:07 | INFO: Blender create Mesh node Bow_ion
+05:17:07 | INFO: Blender create Mesh node Hull_iron
+05:17:07 | INFO: Blender create Mesh node Hull_shell
+05:17:07 | INFO: Blender create Mesh node Hull_brass
+05:17:07 | INFO: Blender create Mesh node Hull_inset
+05:17:07 | INFO: Blender create Mesh node Hull_deck
+05:17:07 | INFO: Blender create Mesh node Hull_lamp
+05:17:07 | INFO: Blender create Mesh node Hull_window
+05:17:07 | INFO: Blender create Mesh node Stern_iron
+05:17:07 | INFO: Blender create Mesh node Stern_shell
+05:17:07 | INFO: Blender create Mesh node Stern_brass
+05:17:07 | INFO: Blender create Mesh node Stern_inset
+05:17:07 | INFO: Blender create Mesh node Stern_deck
+05:17:07 | INFO: Blender create Mesh node Stern_lamp
+05:17:07 | INFO: Blender create Mesh node Stern_window
+05:17:07 | INFO: Blender create Mesh node Stern_ion
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_FuneraryLead
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_SalvageBrass
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_ChasedEdge
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_GhostEnamel
+05:17:07 | INFO: Blender create Mesh node Crest_Stern_VioletLight
+05:17:07 | INFO: Blender create Mesh node Keel_iron
+05:17:07 | INFO: Blender create Mesh node Keel_brass
+05:17:07 | INFO: Blender create Mesh node Keel_inset
+05:17:07 | INFO: Blender create Mesh node Drive_iron
+05:17:07 | INFO: Blender create Mesh node Drive_brass
+05:17:07 | INFO: Blender create Mesh node Drive_inset
+05:17:07 | INFO: Blender create Mesh node Drive_ion
+05:17:07 | INFO: Blender create Mesh node Drive_flux
+05:17:07 | INFO: Blender create Mesh node ForeSail_iron
+05:17:07 | INFO: Blender create Mesh node ForeSail_brass
+05:17:07 | INFO: Blender create Mesh node ForeSail_inset
+05:17:07 | INFO: Blender create Mesh node Curtain_Violet
+05:17:07 | INFO: Blender create Mesh node ForeSail_lamp
+05:17:07 | INFO: Blender create Mesh node Curtain_Flash
+05:17:07 | INFO: Blender create Mesh node Curtain_Cache
+05:17:07 | INFO: Blender create Mesh node AftSail_iron
+05:17:07 | INFO: Blender create Mesh node AftSail_brass
+05:17:07 | INFO: Blender create Mesh node AftSail_inset
+05:17:07 | INFO: Blender create Mesh node Curtain_PixelSkull
+05:17:07 | INFO: Blender create Mesh node AftSail_lamp
+05:17:07 | INFO: Blender create Mesh node Curtain_StaticCrown
+05:17:07 | INFO: Blender create Mesh node Curtain_Afterimage
+05:17:07 | INFO: glTF import finished in 0.30s
+Info: Saved as "24.blend"
+ASSEMBLED Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\24.blend 21 images incl. studio, frame 0
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+00:01.547  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\02.blend"
+COLD PASS 02 51 meshes 151352 triangles 21 linked images 2317 poses
+00:01.922  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\05.blend"
+COLD PASS 05 48 meshes 136286 triangles 20 linked images 2317 poses
+00:02.234  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\10.blend"
+COLD PASS 10 51 meshes 163032 triangles 21 linked images 2317 poses
+00:02.562  blend            | Read blend: "Evidence\FittedFleet\Workshop check 763tt2hu\Workshop\Art\FittedFleet\Studio\24.blend"
+COLD PASS 24 50 meshes 172054 triangles 20 linked images 2317 poses
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+Workshop.zip 102 payload files, 135218505 bytes, SHA-256 d3d47fa73e1b664a99e8e86e81c3afefbc7d867a9eb0e5eae1b705a194891733
+Workshop ZIP round-trip passed
+PASS isolated extract and removal

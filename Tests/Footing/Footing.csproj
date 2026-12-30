@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <LangVersion Condition="'$(Suite)' == 'StationRace'">12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <UseAppHost>false</UseAppHost>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)NuGet.Config</RestoreConfigFile>
+    <Root>$(MSBuildThisFileDirectory)../../</Root>
+    <Game>$(Root)Evidence/Footing/$(Variant)</Game>
+    <!-- Reach uses CallerFilePath to open the four shipped hull meshes read-only. -->
+    <PathMap Condition="'$(Suite)' == 'Reach'">$([System.IO.Path]::GetFullPath('$(Root)Evidence/Footing/harness/Tests'))=$([System.IO.Path]::GetFullPath('$(Root)Tests'))</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Game)/Simulation/*.cs;$(Game)/Session/*.cs" />
+    <Compile Condition="'$(Suite)' == 'Footing'" Include="$(MSBuildThisFileDirectory)*.cs" />
+    <Compile Condition="'$(Suite)' != 'Footing'" Include="$(Root)Evidence/Footing/harness/Tests/$(Suite)/*.cs" />
+    <EmbeddedResource Condition="'$(Suite)' == 'Reach'" Include="$(Root)Evidence/Footing/harness/Art/Anchors/fleet.json" LogicalName="fleet.json" />
+  </ItemGroup>
+</Project>

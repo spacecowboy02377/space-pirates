@@ -1,0 +1,38 @@
+# SecureSail — isolated transport experiment
+
+**Verdict: partial.** The loopback game works with an ephemeral TLS fixture. A direct Windows .NET 8 `SslStream` **server** could not use its ephemeral private key on this machine (`0x8009030E`). It failed closed. Do not promote this as working direct TLS hosting, change Windows key storage to make the test pass, or ship the fixture.
+
+## Review boundary
+
+- `secure-sail.patch` is the entire candidate, relative to the project root. It changes **only** `Network/Wire.cs` and `Session/Direct.cs` under `Unity/Assets/Scripts`. The two sibling `.cs` files are the corresponding private copies. Nothing has been applied to the game. All other files in this folder are lab inputs, not runtime dependencies.
+- The five-argument `Direct` remains private TCP. Defining `SOLAR_SECURE_SAIL` adds a distinct six-argument `Direct(..., WireTls tls)` constructor; no menu, host launcher or default changes. `WireTls` and the adapter live in `Wire.cs` so explicit source lists still build. A compile without the symbol also tolerates existing `Wire` doubles.
+- The extra argument is either `WireTls.Server(hostCertificate)` or `WireTls.Client(expectedCertificateName)`. Supply the identity from a trusted invitation, separate from the numeric route. The caller owns the host certificate and must keep it alive. `UnityApi.cs` is a compile-only example. The secure prototype **refuses non-loopback endpoints**. `Direct` uses its explicit bind path, never the legacy wildcard listener, for secure hosts. A null policy, mismatched role, failed handshake or failed write never switches to TCP-only mode.
+- Platform `SslStream` checks the certificate chain, EKU and target name, without a custom validation callback. The candidate requests online revocation checking, no renegotiation, TLS 1.2/1.3 on .NET 8 (no session resumption), and TLS 1.2 on the Unity API surface. The offline fixtures do not exercise public PKI or online revocation. The candidate contains no test trust roots, certificate loader, generated keys, test relay or alternate crypto implementation.
+- TLS authenticates the **server**, not individual players. The original invite challenge/proof is inside TLS, then the original welcome, protocol-4 session, tickets, authority, snapshots and voice. No changes to `GameSession`, `Codec`, simulation, length/phase checks, fixed-time proof comparison or queue accounting. The game host can still see gameplay and voice.
+
+## Pump and limits
+
+`Poll` stays the sole event and game-state owner. TLS setup runs off-thread. One pending read and one pending write per link borrow the existing pending slices; a completed task is committed only on a subsequent poll or an immediate synchronous completion. There is no worker-side game-event queue. A pending write retains the entire head frame in the byte budget. `Drop`, session replacement and `Dispose` close the socket, cancel work and observe detached task faults without waiting in `Poll`. Keep polling through setup, including after errors, and dispose owned links on exit. OS certificate work may outlive cancellation; local socket closure is not a guarantee about the scheduling of a provider's internals.
+
+The five-second admission deadline includes connect, TLS and invite. Existing limits remain: eight accepts per poll; 32 pending plus admitted sockets combined; 128 KiB payloads; 256 frames or 1 MiB per outbox; per-link read/write budgets; two-second heartbeat and twelve-second idle/write deadline. The platform's TLS buffers and handshake cost are additional. A listener successfully binding is not proof that the platform can use its server certificate.
+
+## Reproduce offline
+
+From the project root: `python -B Tests/SecureSail/run.py report`. Uses the installed .NET 8.0.408 SDK compiler with 8.0.15 reference pack, Unity 2022.3.57f1 managed references, local Git for applying to a new private tree only, and installed Node for the test fixture. No restore, Editor, service, certificate file, store edit, player save, real microphone or external game endpoint. `report` writes a new `Evidence/SecureSail/report-*/index.json`, response files, logs, test-only diffs, artifact and source hashes. It requires byte-identical private patch replay and unchanged inputs. Exit 0 = all modes passed, 2 = the specifically recognized Schannel ephemeral-key limitation with the other modes passing, 1 = unexpected failure. See `Evidence/SecureSail/README.md` for the selected run.
+
+Each mode can also run alone. `baseline` is the intentional red control (old source lacks the new overload).
+
+| Mode | What runs |
+| --- | --- |
+| `control` / `lifecycle` | Exact candidate; live private harbour on loopback; wrong configuration, stalled handshakes, disposal, replacement, timeout, no downgrade, pending limits and released sockets. No certificate is sent by the silent peers. |
+| `unity` / `double` | C# 9 warnings-as-errors against Unity's own .NET Standard 2.1 reference and engine modules for Simulation, Session, Network and old/new call sites. Separately compile the RadioWatch transport double with the feature absent. Neither runs the Editor or a Unity player. |
+| `legacy` | Existing Direct gameplay and six selected Wire cases. In the private copy only, narrow the old wildcard bind to loopback and give the Wire harness a fresh in-memory invite. |
+| `platform` | Minimal direct `SslStream` pair with a freshly generated, in-memory certificate and explicit offline certificate context. On this Windows system Schannel rejects the key before a usable TLS connection. |
+| `native` | Real game server `AuthenticateAsServerAsync` path. The only test delta is a per-connection offline `X509ChainPolicy` for the generated anchor. Direct hosting is **not** proven by a successful `fixture` run. |
+| `fixture` | Two .NET 8 game endpoints using `SslStream` as TLS clients of a temporary Node `node:tls` fixture. The fixture's outgoing connection is accepted by the real game host; only the accepted socket's TLS role is reversed in this test copy. Both legs are TLS, never a plaintext TCP bridge. The fixture terminates both legs and can see test data. The game host still authenticates the invite and runs the game. One run allows TLS 1.3 and a second caps the fixture at TLS 1.2. |
+
+The self-signed test identity has a localhost SAN, short lifetime and server EKU. Its public certificate is the sole process-local test anchor (`CustomRootTrust`, downloads disabled, offline revocation excluding the anchor). Its private key is generated in memory, passed only to the temporary fixture by an inherited anonymous stdin pipe, never via arguments, files or logs. Child shutdown and a watchdog bound lifetime. `test-only.diff` records every TLS or bind substitution; none is in the review patch. The fixtures verify negative name, trust, expiry, EKU and invite cases in addition to live game and wire behavior.
+
+## Before considering any integration
+
+Require a successful **direct** server/client run on a provider supporting ephemeral fixtures, then authorized certificate lifecycle and revocation testing on the target deployment. Do not disable chain or name checking, persist a test key, trust the fixture or substitute the test relay. Test Mono/IL2CPP runtime TLS features, real platform cancellation and long-running load separately. Explicitly separate secure and legacy connection choices and partition resume tickets by transport and expected authenticated identity as well as endpoint; do not reuse a secure ticket on a TCP-only connection. No player UI, provisioning, per-person identity, relay service, public listener, NAT, WAN, operational hardening or public readiness is delivered.

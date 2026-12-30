@@ -1,0 +1,12 @@
+# Sail impact placement (opt-in, CPU only)
+
+Run at the game root with the installed Python/NumPy, Node + existing Playtest dependencies, .NET SDK/runtime and Unity managed CoreModule. Set `UNITY_MANAGED` only if the local managed reference directory differs from the 2022.3.57f1 install.
+
+- **Before the caller is integrated:** `python -B Tests/SailTarget/check.py --proposal` applies `Evidence/SailTarget/ships.patch` only to the Node loader's in-memory source and writes `results.json`.
+- **After integration:** `python -B Tests/SailTarget/check.py` imports production `ships.js` directly and writes `integrated.json`. Do not use `--proposal` after applying the patch.
+
+Both runs refresh `Evidence/SailTarget/shots.json` from actual orders. Roslyn runs in a disposable subdirectory there. There is no Unity invocation, shared project build, package restore, site build, GPU, network, server or save. `Tests/CanvasWind/Playback/Boundary.cs` supplies only the mesh/filter object and upload boundary alongside Unity's managed vectors. `Check.Read` supplies the SCF2 reader. Neither the CanvasWind test entry point nor its evidence writer is run. The flight probe substitutes material loading for image decoding and uses an empty robot body; the actual repair item position, uniforms, vessel, wind and LOD transitions run on CPU. No shader pixels or native player are tested.
+
+`Target.cs` aims real helm and lookout orders, steps through impact, checks muzzle and terminal bolt positions, then issues a deck repair and waits for completion. Both Unity meshes are exercised on the same world. `check.py` independently finds the nearest intact SCF2 face and its reversed skin by point-to-triangle distance, verifies the missing faces on the correct curtain and compares both clients in simulation-local metres. `flight.mjs` uses those face IDs on the reflected near/far GLBs, evaluates the perforation test at the nearest struck point on both sides over changing poses, and checks actual uniforms, stationary rim, repair placement, socket override, both LOD transitions and restoration. The 20 μm tolerance is for client/mesh arithmetic, **not** for distance from the coarser simulation surface to rendered cloth.
+
+The historical `Tests/CrestSafety/damage.py` mirror still multiplies X by 0.36 and scores vertices. It is not an oracle for the new projection; the parent should update that mirror separately if reusing that suite. No existing test is rewritten here.

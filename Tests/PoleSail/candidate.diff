@@ -1,0 +1,50 @@
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -93,17 +93,43 @@
+             string alt=r.secondaryKey=="sidearm"?"F sidearm":"F crew";
+             return h.room==Room.Lookout?"E leave post   ·   "+alt+"   ·   J targets":"Space cutlass   ·   "+alt+"   ·   J targets";
+         }
+-        // The two renderers have different coordinate handedness and precision. Share
+-        // the roll reference before interpolation; a zero vector means the pole fallback.
+-        // This is camera-only: no change to the shot, aim point or vertical trim rules.
++        // Camera only. Near a pole, the azimuth can turn a half-circle in one tick.
++        // Carry the last right in hull space, then slew back to the natural horizon.
++        (int ship,int station,int target,int zone) rollLock;
++        V rollAxis,rollSide;
++        int rollFrame;
++        bool easingRoll;
+         void RollReference(Readout r){
+             bool helm=H.room==Room.Helm;
+-            if(!helm&&(H.room!=Room.Lookout||r.sightNote!=""))return;
++            if(!helm&&(H.room!=Room.Lookout||r.sightNote!="")){rollAxis=default;return;}
+             var eye=helm?S.At(0,S.design==2?3.9f:6.1f,0):S.At(r.mount.x,r.mount.y,r.mount.z);
+             var dir=((helm?r.point:r.aimPoint)-eye).Unit();
+             var side=V.Cross(S.Up(),dir);
+             r.rollReady=true;
+             if(helm?V.Dot(side,side)>=.0001f:!r.verticalSight)r.rollRight=World.Local(S,side.Unit());
++            var key=(S.id,H.stationRevision,r.locked,helm?-1:r.zone);
++            var axis=World.Local(S,dir);
++            int ticks=W.frame-rollFrame;
++            bool same=key==rollLock&&V.Dot(axis,rollAxis)>.9f;
++            if(same&&ticks==0&&V.Distance(axis,rollAxis)<.000001f){r.rollRight=rollSide;return;}
++            bool carry=same&&ticks>0&&ticks<=6&&(easingRoll||MathF.Abs(axis.y)>.995f||MathF.Abs(rollAxis.y)>.995f);
++            easingRoll=false;
++            if(carry){
++                var right=rollSide.Plane(axis).Unit();
++                if(V.Dot(r.rollRight,r.rollRight)<.5f)r.rollRight=right;
++                else{
++                    // Cold, exactly vertical sight: invert the default helm shoulder for the bow fallback.
++                    if(V.Dot(right,right)<.5f)right=helm?new V(96+22*axis.y,0,16).Unit():new V(1,0,0);
++                    float step=ticks*World.Dt*(MathF.PI/2);
++                    if(V.Dot(right,r.rollRight)<MathF.Cos(step)){
++                        var tangent=V.Cross(axis,right);
++                        float sign=V.Dot(tangent,r.rollRight)<-.00001f?-1:1;
++                        r.rollRight=right*MathF.Cos(step)+tangent*(sign*MathF.Sin(step));
++                        easingRoll=true;
++                    }
++                }
++            }
++            rollLock=key;rollFrame=W.frame;rollAxis=axis;rollSide=r.rollRight;
+         }
+         void Telemetry(Readout r,Ship t){
+             r.friendly=t!=null&&t.Faction()==S.Faction();

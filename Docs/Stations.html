@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Battle stations · Solar Cutthroats crew card</title>
+<style>
+:root{
+  color-scheme:dark;
+  --paper:#081824;--band:#0d2130;--lift:#132d3b;--ink:#e1e8e8;--white:#f6f1e4;
+  --soft:#a9becc;--line:#36505e;--edge:#6d8996;--aqua:#76ede4;--brass:#f4c98a;--alert:#ff9f85;
+  --sans:'Segoe UI',Calibri,'Helvetica Neue',Arial,sans-serif;
+  --display:Georgia,'Times New Roman',serif;--code:Consolas,'Liberation Mono',monospace;
+  --gutter:clamp(18px,2.5vw,46px);--bar:86px;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(var(--bar) + 8px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:clamp(16px,1.09vw,18px)/1.36 var(--sans);font-variant-numeric:tabular-nums}
+h1,h2,h3,p,ol,figure,dl,dd{margin:0}
+h1,h2{font-family:var(--display);font-weight:400;color:var(--white);line-height:1.12;letter-spacing:-.025em}
+h1{font-size:2.15em}h2{font-size:1.68em}
+strong,b,th{font-weight:650;color:var(--white)}
+em{font-style:normal;color:var(--brass);font-weight:650}
+small{font-size:.9em}svg{display:block}
+button,input{font:inherit;color:inherit}button,a,label,input[type=checkbox]{cursor:pointer;touch-action:manipulation}
+button{display:inline-flex;justify-content:center;align-items:center;gap:.48em;background:none;border:1px solid var(--edge);padding:0 .88em;border-radius:4px;min-height:44px;font-weight:600}
+button:enabled:hover,nav a:hover{color:var(--white);background:var(--lift);border-color:var(--aqua)}
+button:disabled{opacity:.52;cursor:default}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+kbd{display:inline-block;font:600 .91em/1.24 var(--code);padding:.02em .28em;min-width:1.56em;border:1px solid var(--edge);border-bottom-width:2px;color:var(--aqua);background:var(--band);border-radius:4px;text-align:center;white-space:nowrap;vertical-align:.04em}
+.eyebrow,thead th,.serial,.index,.clock .ticks,.micro{font:600 .79em/1.3 var(--code);letter-spacing:.09em;text-transform:uppercase}
+.wrap{width:min(100%,1740px);margin:auto;padding-inline:var(--gutter)}
+.mast{position:sticky;top:0;z-index:4;background:var(--paper);border-top:3px solid var(--brass);border-bottom:1px solid var(--edge)}
+.mast .wrap,.brand,.tools,.finder,nav,.section-head,.hint,.keylist,.check-tools,.printhead{display:flex;align-items:center}
+.mast .wrap{min-height:82px;gap:1.1em;justify-content:space-between}
+.brand{gap:.8em;flex:none}.brand svg{width:3.15em;color:var(--brass)}
+.eyebrow{display:block;color:var(--brass);letter-spacing:.16em;margin:0 0 .15em .15em}
+nav{gap:.2em}nav a{color:var(--soft);display:flex;align-items:center;min-height:44px;padding:.1em .63em;text-decoration:none;font-weight:600;border-radius:3px}
+.tools{gap:.7em;flex-shrink:0}.tools svg{width:20px;height:20px}
+.finder{width:clamp(310px,25vw,430px);border:1px solid var(--edge);border-radius:4px;background:var(--band);padding-left:.75em;gap:.52em;color:var(--soft)}
+.finder:focus-within{outline:2px solid var(--aqua);outline-offset:1px}
+.finder input{flex:1;width:0;min-width:0;background:none;border:0;outline:0;color:var(--white);min-height:42px;padding:0;appearance:none}
+.finder input::placeholder{color:var(--soft);opacity:1}
+.finder input::-webkit-search-cancel-button{display:none}
+.finder button{min-width:38px;border:none;padding:0;min-height:42px;color:var(--ink)}
+.finder svg{flex:none}.finder kbd{margin-right:.7em;color:var(--soft)}
+.navigator{align-items:center;display:none}.searching .navigator{display:flex}.searching .finder kbd,.searching .find-icon{display:none}
+output,.progress{font:600 .9em var(--code);color:var(--brass);white-space:nowrap}
+.print{color:var(--brass);border-color:var(--brass)}
+@media screen{
+  section:target h2{color:var(--brass)}
+  body:has(#stations:target) a[href="#stations"],body:has(#crew:target) a[href="#crew"],
+  body:has(#repairs:target) a[href="#repairs"],body:has(#boarding:target) a[href="#boarding"]{color:var(--brass);text-decoration:underline;text-underline-offset:.33em}
+}
+@media (scripting:none){.tools,.check-tools{display:none!important}}
+main.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-block:1.2em 1.8em}
+.sheet{min-width:0;container-type:inline-size}
+.sheet:first-child{padding-right:var(--gutter)}.sheet+.sheet{padding-left:var(--gutter);border-left:1px solid var(--line)}
+section+section{margin-top:1.12em;padding-top:.95em;border-top:1px solid var(--edge)}
+.section-head{gap:.72em;flex-wrap:wrap;margin-bottom:.68em;min-height:2.1em}
+.index{font-size:.96em;color:var(--brass);letter-spacing:.04em;align-self:center}
+.hint,.check-tools{margin-left:auto;gap:.4em;flex-wrap:wrap;font-size:.94em;color:var(--soft)}
+.hint span+span{margin-left:.45em}.hint span{white-space:nowrap}
+.printhead,.printonly{display:none}
+/* Side elevation. HTML labels stay legible and searchable at narrow widths. */
+.cut{isolation:isolate;position:relative;background:var(--band);border-block:1px solid var(--line);color:var(--aqua);margin-bottom:.68em}
+.cut svg{width:100%;height:auto}
+.cut .plan{position:relative;max-width:650px;margin:auto}
+.cut .legend{position:absolute;font:600 clamp(13px,2.42cqi,17px)/1.2 var(--sans);color:var(--white);background:var(--band);white-space:nowrap}
+.legend.a{left:1.6%;top:6%}.legend.b{left:1.6%;bottom:6%}.legend.c{left:42%;top:3%}
+.legend.d{right:1.6%;bottom:6%}.legend.e{right:1.6%;top:6%}.legend.f{left:42%;bottom:1.6%}
+/* The gun and lookout symbols are cloned by <use>, without the outer ancestors. */
+.draft{stroke:var(--edge);fill:none}.frame{stroke:currentColor;fill:var(--band)}
+.cloth{stroke:currentColor;fill:var(--lift)}.rig{fill:none;stroke:currentColor}
+.hot{stroke:var(--brass);fill:none}.port{fill:var(--paper);stroke:var(--brass)}
+.lamp{fill:var(--brass);stroke:none}
+.action,.crew{border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:.32em .5em;border-bottom:1px solid var(--line);vertical-align:middle}
+tr>:first-child{padding-left:.16em}tr>:last-child{padding-right:0}
+thead th{font-weight:600;color:var(--soft);padding-block:.18em .46em;text-transform:uppercase;letter-spacing:.085em;vertical-align:bottom}
+thead kbd{font-size:1.14em;letter-spacing:0;text-transform:none}
+.action tbody th,.crew tbody th{white-space:nowrap}
+.action td,.crew td{font-size:.98em}
+.action tr>:first-child{width:24%}.action tr>:nth-child(2){width:35%}
+.action small{color:var(--soft);white-space:nowrap}
+.brief{margin:.48em 0;color:var(--soft)}.brief b{color:var(--brass)}
+.keylist{padding:.22em 0;align-items:baseline;gap:.7em}
+.keylist dt{flex:0 0 4.4em;font-weight:650;color:var(--white)}.keylist dd{min-width:0}
+.pair{white-space:nowrap}.sep{color:var(--edge);padding:0 .1em}
+.crew tbody th{font:600 1.12em var(--code);color:var(--brass)}.crew tbody td:last-child{color:var(--aqua)}
+.crew tr>:last-child{width:26%}
+.crew td,.crew th{padding-block:.39em}
+.crew-lead{margin-bottom:.68em}
+.comms{display:flex;gap:.64em;align-items:baseline;color:var(--soft);margin-top:.65em}
+.comms span{flex:none}.comms strong{font-weight:600}
+/* Repair time starts at the wound, not when routing begins. */
+.clock{margin:.74em 0 .9em;padding:.72em .9em .78em;background:var(--band);border-block:1px solid var(--line)}
+.clock svg{width:100%;height:21px;display:block;margin:.2em 0 .36em;color:var(--aqua)}
+.clock .ticks{position:relative;height:1.4em;font-size:.93em;letter-spacing:0;text-transform:none;color:var(--aqua)}
+.ticks span{position:absolute;top:0;white-space:nowrap}.ticks span:first-child{left:0;color:var(--brass)}.ticks span:nth-child(2){left:16.66%;transform:translateX(-35%)}.ticks span:last-child{right:0}
+.stages{display:grid;grid-template-columns:2fr 3fr;gap:1em}
+.stages span,.stages b{display:block}.stages b{color:var(--brass);margin-bottom:.14em}.stages div+div b{color:var(--aqua)}
+.triage{display:grid;gap:0}
+.triage>div{display:grid;grid-template-columns:7.4em 1fr;align-items:baseline;gap:.55em;padding:.42em 0;border-top:1px solid var(--line)}
+.triage dt{font-weight:650;color:var(--white)}.triage .danger{color:var(--alert)}
+.check-tools{gap:.72em}.check-tools button{min-height:36px;font-size:.93em;padding:0 .74em}
+#boarding .section-head{margin-bottom:.23em}
+.steps{list-style:none;padding:0}
+.steps li{border-bottom:1px solid var(--line)}
+.steps label{display:grid;grid-template-columns:1.4em 1fr;gap:.62em;align-items:start;padding:.49em .12em;min-height:44px}
+.steps input{width:1.22em;height:1.22em;margin:.09em 0 0;accent-color:var(--aqua);font-size:inherit}
+.steps label:hover{background:var(--band)}
+.steps label:has(:checked) b{color:var(--aqua)}
+.steps label:has(:checked){background:var(--band)}
+.steps b{color:var(--brass)}
+.steps strong{white-space:nowrap}
+.after{margin-top:.72em;color:var(--soft)}.after b{color:var(--white)}
+[data-ref].match{background:var(--lift);outline:1px dotted var(--edge);outline-offset:1px}
+[data-ref].current{background:#3c3529;outline:2px solid var(--brass);outline-offset:2px;z-index:2}
+[data-ref].current:not(.legend){position:relative}
+li.match label,li.current label{background:transparent!important}
+.sr{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden;white-space:nowrap}
+@media screen and (min-width:1061px){
+  :root{--bar:75px;--gutter:clamp(19px,2vw,37px)}
+  body{font-size:clamp(16px,1vw,17px);line-height:1.28}
+  .mast .wrap{min-height:71px}.brand svg{width:2.84em}h1{font-size:1.95em}
+  main.wrap{padding-block:.66em .4em}
+  section+section{margin-top:.75em;padding-top:.73em}
+  .section-head{margin-bottom:.45em;min-height:1.92em}
+  .cut{margin-bottom:.5em}.cut .plan{max-width:600px}
+  .brief{margin:.37em 0}.keylist{padding:.16em 0}
+  .crew-lead{margin-bottom:.42em}.crew td,.crew th{padding-block:.27em}
+  .comms{margin-top:.55em}
+  .clock{padding:.54em .78em;margin:.57em 0}
+  .clock svg{height:17px}.triage>div{padding:.33em 0}
+  .steps label{padding:.4em .05em}.after{margin-top:.5em}
+}
+@media screen and (min-width:1280px) and (max-height:1000px){
+  :root{--bar:69px}
+  body{font-size:16px}.mast .wrap{min-height:65px}
+  main.wrap{padding-block:.6em}.cut .plan{max-width:560px}
+  .triage>div{padding:.28em 0}.steps label{padding:.34em .05em}
+  .crew td,.crew th{padding-block:.26em}
+}
+@media screen and (max-width:1190px){
+  :root{--gutter:19px}.mast .wrap{gap:.5em}.brand svg{width:2.68em}.brand{gap:.6em}
+  nav a{padding:.1em .44em}.tools{gap:.48em}.finder{width:286px}.print{padding:0 .65em}
+}
+@media screen and (max-width:1060px){
+  :root{--bar:110px}.wrap{max-width:800px}
+  main.wrap{display:block}.sheet:first-child{padding-right:0}.sheet+.sheet{padding-left:0;border:0;border-top:1px solid var(--edge);margin-top:1.12em;padding-top:.95em}
+  .mast .wrap{display:grid;grid-template-columns:auto 1fr;grid-template-areas:'brand tools' 'nav nav';gap:0;padding-top:.45em}
+  .brand{grid-area:brand}.tools{grid-area:tools;justify-self:end}.finder{width:clamp(282px,38vw,340px)}
+  nav{grid-area:nav;justify-content:space-between;margin:0 -.38em}nav a{flex:1;justify-content:center}
+  h1{font-size:1.82em}.eyebrow{font-size:.73em}.check-tools button{min-height:44px}
+}
+@media screen and (max-width:695px){
+  :root{--gutter:15px;--bar:151px}
+  .mast .wrap{grid-template-areas:'brand print' 'find find' 'nav nav';grid-template-columns:1fr auto;row-gap:.42em;padding-top:.56em}
+  .tools{display:contents}.finder{grid-area:find;width:100%}.finder button{min-height:44px;min-width:44px}
+  .print{grid-area:print;justify-self:end}.brand svg{width:2.45em}h1{font-size:1.58em}.eyebrow{font-size:.68em;letter-spacing:.11em}
+  nav{margin-block:-.38em -.07em}nav a{font-size:.93em;padding-inline:.25em}
+  main.wrap{padding-top:.85em}h2{font-size:1.46em}
+  .section-head{column-gap:.55em;row-gap:.46em}.hint{font-size:.91em}
+  .print span{display:none}.print{min-width:44px}.steps label{padding-block:.61em}
+}
+@container (max-width:560px){
+  .hint{margin-left:0;flex-basis:100%}.section-head{row-gap:.46em}
+  .action th,.action td,.crew th,.crew td{padding-inline:.23em}.action tr>:first-child{width:auto}
+  .action small{display:block}.keylist{gap:.4em}.keylist dt{flex-basis:4.1em}
+  .triage>div{grid-template-columns:6.15em 1fr}.stages{grid-template-columns:1fr 1fr;gap:.7em}
+  .crew tr>:last-child{width:24%}.crew td,.action td,.action tbody th{font-size:.94em}
+  .cut .legend{font-size:13px}.cut .legend.a,.cut .legend.e{top:3%}.cut .legend.b,.cut .legend.d{bottom:3%}
+  .cut .legend.c{top:0;left:39%}.cut .legend.f{bottom:0;left:44%}
+}
+@container (max-width:465px){
+  .keylist{display:block;padding:.34em 0}.keylist dt{margin-bottom:.14em}
+  .cut .plan{padding-block:12px}.cut .legend{font-size:12px}.cut .legend.c{top:1%;left:36%}.cut .legend.f{left:41%;bottom:1%}
+  .triage>div{display:block;padding:.56em 0}.triage dt{margin-bottom:.2em}
+  .action tr>:nth-child(2){width:33%}.action tbody th{white-space:normal}.action tbody th kbd{display:block;width:1.65em;margin-bottom:.12em}
+  .action thead th,.crew thead th{letter-spacing:0}.crew thead th:last-child{white-space:normal}
+  .crew thead th:first-child{font-size:0}.crew thead th:first-child::after{content:'#';font-size:14px}
+  .clock{padding-inline:.5em}.stages{font-size:.95em}.check-tools{margin-left:0}
+  .steps label{gap:.35em}.comms{display:block}.comms>span{display:inline-block;margin-right:.28em}
+}
+@media screen and (max-height:520px){.mast{position:static}html{scroll-padding-top:8px}}
+@page{size:portrait;margin:9mm}
+@media print{
+  :root{color-scheme:light;--paper:#fff;--band:#fff;--lift:#f0f6f6;--ink:#182a34;--white:#101e26;--soft:#335260;--line:#acbbc0;--edge:#59737c;--aqua:#075f5e;--brass:#805221;--alert:#923721}
+  html{scrollbar-gutter:auto}body{font:12pt/1.2 Arial,sans-serif}
+  .mast,.check-tools,.interactive{display:none!important}
+  main.wrap{display:block;padding:0;width:auto}.sheet{container-type:normal}
+  .sheet:first-child,.sheet+.sheet{padding:0;border:none}.sheet+.sheet{break-before:page}
+  .printhead{display:flex;justify-content:space-between;border-bottom:1.6pt solid var(--ink);padding-bottom:5pt;margin-bottom:7pt}
+  .printhead b{font:600 16pt var(--display)}.printhead span{font:600 12pt var(--code)}
+  h2{font-size:17pt;font-weight:600}.section-head{min-height:auto;margin-bottom:.42em}
+  .hint,.index,.brief,.comms,.action td,.crew td,.action small,.clock .ticks,thead th,.cut .legend{font-size:12pt}
+  kbd,thead kbd{font-size:12pt;line-height:1;padding:0 .15em;min-width:1.24em;border:1px solid var(--edge);border-radius:2px}
+  .cut{margin-bottom:5pt;border:0}.cut .plan{max-width:436pt}
+  th,td,.crew th,.crew td{padding-block:3.6pt}.action thead th{padding-block:2pt}
+  .brief{margin:4pt 0}.keylist{padding-block:2.5pt}.keylist dt{flex-basis:4.5em}
+  section+section{margin-top:9pt;padding-top:8pt}.crew-lead{margin-bottom:5pt}.comms{margin-top:6pt}
+  .clock{padding:6pt 0;margin:6pt 0}.clock svg{height:16pt}.triage>div{padding:5pt 0;grid-template-columns:7em 1fr}
+  .steps label{padding:6pt 0;min-height:0;grid-template-columns:1.2em 1fr;gap:6pt}
+  .steps label::before{content:'';display:block;width:11pt;height:11pt;border:1.2pt solid var(--ink);margin-top:1pt}
+  .steps input{display:none}.steps label:has(:checked) b{color:var(--brass)}
+  .after{margin-top:6pt}.match,.current,[data-ref].match,[data-ref].current{background:none;outline:0}
+  .steps li,.triage>div,.keylist,tr,figure,.clock{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 60 60" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+        <circle cx="30" cy="30" r="23" stroke-dasharray="28 8.13" transform="rotate(10 30 30)"/>
+        <path d="M30 0v10M30 50v10M0 30h10m40 0h10M9 9l6 6m30 30 6 6M9 51l6-6M45 15l6-6"/>
+        <path d="M30 7 15 37l15-6z" fill="currentColor" stroke="none"/><path d="m33 14 12 22-12-5z" fill="var(--aqua)" stroke="none"/>
+        <path d="m11 37 19 4 19-4-19 11z" fill="currentColor" stroke="none"/>
+      </svg>
+      <div><span class="eyebrow">Solar Cutthroats · 27</span><h1>Battle stations</h1></div>
+    </div>
+    <nav aria-label="Jump to"><a href="#stations">Stations</a><a href="#crew">Crew</a><a href="#repairs">Repairs</a><a href="#boarding">Boarding</a></nav>
+    <div class="tools">
+      <div class="finder" role="search">
+        <svg class="find-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" aria-label="Find a key, station or action" placeholder="Find a key, station or action" aria-describedby="find-help" aria-keyshortcuts="/" autocomplete="off" spellcheck="false">
+        <span class="sr" id="find-help">Slash to search. Enter for next result, Shift Enter for previous, Escape to clear.</span>
+        <kbd aria-hidden="true">/</kbd>
+        <div class="navigator">
+          <output aria-live="polite" aria-label="Search results"></output>
+          <button id="prev" aria-label="Previous match" title="Previous match (Shift + Enter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+          <button id="next" aria-label="Next match" title="Next match (Enter)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+          <button id="clear" aria-label="Clear search" title="Clear search (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" stroke="currentColor" stroke-width="2" fill="none"/></svg></button>
+        </div>
+      </div>
+      <button type="button" class="print" aria-label="Print both sides of the field card" title="Print both sides (Ctrl + P)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6zM17 11.5h2"/></svg><span>Print card</span>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <article class="sheet" aria-label="Ship and watch">
+    <div class="printhead"><b>Solar Cutthroats · Battle stations</b><span>27 / A &nbsp; SHIP &amp; WATCH</span></div>
+    <section id="stations" aria-labelledby="station-title">
+      <div class="section-head"><span class="index">01</span><h2 id="station-title" data-ref>Stations &amp; fire</h2><p class="hint" data-ref="stations seats pick guns"><span><kbd>I</kbd> Choose station</span><span><kbd>K</kbd> Gunnery</span></p></div>
+      <figure class="cut" aria-label="Ship cutaway with number keys. Bow to the right. Gun batteries are on the lower deck; helm and lookouts cover the top deck.">
+        <div class="plan">
+          <svg viewBox="0 0 640 188" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
+            <defs>
+              <pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><path d="M21 0H0V21" class="draft" opacity=".24" stroke-width=".75"/></pattern>
+              <pattern id="ribs" width="6" height="6" patternUnits="userSpaceOnUse"><path d="m0 6 6-6" stroke="currentColor" stroke-width=".8" opacity=".48"/></pattern>
+              <g id="battery"><path d="M-13 6V-4l5-6H9l5 6V6z" class="frame"/><circle r="6.2" class="port" stroke-width="1.6"/><circle r="2.3" class="lamp"/><path d="M-18 7H19m-15-21H4" class="rig"/></g>
+              <g id="post"><path d="M-10 2H9L6-4H-6zM-5-5l2-6H4l2 6" class="port"/><circle cy="-9" r="2" class="lamp"/></g>
+            </defs>
+            <rect width="640" height="188" fill="url(#grid)"/>
+            <g class="draft" stroke-width=".85"><path d="M18 93H622M309 27v132" stroke-dasharray="5 6"/><path d="M40 69h13m-6-6v13m538 43h12m-6-6v12M76 133h8m-4-4v8"/></g>
+            <!-- Solar curtains: the inner ribs curve aft in the wind. -->
+            <g class="cloth" stroke-width="1.45">
+              <path d="M276 83 241 16q-18 28-83 36 44 12 65 31Z"/>
+              <path d="M407 85 383 9q-25 35-95 58 35-1 62 18Z"/>
+            </g>
+            <g class="rig" opacity=".8"><path d="M241 16q-7 29-61 40 41-3 71-21m-48 32q24 2 58-12m-43 23q25-1 51-9M383 9q-9 28-71 57 40-9 80-29m-60 39 66-20m-46 26 51-11"/>
+              <path d="m239 11 42 75M383 5l28 82M241 16l-74 66m216-73 119 76M241 16l110 68M383 9 273 86" stroke-width=".8"/>
+            </g>
+            <path d="m241 17-42 10 29 1m155-18-48 12 31-1" class="hot" stroke-width="1.2"/>
+            <path d="M89 86h37l26-13h44l18 9 292 3 39-7 49-5-54 38-63 22-87 13H235l-65-11-44-22-24-6z" class="frame" stroke-width="1.6"/>
+            <path d="M124 90h393l43-8-42 21H177l-27-5z" class="cloth"/>
+            <path d="M95 89h28l26 11v22l-27-9-21-6zM156 76h36l13 8h-62zM492 85l69-5-43 16h-32z" fill="url(#ribs)" stroke="currentColor"/>
+            <path d="M155 102h363l-46 23-75 7H206l-51-13z" class="cloth"/>
+            <path d="M206 132h191l76-7-78 16H235z" fill="url(#ribs)"/>
+            <path d="M167 104v13l41 12h183l77-7 37-17M188 105v16m28-16v23m59-23v23m61-23v23m61-23v22m61-22v15M249 146l22 8h98l20-8" class="rig"/>
+            <path d="M259 147h115l-9 4h-95zM149 87h346m22 14 45-18M121 90l5 20 14 4" class="hot"/>
+            <path d="M56 95h48m-72 6h74m-39 6h44" class="rig" stroke-dasharray="16 5 3 7"/>
+            <path d="M131 94h-13m16 4h-14m19 4h-15m19 4h-15m16 4h-11" class="hot"/>
+            <g class="frame"><path d="M184 83l8-16h24l15 16z"/><path d="M192 79l4-9h16l10 9z" fill="var(--aqua)" fill-opacity=".36"/><path d="M201 70v9m8-9 4 9"/></g>
+            <use href="#post" x="142" y="78"/><use href="#post" x="248" y="81"/><use href="#post" x="342" y="82"/><use href="#post" x="507" y="82"/>
+            <use href="#battery" x="246" y="119"/><use href="#battery" x="306" y="119"/><use href="#battery" x="367" y="119"/><use href="#battery" x="428" y="117"/>
+            <path d="M286 94h34m9 0h21m-66 3h65m-24-6v22" class="hot" stroke-dasharray="3 3"/>
+            <g class="hot" stroke-width="1.25"><path d="M67 24h54l17 16h40l22 27M320 23v63M562 25h-26l-29 45M74 165h68l51-49M559 165h-75l-49-43M319 153v19"/>
+              <path d="m315 81 5 5 5-5m-136 35h5v5m244 5-4-4 5-1"/></g>
+          </svg>
+          <span class="legend a" data-ref="captain pilot steering"><kbd>1</kbd> Helm</span>
+          <span class="legend b" data-ref="lower deck refill air"><kbd>2</kbd> Cabin</span>
+          <span class="legend c" data-ref="eva upper deck"><kbd>3</kbd> Top deck</span>
+          <span class="legend d" data-ref="cannon guns broadside"><kbd>4</kbd> Battery</span>
+          <span class="legend e" data-ref="watch spot post"><kbd>5</kbd> Lookout</span>
+          <span class="legend f" data-ref="eva underside underbelly"><kbd>6</kbd> Keel</span>
+        </div>
+      </figure>
+      <table class="action" aria-label="Combat keys with a rival selected and no invaders aboard">
+        <thead><tr><th scope="col">Station</th><th scope="col"><kbd>Space</kbd></th><th scope="col"><kbd>F</kbd></th></tr></thead>
+        <tbody>
+          <tr data-ref="space f captain pilot ai"><th scope="row"><kbd>1</kbd> Helm</th><td>Storm lance</td><td>Order volley / Hold fire</td></tr>
+          <tr data-ref="space f ammo gunner broadside"><th scope="row"><kbd>4</kbd> Battery</th><td>Fire round</td><td>Next round</td></tr>
+          <tr data-ref="space f spot lead assist"><th scope="row"><kbd>5</kbd> Lookout</th><td>Point defence <small>&lt;110 m</small></td><td>Mark for 14 s <small>&lt;750 m</small></td></tr>
+        </tbody>
+      </table>
+      <p class="brief" data-ref="context secondary ai volley"><b>With a rival selected:</b> helm <kbd>F</kbd> directs hired gunners only. Repeat on the same rival to stop. Watch the strip: <kbd>F</kbd> can change to <b>Board</b>.</p>
+      <dl>
+        <div class="keylist" data-ref="helm steer up down throttle port starboard"><dt>Pilot</dt><dd><span class="pair"><kbd>W</kbd> <kbd>S</kbd> throttle ±</span> <span class="sep">·</span> <span class="pair"><kbd>A</kbd> <kbd>D</kbd> port / starboard</span> <span class="sep">·</span> <span class="pair"><kbd>Q</kbd> <kbd>E</kbd> down / up</span>. <kbd>C</kbd> brake. Throttle stays set.</dd></div>
+        <div class="keylist" data-ref="autopilot steering route navigation"><dt>Course</dt><dd><kbd>Tab</kbd> Chart <span class="sep">·</span> <kbd>Enter</kbd> set / cancel course. Steering cancels pilot.</dd></div>
+        <div class="keylist" data-ref="aim gunner focus sector ammo ammunition lead wind"><dt>Target</dt><dd><kbd>T</kbd> next rival <span class="sep">·</span> <kbd>Z</kbd> section <span class="sep">·</span> <kbd>X</kbd> round <span class="sep">·</span> <kbd>Arrows</kbd> trim lead <span class="sep">·</span> <kbd>Backspace</kbd> reset.</dd></div>
+        <div class="keylist" data-ref="battery starboard guns range"><dt>Fire arc</dt><dd>Turn side-on within <strong>510 m</strong>. <kbd>4</kbd> takes a gun facing the rival. Repeat to cycle, or pick a gun <strong>1–4</strong> on either side in <kbd>I</kbd>.</dd></div>
+        <div class="keylist" data-ref="countermeasures flare watch lookout intercept"><dt>Screen</dt><dd><kbd>5</kbd> cycles lookouts. <kbd>L</kbd> intercepts for <strong>3.6 s</strong>. Six charges per restock.</dd></div>
+        <div class="keylist" data-ref="walk interact mount unmount grating station"><dt>On foot</dt><dd><kbd>WASD</kbd> walk <span class="sep">·</span> <kbd>E</kbd> use hatch, take / leave a post or patch nearby damage.</dd></div>
+        <div class="keylist" data-ref="camera focus pause options escape track target"><dt>View</dt><dd><kbd>Y</kbd> track <span class="sep">·</span> <kbd>F1</kbd> guide <span class="sep">·</span> <kbd>F2</kbd> HUD <span class="sep">·</span> <kbd>Esc</kbd> options (solo pause only).</dd></div>
+      </dl>
+    </section>
+    <section id="crew" aria-labelledby="crew-title">
+      <div class="section-head"><span class="index">02</span><h2 id="crew-title" data-ref>Crew assignments</h2><p class="hint" data-ref="crew ranks officers prizes"><span><kbd>J</kbd> Crew &amp; prizes</span></p></div>
+      <p class="crew-lead" data-ref="leader rank officer command"><b>Captain:</b> steer and call the target, side and ceasefire. <b>Officers</b> (up to 2): lead boarding and defence. <b>Deckhands:</b> cover guns, lookout and repairs.</p>
+      <table class="crew" aria-label="Suggested human watches. Boarders come from the listed watch, not additional berths.">
+        <thead><tr><th scope="col">Crew</th><th scope="col">Suggested watch</th><th scope="col">Send across</th></tr></thead>
+        <tbody>
+          <tr data-ref="crew three"><th scope="row">3</th><td>Captain, gunner, lookout who also repairs</td><td>Gunner</td></tr>
+          <tr data-ref="crew four"><th scope="row">4</th><td>Captain, gunner, lookout, repair hand</td><td>Gunner</td></tr>
+          <tr data-ref="crew six"><th scope="row">6</th><td>Captain, 2 gunners, lookout, repair hand, guard</td><td>Guard + 1 gunner</td></tr>
+          <tr data-ref="crew twelve"><th scope="row">12</th><td>Captain, 4 gunners, 2 lookouts, 2 repair hands, 3 guards</td><td>2 guards + 1 gunner</td></tr>
+        </tbody>
+      </table>
+      <p class="comms" data-ref="talk voice proximity sound network"><span><kbd>V</kbd> <strong>Hold to talk.</strong></span> Network voice carries 54 m. Rivals can hear you.</p>
+    </section>
+  </article>
+  <article class="sheet" aria-label="Emergency procedures and capture">
+    <div class="printhead"><b>Solar Cutthroats · Battle stations</b><span>27 / B &nbsp; EMERGENCIES</span></div>
+    <section id="repairs" aria-labelledby="repairs-title">
+      <div class="section-head"><span class="index">03</span><h2 id="repairs-title" data-ref>Damage control</h2><p class="hint" data-ref="repairs tools wounds"><span><kbd>H</kbd> Repairs</span><span><kbd>R</kbd> Route to damage</span></p></div>
+      <p data-ref="breach repair air leak automatic standby assist"><b>Leaks first.</b> Select unattended damage in <kbd>H</kbd> or press <kbd>R</kbd> to walk to it. Release movement keys. Timing starts <em>on arrival</em>.</p>
+      <figure class="clock" data-ref="repair timeline patch deployment fill robot timing">
+        <div class="ticks"><span>0 s</span><span>+3 s</span><span>+18 s</span></div>
+        <svg viewBox="0 0 600 21" preserveAspectRatio="none" aria-hidden="true">
+          <defs><pattern id="placement" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M-2 2 2-2M0 7 7 0M5 9 9 5" fill="none" stroke="var(--brass)" stroke-width="2"/></pattern></defs>
+          <path d="M1 4h99v13H1z" fill="url(#placement)" stroke="var(--brass)"/>
+          <path d="M101 4H598V17H101z" fill="currentColor" fill-opacity=".14" stroke="currentColor"/>
+          <path d="M200 4v6m100-6v6m100-6v6m100-6v6" stroke="currentColor"/>
+          <path d="M1 0v21" stroke="var(--brass)" stroke-width="2"/><path d="M100 0v21m498-21v21" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <figcaption class="stages">
+          <div><b>Placing · 3 s</b><span>Hold still. Moving cancels.</span></div>
+          <div><b>Filling · 15 s</b><span>Robot takes over. Move on or refill your suit.</span></div>
+        </figcaption>
+      </figure>
+      <dl class="triage">
+        <div data-ref="breach pressure cabin air oxygen seal crawlway"><dt class="danger">Air leak</dt><dd><kbd>2</kbd> Seal from the cabin. Pressure can recover, but spent air cannot. An inside keel seal needs a crawlway.</dd></div>
+        <div data-ref="outside plate plating structural hull repair exposed sails rigging"><dt>Outer skin</dt><dd><kbd>3</kbd> Top deck: plates, curtains, drive. <kbd>6</kbd> Keel plating. A cabin seal leaves hull damage. Patch it outside via <kbd>H</kbd>.</dd></div>
+        <div data-ref="eva tank oxygen low refill health boarding"><dt class="danger">Suit low</dt><dd><strong>30 s</strong> basic tank on either top deck or the keel. <kbd>2</kbd> Go below to refill before you lose health. <kbd>B</kbd> returns you home.</dd></div>
+        <div data-ref="drifting engines ion drive disabled auto standby watch"><dt>Disabled</dt><dd>Repair drive and plating. Captain: <kbd>H</kbd> Repair watch → <b>Auto</b> for hired help, <b>Standby</b> for manual repairs.</dd></div>
+        <div data-ref="defend repel boarding fight invaders surrender"><dt class="danger">Hostile aboard</dt><dd><kbd>J</kbd> Pick a foe. <kbd>2</kbd> below, <kbd>3</kbd> above. Lookouts can shoot top-deck invaders. If disabled too, the captain can surrender in <kbd>J</kbd>.</dd></div>
+        <div data-ref="destroyed split suffocated respawn relaunch ship lost"><dt>Ship lost</dt><dd>Hull or reserve air at zero? Wait <strong>5 s</strong>, then <kbd>Space</kbd> to relaunch.</dd></div>
+      </dl>
+    </section>
+    <section id="boarding" aria-labelledby="board-title">
+      <div class="section-head"><span class="index">04</span><h2 id="board-title" data-ref>Board &amp; capture</h2><div class="check-tools"><span class="progress" role="status" aria-label="Boarding steps completed" aria-live="polite"></span><button id="reset" type="button" aria-label="Reset boarding checklist">Reset</button></div></div>
+      <ol class="steps">
+        <li data-ref="disable engines lance helm focus ceasefire"><label><input type="checkbox"><span><b>Disable the drive.</b> Call “Hold fire.” <kbd>T</kbd> rival · <kbd>K</kbd> → <strong>Ion drive</strong>. Aim for a clear stern shot within <strong>200 m</strong>. <kbd>Space</kbd> lance once. Confirm <strong>Disabled</strong>.</span></label></li>
+        <li data-ref="board approach drift close distance range"><label><input type="checkbox"><span><b>Close to under 64 m.</b> Helm: <kbd>Enter</kbd> to approach under sail. Boarders: select the same rival. <kbd>B</kbd> board before repairs; <kbd>B</kbd> again to return.</span></label></li>
+        <li data-ref="attack sword melee blade pistol fight enemies boarding"><label><input type="checkbox"><span><b>Defeat their captain.</b> Match decks and pick them in <kbd>J</kbd>. <kbd>Space</kbd> cutlass <strong>4.8 m</strong> · <kbd>F</kbd> sidearm <strong>35 m</strong> for officers and captains.</span></label></li>
+        <li data-ref="terms accept execute deadline surrender bounty"><label><input type="checkbox"><span><b>Surrender: 30 s.</b> Stay under <strong>64 m</strong>. Keep a living boarder aboard or terms lapse. Captain: <kbd>J</kbd> → Accept their crew (12 humans max) or Claim bounty.</span></label></li>
+        <li data-ref="assign appoint escort fleet orders prize promote"><label><input type="checkbox"><span><b>Appoint a captain.</b> Select the prize, if available, on <kbd>Tab</kbd> Chart. In <kbd>J</kbd>, pick a living, loyal subordinate → <strong>Promote</strong>.</span></label></li>
+      </ol>
+      <p class="after" data-ref="port home combat lockout supplies docking air ammunition countermeasures"><b>Restock.</b> Boarders home, invaders clear. Helm: <kbd>P</kbd> Anchorage · <kbd>O</kbd> dock within <strong>99 m</strong> after the <strong>32 s</strong> combat lockout.</p>
+    </section>
+  </article>
+</main>
+<script>
+(() => {
+  'use strict';
+  const one = selector => document.querySelector(selector);
+  const field = one('input[type=search]');
+  const previous = one('#prev'), next = one('#next');
+  const normal = text => text.toLowerCase().replace(/\s+/g,' ').replace(/(\d) ([ms])\b/g,'$1$2').trim();
+  const records = [...document.querySelectorAll('[data-ref]')].map(node => {
+    const keys = [...node.querySelectorAll('kbd')].map(key => normal(key.textContent));
+    if (node.closest('.action')) keys.push('space','f');
+    if (keys.includes('wasd')) keys.push('w','a','s','d');
+    return {node,keys,text:normal(node.innerText),aliases:normal(node.dataset.ref)};
+  });
+  let results = [], position = -1;
+  function show(index) {
+    results[position]?.node.classList.remove('current');
+    const count = results.length;
+    position = count ? (index + count) % count : -1;
+    one('output').textContent = count ? `${position+1} / ${count}` : '0 results';
+    previous.disabled = next.disabled = count < 2;
+    if (!count) return;
+    const row = results[position].node;
+    row.classList.add('current');
+    const rect = row.getBoundingClientRect();
+    const top = Math.max(0,one('.mast').getBoundingClientRect().bottom) + 14;
+    if (rect.top < top || rect.bottom > innerHeight-12) {
+      window.scrollBy(0,rect.top-top-Math.max(0,(innerHeight-top-rect.height)*.28));
+    }
+  }
+  function search() {
+    const q = normal(field.value);
+    one('.finder').classList.toggle('searching',!!q);
+    results.forEach(({node})=>node.classList.remove('match','current'));
+    const exactKey = /^[a-z1-6]$/.test(q) || records.some(record => record.keys.includes(q));
+    const direct = [], related = [];
+    if (q) for (const record of records) {
+      if (record.keys.includes(q) || (!exactKey && record.text.includes(q))) direct.push(record);
+      else if (!exactKey && record.aliases.includes(q)) related.push(record);
+      else if (record.node.closest('.crew') && record.text.split(' ')[0] === q) related.push(record);
+    }
+    results = direct.concat(related);
+    results.forEach(({node}) => node.classList.add('match'));
+    show(0);
+  }
+  function clear() { field.value=''; search(); field.focus({preventScroll:true}); }
+  field.addEventListener('input',search);
+  previous.onclick = () => show(position-1);
+  next.onclick = () => show(position+1);
+  one('#clear').onclick = clear;
+  document.addEventListener('keydown',event=>{
+    if (event.ctrlKey || event.altKey || event.metaKey || event.isComposing) return;
+    if (event.key === '/' && event.target !== field) {
+      event.preventDefault(); field.focus(); field.select();
+    } else if (event.key === 'Escape' && field.value) {
+      event.preventDefault(); clear();
+    } else if (event.target === field && event.key === 'Enter') {
+      event.preventDefault(); show(position+(event.shiftKey ? -1 : 1));
+    }
+  });
+  one('.print').onclick = () => window.print();
+  const tasks = [...document.querySelectorAll('.steps input')];
+  const reset = one('#reset');
+  function updateBoarding() {
+    const done = tasks.filter(box => box.checked).length;
+    one('.progress').textContent = `${done} / ${tasks.length}`;
+    reset.disabled = !done;
+  }
+  one('.steps').addEventListener('change',updateBoarding);
+  reset.onclick = () => {
+    tasks.forEach(box => box.checked = false);
+    updateBoarding();
+    tasks[0].focus({preventScroll:true});
+  };
+  window.addEventListener('pageshow',updateBoarding);
+  updateBoarding();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1156 @@
+{
+  "hulls": {
+    "02": {
+      "name": "Keelwing",
+      "near": {
+        "triangles": 145854,
+        "vertices": 116636,
+        "draws": 46,
+        "scf2_bytes": 7833497,
+        "glb_bytes": 7881064,
+        "scf2_sha256": "e1f540df4df6c0bd01b85674826547a707949f70101f4112a521d4bc5dd4688e",
+        "glb_sha256": "9187d9857d3e3d88d130d77aeae3fb134aa9303e5f0201f828a49fa910ddb621",
+        "mesh_bytes": 6473652,
+        "rgba8_base_bytes": 10543104,
+        "bounds_m": [
+          [
+            -10.99257,
+            -6.42277,
+            -21.922
+          ],
+          [
+            11.00109,
+            27.6985,
+            27.47979
+          ]
+        ]
+      },
+      "far": {
+        "triangles": 10596,
+        "vertices": 10018,
+        "draws": 19,
+        "scf2_bytes": 661667,
+        "glb_bytes": 681812,
+        "scf2_sha256": "cd1964c0386d9ebd10241131be844391da30a75d3b2d7be3135187170dc74bc0",
+        "glb_sha256": "c6c5892d162ea6b9a9a290dfecfa5a53a53887e802c7fe95206fdc500a6ad662",
+        "mesh_bytes": 544440,
+        "rgba8_base_bytes": 945152,
+        "bounds_m": [
+          [
+            -10.99257,
+            -6.42277,
+            -21.922
+          ],
+          [
+            11.00109,
+            27.6985,
+            27.47713
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "view": "Starboard",
+          "pixels": 170,
+          "coverage_iou": 0.9737,
+          "sail_iou": 0.96104,
+          "sail_rgb_mae": 2.531,
+          "display_rgb_mae": 12.534
+        },
+        {
+          "view": "Starboard",
+          "pixels": 128,
+          "coverage_iou": 0.97409,
+          "sail_iou": 0.96173,
+          "sail_rgb_mae": 2.123,
+          "display_rgb_mae": 11.022
+        },
+        {
+          "view": "Starboard",
+          "pixels": 80,
+          "coverage_iou": 0.97575,
+          "sail_iou": 0.96272,
+          "sail_rgb_mae": 1.581,
+          "display_rgb_mae": 8.927
+        },
+        {
+          "view": "Bow",
+          "pixels": 170,
+          "coverage_iou": 0.97588,
+          "sail_iou": 0.9688,
+          "sail_rgb_mae": 2.543,
+          "display_rgb_mae": 15.468
+        },
+        {
+          "view": "Bow",
+          "pixels": 128,
+          "coverage_iou": 0.97621,
+          "sail_iou": 0.96957,
+          "sail_rgb_mae": 2.094,
+          "display_rgb_mae": 14.47
+        },
+        {
+          "view": "Bow",
+          "pixels": 80,
+          "coverage_iou": 0.97687,
+          "sail_iou": 0.97068,
+          "sail_rgb_mae": 1.521,
+          "display_rgb_mae": 13.065
+        },
+        {
+          "view": "Stern",
+          "pixels": 170,
+          "coverage_iou": 0.97563,
+          "sail_iou": 0.94686,
+          "sail_rgb_mae": 2.449,
+          "display_rgb_mae": 14.188
+        },
+        {
+          "view": "Stern",
+          "pixels": 128,
+          "coverage_iou": 0.97594,
+          "sail_iou": 0.94807,
+          "sail_rgb_mae": 2.019,
+          "display_rgb_mae": 12.711
+        },
+        {
+          "view": "Stern",
+          "pixels": 80,
+          "coverage_iou": 0.9766,
+          "sail_iou": 0.95028,
+          "sail_rgb_mae": 1.524,
+          "display_rgb_mae": 11.005
+        },
+        {
+          "view": "Deck",
+          "pixels": 170,
+          "coverage_iou": 0.97996,
+          "sail_iou": 0.96019,
+          "sail_rgb_mae": 2.26,
+          "display_rgb_mae": 9.536
+        },
+        {
+          "view": "Deck",
+          "pixels": 128,
+          "coverage_iou": 0.97919,
+          "sail_iou": 0.96043,
+          "sail_rgb_mae": 1.828,
+          "display_rgb_mae": 8.827
+        },
+        {
+          "view": "Deck",
+          "pixels": 80,
+          "coverage_iou": 0.97919,
+          "sail_iou": 0.96062,
+          "sail_rgb_mae": 1.401,
+          "display_rgb_mae": 7.919
+        },
+        {
+          "view": "Chase",
+          "pixels": 170,
+          "coverage_iou": 0.98409,
+          "sail_iou": 0.97517,
+          "sail_rgb_mae": 1.986,
+          "display_rgb_mae": 13.465
+        },
+        {
+          "view": "Chase",
+          "pixels": 128,
+          "coverage_iou": 0.98448,
+          "sail_iou": 0.97566,
+          "sail_rgb_mae": 1.616,
+          "display_rgb_mae": 12.038
+        },
+        {
+          "view": "Chase",
+          "pixels": 80,
+          "coverage_iou": 0.98521,
+          "sail_iou": 0.97669,
+          "sail_rgb_mae": 1.231,
+          "display_rgb_mae": 10.437
+        },
+        {
+          "view": "Port bow",
+          "pixels": 170,
+          "coverage_iou": 0.98236,
+          "sail_iou": 0.97482,
+          "sail_rgb_mae": 2.144,
+          "display_rgb_mae": 13.369
+        },
+        {
+          "view": "Port bow",
+          "pixels": 128,
+          "coverage_iou": 0.98323,
+          "sail_iou": 0.97526,
+          "sail_rgb_mae": 1.802,
+          "display_rgb_mae": 11.926
+        },
+        {
+          "view": "Port bow",
+          "pixels": 80,
+          "coverage_iou": 0.98415,
+          "sail_iou": 0.97581,
+          "sail_rgb_mae": 1.274,
+          "display_rgb_mae": 10.185
+        },
+        {
+          "view": "Keel",
+          "pixels": 170,
+          "coverage_iou": 0.98924,
+          "sail_iou": 0.96992,
+          "sail_rgb_mae": 1.389,
+          "display_rgb_mae": 9.338
+        },
+        {
+          "view": "Keel",
+          "pixels": 128,
+          "coverage_iou": 0.98941,
+          "sail_iou": 0.97036,
+          "sail_rgb_mae": 1.166,
+          "display_rgb_mae": 8.619
+        },
+        {
+          "view": "Keel",
+          "pixels": 80,
+          "coverage_iou": 0.98942,
+          "sail_iou": 0.97074,
+          "sail_rgb_mae": 0.887,
+          "display_rgb_mae": 7.549
+        },
+        {
+          "view": "Port",
+          "pixels": 170,
+          "coverage_iou": 0.9737,
+          "sail_iou": 0.96876,
+          "sail_rgb_mae": 2.497,
+          "display_rgb_mae": 12.596
+        },
+        {
+          "view": "Port",
+          "pixels": 128,
+          "coverage_iou": 0.97411,
+          "sail_iou": 0.96958,
+          "sail_rgb_mae": 2.072,
+          "display_rgb_mae": 11.231
+        },
+        {
+          "view": "Port",
+          "pixels": 80,
+          "coverage_iou": 0.97576,
+          "sail_iou": 0.96989,
+          "sail_rgb_mae": 1.558,
+          "display_rgb_mae": 9.189
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 170,
+          "coverage_iou": 0.96668,
+          "sail_iou": 0.9448,
+          "sail_rgb_mae": 3.275,
+          "display_rgb_mae": 16.342
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 128,
+          "coverage_iou": 0.96768,
+          "sail_iou": 0.94624,
+          "sail_rgb_mae": 2.807,
+          "display_rgb_mae": 14.835
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 80,
+          "coverage_iou": 0.96891,
+          "sail_iou": 0.94854,
+          "sail_rgb_mae": 2.125,
+          "display_rgb_mae": 12.909
+        }
+      ]
+    },
+    "05": {
+      "name": "Silk Knife",
+      "near": {
+        "triangles": 130980,
+        "vertices": 115145,
+        "draws": 43,
+        "scf2_bytes": 7051036,
+        "glb_bytes": 7095304,
+        "scf2_sha256": "71cbcc5bccbeb852849974b71e102a86025b41f2bc2e590216fd07175c96c3a7",
+        "glb_sha256": "e9df934ee6812b3185597f30cc29683861d33b1319c606af9650cd0e56243778",
+        "mesh_bytes": 6312840,
+        "rgba8_base_bytes": 7397376,
+        "bounds_m": [
+          [
+            -6.17514,
+            -4.73642,
+            -23.83867
+          ],
+          [
+            6.35663,
+            27.14078,
+            24.64506
+          ]
+        ]
+      },
+      "far": {
+        "triangles": 10416,
+        "vertices": 10062,
+        "draws": 15,
+        "scf2_bytes": 644912,
+        "glb_bytes": 660844,
+        "scf2_sha256": "3f56560dd78edc32f7026b182ab10f5ceef3c6dbe7566709593049a1f38ed0e0",
+        "glb_sha256": "341711d369d3f2d437ec1263b7a9940047fe973151e111d39be86aa1a89dea11",
+        "mesh_bytes": 545472,
+        "rgba8_base_bytes": 896000,
+        "bounds_m": [
+          [
+            -6.10324,
+            -4.61468,
+            -23.83867
+          ],
+          [
+            6.31297,
+            27.14078,
+            24.54531
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "view": "Starboard",
+          "pixels": 170,
+          "coverage_iou": 0.97695,
+          "sail_iou": 0.96646,
+          "sail_rgb_mae": 2.698,
+          "display_rgb_mae": 11.347
+        },
+        {
+          "view": "Starboard",
+          "pixels": 128,
+          "coverage_iou": 0.97707,
+          "sail_iou": 0.96639,
+          "sail_rgb_mae": 2.13,
+          "display_rgb_mae": 10.313
+        },
+        {
+          "view": "Starboard",
+          "pixels": 80,
+          "coverage_iou": 0.97852,
+          "sail_iou": 0.96663,
+          "sail_rgb_mae": 1.421,
+          "display_rgb_mae": 8.833
+        },
+        {
+          "view": "Bow",
+          "pixels": 170,
+          "coverage_iou": 0.96244,
+          "sail_iou": 0.92626,
+          "sail_rgb_mae": 4.49,
+          "display_rgb_mae": 16.063
+        },
+        {
+          "view": "Bow",
+          "pixels": 128,
+          "coverage_iou": 0.96371,
+          "sail_iou": 0.9261,
+          "sail_rgb_mae": 3.526,
+          "display_rgb_mae": 15.203
+        },
+        {
+          "view": "Bow",
+          "pixels": 80,
+          "coverage_iou": 0.96434,
+          "sail_iou": 0.92872,
+          "sail_rgb_mae": 2.527,
+          "display_rgb_mae": 13.779
+        },
+        {
+          "view": "Stern",
+          "pixels": 170,
+          "coverage_iou": 0.96266,
+          "sail_iou": 0.89753,
+          "sail_rgb_mae": 4.689,
+          "display_rgb_mae": 17.801
+        },
+        {
+          "view": "Stern",
+          "pixels": 128,
+          "coverage_iou": 0.96381,
+          "sail_iou": 0.89765,
+          "sail_rgb_mae": 3.782,
+          "display_rgb_mae": 16.213
+        },
+        {
+          "view": "Stern",
+          "pixels": 80,
+          "coverage_iou": 0.96466,
+          "sail_iou": 0.90294,
+          "sail_rgb_mae": 2.74,
+          "display_rgb_mae": 14.662
+        },
+        {
+          "view": "Deck",
+          "pixels": 170,
+          "coverage_iou": 0.9818,
+          "sail_iou": 0.95157,
+          "sail_rgb_mae": 3.229,
+          "display_rgb_mae": 11.12
+        },
+        {
+          "view": "Deck",
+          "pixels": 128,
+          "coverage_iou": 0.98195,
+          "sail_iou": 0.95205,
+          "sail_rgb_mae": 2.488,
+          "display_rgb_mae": 9.295
+        },
+        {
+          "view": "Deck",
+          "pixels": 80,
+          "coverage_iou": 0.98162,
+          "sail_iou": 0.95382,
+          "sail_rgb_mae": 1.663,
+          "display_rgb_mae": 8.134
+        },
+        {
+          "view": "Chase",
+          "pixels": 170,
+          "coverage_iou": 0.97072,
+          "sail_iou": 0.94852,
+          "sail_rgb_mae": 3.597,
+          "display_rgb_mae": 17.491
+        },
+        {
+          "view": "Chase",
+          "pixels": 128,
+          "coverage_iou": 0.97131,
+          "sail_iou": 0.94917,
+          "sail_rgb_mae": 2.903,
+          "display_rgb_mae": 15.626
+        },
+        {
+          "view": "Chase",
+          "pixels": 80,
+          "coverage_iou": 0.97209,
+          "sail_iou": 0.94979,
+          "sail_rgb_mae": 1.897,
+          "display_rgb_mae": 12.967
+        },
+        {
+          "view": "Port bow",
+          "pixels": 170,
+          "coverage_iou": 0.9739,
+          "sail_iou": 0.95417,
+          "sail_rgb_mae": 3.239,
+          "display_rgb_mae": 14.449
+        },
+        {
+          "view": "Port bow",
+          "pixels": 128,
+          "coverage_iou": 0.97429,
+          "sail_iou": 0.95568,
+          "sail_rgb_mae": 2.534,
+          "display_rgb_mae": 13.084
+        },
+        {
+          "view": "Port bow",
+          "pixels": 80,
+          "coverage_iou": 0.97525,
+          "sail_iou": 0.95696,
+          "sail_rgb_mae": 1.694,
+          "display_rgb_mae": 11.169
+        },
+        {
+          "view": "Keel",
+          "pixels": 170,
+          "coverage_iou": 0.98029,
+          "sail_iou": 0.96493,
+          "sail_rgb_mae": 3.414,
+          "display_rgb_mae": 12.25
+        },
+        {
+          "view": "Keel",
+          "pixels": 128,
+          "coverage_iou": 0.98009,
+          "sail_iou": 0.9655,
+          "sail_rgb_mae": 2.538,
+          "display_rgb_mae": 11.653
+        },
+        {
+          "view": "Keel",
+          "pixels": 80,
+          "coverage_iou": 0.98036,
+          "sail_iou": 0.966,
+          "sail_rgb_mae": 1.531,
+          "display_rgb_mae": 10.619
+        },
+        {
+          "view": "Port",
+          "pixels": 170,
+          "coverage_iou": 0.977,
+          "sail_iou": 0.95672,
+          "sail_rgb_mae": 2.819,
+          "display_rgb_mae": 11.631
+        },
+        {
+          "view": "Port",
+          "pixels": 128,
+          "coverage_iou": 0.97712,
+          "sail_iou": 0.95775,
+          "sail_rgb_mae": 2.233,
+          "display_rgb_mae": 10.49
+        },
+        {
+          "view": "Port",
+          "pixels": 80,
+          "coverage_iou": 0.97857,
+          "sail_iou": 0.95833,
+          "sail_rgb_mae": 1.508,
+          "display_rgb_mae": 8.997
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 170,
+          "coverage_iou": 0.97,
+          "sail_iou": 0.95828,
+          "sail_rgb_mae": 3.735,
+          "display_rgb_mae": 15.602
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 128,
+          "coverage_iou": 0.97065,
+          "sail_iou": 0.95883,
+          "sail_rgb_mae": 2.831,
+          "display_rgb_mae": 14.131
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 80,
+          "coverage_iou": 0.97176,
+          "sail_iou": 0.95946,
+          "sail_rgb_mae": 1.91,
+          "display_rgb_mae": 12.03
+        }
+      ]
+    },
+    "10": {
+      "name": "Shearwater",
+      "near": {
+        "triangles": 157740,
+        "vertices": 125471,
+        "draws": 41,
+        "scf2_bytes": 7786162,
+        "glb_bytes": 7828492,
+        "scf2_sha256": "16e02bc53e7a75cf1e686d26b2e41cd9eda209031ef7ee5f1eb738e6f4039707",
+        "glb_sha256": "7598ef61a8dc04de2f70d5e0f329c147d8d53b0b97410dad11e5cf7e676d0872",
+        "mesh_bytes": 6969048,
+        "rgba8_base_bytes": 7397376,
+        "bounds_m": [
+          [
+            -7.41875,
+            -4.75653,
+            -21.882
+          ],
+          [
+            7.31863,
+            24.96814,
+            37.41164
+          ]
+        ]
+      },
+      "far": {
+        "triangles": 10628,
+        "vertices": 10853,
+        "draws": 15,
+        "scf2_bytes": 691474,
+        "glb_bytes": 707740,
+        "scf2_sha256": "3a68fa53c9b41223c79e64b3c3acd97d57faf13e05ac0a21af047bbd2fef10d3",
+        "glb_sha256": "e864b21c372cc2132e1a80e24f51bd9eafc0616ee939e262967168c59afc78cb",
+        "mesh_bytes": 584712,
+        "rgba8_base_bytes": 896000,
+        "bounds_m": [
+          [
+            -7.33604,
+            -4.68651,
+            -21.882
+          ],
+          [
+            7.27923,
+            24.96814,
+            37.41085
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "view": "Starboard",
+          "pixels": 170,
+          "coverage_iou": 0.97282,
+          "sail_iou": 0.961,
+          "sail_rgb_mae": 0.849,
+          "display_rgb_mae": 10.103
+        },
+        {
+          "view": "Starboard",
+          "pixels": 128,
+          "coverage_iou": 0.97465,
+          "sail_iou": 0.96311,
+          "sail_rgb_mae": 0.721,
+          "display_rgb_mae": 9.077
+        },
+        {
+          "view": "Starboard",
+          "pixels": 80,
+          "coverage_iou": 0.9749,
+          "sail_iou": 0.96353,
+          "sail_rgb_mae": 0.537,
+          "display_rgb_mae": 7.497
+        },
+        {
+          "view": "Bow",
+          "pixels": 170,
+          "coverage_iou": 0.96036,
+          "sail_iou": 0.93007,
+          "sail_rgb_mae": 1.906,
+          "display_rgb_mae": 18.201
+        },
+        {
+          "view": "Bow",
+          "pixels": 128,
+          "coverage_iou": 0.96066,
+          "sail_iou": 0.93115,
+          "sail_rgb_mae": 1.555,
+          "display_rgb_mae": 17.33
+        },
+        {
+          "view": "Bow",
+          "pixels": 80,
+          "coverage_iou": 0.96269,
+          "sail_iou": 0.93417,
+          "sail_rgb_mae": 1.107,
+          "display_rgb_mae": 16.012
+        },
+        {
+          "view": "Stern",
+          "pixels": 170,
+          "coverage_iou": 0.95949,
+          "sail_iou": 0.93228,
+          "sail_rgb_mae": 1.874,
+          "display_rgb_mae": 16.467
+        },
+        {
+          "view": "Stern",
+          "pixels": 128,
+          "coverage_iou": 0.95977,
+          "sail_iou": 0.93347,
+          "sail_rgb_mae": 1.496,
+          "display_rgb_mae": 15.003
+        },
+        {
+          "view": "Stern",
+          "pixels": 80,
+          "coverage_iou": 0.96182,
+          "sail_iou": 0.93611,
+          "sail_rgb_mae": 1.082,
+          "display_rgb_mae": 12.441
+        },
+        {
+          "view": "Deck",
+          "pixels": 170,
+          "coverage_iou": 0.96126,
+          "sail_iou": 0.96045,
+          "sail_rgb_mae": 1.104,
+          "display_rgb_mae": 10.322
+        },
+        {
+          "view": "Deck",
+          "pixels": 128,
+          "coverage_iou": 0.96087,
+          "sail_iou": 0.96147,
+          "sail_rgb_mae": 0.895,
+          "display_rgb_mae": 9.511
+        },
+        {
+          "view": "Deck",
+          "pixels": 80,
+          "coverage_iou": 0.96096,
+          "sail_iou": 0.963,
+          "sail_rgb_mae": 0.722,
+          "display_rgb_mae": 8.807
+        },
+        {
+          "view": "Chase",
+          "pixels": 170,
+          "coverage_iou": 0.96937,
+          "sail_iou": 0.95481,
+          "sail_rgb_mae": 1.26,
+          "display_rgb_mae": 14.631
+        },
+        {
+          "view": "Chase",
+          "pixels": 128,
+          "coverage_iou": 0.96985,
+          "sail_iou": 0.95636,
+          "sail_rgb_mae": 1.004,
+          "display_rgb_mae": 13.272
+        },
+        {
+          "view": "Chase",
+          "pixels": 80,
+          "coverage_iou": 0.97123,
+          "sail_iou": 0.95846,
+          "sail_rgb_mae": 0.722,
+          "display_rgb_mae": 11.264
+        },
+        {
+          "view": "Port bow",
+          "pixels": 170,
+          "coverage_iou": 0.97047,
+          "sail_iou": 0.94701,
+          "sail_rgb_mae": 1.089,
+          "display_rgb_mae": 12.213
+        },
+        {
+          "view": "Port bow",
+          "pixels": 128,
+          "coverage_iou": 0.97128,
+          "sail_iou": 0.94805,
+          "sail_rgb_mae": 0.847,
+          "display_rgb_mae": 11.069
+        },
+        {
+          "view": "Port bow",
+          "pixels": 80,
+          "coverage_iou": 0.97271,
+          "sail_iou": 0.95074,
+          "sail_rgb_mae": 0.648,
+          "display_rgb_mae": 9.323
+        },
+        {
+          "view": "Keel",
+          "pixels": 170,
+          "coverage_iou": 0.97685,
+          "sail_iou": 0.96543,
+          "sail_rgb_mae": 1.045,
+          "display_rgb_mae": 10.205
+        },
+        {
+          "view": "Keel",
+          "pixels": 128,
+          "coverage_iou": 0.97719,
+          "sail_iou": 0.96477,
+          "sail_rgb_mae": 0.863,
+          "display_rgb_mae": 9.476
+        },
+        {
+          "view": "Keel",
+          "pixels": 80,
+          "coverage_iou": 0.97762,
+          "sail_iou": 0.968,
+          "sail_rgb_mae": 0.608,
+          "display_rgb_mae": 8.505
+        },
+        {
+          "view": "Port",
+          "pixels": 170,
+          "coverage_iou": 0.9727,
+          "sail_iou": 0.95823,
+          "sail_rgb_mae": 0.867,
+          "display_rgb_mae": 9.608
+        },
+        {
+          "view": "Port",
+          "pixels": 128,
+          "coverage_iou": 0.97453,
+          "sail_iou": 0.96024,
+          "sail_rgb_mae": 0.725,
+          "display_rgb_mae": 8.6
+        },
+        {
+          "view": "Port",
+          "pixels": 80,
+          "coverage_iou": 0.97478,
+          "sail_iou": 0.96018,
+          "sail_rgb_mae": 0.535,
+          "display_rgb_mae": 6.948
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 170,
+          "coverage_iou": 0.9651,
+          "sail_iou": 0.96075,
+          "sail_rgb_mae": 1.044,
+          "display_rgb_mae": 12.477
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 128,
+          "coverage_iou": 0.96626,
+          "sail_iou": 0.96088,
+          "sail_rgb_mae": 0.84,
+          "display_rgb_mae": 11.31
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 80,
+          "coverage_iou": 0.96847,
+          "sail_iou": 0.96169,
+          "sail_rgb_mae": 0.585,
+          "display_rgb_mae": 9.802
+        }
+      ]
+    },
+    "24": {
+      "name": "Secondhand Ghost",
+      "near": {
+        "triangles": 167202,
+        "vertices": 137921,
+        "draws": 45,
+        "scf2_bytes": 8535724,
+        "glb_bytes": 8581980,
+        "scf2_sha256": "d269360d1b1b069423975fe0a87484bb84848cf309a2eda0d3f67c5b468a7ae7",
+        "glb_sha256": "bbb131e277092874e04b275b3487d6ad3a97967c59e4322a2a39e40e94652cf2",
+        "mesh_bytes": 7623420,
+        "rgba8_base_bytes": 9437184,
+        "bounds_m": [
+          [
+            -8.57963,
+            -4.70654,
+            -21.477
+          ],
+          [
+            7.29734,
+            29.06834,
+            23.66814
+          ]
+        ]
+      },
+      "far": {
+        "triangles": 11880,
+        "vertices": 12191,
+        "draws": 16,
+        "scf2_bytes": 768632,
+        "glb_bytes": 785612,
+        "scf2_sha256": "2ea674943a9f4c9256c2fb055a386f88e71d9c0278edff1b292a83c0a131c134",
+        "glb_sha256": "c79577133c6c6de2df3ffd7afcf1abe0f30e62454d38d92562cf00c22cb573f5",
+        "mesh_bytes": 656448,
+        "rgba8_base_bytes": 933888,
+        "bounds_m": [
+          [
+            -8.57963,
+            -4.695,
+            -21.477
+          ],
+          [
+            7.29734,
+            29.06834,
+            23.66814
+          ]
+        ]
+      },
+      "projections": [
+        {
+          "view": "Starboard",
+          "pixels": 170,
+          "coverage_iou": 0.96875,
+          "sail_iou": 0.97388,
+          "sail_rgb_mae": 2.568,
+          "display_rgb_mae": 10.004
+        },
+        {
+          "view": "Starboard",
+          "pixels": 128,
+          "coverage_iou": 0.97083,
+          "sail_iou": 0.97459,
+          "sail_rgb_mae": 2.049,
+          "display_rgb_mae": 9.069
+        },
+        {
+          "view": "Starboard",
+          "pixels": 80,
+          "coverage_iou": 0.97206,
+          "sail_iou": 0.97517,
+          "sail_rgb_mae": 1.523,
+          "display_rgb_mae": 7.716
+        },
+        {
+          "view": "Bow",
+          "pixels": 170,
+          "coverage_iou": 0.96908,
+          "sail_iou": 0.95265,
+          "sail_rgb_mae": 3.134,
+          "display_rgb_mae": 15.057
+        },
+        {
+          "view": "Bow",
+          "pixels": 128,
+          "coverage_iou": 0.96934,
+          "sail_iou": 0.95304,
+          "sail_rgb_mae": 2.61,
+          "display_rgb_mae": 14.351
+        },
+        {
+          "view": "Bow",
+          "pixels": 80,
+          "coverage_iou": 0.96959,
+          "sail_iou": 0.95434,
+          "sail_rgb_mae": 1.951,
+          "display_rgb_mae": 12.995
+        },
+        {
+          "view": "Stern",
+          "pixels": 170,
+          "coverage_iou": 0.96924,
+          "sail_iou": 0.9562,
+          "sail_rgb_mae": 2.968,
+          "display_rgb_mae": 12.623
+        },
+        {
+          "view": "Stern",
+          "pixels": 128,
+          "coverage_iou": 0.96948,
+          "sail_iou": 0.95708,
+          "sail_rgb_mae": 2.488,
+          "display_rgb_mae": 11.601
+        },
+        {
+          "view": "Stern",
+          "pixels": 80,
+          "coverage_iou": 0.96975,
+          "sail_iou": 0.95887,
+          "sail_rgb_mae": 1.832,
+          "display_rgb_mae": 9.608
+        },
+        {
+          "view": "Deck",
+          "pixels": 170,
+          "coverage_iou": 0.95365,
+          "sail_iou": 0.9578,
+          "sail_rgb_mae": 2.85,
+          "display_rgb_mae": 11.402
+        },
+        {
+          "view": "Deck",
+          "pixels": 128,
+          "coverage_iou": 0.9542,
+          "sail_iou": 0.95824,
+          "sail_rgb_mae": 2.416,
+          "display_rgb_mae": 10.629
+        },
+        {
+          "view": "Deck",
+          "pixels": 80,
+          "coverage_iou": 0.95399,
+          "sail_iou": 0.95966,
+          "sail_rgb_mae": 1.933,
+          "display_rgb_mae": 9.574
+        },
+        {
+          "view": "Chase",
+          "pixels": 170,
+          "coverage_iou": 0.98219,
+          "sail_iou": 0.97335,
+          "sail_rgb_mae": 2.292,
+          "display_rgb_mae": 11.973
+        },
+        {
+          "view": "Chase",
+          "pixels": 128,
+          "coverage_iou": 0.98272,
+          "sail_iou": 0.97389,
+          "sail_rgb_mae": 1.911,
+          "display_rgb_mae": 10.769
+        },
+        {
+          "view": "Chase",
+          "pixels": 80,
+          "coverage_iou": 0.98349,
+          "sail_iou": 0.97476,
+          "sail_rgb_mae": 1.376,
+          "display_rgb_mae": 9.05
+        },
+        {
+          "view": "Port bow",
+          "pixels": 170,
+          "coverage_iou": 0.98012,
+          "sail_iou": 0.9781,
+          "sail_rgb_mae": 2.01,
+          "display_rgb_mae": 10.714
+        },
+        {
+          "view": "Port bow",
+          "pixels": 128,
+          "coverage_iou": 0.98096,
+          "sail_iou": 0.97823,
+          "sail_rgb_mae": 1.639,
+          "display_rgb_mae": 9.557
+        },
+        {
+          "view": "Port bow",
+          "pixels": 80,
+          "coverage_iou": 0.98205,
+          "sail_iou": 0.97868,
+          "sail_rgb_mae": 1.163,
+          "display_rgb_mae": 8.119
+        },
+        {
+          "view": "Keel",
+          "pixels": 170,
+          "coverage_iou": 0.98634,
+          "sail_iou": 0.90241,
+          "sail_rgb_mae": 4.202,
+          "display_rgb_mae": 9.075
+        },
+        {
+          "view": "Keel",
+          "pixels": 128,
+          "coverage_iou": 0.98643,
+          "sail_iou": 0.90275,
+          "sail_rgb_mae": 3.451,
+          "display_rgb_mae": 8.567
+        },
+        {
+          "view": "Keel",
+          "pixels": 80,
+          "coverage_iou": 0.98647,
+          "sail_iou": 0.90494,
+          "sail_rgb_mae": 2.7,
+          "display_rgb_mae": 7.625
+        },
+        {
+          "view": "Port",
+          "pixels": 170,
+          "coverage_iou": 0.9688,
+          "sail_iou": 0.97473,
+          "sail_rgb_mae": 2.618,
+          "display_rgb_mae": 10.242
+        },
+        {
+          "view": "Port",
+          "pixels": 128,
+          "coverage_iou": 0.97089,
+          "sail_iou": 0.97482,
+          "sail_rgb_mae": 2.141,
+          "display_rgb_mae": 9.412
+        },
+        {
+          "view": "Port",
+          "pixels": 80,
+          "coverage_iou": 0.97212,
+          "sail_iou": 0.97509,
+          "sail_rgb_mae": 1.468,
+          "display_rgb_mae": 8.048
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 170,
+          "coverage_iou": 0.96185,
+          "sail_iou": 0.92876,
+          "sail_rgb_mae": 4.528,
+          "display_rgb_mae": 13.958
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 128,
+          "coverage_iou": 0.96286,
+          "sail_iou": 0.93067,
+          "sail_rgb_mae": 3.723,
+          "display_rgb_mae": 12.568
+        },
+        {
+          "view": "Low quarter",
+          "pixels": 80,
+          "coverage_iou": 0.9639,
+          "sail_iou": 0.93519,
+          "sail_rgb_mae": 2.977,
+          "display_rgb_mae": 10.559
+        }
+      ]
+    }
+  },
+  "totals": {
+    "near": {
+      "triangles": 601776,
+      "vertices": 495173,
+      "draws": 175,
+      "scf2_bytes": 31206419,
+      "glb_bytes": 31386840,
+      "mesh_bytes": 27378960,
+      "rgba8_base_bytes": 34775040
+    },
+    "far": {
+      "triangles": 43520,
+      "vertices": 43124,
+      "draws": 65,
+      "scf2_bytes": 2766685,
+      "glb_bytes": 2836008,
+      "mesh_bytes": 2331072,
+      "rgba8_base_bytes": 3671040
+    }
+  },
+  "reduction_percent": {
+    "triangles": 92.768,
+    "vertices": 91.291,
+    "draws": 62.857,
+    "scf2_bytes": 91.134,
+    "glb_bytes": 90.964,
+    "mesh_bytes": 91.486,
+    "rgba8_base_bytes": 89.443
+  },
+  "comparisons": {
+    "count": 108,
+    "mean_iou": 0.973057,
+    "min_iou": 0.95365,
+    "mean_sail_mae": 2.0233,
+    "max_sail_mae": 4.689
+  },
+  "directions": {
+    "Starboard": [
+      1,
+      0,
+      0
+    ],
+    "Bow": [
+      0,
+      0,
+      1
+    ],
+    "Stern": [
+      0,
+      0,
+      -1
+    ],
+    "Deck": [
+      0,
+      1,
+      0
+    ],
+    "Chase": [
+      0.66,
+      0.46,
+      -1
+    ],
+    "Port bow": [
+      -1,
+      0.35,
+      0.68
+    ],
+    "Keel": [
+      0.16,
+      -1,
+      0.28
+    ],
+    "Port": [
+      -1,
+      0,
+      0
+    ],
+    "Low quarter": [
+      -0.85,
+      -0.28,
+      -1
+    ]
+  },
+  "method": "Shared original ortho camera. 4x4 SSAA at 170 px; area filtered to 128 and 80. Fractional coverage IoU; unlit visible common cloth RGB MAE (0-255); shaded display RGB absolute error per union pixel. Draws = opaque batches, not GPU calls. Memory excludes mip chain, shared finishes, engine and object overhead."
+}

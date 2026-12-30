@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseAppHost>false</UseAppHost>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <Rules>../../Unity/Assets/Scripts</Rules>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Rules)/Simulation/*.cs" />
+    <Compile Include="$(Rules)/Session/*.cs" Exclude="$(Rules)/Session/Direct.cs" />
+  </ItemGroup>
+</Project>

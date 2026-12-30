@@ -1,0 +1,25 @@
+--- a/Unity/Assets/Scripts/Simulation/Watch.cs
++++ b/Unity/Assets/Scripts/Simulation/Watch.cs
+@@ -144,13 +144,20 @@
+         void Skipper(Ship s,Hand c){
+             if(s.mode==Mode.Drifting){
+                 if(people.Exists(q=>q.aboard==s.id&&q.hp>0)){
++                    const int resolve=84;
+                     if(c.decision==0){
+                         if(c.tank>6){Station(c,s,(int)Room.Deck,0);c.x=-1.55f;c.z=1.35f;}
+-                        c.decision=frame+84;
++                        c.decision=frame;
+                     }
+                     if(c.Outside()&&c.tank<4)Station(c,s,(int)Room.Helm,0);
+-                    if(frame>=c.decision&&(s.hull<55||s.air<50||s.design==5||s.design==24))Act(c.id,new Order{op="yield"});
++                    int held=frame-c.decision;
++                    bool shaken=(s.design==5||s.design==24)&&c.hp<=c.MaxHealth()*.5f;
++                    if(held>=resolve&&(s.hull<55||s.air<50||shaken))Act(c.id,new Order{op="yield"});
++                    else if(held%resolve==resolve/2){ // One counter per window; leave time for a solo riposte.
++                        var foe=people.Find(q=>q.aboard==s.id&&q.hp>0&&Layer(q)==Layer(c)&&Opposed(c,q));
++                        if(foe!=null&&!Strike(c,foe,false))Strike(c,foe,true);
++                    }
+                 }else if(c.decision!=0||c.Outside())Return(c);
+                 return;
+             }
+             if(c.room!=Room.Helm&&c.aboard==0)Return(c);

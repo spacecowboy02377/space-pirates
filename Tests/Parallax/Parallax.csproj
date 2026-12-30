@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <NuGetAudit>false</NuGetAudit>
+    <Game>../../Unity/Assets/Scripts</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Game)/Simulation/*.cs" />
+    <Compile Include="$(Game)/Session/*.cs" Exclude="$(Game)/Session/Direct.cs" />
+    <Compile Include="$(BaseIntermediateOutputPath)NativeHud.g.cs" />
+  </ItemGroup>
+</Project>

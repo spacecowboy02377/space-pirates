@@ -1,0 +1,35 @@
+{
+  "stage": "Builds\\Playtest",
+  "hosts": [
+    {
+      "phase": "crew",
+      "pid": 29844,
+      "saves": "disposable",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "ok": true,
+  "phase": "crew",
+  "traceSHA256": "977be2c9f5b92cdcc4b379965d7d5c02e653ff9aafbac32d9b91622d6c339f06",
+  "players": [
+    "Meridian",
+    "Reef",
+    "Gale"
+  ],
+  "outcome": "pass",
+  "checks": [
+    "Same-design rivals, first locked, captain ready",
+    "First rival docked. Replacement visible before release",
+    "No command sent by stale release, no cooldown, no hit",
+    "One fresh trigger, one launch, one real wound on the newly selected rival",
+    "All three left"
+  ],
+  "clean": true
+}

@@ -1,0 +1,337 @@
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -138,9 +138,8 @@
+  }
+  targetPoint(aim){
+   const u=this.packet.ui,boat=this.fleet.get(u.locked);
+-  const exact=point(aim?u.aimPoint:u.point);
+-  if(boat)exact.sub(point(boat.s.p)).add(boat.root.position);
+-  return exact;
++  if(boat)return aim?point(u.aimLocal).applyQuaternion(boat.root.quaternion).add(boat.root.position):boat.root.position.clone();
++  return point(aim?u.aimPoint:u.point);
+  }
+  observe(dt,tracking){
+   const camera=this.camera,h=this.hand,ui=this.packet.ui,r=this.fleet.get(this.s.id).root;
+@@ -173,8 +172,14 @@
+     if(parked)aim.copy(sight).addScaledVector(point(ui.watchAxis).applyQuaternion(r.quaternion),100);
+     eye=sight.clone().addScaledVector(aim.clone().sub(sight).normalize(),2.4);
+     if(h.room===4)eye.addScaledVector(up,1.8);
++    if(ui.verticalSight)up=forward.multiplyScalar(aim.clone().sub(eye).dot(up)>0?-1:1);
+     at=aim;fov=h.room===3?34:47;
+-   }else eye.addScaledVector(d,-this.zoom).addScaledVector(up,22).addScaledVector(v().crossVectors(up,d).normalize(),16);
++   }else{
++    // Unnormalised shoulder vanishes at the pole; scale it with the close boom.
++    const side=v().crossVectors(up,d),scale=Math.min(1,this.zoom/96),rise=up.dot(d);
++    eye.addScaledVector(d,-this.zoom-22*scale*rise).addScaledVector(up,22*scale).addScaledVector(side,16*scale);
++    if(side.lengthSq()<.0001)up=forward.multiplyScalar(rise>0?-1:1);
++   }
+   }else{
+    const a=this.az*toRad,b=this.el*toRad;eye.addScaledVector(up,this.zoom*Math.sin(b)).addScaledVector(east,this.zoom*Math.cos(b)*Math.sin(a)).addScaledVector(forward,-this.zoom*Math.cos(b)*Math.cos(a));
+   }
+@@ -244,13 +249,29 @@
+   if(ray.multiplyScalar(along).add(c.position).lengthSq()<=(EARTH_RADIUS+2)**2)return;
+   const a=visible(goal),col=u.friendly?'#8af3ea':t?'#ff947a':'#ffce81';
+   if(a.open){if(!gun)tag(goal,Math.round(u.distance)+' m',col,14);}else{
+-   const angle=goal.clone().applyMatrix4(c.matrixWorldInverse).x>=0?1:-1;let x=angle>0?width-34:34,y=height*.46;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-angle*12,y-8);ctx.lineTo(x-angle*12,y+8);ctx.closePath();ctx.fill();
+-  }
+-  if(h.room===3||h.room===4||trim.x||trim.y){
+-   let trimScale=.11*height/Math.tan(c.fov*toRad*.5);let x=(a.open?a.x:width/2)+trim.x*trimScale,y=(a.open?a.y:height/2)-trim.y*trimScale;
++   // Camera-plane direction before division also works behind the eye. Keep the
++   // pointer inside the instrument rails. A dead-aft tie consistently turns right.
++   const local=goal.clone().applyMatrix4(c.matrixWorldInverse),length=Math.hypot(local.x,local.y);
++   const dx=length<.01?1:local.x/length,dy=length<.01?0:-local.y/length;
++   const k=1/Math.max(Math.abs(dx)/(.23*width),Math.abs(dy)/(.19*height));
++   const x=width/2+dx*k,y=height/2+dy*k;
++   ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y);
++   ctx.lineTo(x-13*dx+8*dy,y-13*dy-8*dx);ctx.lineTo(x-13*dx-8*dy,y-13*dy+8*dx);
++   ctx.closePath();ctx.fill();return;
++  }
++  if(gun||t&&!u.friendly&&(trim.x||trim.y)){
++   const trimScale=u.verticalSight?0:.11*height/Math.tan(c.fov*toRad*.5),x=a.x+trim.x*trimScale,y=a.y-trim.y*trimScale;
+    if(gun){
+-    ctx.save();ctx.font='12px Plex,monospace';ctx.textAlign='center';const tag=u.zoneName.toUpperCase()+'  /  '+Math.round(u.distance)+' M',span=ctx.measureText(tag).width;
+-    ctx.fillStyle='#030c1cd6';ctx.fillRect(x-span/2-8,y-62,span+16,20);ctx.fillStyle='#baffed';ctx.fillText(tag,x,y-48);ctx.restore();
++    let warning=u.sightWarning;
++    if(u.arcStop>0){
++     const b=u.bore,r=u.trimRight,bx=b.x+r.x*trim.x,by=b.y+r.y*trim.x+trim.y,bz=b.z+r.z*trim.x;
++     if(Math.sign(u.mount.x)*bx<u.arcStop*Math.hypot(bx,by,bz))warning='Arc blocked · adjust trim';
++    }
++    ctx.save();ctx.font='12px Plex,monospace';ctx.textAlign='center';
++    const tag=(warning||(u.verticalSight?'Vertical · ':'')+u.zoneName).toUpperCase()+'  /  '+u.sightMetres.toUpperCase(),span=ctx.measureText(tag).width;
++    const tx=T.MathUtils.clamp(warning?a.x:x,span/2+8,width-span/2-8),ty=T.MathUtils.clamp((warning?a.y:y)-48,16,height-10);
++    ctx.fillStyle='#030c1cd6';ctx.fillRect(tx-span/2-8,ty-14,span+16,20);ctx.fillStyle=warning?'#ffd893':'#baffed';ctx.fillText(tag,tx,ty);ctx.restore();
++    if(warning)return;
+    }
+    ctx.strokeStyle='#8dffef';ctx.lineWidth=1.4;ctx.beginPath();ctx.arc(x,y,21,0,Math.PI*2);for(let i=0;i<4;i++){let angle=i*Math.PI/2;ctx.moveTo(x+Math.cos(angle)*12,y+Math.sin(angle)*12);ctx.lineTo(x+Math.cos(angle)*34,y+Math.sin(angle)*34);}ctx.stroke();
+   }
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -44,7 +44,7 @@
+   $('suit').replaceChildren(bar('EVA tank',hand.tank,u.tankMax,hand.tank.toFixed(1)+' s',hand.tank<8?'var(--warning)':'var(--cyan)'));
+   $('health').replaceChildren(bar(callsign(hand,13),hand.hp,u.hpMax,Math.ceil(hand.hp)+' HP','var(--cream)'));
+   $('radio').textContent=(data.online?`V  ${radio}`:'SOLO')+(fps>0?'  ·  '+Math.round(fps)+' FPS':'')+(data.online&&data.host?`  ·  ${data.channels} LINK`:'');
+-  say('bearing',(u.bearing<0?'Port':'Starboard')+'  '+Math.round(Math.abs(u.bearing))+'°');say('dist',Math.round(u.distance)+' m');
++  say('bearing',u.bearingLabel);say('dist',Math.round(u.distance)+' m');
+   say('target',u.target);say('detail',u.details+(Math.abs(u.height)>4?'  /  '+(u.height<0?'−':'+')+Math.round(Math.abs(u.height))+' m':''));
+   $('pilot').disabled=!u.canPilot;
+   say('pilot',!u.canPilot?u.pilotHint:ship.nav===u.locked?'Cancel ↵':'Set course ↵');$('pilot').classList.toggle('on',ship.nav===u.locked);
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -175,8 +175,14 @@
+                     at=parked?sight+ship.TransformDirection(P(r.watchAxis))*100f:Tracked(r,true);
+                     position=sight+(at-sight).normalized*2.4f;
+                     if(p.room==Room.Lookout)position+=up*1.8f;
+-                }
+-                else position=at-dir*zoom+up*22-Vector3.Cross(up,dir).normalized*16;
++                    if(r.verticalSight)up=Vector3.Dot(at-position,up)>0?-forward:forward;
++                }
++                else {
++                    // Keep the offset perpendicular to the sightline and inside the HUD at close zoom.
++                    var side=Vector3.Cross(up,dir);
++                    position=at-dir*zoom+((up-dir*Vector3.Dot(up,dir))*22-side*16)*Min(1,zoom/96);
++                    if(side.sqrMagnitude<.0001f)up=Vector3.Dot(up,dir)>0?-forward:forward;
++                }
+             }else{
+                 float a=azimuth*Deg2Rad,b=elevation*Deg2Rad;
+                 position=at+((right*Sin(a)-forward*Cos(a))*Cos(b)+up*Sin(b))*zoom;
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -104,7 +104,7 @@
+             Gauge("STRUCTURE",s.hull,100,CeilToInt(s.hull)+"%",x+17,y+79,272,s.hull<40?danger:white);
+             Gauge("AIR / CABIN",s.air,100,CeilToInt(s.air)+"%  "+CeilToInt(s.pressure)+" kPa",x+17,y+117,272,u.leaks>0?danger:aqua);
+             Gauge("CURTAINS",u.sail,1,RoundToInt(u.sail*100)+"%",x+17,y+155,272,gold);
+-            Box(w-323,y,300,145,ink);Text("LOCK   /   "+(u.bearing<0?"PORT":"STARBOARD")+" "+Abs(u.bearing).ToString("0")+"°",w-307,y+8,276,22,14,gold,2);
++            Box(w-323,y,300,145,ink);Text("LOCK   /   "+u.bearingLabel.ToUpperInvariant(),w-307,y+8,276,22,14,gold,2);
+             Text(u.target,w-307,y+32,278,36,24,white,1);Text(u.details+"   /   "+u.distance.ToString("0")+" m",w-307,y+70,276,22,14,muted,2);
+             if(Button("T   Cycle",w-310,y+101,128,31))f.Press("next");
+             if(!u.canPilot)Text(u.pilotHint,w-175,y+101,138,31,15,muted,0,TextAnchor.MiddleCenter);
+@@ -150,13 +150,14 @@
+                 Box(w*.5f-182,h*.5f-17,364,34,ink);
+                 Text(u.sightNote,w*.5f-177,h*.5f-17,354,34,16,gold,2,TextAnchor.MiddleCenter);return;
+             }
+-            var aim=f.Stage.Tracked(u,u.room==(int)Room.Gun||u.room==(int)Room.Lookout);
++            bool station=u.room==(int)Room.Gun||u.room==(int)Room.Lookout;
++            var aim=f.Stage.Tracked(u,station);
+             // The interpolated chase camera can dip below a clear helm sightline.
+             var eye=f.Lens.transform.position;
+             if(!World.Sight(new V(eye.x,eye.y,eye.z),new V(aim.x,aim.y,aim.z)))return;
+             Vector3 loc=f.Lens.WorldToViewportPoint(aim);float sx=loc.x*w,sy=(1-loc.y)*h;
+-            if(loc.z<0){sx=loc.x>.5f?45:w-45;sy=h*.48f;}
+-            sx=Clamp(sx,56,w-56);sy=Clamp(sy,185,h-235);var accent=u.friendly?aqua:f.Session.State.Find(u.locked)!=null?danger:gold;
++            bool ship=f.Session.State.Find(u.locked)!=null;
++            var accent=u.friendly?aqua:ship?danger:gold;
+             // Match the occupied event rail, radar, seven tabs and transient guide.
+             int lines=0;var state=f.Session.State;var hand=f.Session.Self;
+             for(int i=state.events.Count-1;i>=0&&lines<4;i--){
+@@ -174,15 +175,40 @@
+                 if(Abs(x-w*.5f)<292+half)y=Max(y,guide+above);
+                 if(!string.IsNullOrEmpty(u.activity)&&Abs(x-w*.5f)<166+half)y=Min(y,h-246-below);
+             }
+-            bool trim=f.Trim!=Vector2.zero||u.room==(int)Room.Gun||u.room==(int)Room.Lookout;
+-            float unit=trim?.11f*h/Tan(f.Lens.fieldOfView*Deg2Rad*.5f):0;
++            if(loc.z<=f.Lens.nearClipPlane||loc.z>=f.Lens.farClipPlane||sx<=56||sx>=w-56||sy<=185||sy>=h-235){
++                // Never draw a fictitious crosshair on a clamped or rear-facing target.
++                var d=f.Lens.transform.InverseTransformPoint(aim);
++                if(d.x*d.x+d.y*d.y<.0001f)d=new Vector3(1,0,0);
++                float k=1/Max(Abs(d.x)/(.23f*w),Abs(d.y)/(.19f*h));
++                string arrow=Abs(d.x)>=Abs(d.y)?(d.x<0?"◀":"▶"):(d.y>0?"▲":"▼");
++                float edgeX=w*.5f+d.x*k,edgeY=h*.5f-d.y*k;
++                Clear(ref edgeX,ref edgeY,16,16,16);
++                Text(arrow,edgeX-16,edgeY-16,32,32,22,accent,0,TextAnchor.MiddleCenter);return;
++            }
++            string warning=u.sightWarning;
++            if(u.arcStop>0){
++                var bore=u.bore+u.trimRight*f.Trim.x+new V(0,f.Trim.y,0);
++                if((u.mount.x<0?-bore.x:bore.x)<u.arcStop*bore.Length())warning="Arc blocked · adjust trim";
++            }
++            string label=station?u.sightMetres:u.distance.ToString("0")+" m";
++            if(warning!="")label=warning+" / "+label;
++            else if(u.verticalSight)label="Vertical / "+label;
++            bool trim=warning==""&&(station||ship&&!u.friendly&&f.Trim!=Vector2.zero);
++            float unit=trim&&!u.verticalSight?.11f*h/Tan(f.Lens.fieldOfView*Deg2Rad*.5f):0;
+             float rawX=sx+f.Trim.x*unit,rawY=sy-f.Trim.y*unit,tx=rawX,ty=rawY;
+             if(trim)Clear(ref tx,ref ty,8,8,8);
+-            Clear(ref sx,ref sy,51,43,20);
+-            bool flip=trim&&Abs(tx-sx)<61&&ty>sy-53&&ty<sy-11;
+-            if(flip)Clear(ref sx,ref sy,51,20,45);
++            float half=warning!=""||u.verticalSight?151:51;
++            float mx=sx,my=sy;
++            Clear(ref mx,ref my,20,20,20);
++            Clear(ref sx,ref sy,half,43,20);
++            bool flip=trim&&Abs(tx-sx)<half+10&&ty>sy-53&&ty<sy-11;
++            // Keep a label displaced by the guide rail off the exact projected diamond.
++            if(Abs(mx-sx)<half+20&&sy>my+1&&sy<my+63)flip=true;
++            if(flip)Clear(ref sx,ref sy,half,20,45);
+             float rangeY=flip?sy+23:sy-43;
+-            Text("◇",sx-20,sy-20,40,40,34,accent,0,TextAnchor.MiddleCenter);Box(sx-51,rangeY,102,22,shade);Text(u.distance.ToString("0")+" m",sx-51,rangeY,102,22,14,accent,2,TextAnchor.MiddleCenter);
++            Text("◇",mx-20,my-20,40,40,34,accent,0,TextAnchor.MiddleCenter);
++            Box(sx-half,rangeY,half*2,22,shade);
++            Text(label,sx-half,rangeY,half*2,22,14,warning!=""?gold:accent,2,TextAnchor.MiddleCenter);
+             if(trim){
+                 // A constrained cue is an amber corner, never a false precision cross.
+                 bool clipped=tx!=rawX||ty!=rawY;var tint=clipped?gold:aqua;
+--- a/Unity/Assets/Scripts/Client/TacticalDisplay.cs
++++ b/Unity/Assets/Scripts/Client/TacticalDisplay.cs
+@@ -10,9 +10,9 @@
+         }
+         internal Vector3 Stall(int index)=>market.transform.TransformPoint(new Vector3((index-1)*7,2.55f,5.25f));
+         internal Vector3 Tracked(Readout u,bool precision){
+-            var pos=StageKit.P(precision?u.aimPoint:u.point);
+-            if(fleet.TryGetValue(u.locked,out var boat))pos+=boat.root.position-StageKit.P(u.point);
+-            return pos;
++            if(fleet.TryGetValue(u.locked,out var boat))
++                return precision?boat.root.TransformPoint(StageKit.P(u.aimLocal)):boat.root.position;
++            return StageKit.P(precision?u.aimPoint:u.point);
+         }
+     }
+     public sealed partial class CanvasHud {
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -8,6 +8,10 @@
+         public int locked,zone,kind,tab,leaks,rank,ship,room,pick,foe;
+         public float fraction;public bool friendly,spent,defending,canPilot;
+         public string advice="",pilotHint="";
++        public string bearingLabel="",sightWarning="",sightMetres="";
++        public float arcStop;
++        public bool verticalSight;
++        public V aimLocal,bore,trimRight;
+         internal string solution="",triage="",route="";
+         public string activity="",duel="",useLabel="",sightNote="";
+         public float speed,distance,altitude,sail,hpMax,tankMax,windX,windZ,bearing,height;
+@@ -191,6 +195,13 @@
+                 bearing=Atan2(V.Dot(d,S.Right()),V.Dot(d,S.f))*57.29578f,altitude=S.p.Length()-Orbit.Earth,sail=W.Rigging(S),
+                 wind=wind,windX=V.Dot(wind,S.Right()),windZ=V.Dot(wind,S.f),target=Callsigns.Vessel(t)??(node!=null?Rock(node):"Anchorage"),
+                 primary="Storm lance",secondary="Order volley",secondaryKey="volley",warning="",tip="W / S throttle   ·   A / D steer   ·   Q / E climb"};
++            if(t!=null)r.aimLocal=World.Local(t,r.aimPoint-loc);
++            // A vertical ray has no azimuth. Quantise once, before the .NET/JS split.
++            float side=V.Dot(d,S.Right()),along=V.Dot(d,S.f);
++            int degrees=(int)Math.Floor(Math.Abs((double)r.bearing)+.5);
++            r.bearingLabel=side*side+along*along<.0001f
++                ?(r.distance<.01f?"Here":r.height<0?"Below":"Above")
++                :(Abs(side)<.001f?(along<0?"Astern":"Ahead"):side<0?"Port":"Starboard")+" "+degrees+"°";
+             if(H.room==Room.Gun)r.roomName=(H.slot%2==0?"Port ":"Starboard ")+(1+H.slot/2);
+             if(H.room==Room.Lookout)r.roomName=Posts[H.slot]+" watch";
+             r.details=t!=null?Modes[(int)t.mode]+" · "+Ceiling(t.hull)+"% hull":node!=null?(node.cool>0?Ceiling(node.cool)+" s recharge":node.ClaimedByOther(S)?"Claimed · other crew":node.owner==S.id?"Our crew cutting":node.duration+" s · "+node.worth+" cr"):S.combat>0?"Lockout · "+Ceiling(S.combat)+" s":"Neutral port";
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -43,6 +43,37 @@
+             if(helm)return;
+             r.watchAxis=gun?new V(Math.Sign(r.mount.x),-.08f,0):H.slot==2?new V(1,-.08f,0):new V(0,-.08f,H.slot==1?-1:1);
+         }
++        // Keep a legal lock in view (lookouts can still mark) even if fire is unavailable.
++        // Unlike the chart, a battery measures from the barrel to the selected section.
++        void Rangefinder(Readout r,Ship t){
++            if(t==null||r.sightNote!=""||H.room!=Room.Gun&&H.room!=Room.Lookout)return;
++            bool gun=H.room==Room.Gun;
++            var origin=S.At(r.mount.x,r.mount.y,r.mount.z);
++            var ray=r.aimPoint-origin;
++            float range=ray.Length();
++            // Do not round a legal 109.99 m watch shot into a refused 110 m, or vice versa at 510 m.
++            float measured=gun?range:r.distance;
++            int metres=(int)Math.Floor((double)measured+.5);
++            string qualifier=gun&&range>World.GunRange&&metres==World.GunRange?">":
++                !gun&&measured<World.WatchRange&&metres==World.WatchRange?"<":"";
++            r.sightMetres=qualifier+metres+" m";
++            r.verticalSight=!gun&&V.Cross(S.Up(),ray.Unit()).Unit().Length()==0;
++            if(!World.Enemy(S,t))r.sightWarning="Protected";
++            else if(S.docked||S.Lost()||H.hp<=0||H.exiled||S.mode==Mode.Surrendered||Terms(t)||Prize(t))r.sightWarning="Stand down";
++            else if(!gun&&r.distance>=World.WatchRange)r.sightWarning=$"Close to <{World.WatchRange:0} m";
++            else if(range>World.GunRange||range<1)r.sightWarning="Out of range";
++            else if(S.ammo<1)r.sightWarning="Magazine empty";
++            else if(W.PostDelay(S,H)>0)r.sightWarning="Reloading";
++            else if(W.shots.Count>=World.ShotCap)r.sightWarning="Fire limit";
++            else if(gun){
++                // Client trim is live between snapshots. Express the assisted bore in trim units
++                // in the shooter's frame so both HUDs can test the same traverse cone locally.
++                var assisted=World.LaunchVector(S,ray,t.v,t.spot>0,kind,Orbit.Wind(origin,W.Time()),true);
++                r.bore=World.Local(S,assisted)/(range*World.TrimScale);
++                r.trimRight=World.Local(S,V.Cross(S.Up(),ray.Unit()).Unit());
++                r.arcStop=World.ArcLimit;
++            }
++        }
+         void Advice(Readout r,Ship t){
+             log.Observe(W,S,H);
+             var lesson=Solo?mentor.Hint(W,S,H,r):"";
+@@ -64,7 +95,7 @@
+         }
+         void Telemetry(Readout r,Ship t){
+             r.friendly=t!=null&&t.Faction()==S.Faction();
+-            StationSight(r,t);
++            StationSight(r,t);Rangefinder(r,t);
+             if(H.exiled||S.Lost()||H.hp<=0)return;
+             r.useLabel=UseLabel(W.Nearby(H,S));
+             if(r.useLabel!=""&&S.mode!=Mode.Surrendered&&!Terms(t)&&!Prize(t)&&!BoardingTruce()){
+--- a/Unity/Assets/Scripts/Simulation/Guns.cs
++++ b/Unity/Assets/Scripts/Simulation/Guns.cs
+@@ -30,9 +30,13 @@
+         static readonly string[] RoundLabel={"Cannon","Missile","Repeater","Solar laser","Storm lance"};
+         public static bool Sight(V a,V b){var d=b-a;float mix=Clamp(-V.Dot(a,d)/Max(.001f,V.Dot(d,d)),0,1);return (a+d*mix).Length()>Earth+2;}
+         public static bool Enemy(Ship a,Ship b)=>b!=null&&a.Faction()!=b.Faction()&&!b.docked&&!b.Lost()&&b.protection<=0;
+-        const float ArcLimit=.12f;
++        internal const float ArcLimit=.12f,TrimScale=.22f,GunRange=510,WatchRange=110;
++        internal const int ShotCap=96;
+         public static bool InBatteryArc(Ship ship,V mount,V displacement)=>V.Dot(displacement.Unit(),ship.Right())*Sign(mount.x)>=ArcLimit;
+-        internal static V LaunchVelocity(Ship s,V ray,V targetVelocity,bool marked,int kind,V wind,bool battery,V trim=default){
++        internal static V LaunchVelocity(Ship s,V ray,V targetVelocity,bool marked,int kind,V wind,bool battery,V trim=default)=>
++            (LaunchVector(s,ray,targetVelocity,marked,kind,wind,battery)+trim).Unit()*Speed[kind];
++        // Share the unnormalised assisted vector with the sight. Trim is added before normalisation.
++        internal static V LaunchVector(Ship s,V ray,V targetVelocity,bool marked,int kind,V wind,bool battery){
+             var dir=ray.Unit();float flight=ray.Length()/Speed[kind];
+             // Between the watch's .16 bearing and the traverse stop, fade automatic
+             // windage. A stationary neutral lock must still bear at the stop. Never
+@@ -42,7 +46,7 @@
+                 if(bearing<.16f)wind*=(bearing-ArcLimit)/(.16f-ArcLimit);
+             }
+             var lead=targetVelocity*(flight*(marked?.97f:.68f))-wind.Plane(dir)*(flight*flight*Bend[kind]*(marked?.4f:.12f));
+-            return (ray+lead+trim).Unit()*Speed[kind];
++            return ray+lead;
+         }
+         public static V Aim(Ship t,int m){
+             var a=(Area)m;var rig=Geometry(t.design);
+@@ -77,21 +81,21 @@
+             if(o.op=="fire"&&h.room==Room.Lookout)accepted=Fire(h,s,t,2,o.m,o.x,o.y);
+         }
+         public bool Fire(Hand h,Ship s,Ship t,int kind,int area,float ax=0,float ay=0){
+-            if(h.hp<=0||!Enemy(s,t)||s.docked||s.Lost()||s.mode==Mode.Surrendered||area<0||area>6||kind<0||kind>4||shots.Count>=96)return false;
++            if(h.hp<=0||!Enemy(s,t)||s.docked||s.Lost()||s.mode==Mode.Surrendered||area<0||area>6||kind<0||kind>4||shots.Count>=ShotCap)return false;
+             int post=PostIndex(h.room,h.slot);
+             if(kind==4){if(!Helm(h,s)||s.special>0)return false;}
+             else if(post<0||h.ship!=s.id||h.aboard!=0||s.ammo<1||PostDelay(s,h)>0)return false;
+-            if(h.room==Room.Lookout&&(kind!=2||V.Distance(s.p,t.p)>=110))return false;
++            if(h.room==Room.Lookout&&(kind!=2||V.Distance(s.p,t.p)>=WatchRange))return false;
+             V mount=kind==4?Muzzle(s.design,-1):h.room==Room.Gun?Muzzle(s.design,h.slot):Seat(h.room,h.slot);
+             var from=s.At(mount.x,mount.y,mount.z);
+-            var diff=Aim(t,area)-from;float distance=diff.Length();if(distance>510||distance<1||!Sight(from,t.p))return false;
++            var diff=Aim(t,area)-from;float distance=diff.Length();if(distance>GunRange||distance<1||!Sight(from,t.p))return false;
+             if(h.room==Room.Gun&&!InBatteryArc(s,mount,diff))return false;
+             var across=V.Cross(s.Up(),diff.Unit()).Unit();
+             // Limit the input vector, not its components: diagonal trim has no extra reach.
+             float square=ax*ax+ay*ay;
+             if(float.IsNaN(square)||float.IsInfinity(square))return false;
+             if(square>1){float magnitude=Sqrt(square);ax/=magnitude;ay/=magnitude;}
+-            var trim=(across*ax+s.Up()*ay)*distance*.22f;
++            var trim=(across*ax+s.Up()*ay)*distance*TrimScale;
+             var velocity=LaunchVelocity(s,diff,t.v,t.spot>0,kind,Wind(from,Time()),h.room==Room.Gun,trim);
+             // A valid lock does not guarantee the assisted, trimmed bore still bears.
+             if(h.room==Room.Gun&&!InBatteryArc(s,mount,velocity))return false;
+@@ -203,7 +207,7 @@
+                 return hit;
+             }
+         }
+-        static V Local(Ship s,V d)=>new V(V.Dot(d,s.Right()),V.Dot(d,s.Up()),V.Dot(d,s.f));
++        internal static V Local(Ship s,V d)=>new V(V.Dot(d,s.Right()),V.Dot(d,s.Up()),V.Dot(d,s.f));
+         static bool Trace(Ship s,V a,V d,ref float fraction,out Area zone,out V at){
+             var rig=Geometry(s.design);
+             a=Local(s,a-s.p);d=Local(s,d);zone=Area.Hull;bool hit=false;
+--- a/Unity/Assets/Scripts/Session/GunDirector.cs
++++ b/Unity/Assets/Scripts/Session/GunDirector.cs
+@@ -127,7 +127,8 @@
+             if(!helm&&!Bears(s,mount,ray,target.v,target.spot>0,Orbit.Wind(from,w.Time()),round)){
+                 int other=Battery(s,target.p,aim,target.v,target.spot>0,w.Time(),round);
+                 string side=other%2==0?"Port":"Starboard";
+-                return $"{range:0}m · Arc blocked · "+(other<0?"Helm: "+Turn(w,s,target,aim,h.slot,round):$"{side} {other/2+1} bears (I)");
++                string atRest=World.InBatteryArc(s,mount,ray)?" at zero trim":"";
++                return $"{range:0}m · Arc blocked{atRest} · "+(other<0?"Helm: "+Turn(w,s,target,aim,h.slot,round):$"{side} {other/2+1} bears (I)");
+             }
+             if(w.Masked(s,target,from,ray))return $"{range:0}m · Obstructed sightline · change angle";
+             int kind=helm?4:round;

@@ -1,0 +1,36 @@
+{
+  "stage": "Evidence\\Release045\\Staging\\Flight",
+  "hosts": [
+    {
+      "phase": "crew",
+      "pid": 44884,
+      "saves": "disposable",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "ok": true,
+  "phase": "crew",
+  "traceSHA256": "75ddd89472d32ee9c52168cfc827d65bd76597cdfc6e5e16d6cd3c2ba68b15ba",
+  "players": [
+    "Cirrus",
+    "Bishop",
+    "Wick",
+    "Rime"
+  ],
+  "layouts": 5,
+  "checks": [
+    "Three humans at helm, port gun and bow watch; fourth captains the rival",
+    "Signal visible at both posts without changing gunner selection",
+    "Hold while Space held removed the focused row; no command escaped",
+    "Keyboard and pointer accepted the order. Neither spent ammunition or fired",
+    "One Space, one round and one real fore-curtain wound",
+    "Hold preserved manual lock; host left; all four back at menu"
+  ]
+}

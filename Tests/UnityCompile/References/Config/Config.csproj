@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><AssemblyName>Unity.RenderPipelines.HighDefinition.Config.Runtime</AssemblyName><DefineConstants>$(DefineConstants);</DefineConstants></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="$(BuiltIn)/com.unity.render-pipelines.high-definition-config/Runtime/**/*.cs"/>
+  <ProjectReference Include="../Core/Core.csproj"/>
+ </ItemGroup>
+</Project>

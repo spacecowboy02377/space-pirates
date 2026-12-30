@@ -1,0 +1,17 @@
+# RadioWatch — offline proximity voice acceptance
+
+From the project root, run `node Tests/RadioWatch/run.mjs --evidence` with Node 20 and .NET SDK 8. The default gate exits nonzero on **any** failure or `OPEN` integration finding and runs both frontends even if an integration check fails. `--allow-open` is diagnostic only: it still reports findings and fails ordinary assertions. Omit `--evidence` to skip the compact `Evidence/RadioWatch/results.txt` report.
+
+- The local .NET project compiles the real `Flight`, `ProximityVoice`, capture/codec, simulation, session, `Direct` and `Bridge` sources into this test directory. `Lab.cs` substitutes synthetic ring samples, device/DSP clocks, rendering, preferences and the byte transport. Only multiplayer paths run; accessing the save path throws.
+- `Browser.cs` feeds actual Bridge snapshots and PCM into `web.mjs` over an in-memory pipe. `BridgeLoss.cs` and `Backpressure.cs` also run the real async Bridge reader, poll and writer on an in-memory WebSocket. They deliver a final message and disconnect in one poll, or stall an in-flight write while another block queues for 320 ms and then verify a fresh marker passes. Node evaluates the actual `flight.js`, `audio.js`, sampler and worklet against a synthetic DOM, input events and an inspectable audio graph. No Unity, browser, OS audio, listener, shared build, account, save or audio recording is required.
+- `Transitions.cs` checks paired routes through market, boarding, surrender, acceptance/exile, rejoin and expiry. The ticket must resume at exactly 2,700 host ticks and must not resume one tick later. `Muster.cs` uses 12 non-bot identities and unique, per-phase PCM markers to compare every recipient with the ordered groups: 11/1, 6/6, everyone aboard, terms and one reunited crew. `Dense` separately exercises continuous simultaneous traffic and four departures/rejoins.
+- A local V release must discard unsent capture, not silence unrelated incoming speech. Already delivered remote packets may finish normally within the tested playout horizon. Mute, pause of the audio clock, and session termination must instead cancel old speech. The JS tail measurement is the remaining scheduled duration of nonzero PCM still connected to the simulated destination, **not** an acoustic measurement.
+
+## What an OPEN result means
+
+- `controller-menu` / `controller-join`: the owning `Client/Flight.cs` leaves the transmit callback enabled while options are open or while joining. Gate capture at the controller; a held key must not open the device on resume/admission. The network component also compiles independently of `Flight`.
+- `bridge-queue-expiry`: a stalled writer released old speech after recovery. Queue expiry must not prevent fresh voice from being delivered.
+- `bridge-loss-order`: the final block reached the browser **after** the link dropped but **before** its disconnect view. Discard queued voice after polling a lost session, before choosing the next WebSocket write.
+- `connected prior voice`: `flight.js` calls the sound lifecycle methods, but the playback graph still has active or future speech. `audio.js` must stop tracked remote sources and reset their per-talker deadlines on mute and end. The capture worklet cannot stop those output nodes.
+
+These are source-level tests, not proof of device latency, Unity lifecycle scheduling, browser permissions or real network reliability. No synthetic packets, credentials or session snapshots are saved by the runner.

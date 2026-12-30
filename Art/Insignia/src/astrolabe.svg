@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
+  <title>Solar Cutthroats — The Last Tack, astrolabe mount</title>
+  <desc>A brass gimbal and cyan course lights around the solar sail, hooked cutlass and fractured Earth.</desc>
+  <defs>
+    <radialGradient id="night-watch" cx=".69" cy=".35" r=".67">
+      <stop stop-color="#105071"/><stop offset=".47" stop-color="#0b233a"/><stop offset="1" stop-color="#030817"/>
+    </radialGradient>
+    <linearGradient id="gilt" x1=".23" y1=".01" x2=".69" y2=".95">
+      <stop stop-color="#fffabb"/><stop offset=".18" stop-color="#efbd74"/><stop offset=".33" stop-color="#ac522b"/><stop offset=".39" stop-color="#fed38b"/><stop offset=".49" stop-color="#fff4c6"/><stop offset=".7" stop-color="#a55030"/><stop offset=".86" stop-color="#ffb74f"/><stop offset="1" stop-color="#ffeea2"/>
+    </linearGradient>
+    <linearGradient id="indicator" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffbe59"/><stop offset=".6" stop-color="#eff4c0"/><stop offset="1" stop-color="#bf612d"/>
+    </linearGradient>
+    <g id="datum" stroke-linejoin="round">
+      <path fill="url(#indicator)" stroke="#071121" stroke-width="4" d="M235 17L245 7H267L277 17L256 36Z"/>
+      <path fill="#09182b" d="M242 16L247 11H265L270 16L256 30Z"/>
+      <path fill="#49f5ed" d="M248 15H264L256 24Z"/>
+      <path fill="#fffeda" d="M248 15L256 24V15Z"/>
+      <path stroke="#0a1423" stroke-width="2" d="M224 12L226 22M287 12L285 22"/>
+    </g>
+    <g id="port-arc">
+      <path fill="none" stroke="#06263a" stroke-width="10" d="M45 166A229 229 0 0 1 130 65"/>
+      <path fill="none" stroke="#58eddd" stroke-width="4" d="M46 165A229 229 0 0 1 130 65"/>
+      <path fill="none" stroke="#08101e" stroke-width="6" d="M98 83L106 93M108 74L116 84"/>
+    </g>
+  </defs>
+  <g id="orrery">
+    <circle fill="url(#night-watch)" cx="256" cy="256" r="246" stroke="#040c1a" stroke-width="6"/>
+    <g fill="none" stroke="#247896" stroke-width="1.15" opacity=".58">
+      <circle cx="256" cy="256" r="210"/><circle cx="256" cy="256" r="183" stroke-dasharray="2 7.58186" stroke-width="4"/>
+      <path d="M54 167Q280 46 469 203M44 309Q294 361 473 221M49 338Q206 446 476 264M154 452Q17 248 208 35M362 53Q501 273 285 475"/>
+      <path d="M33 256H479M256 33V480M69 368L443 144M69 144L443 368M144 443L368 69M144 69L368 443"/>
+    </g>
+    <path fill="#a3e8e9" d="M225 53L230 57L224 62L220 57ZM194 62L196 65L194 67L191 65ZM423 285L428 290L423 295L418 290ZM439 274L442 277L439 280L436 277ZM119 403L122 406L119 409L116 406ZM165 412L167 414L165 416L163 414ZM83 330L85 332L83 334L81 332Z"/>
+    <path fill="#ffb662" d="M410 328L431 309L425 321ZM397 335L409 323L404 334ZM88 316L109 296L102 312ZM184 371L196 359L193 369Z"/>
+    <g fill="none">
+      <circle cx="256" cy="256" r="241" stroke="url(#gilt)" stroke-width="9"/>
+      <circle cx="256" cy="256" r="246" stroke="#ffe1a5" stroke-width="1.7"/>
+      <circle cx="256" cy="256" r="238" stroke="#0d1b32" stroke-width="4.5" stroke-dasharray="28 6 70 20.6165" stroke-dashoffset="10"/>
+      <circle cx="256" cy="256" r="230" stroke="#e7b36e" stroke-width="7.5" stroke-dasharray="1.5 10.54277"/>
+      <circle cx="256" cy="256" r="230" stroke="#ffe2a9" stroke-width="14" stroke-dasharray="4 56.21386" stroke-dashoffset="1.25"/>
+      <circle cx="256" cy="256" r="222" stroke="#ab692b" stroke-width="1.4"/>
+    </g>
+    <use xlink:href="#port-arc"/><use xlink:href="#port-arc" transform="rotate(180 256 256)"/>
+    <use xlink:href="#datum"/><use xlink:href="#datum" transform="rotate(90 256 256)"/>
+    <use xlink:href="#datum" transform="rotate(180 256 256)"/><use xlink:href="#datum" transform="rotate(270 256 256)"/>
+  </g>
+  <g transform="translate(256 256) scale(.92) translate(-256 -256)">
+    <!--ART-->
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+diff --git a/Unity/Assets/Scripts/Simulation/Navigation.cs b/Unity/Assets/Scripts/Simulation/Navigation.cs
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -21,7 +21,13 @@
+             }
+             if(o.op=="use")return Operate(h,s,o);
+             if(o.op=="room")return Station(h,s,o.n,o.m);
+-            if(o.op=="assist"&&h.rank==2){s.hold=!s.hold;Say(s,"click",s.hold?"Watch off • manual repairs":"Watch on • crew repairs");return true;}
++            if(o.op=="assist"&&h.rank==2){
++                s.hold=!s.hold;
++                // Release only this ship's watch. Handed-off robots have no worker.
++                if(s.hold)foreach(var q in people)
++                    if(q.ship==s.id&&q.bot&&q.rank!=2&&(q.walk!=0||q.job!=0))StopJob(q);
++                Say(s,"click",s.hold?"Watch off • manual repairs":"Watch on • crew repairs");return true;
++            }
+             if(o.op=="patch"){
+                 var b=holes.Find(t=>t.id==o.n);if(b==null||!Accessible(s,h,b)||b.worker!=0||b.done!=0||h.job!=0)return false;
+                 h.axes=default;h.walk=b.id;Walk(h,s);return true;

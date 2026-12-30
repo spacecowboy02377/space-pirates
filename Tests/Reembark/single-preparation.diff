@@ -1,0 +1,10 @@
+diff --git a/Playtest/src/stage.js b/Playtest/src/stage.js
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -51,3 +51,6 @@
+  async prepare(progress){
+   if(this.ready)return;
++  return this.preparing??=this.prepareOnce(progress).finally(()=>{this.preparing=null;});
++ }
++ async prepareOnce(progress){
+   await this.yard.load(progress,{lod:true});

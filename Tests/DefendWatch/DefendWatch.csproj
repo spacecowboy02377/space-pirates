@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseAppHost>false</UseAppHost>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <Suite Condition="'$(Suite)'==''">DefendWatch</Suite>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+    <StartupObject Condition="'$(Suite)'=='WatchFix'">WatchFix</StartupObject>
+    <StartupObject Condition="'$(Suite)'=='WatchAudit'">Audit</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Simulation/*.cs" />
+    <Compile Include="$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs" Condition="'$(Suite)'!='Simulation'" />
+    <Compile Include="../$(Suite)/*.cs" Condition="'$(Suite)'!='WatchFix' and '$(Suite)'!='WatchAudit'" />
+    <Compile Include="../Repel/ConsoleOutput.cs" Condition="'$(Suite)'!='Repel'" />
+    <Compile Include="../BoardBalance/Match.cs" Condition="'$(Suite)'=='DefendWatch'" />
+    <Compile Include="../WatchAudit/*.cs;../WatchFix/*.cs" Exclude="../WatchAudit/FleetOrders.cs" Condition="'$(Suite)'=='WatchFix' or '$(Suite)'=='WatchAudit'" />
+    <Compile Include="$(BoundFleet)" Condition="'$(Suite)'=='WatchFix' or '$(Suite)'=='WatchAudit'" />
+  </ItemGroup>
+</Project>

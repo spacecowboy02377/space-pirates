@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.1;net8.0</TargetFrameworks>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <DefineConstants>$(DefineConstants);UNITY_2022_3;UNITY_5_3_OR_NEWER;UNITY_STANDALONE_WIN</DefineConstants>
+    <OutputType Condition="'$(TargetFramework)'=='net8.0'">Exe</OutputType>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+    <Refs>../UnityCompile/bin/Release/netstandard2.1</Refs>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Contract.cs" Condition="'$(TargetFramework)'=='netstandard2.1'" />
+    <Compile Include="$(Scripts)/Simulation/*.cs;$(Scripts)/Client/StageKit.cs;$(Scripts)/Art/Compartment.cs;$(Scripts)/Rendering/Finish.cs;$(Scripts)/Client/Wreckage.cs" />
+    <Reference Include="$(Managed)/UnityEngine/UnityEngine.*Module.dll" />
+    <Reference Include="$(Refs)/Unity.RenderPipelines.*.dll" />
+  </ItemGroup>
+</Project>

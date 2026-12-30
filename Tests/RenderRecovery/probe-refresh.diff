@@ -1,0 +1,17 @@
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -3,3 +3,4 @@
+ import {Shipyard,group,point,v} from './assets.js';
++import {illuminate} from './firmament.js';
+ import {Orrery} from './orrery.js';
+ import {Vessel,Debris} from './ships.js';
+@@ -69,3 +70,9 @@
+  bind(){
+   const c=this.canvas;c.oncontextmenu=e=>e.preventDefault();
++  // Three restores its renderer first. The GPU-only light probe needs a new bake.
++  c.addEventListener('webglcontextrestored',()=>{
++   if(!this.yard.ibl)return;
++   this.yard.ibl=illuminate(this.r,this.yard.sky);
++   this.scene.environment=this.yard.ibl.texture;
++  });
+   c.onpointerdown=e=>{if(e.button!==2&&e.button!==0)return;this.drag=true;this.pointer=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId);};

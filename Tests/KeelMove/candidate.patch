@@ -1,0 +1,33 @@
+--- a/Unity/Assets/Scripts/Session/GameSession.cs
++++ b/Unity/Assets/Scripts/Session/GameSession.cs
+@@ -77,6 +77,12 @@
+             if(o.n==0&&o.m==0&&o.k==0)return false; // Untagged legacy move.
+             return o.n!=h.ship||o.m!=h.aboard||o.k!=MoveRole(h);
+         }
++        // Both walking cameras roll under the keel. Resolve screen X at the host,
++        // after ordered station changes, not against a guest's delayed snapshot.
++        static Order ShipAxes(Hand h,Order o){
++            if(o.op!="move"||o.x==0||h.room!=Room.Underbelly)return o;
++            return new Order{op=o.op,at=o.at,n=o.n,m=o.m,k=o.k,x=-o.x,y=o.y,z=o.z};
++        }
+         public bool Input(Order o){
+             var h=Self;
+             if(o==null||h==null)return false;
+@@ -86,7 +92,7 @@
+                 if(o.op=="room"||o.op=="use"||o.op=="fire"||o.op=="special"||o.op=="strike")WeaponPending=true;
+                 Send?.Invoke(0,Pack(Run,o));return true;
+             }
+-            if(State.Act(Id,o)){
++            if(State.Act(Id,ShipAxes(h,o))){
+                 ExpireReload();
+                 if(actionDenied&&(o.op=="dock"||o.op=="flare"&&Explain.FieldRefusal(Notice)))Warn("");
+                 return true;
+@@ -138,7 +144,7 @@
+             if(packet[0]!=Run)return;
+             var o=Unpack<Order>(packet);if(o==null||string.IsNullOrEmpty(o.op))return;
+             if(o.op=="move"&&StaleMove(o,seat.hand))return;
+-            if(!State.Act(seat.id,o)&&o.op!="move")Reject(peer,Explain.Denied(State,seat.hand,o));
++            if(!State.Act(seat.id,ShipAxes(seat.hand,o))&&o.op!="move")Reject(peer,Explain.Denied(State,seat.hand,o));
+         }
+         void ClientPacket(byte[] packet){
+             switch(packet[0]){

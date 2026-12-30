@@ -1,0 +1,1784 @@
+{
+  "02": {
+    "name": "Keelwing",
+    "source": "Broadside-v2",
+    "bounds": {
+      "min": [-10.992567, -6.42277, -21.922001],
+      "max": [11.001092, 27.698502, 27.479792]
+    },
+    "guns": [
+      {
+        "slot": 0,
+        "side": -1,
+        "seat": [-2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_lamp",
+        "center": [-4.331785, -0.504713, 10.185935],
+        "direction": [-0.978723, -0.115848, 0.169355],
+        "kind": "litPort",
+        "size": [0.2604, 0.2604]
+      },
+      {
+        "slot": 1,
+        "side": 1,
+        "seat": [2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_lamp",
+        "center": [4.331785, -0.504713, 10.185935],
+        "direction": [0.978723, -0.115848, 0.169355],
+        "kind": "litPort",
+        "size": [0.2604, 0.2604]
+      },
+      {
+        "slot": 2,
+        "side": -1,
+        "seat": [-2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [-4.93222, 0.918468, 4.51861],
+        "direction": [-0.992915, 0.099427, 0.065068],
+        "kind": "litPort",
+        "size": [0.45522, 0.45522]
+      },
+      {
+        "slot": 3,
+        "side": 1,
+        "seat": [2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [4.93222, 0.918468, 4.51861],
+        "direction": [0.992915, 0.099427, 0.065068],
+        "kind": "litPort",
+        "size": [0.45522, 0.45522]
+      },
+      {
+        "slot": 4,
+        "side": -1,
+        "seat": [-2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [-5.058149, 0.892497, -1.501368],
+        "direction": [-0.994988, 0.099878, -0.004782],
+        "kind": "litPort",
+        "size": [0.45522, 0.45522]
+      },
+      {
+        "slot": 5,
+        "side": 1,
+        "seat": [2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [5.058149, 0.892497, -1.501368],
+        "direction": [0.994988, 0.099878, -0.004782],
+        "kind": "litPort",
+        "size": [0.45522, 0.45522]
+      },
+      {
+        "slot": 6,
+        "side": -1,
+        "seat": [-2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_lamp",
+        "center": [-5.049113, -0.68878, -7.991839],
+        "direction": [-0.991304, -0.128461, 0.028533],
+        "kind": "litPort",
+        "size": [0.2604, 0.2604]
+      },
+      {
+        "slot": 7,
+        "side": 1,
+        "seat": [2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_lamp",
+        "center": [5.049113, -0.68878, -7.991839],
+        "direction": [0.991304, -0.128461, 0.028533],
+        "kind": "litPort",
+        "size": [0.2604, 0.2604]
+      }
+    ],
+    "lance": {
+      "group": "Bow",
+      "mesh": "Bow_iron",
+      "center": [0, 3, 26.120495],
+      "direction": [0, 0, 1],
+      "kind": "projected",
+      "seat": [0, 3, 9]
+    },
+    "drives": [
+      {
+        "group": "Drive",
+        "mesh": "Drive_iron",
+        "center": [-2.24, -3.59, -21.639999],
+        "direction": [0, 0, -1],
+        "kind": "bell",
+        "side": -1,
+        "size": [3.384578, 3.384578],
+        "core": [-2.24, -3.59, -21.484531],
+        "coreRadius": 0.57184
+      },
+      {
+        "group": "Drive",
+        "mesh": "Drive_iron",
+        "center": [2.24, -3.59, -21.639999],
+        "direction": [0, 0, -1],
+        "kind": "bell",
+        "side": 1,
+        "size": [3.384578, 3.384578],
+        "core": [2.24, -3.59, -21.484531],
+        "coreRadius": 0.57184
+      }
+    ],
+    "driveExtras": [],
+    "trim": [
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [-3.883255, -2.288029, 15.293196],
+        "direction": [-0.747615, -0.501565, 0.435321],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": -1,
+        "exit": [-4.36771, -2.613043, 15.575284],
+        "yaw": 1,
+        "pitch": 1
+      },
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [3.883255, -2.288029, 15.293196],
+        "direction": [0.747615, -0.501565, 0.435321],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": 1,
+        "exit": [4.36771, -2.613043, 15.575284],
+        "yaw": -1,
+        "pitch": 1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [-5.332731, -2.904487, -14.001538],
+        "direction": [-0.747615, -0.501565, -0.435321],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": -1,
+        "exit": [-5.817186, -3.229501, -14.283626],
+        "yaw": -1,
+        "pitch": -1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [5.332731, -2.904487, -14.001538],
+        "direction": [0.747615, -0.501565, -0.435321],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": 1,
+        "exit": [5.817186, -3.229501, -14.283626],
+        "yaw": 1,
+        "pitch": -1
+      }
+    ],
+    "sails": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Forescythe",
+        "center": [-4.840057, 10.05923, 12.942559],
+        "direction": [0.925474, 0.224455, 0.305152],
+        "triangle": 314,
+        "uv": [0.569444, 0.333333],
+        "layer": "upper",
+        "min": [-5.142473, 4.31, 6.49],
+        "max": [-1.68, 18.379999, 20.84],
+        "area": 80.303723
+      },
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_WingForePort",
+        "center": [-6.343567, -2.035956, 7.955585],
+        "direction": [-0.388742, 0.903998, -0.17795],
+        "triangle": 165,
+        "uv": [0.488889, 0.472222],
+        "layer": "lower",
+        "min": [-9.631049, -6.217365, -0.17],
+        "max": [-2.58462, -1.526438, 14.50855],
+        "area": 78.508774
+      },
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_WingForeStarboard",
+        "center": [6.343567, -2.035956, 7.955585],
+        "direction": [-0.388742, -0.903998, 0.17795],
+        "triangle": 165,
+        "uv": [0.488889, 0.472222],
+        "layer": "lower",
+        "min": [2.58462, -6.217365, -0.17],
+        "max": [9.631049, -1.526438, 14.50855],
+        "area": 78.508774
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Moonwake",
+        "center": [-2.471614, 9.673028, -0.222322],
+        "direction": [-0.669108, -0.168074, 0.72391],
+        "triangle": 310,
+        "uv": [0.486111, 0.422222],
+        "layer": "upper",
+        "min": [-7.780862, 5.14, -8.370965],
+        "max": [6.777758, 13.61, 4.337326],
+        "area": 156.431494
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Topsail",
+        "center": [-1.707775, 16.950293, -1.239251],
+        "direction": [-0.562904, -0.576018, 0.592742],
+        "triangle": 214,
+        "uv": [0.486111, 0.288889],
+        "layer": "upper",
+        "min": [-6.603518, 13.97, -7.765751],
+        "max": [5.812723, 20.209999, 3.10579],
+        "area": 96.174079
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Royals",
+        "center": [-1.500505, 23.181404, -1.624593],
+        "direction": [-0.575575, -0.602582, 0.552819],
+        "triangle": 214,
+        "uv": [0.486111, 0.288889],
+        "layer": "upper",
+        "min": [-5.032114, 20.49, -6.757945],
+        "max": [4.176903, 25.73, 1.760255],
+        "area": 59.499176
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_WingAftPort",
+        "center": [-7.046999, -2.254284, -6.916447],
+        "direction": [-0.350563, 0.928227, -0.124499],
+        "triangle": 165,
+        "uv": [0.488889, 0.472222],
+        "layer": "lower",
+        "min": [-10.937392, -6.349739, -16.643],
+        "max": [-3.225236, -1.781709, 0.927637],
+        "area": 102.148957
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_WingAftStarboard",
+        "center": [7.046999, -2.254284, -6.916447],
+        "direction": [-0.350563, -0.928227, 0.124499],
+        "triangle": 165,
+        "uv": [0.488889, 0.472222],
+        "layer": "lower",
+        "min": [3.225236, -6.349739, -16.643],
+        "max": [10.937392, -1.781709, 0.927637],
+        "area": 102.148957
+      }
+    ],
+    "sailHits": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Forescythe",
+        "center": [-4.840057, 10.05923, 12.942559],
+        "direction": [0.925474, 0.224455, 0.305152],
+        "triangle": 314,
+        "uv": [0.569444, 0.333333],
+        "aim": [-4.840057, 10.05923, 12.942559]
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Moonwake",
+        "center": [-2.471614, 9.673028, -0.222322],
+        "direction": [-0.669108, -0.168074, 0.72391],
+        "triangle": 310,
+        "uv": [0.486111, 0.422222],
+        "aim": [-2.471614, 9.673028, -0.222322]
+      }
+    ],
+    "deck": {
+      "plankY": 2,
+      "profile": [
+        {
+          "z": -20,
+          "halfWidth": 3.590099
+        },
+        {
+          "z": -18,
+          "halfWidth": 4.232538
+        },
+        {
+          "z": -15,
+          "halfWidth": 4.629338
+        },
+        {
+          "z": -12,
+          "halfWidth": 4.667129
+        },
+        {
+          "z": -9,
+          "halfWidth": 4.591548
+        },
+        {
+          "z": -7,
+          "halfWidth": 4.534862
+        },
+        {
+          "z": -4,
+          "halfWidth": 4.515967
+        },
+        {
+          "z": 0,
+          "halfWidth": 4.534862
+        },
+        {
+          "z": 4,
+          "halfWidth": 4.440386
+        },
+        {
+          "z": 7,
+          "halfWidth": 4.251433
+        },
+        {
+          "z": 10,
+          "halfWidth": 3.901871
+        },
+        {
+          "z": 13,
+          "halfWidth": 3.420042
+        },
+        {
+          "z": 16,
+          "halfWidth": 2.58865
+        },
+        {
+          "z": 18,
+          "halfWidth": 1.624992
+        },
+        {
+          "z": 19.3,
+          "halfWidth": 0.803048
+        },
+        {
+          "z": 20,
+          "halfWidth": 0.170057
+        }
+      ],
+      "wheel": {
+        "group": "Stern",
+        "mesh": "Stern_brass",
+        "center": [0, 3.362, -8.797],
+        "direction": [0, 0, -1],
+        "radius": 0.755
+      },
+      "hatches": [
+        {
+          "group": "Hull",
+          "mesh": "Hull_inset",
+          "center": [0, 2.055, -1.08],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        },
+        {
+          "group": "Bow",
+          "mesh": "Bow_inset",
+          "center": [0, 2.055, 13.3],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        }
+      ],
+      "helm": {
+        "group": "Stern",
+        "seat": [0, 2, -10],
+        "center": [0, 2, -10],
+        "direction": [0, 0, 1]
+      },
+      "spawn": {
+        "group": "Hull",
+        "seat": [0, 2, 0],
+        "center": [0, 2.055, 0],
+        "direction": [0, 0, 1]
+      },
+      "boarding": {
+        "group": "Hull",
+        "seat": [0, 2, 4],
+        "center": [0, 2, 4],
+        "direction": [0, 0, -1]
+      },
+      "lookouts": [
+        {
+          "group": "Bow",
+          "seat": [0, 2, 15],
+          "center": [0, 2, 15],
+          "direction": [0, 0, 1]
+        },
+        {
+          "group": "Stern",
+          "seat": [0, 2, -14],
+          "center": [0, 8.812, -14],
+          "direction": [0, 0, -1]
+        },
+        {
+          "group": "Hull",
+          "seat": [4, 2, 0],
+          "center": [4, 2, 0],
+          "direction": [1, 0, 0]
+        },
+        {
+          "group": "Hull",
+          "seat": [0, 2, -7],
+          "center": [0, 2, -7],
+          "direction": [0, 0, -1]
+        }
+      ],
+      "platforms": [
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 14.63, -2.87413],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 24.440001, -3.063751],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 19.34, -12.732501],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.052, 2.052]
+        },
+        {
+          "group": "ForeSail",
+          "mesh": "ForeSail_iron",
+          "center": [0, 15.46, 10.654883],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        }
+      ]
+    }
+  },
+  "05": {
+    "name": "Silk Knife",
+    "source": "Broadside-v2",
+    "bounds": {
+      "min": [-6.175139, -4.736424, -23.838671],
+      "max": [6.356635, 27.140783, 24.645056]
+    },
+    "guns": [
+      {
+        "slot": 0,
+        "side": -1,
+        "seat": [-2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_lamp",
+        "center": [-4.200597, 0.121195, 9.603647],
+        "direction": [-0.997076, 0.001815, 0.076399],
+        "kind": "gallery",
+        "size": [0.729628, 0.068457]
+      },
+      {
+        "slot": 1,
+        "side": 1,
+        "seat": [2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_lamp",
+        "center": [4.207405, 0.121207, 9.604169],
+        "direction": [0.997076, 0.001815, 0.076399],
+        "kind": "gallery",
+        "size": [0.729628, 0.068457]
+      },
+      {
+        "slot": 2,
+        "side": -1,
+        "seat": [-2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [-4.582173, 0.014178, 3.464855],
+        "direction": [-0.999747, 0.000128, 0.022494],
+        "kind": "gallery",
+        "size": [0.40851, 0.068475]
+      },
+      {
+        "slot": 3,
+        "side": 1,
+        "seat": [2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [4.589043, 0.014179, 3.46501],
+        "direction": [0.999747, 0.000128, 0.022494],
+        "kind": "gallery",
+        "size": [0.40851, 0.068475]
+      },
+      {
+        "slot": 4,
+        "side": -1,
+        "seat": [-2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [-4.714527, 0.01568, -2.175739],
+        "direction": [-0.999688, -0.000243, 0.024989],
+        "kind": "gallery",
+        "size": [0.35386, 0.068473]
+      },
+      {
+        "slot": 5,
+        "side": 1,
+        "seat": [2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_lamp",
+        "center": [4.721394, 0.015679, -2.175567],
+        "direction": [0.999688, -0.000243, 0.024989],
+        "kind": "gallery",
+        "size": [0.35386, 0.068473]
+      },
+      {
+        "slot": 6,
+        "side": -1,
+        "seat": [-2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_lamp",
+        "center": [-4.84773, 0.078174, -7.70385],
+        "direction": [-0.999688, -0.000324, 0.024988],
+        "kind": "gallery",
+        "size": [0.782265, 0.06847]
+      },
+      {
+        "slot": 7,
+        "side": 1,
+        "seat": [2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_lamp",
+        "center": [4.854595, 0.078172, -7.703678],
+        "direction": [0.999688, -0.000324, 0.024988],
+        "kind": "gallery",
+        "size": [0.782265, 0.06847]
+      }
+    ],
+    "lance": {
+      "group": "Bow",
+      "mesh": "Bow_iron",
+      "center": [0, 3, 21.350526],
+      "direction": [0, 0, 1],
+      "kind": "projected",
+      "seat": [0, 3, 9]
+    },
+    "drives": [
+      {
+        "group": "Drive",
+        "mesh": "Drive_iron",
+        "center": [-3.01, -1.042, -21.07],
+        "direction": [0, 0, -1],
+        "kind": "bell",
+        "side": -1,
+        "size": [2.723572, 2.723572],
+        "core": [-3.01, -1.042, -20.944895],
+        "coreRadius": 0.46016
+      },
+      {
+        "group": "Drive",
+        "mesh": "Drive_iron",
+        "center": [3.01, -1.042, -21.07],
+        "direction": [0, 0, -1],
+        "kind": "bell",
+        "side": 1,
+        "size": [2.723572, 2.723572],
+        "core": [3.01, -1.042, -20.944895],
+        "coreRadius": 0.46016
+      }
+    ],
+    "driveExtras": [
+      {
+        "group": "Drive",
+        "mesh": "Drive_ion",
+        "center": [-3.01, 0.388, -20.93],
+        "direction": [0, 0, -1],
+        "kind": "auxiliary",
+        "size": [0.67, 0.67],
+        "exit": [-3.01, 0.581809, -20.93],
+        "exitHeight": 0.282381
+      },
+      {
+        "group": "Drive",
+        "mesh": "Drive_ion",
+        "center": [3.01, 0.388, -20.93],
+        "direction": [0, 0, -1],
+        "kind": "auxiliary",
+        "size": [0.67, 0.67],
+        "exit": [3.01, 0.581809, -20.93],
+        "exitHeight": 0.282381
+      }
+    ],
+    "trim": [
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [-4.096948, -1.993606, 15.270954],
+        "direction": [-0.747615, -0.501565, 0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": -1,
+        "exit": [-4.581403, -2.31862, 15.553042],
+        "yaw": 1,
+        "pitch": 1
+      },
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [4.096948, -1.993606, 15.270954],
+        "direction": [0.747615, -0.501565, 0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": 1,
+        "exit": [4.581403, -2.31862, 15.553042],
+        "yaw": -1,
+        "pitch": 1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [-5.273593, -2.323283, -14.023186],
+        "direction": [-0.747616, -0.501565, -0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": -1,
+        "exit": [-5.758048, -2.648297, -14.305273],
+        "yaw": -1,
+        "pitch": -1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [5.273593, -2.323283, -14.023186],
+        "direction": [0.747616, -0.501565, -0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": 1,
+        "exit": [5.758048, -2.648297, -14.305273],
+        "yaw": 1,
+        "pitch": -1
+      }
+    ],
+    "sails": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Jib",
+        "center": [3.580214, 12.10859, 14.344763],
+        "direction": [0.873298, -0.483253, -0.061787],
+        "triangle": 270,
+        "uv": [0.652778, 0.280702],
+        "layer": "upper",
+        "min": [0.984, 5.53, 7.781],
+        "max": [4.560953, 22.559999, 21.68],
+        "area": 59.263628
+      },
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Razor",
+        "center": [4.697206, 11.704158, 8.559015],
+        "direction": [0.872041, -0.350815, -0.341282],
+        "triangle": 269,
+        "uv": [0.597222, 0.298246],
+        "layer": "upper",
+        "min": [1.194, 4.78, 3.591],
+        "max": [6.209866, 24.58, 16.639999],
+        "area": 109.885987
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Scimitar",
+        "center": [-4.829239, 12.908841, -3.162503],
+        "direction": [0.92272, 0.256276, 0.287941],
+        "triangle": 314,
+        "uv": [0.569444, 0.333333],
+        "layer": "upper",
+        "min": [-6.014918, 4.97, -8.96],
+        "max": [-1.194, 26.030001, 5.914],
+        "area": 137.209351
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Stiletto",
+        "center": [-3.700255, 11.632935, -12.354388],
+        "direction": [0.607, 0.680295, 0.410791],
+        "triangle": 218,
+        "uv": [0.569444, 0.22807],
+        "layer": "upper",
+        "min": [-5.092949, 6.53, -16.559],
+        "max": [-1.194, 18.67, -7.016],
+        "area": 41.11202
+      }
+    ],
+    "sailHits": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Razor",
+        "center": [4.697206, 11.704158, 8.559015],
+        "direction": [0.872041, -0.350815, -0.341282],
+        "triangle": 269,
+        "uv": [0.597222, 0.298246],
+        "aim": [4.697206, 11.704158, 8.559015]
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Scimitar",
+        "center": [-4.829239, 12.908841, -3.162503],
+        "direction": [0.92272, 0.256276, 0.287941],
+        "triangle": 314,
+        "uv": [0.569444, 0.333333],
+        "aim": [-4.829239, 12.908841, -3.162503]
+      }
+    ],
+    "deck": {
+      "plankY": 2,
+      "profile": [
+        {
+          "z": -20,
+          "halfWidth": 2.540673
+        },
+        {
+          "z": -18,
+          "halfWidth": 3.480243
+        },
+        {
+          "z": -15,
+          "halfWidth": 4.065077
+        },
+        {
+          "z": -12,
+          "halfWidth": 4.295176
+        },
+        {
+          "z": -9,
+          "halfWidth": 4.323938
+        },
+        {
+          "z": -7,
+          "halfWidth": 4.276001
+        },
+        {
+          "z": -4,
+          "halfWidth": 4.208889
+        },
+        {
+          "z": 0,
+          "halfWidth": 4.113014
+        },
+        {
+          "z": 4,
+          "halfWidth": 4.026727
+        },
+        {
+          "z": 7,
+          "halfWidth": 3.863741
+        },
+        {
+          "z": 10,
+          "halfWidth": 3.643229
+        },
+        {
+          "z": 13,
+          "halfWidth": 3.240557
+        },
+        {
+          "z": 16,
+          "halfWidth": 2.66531
+        },
+        {
+          "z": 18,
+          "halfWidth": 1.859965
+        },
+        {
+          "z": 19.3,
+          "halfWidth": 1.054619
+        },
+        {
+          "z": 20,
+          "halfWidth": 0.230099
+        }
+      ],
+      "wheel": {
+        "group": "Stern",
+        "mesh": "Stern_brass",
+        "center": [0, 3.362, -8.797],
+        "direction": [0, 0, -1],
+        "radius": 0.755
+      },
+      "hatches": [
+        {
+          "group": "Hull",
+          "mesh": "Hull_inset",
+          "center": [0, 2.055, -1.08],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        },
+        {
+          "group": "Bow",
+          "mesh": "Bow_inset",
+          "center": [0, 2.055, 13.3],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        }
+      ],
+      "helm": {
+        "group": "Stern",
+        "seat": [0, 2, -10],
+        "center": [0, 2, -10],
+        "direction": [0, 0, 1]
+      },
+      "spawn": {
+        "group": "Hull",
+        "seat": [0, 2, 0],
+        "center": [0, 2.055, 0],
+        "direction": [0, 0, 1]
+      },
+      "boarding": {
+        "group": "Hull",
+        "seat": [0, 2, 4],
+        "center": [0, 2, 4],
+        "direction": [0, 0, -1]
+      },
+      "lookouts": [
+        {
+          "group": "Bow",
+          "seat": [0, 2, 15],
+          "center": [0, 2, 15],
+          "direction": [0, 0, 1]
+        },
+        {
+          "group": "Stern",
+          "seat": [0, 2, -14],
+          "center": [0, 7.71, -14],
+          "direction": [0, 0, -1]
+        },
+        {
+          "group": "Hull",
+          "seat": [4, 2, 0],
+          "center": [3.725, 2, 0],
+          "direction": [1, 0, 0]
+        },
+        {
+          "group": "Hull",
+          "seat": [0, 2, -7],
+          "center": [0, 2, -7],
+          "direction": [0, 0, -1]
+        }
+      ],
+      "platforms": [
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 22.629999, -3.391948],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 17.190001, -11.548198],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.052, 2.052]
+        },
+        {
+          "group": "ForeSail",
+          "mesh": "ForeSail_iron",
+          "center": [0, 18.809999, 7.504939],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        }
+      ]
+    }
+  },
+  "10": {
+    "name": "Shearwater",
+    "source": "Broadside-v2",
+    "bounds": {
+      "min": [-7.418746, -4.756527, -21.882],
+      "max": [7.318628, 24.968138, 37.411644]
+    },
+    "guns": [
+      {
+        "slot": 0,
+        "side": -1,
+        "seat": [-2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_iron",
+        "center": [-4.935535, -0.604199, 9.805346],
+        "direction": [-0.973245, -0.176853, 0.146685],
+        "kind": "muzzle",
+        "size": [0.336, 0.336]
+      },
+      {
+        "slot": 1,
+        "side": 1,
+        "seat": [2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_iron",
+        "center": [4.935535, -0.604199, 9.805346],
+        "direction": [0.973245, -0.176853, 0.146685],
+        "kind": "muzzle",
+        "size": [0.336, 0.336]
+      },
+      {
+        "slot": 2,
+        "side": -1,
+        "seat": [-2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [-5.681784, 0.800545, 4.099315],
+        "direction": [-0.996788, 0.025641, 0.075869],
+        "kind": "muzzle",
+        "size": [0.3696, 0.3696]
+      },
+      {
+        "slot": 3,
+        "side": 1,
+        "seat": [2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [5.681784, 0.800545, 4.099315],
+        "direction": [0.996788, 0.025641, 0.075869],
+        "kind": "muzzle",
+        "size": [0.3696, 0.3696]
+      },
+      {
+        "slot": 4,
+        "side": -1,
+        "seat": [-2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [-5.823026, -0.945514, -1.185595],
+        "direction": [-0.981693, -0.189178, 0.022161],
+        "kind": "muzzle",
+        "size": [0.336, 0.336]
+      },
+      {
+        "slot": 5,
+        "side": 1,
+        "seat": [2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [5.823026, -0.945514, -1.185595],
+        "direction": [0.981693, -0.189178, 0.022161],
+        "kind": "muzzle",
+        "size": [0.336, 0.336]
+      },
+      {
+        "slot": 6,
+        "side": -1,
+        "seat": [-2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_iron",
+        "center": [-6.067008, 0.751908, -7.53708],
+        "direction": [-0.99945, 0.026554, 0.019877],
+        "kind": "muzzle",
+        "size": [0.3696, 0.3696]
+      },
+      {
+        "slot": 7,
+        "side": 1,
+        "seat": [2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_iron",
+        "center": [6.067008, 0.751908, -7.53708],
+        "direction": [0.99945, 0.026554, 0.019877],
+        "kind": "muzzle",
+        "size": [0.3696, 0.3696]
+      }
+    ],
+    "lance": {
+      "group": "Bow",
+      "mesh": "Bow_iron",
+      "center": [0, 3, 23.308985],
+      "direction": [0, 0, 1],
+      "kind": "projected",
+      "seat": [0, 3, 9]
+    },
+    "drives": [
+      {
+        "group": "Drive",
+        "mesh": "Drive_iron",
+        "center": [-2.174, -1.01, -21.35],
+        "direction": [0, 0, -1],
+        "kind": "bell",
+        "side": -1,
+        "size": [2.61372, 2.61372],
+        "core": [-2.174, -1.01, -21.22994],
+        "coreRadius": 0.4416
+      },
+      {
+        "group": "Drive",
+        "mesh": "Drive_iron",
+        "center": [2.174, -1.01, -21.35],
+        "direction": [0, 0, -1],
+        "kind": "bell",
+        "side": 1,
+        "size": [2.61372, 2.61372],
+        "core": [2.174, -1.01, -21.22994],
+        "coreRadius": 0.4416
+      }
+    ],
+    "driveExtras": [
+      {
+        "group": "Drive",
+        "mesh": "Drive_flux",
+        "center": [0, -1.03, -21.253],
+        "direction": [0, 0, -1],
+        "kind": "steeringLens",
+        "size": [1.23, 1.23]
+      }
+    ],
+    "trim": [
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [-4.035761, -1.97295, 15.315026],
+        "direction": [-0.747615, -0.501565, 0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": -1,
+        "exit": [-4.520216, -2.297964, 15.597114],
+        "yaw": 1,
+        "pitch": 1
+      },
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [4.035761, -1.97295, 15.315026],
+        "direction": [0.747615, -0.501565, 0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": 1,
+        "exit": [4.520216, -2.297964, 15.597114],
+        "yaw": -1,
+        "pitch": 1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [-5.94988, -2.919001, -14.015454],
+        "direction": [-0.747616, -0.501565, -0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": -1,
+        "exit": [-6.434335, -3.244016, -14.297542],
+        "yaw": -1,
+        "pitch": -1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [5.94988, -2.919001, -14.015454],
+        "direction": [0.747616, -0.501565, -0.43532],
+        "kind": "gimbal",
+        "size": [0.604, 0.604],
+        "tipRadius": 0.034,
+        "side": 1,
+        "exit": [6.434335, -3.244016, -14.297542],
+        "yaw": 1,
+        "pitch": -1
+      }
+    ],
+    "sails": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_AmberKnife",
+        "center": [5.540306, 13.650988, 8.106946],
+        "direction": [0.830418, -0.393003, -0.39491],
+        "triangle": 555,
+        "uv": [0.585859, 0.345238],
+        "layer": "upper",
+        "min": [0.875379, 6.730328, 3.336592],
+        "max": [7.174571, 21.940001, 14.56],
+        "area": 68.077139
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_SunShred",
+        "center": [-5.607972, 13.102591, -4.500598],
+        "direction": [0.86452, 0.344861, 0.365618],
+        "triangle": 551,
+        "uv": [0.585859, 0.345238],
+        "layer": "upper",
+        "min": [-7.258571, 5.812535, -10.221992],
+        "max": [-0.899311, 22.610001, 2.821],
+        "area": 86.084481
+      }
+    ],
+    "sailHits": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_AmberKnife",
+        "center": [5.540306, 13.650988, 8.106946],
+        "direction": [0.830418, -0.393003, -0.39491],
+        "triangle": 555,
+        "uv": [0.585859, 0.345238],
+        "aim": [5.540306, 13.650988, 8.106946]
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_SunShred",
+        "center": [-5.607972, 13.102591, -4.500598],
+        "direction": [0.86452, 0.344861, 0.365618],
+        "triangle": 551,
+        "uv": [0.585859, 0.345238],
+        "aim": [-5.607972, 13.102591, -4.500598]
+      }
+    ],
+    "deck": {
+      "plankY": 2,
+      "profile": [
+        {
+          "z": -20,
+          "halfWidth": 3.652917
+        },
+        {
+          "z": -18,
+          "halfWidth": 4.522219
+        },
+        {
+          "z": -15,
+          "halfWidth": 4.91063
+        },
+        {
+          "z": -12,
+          "halfWidth": 5.049348
+        },
+        {
+          "z": -9,
+          "halfWidth": 5.058596
+        },
+        {
+          "z": -7,
+          "halfWidth": 5.021605
+        },
+        {
+          "z": -4,
+          "halfWidth": 4.975365
+        },
+        {
+          "z": 0,
+          "halfWidth": 4.892134
+        },
+        {
+          "z": 4,
+          "halfWidth": 4.679433
+        },
+        {
+          "z": 7,
+          "halfWidth": 4.448236
+        },
+        {
+          "z": 10,
+          "halfWidth": 4.041328
+        },
+        {
+          "z": 13,
+          "halfWidth": 3.430968
+        },
+        {
+          "z": 16,
+          "halfWidth": 2.496931
+        },
+        {
+          "z": 18,
+          "halfWidth": 1.646125
+        },
+        {
+          "z": 19.3,
+          "halfWidth": 0.795319
+        },
+        {
+          "z": 20,
+          "halfWidth": 0.157214
+        }
+      ],
+      "wheel": {
+        "group": "Stern",
+        "mesh": "Stern_brass",
+        "center": [0, 3.362, -8.797],
+        "direction": [0, 0, -1],
+        "radius": 0.755
+      },
+      "hatches": [
+        {
+          "group": "Hull",
+          "mesh": "Hull_inset",
+          "center": [0, 2.055, -1.08],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        },
+        {
+          "group": "Bow",
+          "mesh": "Bow_inset",
+          "center": [0, 2.055, 13.3],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        }
+      ],
+      "helm": {
+        "group": "Stern",
+        "seat": [0, 2, -10],
+        "center": [0, 2, -9.725],
+        "direction": [0, 0, 1]
+      },
+      "spawn": {
+        "group": "Hull",
+        "seat": [0, 2, 0],
+        "center": [0, 2.055, 0],
+        "direction": [0, 0, 1]
+      },
+      "boarding": {
+        "group": "Hull",
+        "seat": [0, 2, 4],
+        "center": [0, 2, 4],
+        "direction": [0, 0, -1]
+      },
+      "lookouts": [
+        {
+          "group": "Bow",
+          "seat": [0, 2, 15],
+          "center": [0, 2, 15],
+          "direction": [0, 0, 1]
+        },
+        {
+          "group": "Stern",
+          "seat": [0, 2, -14],
+          "center": [0, 9.034, -14],
+          "direction": [0, 0, -1]
+        },
+        {
+          "group": "Hull",
+          "seat": [4, 2, 0],
+          "center": [4, 2, 0],
+          "direction": [1, 0, 0]
+        },
+        {
+          "group": "Hull",
+          "seat": [0, 2, -7],
+          "center": [0, 2, -7],
+          "direction": [0, 0, -1]
+        }
+      ],
+      "platforms": [
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 21.01, -3.619151],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "ForeSail",
+          "mesh": "ForeSail_iron",
+          "center": [0, 20.639999, 8.734562],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        }
+      ]
+    }
+  },
+  "24": {
+    "name": "Secondhand Ghost",
+    "source": "Ghost-v3",
+    "bounds": {
+      "min": [-8.579627, -4.70654, -21.476999],
+      "max": [7.29734, 29.06834, 23.668137]
+    },
+    "guns": [
+      {
+        "slot": 0,
+        "side": -1,
+        "seat": [-2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_iron",
+        "center": [-5.026022, 1.426286, 10.934907],
+        "direction": [-0.978521, 0.159479, 0.130626],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 1,
+        "side": 1,
+        "seat": [2.55, 0, 10],
+        "group": "Bow",
+        "mesh": "Bow_iron",
+        "center": [5.026022, 1.426286, 10.934907],
+        "direction": [0.978521, 0.159479, 0.130626],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 2,
+        "side": -1,
+        "seat": [-2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [-5.591732, 1.403177, 2.017221],
+        "direction": [-0.984663, 0.172442, 0.026495],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 3,
+        "side": 1,
+        "seat": [2.55, 0, 4],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [5.591732, 1.403177, 2.017221],
+        "direction": [0.984663, 0.172442, 0.026495],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 4,
+        "side": -1,
+        "seat": [-2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [-5.66053, 1.404113, -1.99522],
+        "direction": [-0.984596, 0.17469, 0.007355],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 5,
+        "side": 1,
+        "seat": [2.55, 0, -2],
+        "group": "Hull",
+        "mesh": "Hull_iron",
+        "center": [5.66053, 1.404113, -1.99522],
+        "direction": [0.984596, 0.17469, 0.007355],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 6,
+        "side": -1,
+        "seat": [-2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_iron",
+        "center": [-5.714095, 1.413254, -7.98724],
+        "direction": [-0.983789, 0.178253, 0.019632],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      },
+      {
+        "slot": 7,
+        "side": 1,
+        "seat": [2.55, 0, -8],
+        "group": "Stern",
+        "mesh": "Stern_iron",
+        "center": [5.714095, 1.413254, -7.98724],
+        "direction": [0.983789, 0.178253, 0.019632],
+        "kind": "muzzle",
+        "size": [0.2184, 0.2184]
+      }
+    ],
+    "lance": {
+      "group": "Bow",
+      "mesh": "Bow_brass",
+      "center": [0, 3, 21.727577],
+      "direction": [0, 0, 1],
+      "kind": "projected",
+      "seat": [0, 3, 9]
+    },
+    "drives": [
+      {
+        "group": "Drive",
+        "mesh": "Drive_ion",
+        "center": [-2.606, -1.72, -20.42],
+        "direction": [0, 0, -1],
+        "kind": "louvres",
+        "side": -1,
+        "size": [2.924, 1.351],
+        "slats": [
+          {
+            "center": [-2.606, -2.247, -20.42],
+            "size": [2.51, 0.297]
+          },
+          {
+            "center": [-2.606, -1.72, -20.42],
+            "size": [2.924, 0.297]
+          },
+          {
+            "center": [-2.606, -1.193, -20.42],
+            "size": [2.51, 0.297]
+          }
+        ]
+      },
+      {
+        "group": "Drive",
+        "mesh": "Drive_ion",
+        "center": [2.606, -1.72, -20.42],
+        "direction": [0, 0, -1],
+        "kind": "louvres",
+        "side": 1,
+        "size": [2.924, 1.351],
+        "slats": [
+          {
+            "center": [2.606, -2.247, -20.42],
+            "size": [2.51, 0.297]
+          },
+          {
+            "center": [2.606, -1.72, -20.42],
+            "size": [2.924, 0.297]
+          },
+          {
+            "center": [2.606, -1.193, -20.42],
+            "size": [2.51, 0.297]
+          }
+        ]
+      }
+    ],
+    "driveExtras": [],
+    "trim": [
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [-3.709312, -2.436428, 14.729246],
+        "direction": [-0.79661, -0.561926, 0.222826],
+        "kind": "iris",
+        "size": [0.688, 0.688],
+        "side": -1,
+        "exit": [-3.782013, -2.487711, 14.749582],
+        "yaw": 1,
+        "pitch": 1
+      },
+      {
+        "group": "Bow",
+        "mesh": "Bow_ion",
+        "center": [3.709312, -2.436428, 14.729246],
+        "direction": [0.79661, -0.561926, 0.222826],
+        "kind": "iris",
+        "size": [0.688, 0.688],
+        "side": 1,
+        "exit": [3.782013, -2.487711, 14.749582],
+        "yaw": -1,
+        "pitch": 1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [-5.141728, -2.842708, -13.446431],
+        "direction": [-0.764503, -0.644561, 0.008763],
+        "kind": "iris",
+        "size": [0.688, 0.688],
+        "side": -1,
+        "exit": [-5.210356, -2.900569, -13.445645],
+        "yaw": -1,
+        "pitch": -1
+      },
+      {
+        "group": "Stern",
+        "mesh": "Stern_ion",
+        "center": [5.141728, -2.842708, -13.446431],
+        "direction": [0.764503, -0.644561, 0.008763],
+        "kind": "iris",
+        "size": [0.688, 0.688],
+        "side": 1,
+        "exit": [5.210356, -2.900569, -13.445645],
+        "yaw": 1,
+        "pitch": -1
+      }
+    ],
+    "sails": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Violet",
+        "center": [-2.53819, 10.56113, 11.267125],
+        "direction": [-0.653569, -0.153878, 0.74106],
+        "triangle": 818,
+        "uv": [0.491667, 0.430556],
+        "layer": "upper",
+        "min": [-6.770288, 6.083, 3.65222],
+        "max": [5.547692, 14.647, 15.197797],
+        "area": 135.788801
+      },
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Flash",
+        "center": [-1.843422, 18.997283, 10.31992],
+        "direction": [-0.614969, -0.435326, 0.657498],
+        "triangle": 670,
+        "uv": [0.491667, 0.347222],
+        "layer": "upper",
+        "min": [-4.59602, 15.99, 5.124029],
+        "max": [3.4694, 22.040001, 13.234266],
+        "area": 63.464992
+      },
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Cache",
+        "center": [-2.350297, 13.122222, 16.77681],
+        "direction": [0.854815, 0.350335, 0.382828],
+        "triangle": 321,
+        "uv": [0.680556, 0.350877],
+        "layer": "upper",
+        "min": [-2.842721, 7.62, 13.740956],
+        "max": [0.406981, 20.75, 23.271999],
+        "area": 47.098483
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_PixelSkull",
+        "center": [-3.193559, 10.657519, -1.009493],
+        "direction": [-0.734868, -0.148454, 0.661763],
+        "triangle": 820,
+        "uv": [0.491667, 0.430556],
+        "layer": "upper",
+        "min": [-7.891011, 5.63, -10.869076],
+        "max": [6.333481, 15.47, 4.93374],
+        "area": 200.633895
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_StaticCrown",
+        "center": [-2.044739, 21.186498, -1.670895],
+        "direction": [-0.626054, -0.300095, 0.719722],
+        "triangle": 738,
+        "uv": [0.491667, 0.388889],
+        "layer": "upper",
+        "min": [-5.449987, 17.67, -7.699285],
+        "max": [4.115436, 24.530001, 1.538567],
+        "area": 85.433921
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_Afterimage",
+        "center": [-1.748744, 14.166033, -11.392523],
+        "direction": [-0.587138, -0.434136, 0.683224],
+        "triangle": 666,
+        "uv": [0.491667, 0.347222],
+        "layer": "upper",
+        "min": [-4.501398, 11.19, -16.296158],
+        "max": [3.241114, 17.15, -8.781137],
+        "area": 59.244466
+      }
+    ],
+    "sailHits": [
+      {
+        "group": "ForeSail",
+        "mesh": "Curtain_Violet",
+        "center": [-2.53819, 10.56113, 11.267125],
+        "direction": [-0.653569, -0.153878, 0.74106],
+        "triangle": 818,
+        "uv": [0.491667, 0.430556],
+        "aim": [-2.53819, 10.56113, 11.267125]
+      },
+      {
+        "group": "AftSail",
+        "mesh": "Curtain_PixelSkull",
+        "center": [-3.193559, 10.657519, -1.009493],
+        "direction": [-0.734868, -0.148454, 0.661763],
+        "triangle": 820,
+        "uv": [0.491667, 0.430556],
+        "aim": [-3.193559, 10.657519, -1.009493]
+      }
+    ],
+    "deck": {
+      "plankY": 2,
+      "profile": [
+        {
+          "z": -20,
+          "halfWidth": 4.668887
+        },
+        {
+          "z": -18,
+          "halfWidth": 4.911669
+        },
+        {
+          "z": -15,
+          "halfWidth": 5.014384
+        },
+        {
+          "z": -12,
+          "halfWidth": 4.94902
+        },
+        {
+          "z": -9,
+          "halfWidth": 4.836967
+        },
+        {
+          "z": -7,
+          "halfWidth": 4.799615
+        },
+        {
+          "z": -4,
+          "halfWidth": 4.78094
+        },
+        {
+          "z": 0,
+          "halfWidth": 4.752926
+        },
+        {
+          "z": 4,
+          "halfWidth": 4.650211
+        },
+        {
+          "z": 7,
+          "halfWidth": 4.500807
+        },
+        {
+          "z": 10,
+          "halfWidth": 4.2767
+        },
+        {
+          "z": 13,
+          "halfWidth": 3.893851
+        },
+        {
+          "z": 16,
+          "halfWidth": 3.165505
+        },
+        {
+          "z": 18,
+          "halfWidth": 2.166363
+        },
+        {
+          "z": 19.3,
+          "halfWidth": 1.410004
+        },
+        {
+          "z": 20,
+          "halfWidth": 0.485564
+        }
+      ],
+      "wheel": {
+        "group": "Stern",
+        "mesh": "Stern_brass",
+        "center": [0, 3.362, -8.797],
+        "direction": [0, 0, -1],
+        "radius": 0.755
+      },
+      "hatches": [
+        {
+          "group": "Hull",
+          "mesh": "Hull_inset",
+          "center": [0, 2.055, -1.08],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        },
+        {
+          "group": "Bow",
+          "mesh": "Bow_inset",
+          "center": [0, 2.055, 13.3],
+          "direction": [0, 1, 0],
+          "size": [2.04, 2.76]
+        }
+      ],
+      "helm": {
+        "group": "Stern",
+        "seat": [0, 2, -10],
+        "center": [0, 2, -10],
+        "direction": [0, 0, 1]
+      },
+      "spawn": {
+        "group": "Hull",
+        "seat": [0, 2, 0],
+        "center": [0, 2.055, 0],
+        "direction": [0, 0, 1]
+      },
+      "boarding": {
+        "group": "Hull",
+        "seat": [0, 2, 4],
+        "center": [0, 2, 4],
+        "direction": [0, 0, -1]
+      },
+      "lookouts": [
+        {
+          "group": "Bow",
+          "seat": [0, 2, 15],
+          "center": [0, 2, 15],
+          "direction": [0, 0, 1]
+        },
+        {
+          "group": "Stern",
+          "seat": [0, 2, -14],
+          "center": [0, 9.534, -14],
+          "direction": [0, 0, -1]
+        },
+        {
+          "group": "Hull",
+          "seat": [4, 2, 0],
+          "center": [4, 2, 0],
+          "direction": [1, 0, 0]
+        },
+        {
+          "group": "Hull",
+          "seat": [0, 2, -7],
+          "center": [0, 2, -7],
+          "direction": [0, 0, -1]
+        }
+      ],
+      "platforms": [
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 16.556999, -3.670679],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 26.620001, -3.802493],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "AftSail",
+          "mesh": "AftSail_iron",
+          "center": [0, 18.403999, -13.211744],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.052, 2.052]
+        },
+        {
+          "group": "ForeSail",
+          "mesh": "ForeSail_iron",
+          "center": [0, 15.11, 8.646311],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        },
+        {
+          "group": "ForeSail",
+          "mesh": "ForeSail_iron",
+          "center": [0, 22.24, 8.580129],
+          "direction": [0, 1, 0],
+          "kind": "mastPlatform",
+          "size": [2.596, 2.596]
+        }
+      ]
+    }
+  }
+}

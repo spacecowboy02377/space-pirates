@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><AssemblyName>Unity.RenderPipelines.HighDefinition.Runtime</AssemblyName><DefineConstants>$(DefineConstants);HDRP_1_OR_NEWER;REFLECTION_PROBE_UPDATE_CACHED_DATA_AVAILABLE;ENABLE_MATHEMATICS_1_2_1;ENABLE_BURST_1_5_0_OR_NEWER</DefineConstants></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="$(BuiltIn)/com.unity.render-pipelines.high-definition/Runtime/**/*.cs"/>
+  <ProjectReference Include="../Core/Core.csproj"/>
+  <ProjectReference Include="../Config/Config.csproj"/>
+  <ProjectReference Include="../Math/Math.csproj"/>
+  <ProjectReference Include="../Burst/Burst.csproj"/>
+  <ProjectReference Include="../Vfx/Vfx.csproj"/>
+  <ProjectReference Include="../Ugui/Ugui.csproj"/>
+ </ItemGroup>
+</Project>

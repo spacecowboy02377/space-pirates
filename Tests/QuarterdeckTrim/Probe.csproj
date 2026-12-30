@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework><OutputType>Exe</OutputType>
+    <LangVersion>9</LangVersion><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Probe.cs;../StationArt/Recording.cs;$(Scripts)/Client/Stations.cs;$(Scripts)/Art/Compartment.cs;$(Scripts)/Simulation/*.cs"/>
+    <Compile Include="$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs"/>
+  </ItemGroup>
+</Project>

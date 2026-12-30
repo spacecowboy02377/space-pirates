@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+   <TargetFramework>netstandard2.1</TargetFramework><LangVersion>9</LangVersion>
+   <DefineConstants>UNITY_2022_3;UNITY_5_3_OR_NEWER;UNITY_STANDALONE_WIN</DefineConstants>
+   <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+   <TreatWarningsAsErrors>true</TreatWarningsAsErrors><EnableDefaultCompileItems>false</EnableDefaultCompileItems><AssemblyName>Assembly-CSharp</AssemblyName>
+ </PropertyGroup>
+ <ItemGroup>
+   <Reference Include="$(Managed)/UnityEngine/UnityEngine.*Module.dll" Private="false"/>
+   <Compile Include="../../Unity/Assets/Scripts/Simulation/*.cs"/>
+   <Compile Include="../../Unity/Assets/Scripts/Session/*.cs" Exclude="../../Unity/Assets/Scripts/Session/Direct.cs"/>
+   <Compile Include="../../Unity/Assets/Scripts/Art/Compartment.cs;../../Unity/Assets/Scripts/Client/Soundings.cs;../../Unity/Assets/Scripts/Client/SailDamage.cs"/>
+ </ItemGroup>
+ <ItemGroup Condition="'$(Full)'=='true'">
+   <Compile Include="../../Unity/Assets/Scripts/Session/Direct.cs;../../Unity/Assets/Scripts/Network/*.cs;../../Unity/Assets/Scripts/Client/*.cs;../../Unity/Assets/Scripts/Art/*.cs;../../Unity/Assets/Scripts/Rendering/*.cs" Exclude="../../Unity/Assets/Scripts/Art/Compartment.cs;../../Unity/Assets/Scripts/Client/Soundings.cs;../../Unity/Assets/Scripts/Client/SailDamage.cs"/>
+   <ProjectReference Include="References/HDRP/HDRP.csproj"/>
+ </ItemGroup>
+</Project>

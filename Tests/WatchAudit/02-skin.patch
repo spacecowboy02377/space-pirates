@@ -1,0 +1,50 @@
+diff --git a/Unity/Assets/Scripts/Simulation/Watch.cs b/Unity/Assets/Scripts/Simulation/Watch.cs
+--- a/Unity/Assets/Scripts/Simulation/Watch.cs
++++ b/Unity/Assets/Scripts/Simulation/Watch.cs
+@@ -72,15 +72,23 @@
+                 if(!Enemy(s,target)||target.mode!=Mode.Sailing||!Sight(s.p,target.p)){s.focus=0;target=null;}
+                 foreach(var p in people){
+                     // Never fight a mutiny on a disconnected player's behalf.
+-                    if(p.ship!=s.id||p.hp<=0||!p.bot||p.rank==2||p.aboard!=0||p.exiled||p.rebel)continue;
++                    if(!OnWatch(p,s))continue;
+                     if(p.job!=0||p.walk!=0)continue;
+                     if(Defend(p,s))continue;
+                     if(p.Outside())Station(p,s,(int)Room.Cabin,0);
+                     if(!s.hold&&Maintain(p,s))continue;
+                     if(target!=null)Gunner(p,s,target);
+                 }
++                // Spare hands go first. Only pull noncritical platers for uncovered emergencies.
++                if(s.hold||s.hull<20||s.combat<=0)continue;
++                foreach(var b in holes){
++                    if(b.ship!=s.id||b.open||!b.skin||b.done!=0)continue;
++                    var p=people.Find(q=>OnWatch(q,s)&&(q.walk==b.id||q.job==b.id));
++                    if(p!=null)Maintain(p,s,true);
++                }
+             }
+         }
++        static bool OnWatch(Hand p,Ship s)=>p.ship==s.id&&p.hp>0&&p.bot&&p.rank!=2&&p.aboard==0&&!p.exiled&&!p.rebel;
+         bool Defend(Hand p,Ship s){
+             var invader=people.Find(q=>q.hp>0&&On(q)==s.id&&Opposed(p,q));
+             if(invader==null){
+@@ -103,16 +111,18 @@
+             if(p.decision<=frame&&Strike(p,invader,p.rank>0))p.decision=frame+54;
+             return true;
+         }
+-        bool Maintain(Hand p,Ship s){
++        bool Maintain(Hand p,Ship s,bool relieve=false){
+-            Breach job=null;int best=0;
++            Breach job=null;int best=0;float uncoveredDrive=0;
+             foreach(var b in holes){
+                 if(b.ship!=s.id||b.done!=0||b.worker!=0||people.Exists(q=>q.walk==b.id))continue;
++                if(relieve&&b.zone==Area.Drive)uncoveredDrive+=b.loss;
+                 int prio=b.open?5:b.zone==Area.Drive?4:!b.skin?3:s.combat==0||s.hull<20?1:0;
+                 if(prio>best){best=prio;job=b;}
+             }
+-            if(job==null)return false;
++            if(job==null||relieve&&!job.open&&uncoveredDrive<38)return false;
+             Room room=job.open&&(job.zone!=Area.Keel||s.crawl)?Room.Cabin:job.zone==Area.Keel?Room.Underbelly:Room.Deck;
+             if(room!=Room.Cabin&&p.tank<10)return false;
++            if(relieve)StopJob(p);
+             if(p.room!=room&&!Station(p,s,(int)room,0))return false;
+             return Act(p.id,new Order{op="patch",n=job.id});
+         }

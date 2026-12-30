@@ -1,0 +1,13 @@
+# Lode mesh handoff
+
+- `Playtest/src/lodes.js` exports `makeLode(n.gold,n.id)`. Add the returned group to `this.scene` once. Its single child has three opaque material groups. Remove roots on reset. `disposeLodes()` is for final renderer teardown **after** detaching all roots, not individual deposits.
+- `Solar.Lodes.Create(n.gold,n.id)` returns an unparented GameObject with one renderer and three submeshes. Parent with `item.transform.SetParent(kit.root.transform,false)` and set `item.transform.position=P(n.p)`. Destroy only the object on departure. The fixed mesh cache is independent of the stage. Do not access `renderer.material` or `filter.mesh`, which would create private copies.
+- Origin to furthest tip is 1. Use uniform scale `(5 + .15 * n.duration) * (1 - .24 * n.progress / n.duration)` for 6.5–14 m unmined tip radii; the stage owns transforms, cooldown and visibility. No effects, colliders, updates or world references. Flight's X reflection and winding reversal are baked into the triangles, not a negative root scale.
+
+## Reproduce offline
+
+From the project root: `python -B Tests/Lodes/check.py --proof`. Requires the existing Playtest Node dependencies, Python with NumPy/Pillow, .NET 8-capable SDK, Unity managed API references and the project's cached HDRP references in `Tests/UnityCompile/bin/Release/netstandard2.1`. No editor, browser, GPU or asset requests. Intermediate buffers go under `Tests/Lodes/obj`. Outputs: `Evidence/Lodes/{Lodes.png,Silhouettes.png,metrics.json}`.
+
+`forge.py` is the source of the two embedded topology tables. It builds an irregular spherical dual, routes connected ore veins over its shared edges, then records the beds for the crystal fans. Run `python -B Tools/Lodes/forge.py --write` only to regenerate those tables. Without `--write` it checks for drift. The clients shear and displace that blueprint deterministically, construct the fracture floors and plate lips, and grow two distinct crystal habits with matching procedural facet atlases. Sixteen shared meshes cover eight shapes per ore without retaining arbitrary IDs.
+
+The test runs the actual Three.js factory and C# `Lodes.Build`, checks the real `World.SeedBelt()` sizes, mirrored geometry, UVs and atlas, closed components, winding, crystal embedding and tip exposure, and Flight cache disposal. The software rasteriser checks visible ore, seam and silhouette coverage from twelve directions per variant. The two hero views use exported geometry and a common CPU lighting approximation with Flight's material values and tiles. These are not engine screenshots. Native GameObject creation, shader variants and in-engine exposure are outside this test.

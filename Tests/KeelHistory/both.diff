@@ -1,0 +1,95 @@
+diff --git a/Playtest/src/motion.js b/Playtest/src/motion.js
+--- a/Playtest/src/motion.js
++++ b/Playtest/src/motion.js
+@@ -15,6 +15,17 @@
+  old=priorClip*vec4(priorPosition,1.);
+  gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);
+ }`;
++// PoseRig is a detached identity bind with one joint per vertex. Submit its
++// grouped mesh once, with this and last frame's sixteen actor-space matrices.
++const poseVertex=`uniform mat4 priorClip,poses[32];
++attribute vec4 skinIndex;
++varying vec4 old;
++void main(){
++ int joint=int(skinIndex.x);
++ vec4 local=vec4(position,1.);
++ old=priorClip*(poses[16+joint]*local);
++ gl_Position=projectionMatrix*(modelViewMatrix*(poses[joint]*local));
++}`;
+ const fragmentShader=`uniform sampler2D zbuffer;
+ uniform vec2 px,jitter;
+ varying vec4 old;
+@@ -27,6 +38,7 @@
+ }`;
+ function upload(renderer,scene,camera,geometry,material){
+  material.uniforms.priorClip.value=this.prior;
++ if(this.poses)material.uniforms.poses.value=this.poses;
+  material.uniformsNeedUpdate=true;
+ }
+ const solid=mat=>mat.visible&&mat.depthWrite&&!mat.transparent&&!mat.wireframe;
+@@ -41,6 +53,7 @@
+    uniforms:{priorClip:{value:new T.Matrix4()},px:{value:px},jitter:{value:jitter},zbuffer:{value:null}}};
+   this.material=new T.ShaderMaterial(pass);
+   this.cloth=new T.ShaderMaterial({...pass,defines:{CLOTH:1}});
++  this.crew=new T.ShaderMaterial({...pass,vertexShader:poseVertex,uniforms:{...pass.uniforms,poses:{value:null}}});
+   this.saved=new T.Color();this.epoch=0;this.visit=this.collect.bind(this);
+  }
+  deform(obj){
+@@ -78,18 +91,28 @@
+   }
+  }
+  collect(obj){
+-  if(!obj.isMesh||obj.isInstancedMesh||obj.isSkinnedMesh||!obj.layers.test(this.camera.layers))return;
++  if(!obj.isMesh||obj.isInstancedMesh||!obj.layers.test(this.camera.layers))return;
++  if(obj.isSkinnedMesh&&(obj.name!=='PoseRig'||obj.skeleton.bones.length!==16))return;
+   if(Array.isArray(obj.material)?!obj.material.every(solid):!solid(obj.material))return;
+   let record=this.previous.get(obj);
+   if(!record){record={matrix:new T.Matrix4(),epoch:-1};this.previous.set(obj,record);}
++  if(obj.isSkinnedMesh){
++   const poses=record.poses??=new Float32Array(512);
++   poses.copyWithin(256,0,256);
++   poses.set(obj.skeleton.boneMatrices);
++  }
+   const cloth=obj.name.startsWith('Curtain_')&&this.deform(obj);
+-  if(this.ready&&record.epoch===this.epoch-1&&(cloth||!record.matrix.equals(obj.matrixWorld))){
++  if(this.ready&&record.epoch===this.epoch-1&&(record.poses||cloth||!record.matrix.equals(obj.matrixWorld))){
+    let proxy=this.pass.children[this.used++];
+    if(!proxy){
+     proxy=new T.Mesh(this.blank,this.material);proxy.prior=new T.Matrix4();proxy.matrixAutoUpdate=false;
+     proxy.onBeforeRender=upload;this.pass.add(proxy);
+    }
+-   proxy.visible=true;proxy.geometry=cloth||obj.geometry;proxy.material=cloth?this.cloth:this.material;
++   proxy.visible=true;proxy.geometry=cloth||obj.geometry;proxy.poses=record.poses;
++   proxy.material=proxy.poses?this.crew:cloth?this.cloth:this.material;
++   proxy.boundingSphere=proxy.poses?obj.boundingSphere:undefined;
++   // If boots and planks share the depth tolerance, preserve the deck vector.
++   proxy.renderOrder=proxy.poses?-1:0;
+    proxy.frustumCulled=obj.frustumCulled;
+    proxy.matrix.copy(obj.matrixWorld);proxy.matrixWorldNeedsUpdate=true;proxy.prior.multiplyMatrices(this.transform,record.matrix);
+   }
+diff --git a/Playtest/src/optics.js b/Playtest/src/optics.js
+--- a/Playtest/src/optics.js
++++ b/Playtest/src/optics.js
+@@ -38,12 +38,18 @@
+  if(shutter>0. && speed>.85 && depth<.999997){
+   vec2 stepUv=motion*min(shutter,10./speed);
+   vec3 trail=vec3(0.);float count=0.;
++  ivec2 last=textureSize(current,0)-1;
+   for(int j=0;j<4;j++){
+-   vec2 q=vUv+(float(j)/3.-.5)*stepUv;
+-   float z=texture2D(zbuffer,q).x;
+-   float w=1.-smoothstep(.07,.32,abs(depth-z)/max(.000001,1.-depth));
+-   trail+=texture2D(current,q).rgb*w;count+=w;
++   // A nearest depth cannot validate all four colours of a bilinear tap.
++   vec2 q=gl_FragCoord.xy-.5+(float(j)/3.-.5)*stepUv/px,f=fract(q);
++   for(int k=0;k<4;k++){
++    ivec2 offset=ivec2(k%2,k/2),at=clamp(ivec2(floor(q))+offset,ivec2(0),last);
++    vec2 bilinear=mix(1.-f,f,vec2(offset));
++    float z=texelFetch(zbuffer,at,0).x;
++    float w=bilinear.x*bilinear.y*(1.-smoothstep(.07,.32,abs(depth-z)/max(.000001,1.-depth)));
++    trail+=texelFetch(current,at,0).rgb*w;count+=w;
++   }
+   }
+   if(count>.1)color=mix(color,trail/count,min(.53,speed*.034));
+  }
+  color*=1.-occ*.035;

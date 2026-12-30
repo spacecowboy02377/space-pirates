@@ -1,0 +1,314 @@
+{
+  "scenario": "malformed",
+  "clean": true,
+  "unowned": 0,
+  "errors": [],
+  "rejections": 34,
+  "details": [
+    {
+      "label": "Fleet/02 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/02 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/02 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/02 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/02",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/02 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/02 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/02 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/02 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/02",
+      "left": {}
+    },
+    {
+      "label": "Fleet/05 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/05 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/05 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/05 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/05",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/05 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/05 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/05 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/05 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/05",
+      "left": {}
+    },
+    {
+      "label": "Fleet/10 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/10 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/10 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/10 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/10",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/10 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/10 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/10 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/10 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/10",
+      "left": {}
+    },
+    {
+      "label": "Fleet/24 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/24 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/24 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "Fleet/24 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: Fleet/24",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/24 extra byte",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected trailing fleet data.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/24 short last index",
+      "exception": "EndOfStreamException",
+      "Message": "Unable to read beyond the end of the stream.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/24 bad last index",
+      "exception": "InvalidDataException",
+      "Message": "Invalid fleet vertex index.",
+      "left": {}
+    },
+    {
+      "label": "FleetLOD/24 PNG",
+      "exception": "InvalidDataException",
+      "Message": "Invalid canvas PNG: FleetLOD/24",
+      "left": {}
+    },
+    {
+      "label": "HBR1 tail",
+      "exception": "InvalidDataException",
+      "Message": "Trailing harbor data",
+      "left": {}
+    },
+    {
+      "label": "HCR1 tail",
+      "exception": "InvalidDataException",
+      "Message": "Unexpected HCR1 length",
+      "left": {}
+    }
+  ],
+  "witnesses": [],
+  "allocated": {},
+  "cache": {
+    "Material Finish.cs:54": 60,
+    "Material FleetMesh.cs:183": 22,
+    "Mesh FleetMesh.cs:221": 240,
+    "Mesh Harbor.cs:108": 1,
+    "Mesh Heraldry.cs:145": 1,
+    "Mesh StallSigns.cs:58": 1,
+    "Texture2D FleetMesh.cs:177": 22
+  },
+  "calls": {
+    "frames": 52,
+    "highIncludingBorrowed": 726,
+    "direct": 863,
+    "cascaded": 2370,
+    "duplicateRoots": 0,
+    "duplicateAssets": 0,
+    "created": 3580,
+    "retired": 3233,
+    "borrowed": 40,
+    "sites": [
+      {
+        "site": "GameObject",
+        "created": 665,
+        "retired": 665,
+        "live": 0,
+        "peak": 108
+      },
+      {
+        "site": "Material Finish.cs:54",
+        "created": 60,
+        "retired": 0,
+        "live": 60,
+        "peak": 60
+      },
+      {
+        "site": "Material FleetMesh.cs:183",
+        "created": 88,
+        "retired": 66,
+        "live": 22,
+        "peak": 22
+      },
+      {
+        "site": "Mesh FleetMesh.cs:221",
+        "created": 944,
+        "retired": 704,
+        "live": 240,
+        "peak": 240
+      },
+      {
+        "site": "Mesh Harbor.cs:108",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh Heraldry.cs:145",
+        "created": 2,
+        "retired": 1,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "Mesh StallSigns.cs:58",
+        "created": 1,
+        "retired": 0,
+        "live": 1,
+        "peak": 1
+      },
+      {
+        "site": "MeshFilter",
+        "created": 529,
+        "retired": 529,
+        "live": 0,
+        "peak": 92
+      },
+      {
+        "site": "MeshRenderer",
+        "created": 529,
+        "retired": 529,
+        "live": 0,
+        "peak": 92
+      },
+      {
+        "site": "Texture2D FleetMesh.cs:177",
+        "created": 96,
+        "retired": 74,
+        "live": 22,
+        "peak": 22
+      },
+      {
+        "site": "Transform",
+        "created": 665,
+        "retired": 665,
+        "live": 0,
+        "peak": 108
+      }
+    ]
+  }
+}

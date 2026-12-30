@@ -1,0 +1,206 @@
+--- a/Unity/Assets/Scripts/Session/Triage.cs
++++ b/Unity/Assets/Scripts/Session/Triage.cs
+@@ -4,5 +4,5 @@
+     public static class Triage {
+         const int Hz=30, Place=3*Hz, Robot=15*Hz;
+-        const float ReturnMargin=2;
++        const int ReturnMargin=2*Hz, LowSeconds=7;
+ 
+         // Ticks to loss, or -1 if the reserve holds. Only autonomous robots are
+@@ -94,20 +94,44 @@
+         // The suit drains one second per second. Reserve time to switch below;
+         // the 15 autonomous seconds never belong in the wearer's budget.
+-        static bool Enough(Hand h,int ticks)=>h.tank>=ticks*World.Dt+ReturnMargin;
+-
+-        static string Progress(World w,Hand h,Breach b,int eta){
++        static int Tank(Hand h)=>(int)Math.Round(h.tank*Hz);
++        static bool Enough(Hand h,int ticks)=>Tank(h)-ticks>=ReturnMargin;
++        // During the final seven seconds the bell sounds. Distinguish adjacent 30 Hz
++        // handoffs without ever rounding the suit up across the two-second margin.
++        static string Budget(Hand h,int exposure){
++            int left=Tank(h)-exposure;
++            if(!h.Outside()||left>LowSeconds*Hz-Place)return "";
++            return (left*100/Hz/100m).ToString("0.0#",System.Globalization.CultureInfo.InvariantCulture)+"s";
++        }
++        internal static bool Low(Hand h)=>h.Outside()&&h.tank<=LowSeconds;
++        internal static string Air(Hand h){
++            int ticks=Tank(h);
++            if(ticks<=0)return "0 s";
++            if(ticks*10<Hz)return "<0.1 s";
++            return (ticks*10/Hz/10m).ToString("0.0",System.Globalization.CultureInfo.InvariantCulture)+" s";
++        }
++
++        static string Progress(World w,Hand h,Breach b,int eta,out (string text,bool abort) hud){
++            hud=default;
+             if(b.done!=0){
+                 int remaining=b.done-w.frame;
+-                string result=eta>=0&&eta<=remaining?" · too late":" · hands free";
+-                return Name(b)+" robot "+Seconds(remaining)+result+(h.Outside()?" · 2 refill":"");
++                bool missed=eta>=0&&eta<=remaining;
++                string robot=Name(b)+" robot "+Seconds(remaining);
++                if(Low(h))hud=(robot+(missed?" · too late":"")+" · 2 refill"+(h.tank<=3?" now":""),false);
++                return robot+(missed?" · too late":" · hands free")+(h.Outside()?" · 2 refill":"");
+             }
+             bool mine=b.worker==h.id||h.walk==b.id;
+             int exposure=b.worker!=0?b.install-w.frame:h.walk==b.id?WalkTicks(h,b,h.room)+Place:Place;
+-            if(h.Outside()&&!Enough(h,mine?exposure:Place))
+-                return mine?"2 refill now · cancels "+Name(b)+" job":"Suit low · 2 refill";
+-            string late=b.open&&eta>=0&&eta<=exposure+Robot?" · too late":"";
++            bool late=b.open&&eta>=0&&eta<=exposure+Robot;
++            if((h.Outside()&&!Enough(h,mine?exposure:Place))||(mine&&Low(h)&&late)){
++                if(!mine)return "Suit low · 2 refill";
++                string reason="cancels "+Name(b)+" job"+(late?" · seal too late":"");
++                hud=("Leaving "+reason,true);
++                return "2 refill now · "+reason;
++            }
++            string budget=mine&&!late&&b.worker!=0?Budget(h,exposure):"";
++            if(budget!="")hud=(Name(b)+" · "+budget+" EVA at handoff · robot 15s",false);
+             string stage=b.worker!=0?Name(b)+(mine?" · hold ":" · crew placing ")+Seconds(exposure):
+                 (mine?"Approach ":"Crew to ")+Name(b)+" · 3s";
+-            return stage+" + robot 15s"+late;
++            return stage+" + robot 15s"+(late?" · too late":"");
+         }
+ 
+@@ -130,8 +154,9 @@
+             string label=Label(w,b);
+             int exposure=WalkTicks(h,b,room)+Place;
++            bool late=b.open&&eta>=0&&eta<=exposure+Robot;
+             if(room!=Room.Cabin&&!Enough(h,exposure))
+-                return "2 refill before "+label;
+-            if(b.open&&eta>=0&&eta<=exposure+Robot)
+-                return Name(b)+" seal "+Seconds(exposure+Robot)+" · too late"+
++                return h.Outside()?"2 refill now · "+(late?Name(b)+" seal too late":label):"2 refill before "+label;
++            if(late)
++                return (Low(h)?"2 below · ":"")+Name(b)+" seal "+Seconds(exposure+Robot)+" · too late"+
+                     (s.mode==Mode.Sailing&&s.combat<eta*World.Dt?" · try docking":"");
+             string path=room==Room.Cabin?(h.room==room?"":"2 ")+(b.zone==Area.Keel?"crawlway":"cabin"):
+@@ -139,8 +164,10 @@
+             var nearby=w.Nearby(h,s);
+             string key=nearby.type==Touch.Patch&&nearby.slot==b.id?"E ":"";
+-            return key+(b.open?"Seal ":"Patch ")+label+" · "+path;
+-        }
+-
+-        static string Sealed(Ship s,string action){
++            string plan=key+(b.open?"Seal ":"Patch ")+label+" · "+path;
++            string budget=room==h.room&&exposure==Place?Budget(h,exposure):"";
++            return budget==""?plan:plan+" · "+budget+" left after 3s";
++        }
++
++        internal static string Sealed(Ship s,string action){
+             if(s.air>=100&&s.pressure>=100)return action;
+             string gas="Reserve "+(s.air<1?"<1":Math.Floor(s.air).ToString())+"%";
+@@ -151,5 +178,16 @@
+         }
+ 
+-        public static string Status(World w,Ship s,Hand h){
++        // Reviewing terms does not freeze breathing. 2 is still legal, and unlike
++        // B it does not withdraw the last hand holding a surrender.
++        internal static string Refuge(World w,Ship s,Hand h){
++            string text="EVA "+Air(h)+(h.job!=0||h.walk!=0?" · 2 refill cancels job":" · 2 below to refill");
++            return w.Leaks(s)==0?Sealed(s,text):Deadline(ReserveTicks(w,s))+" · "+text;
++        }
++
++        public static string Status(World w,Ship s,Hand h)=>Status(w,s,h,out _);
++        // H is self-contained. The centre can use that space for the suit margin
++        // when the alarm above it already gives the hold or refill command.
++        internal static string Status(World w,Ship s,Hand h,out (string text,bool abort) hud){
++            hud=default;
+             if(w==null||s==null||h==null||s.Lost()||h.ship!=s.id||h.hp<=0||h.exiled)return "";
+             if(s.mode==Mode.Surrendered||s.mode==Mode.Prize)return "";
+@@ -158,9 +196,18 @@
+             bool low=h.Outside()&&!Enough(h,Place);
+             string action;
+-            if(h.aboard!=0)action=low?"B return to refill":best!=null||busy!=null?"B return for repairs":"";
++            if(h.aboard!=0){
++                var other=w.Find(h.aboard);
++                if(!Low(h))action=best!=null||busy!=null?"B return for repairs":"";
++                else if(other==null||other.air<=0)action="B return home to refill";
++                else if(other.mode==Mode.Surrendered)return Refuge(w,s,h);
++                else action="2 below to refill"+(h.tank<=3?" now":"")+" · B return home";
++            }
+             else if(best!=null)action=Advice(w,s,h,best,eta);
+-            else if(busy!=null)action=Progress(w,h,busy,eta);
++            else if(busy!=null)action=Progress(w,h,busy,eta,out hud);
+             else action=low?"Suit low · 2 refill":"";
+-            return w.Leaks(s)==0?Sealed(s,action):Deadline(eta)+" · "+action;
++            bool sealedHull=w.Leaks(s)==0;
++            string WithReserve(string text)=>sealedHull?Sealed(s,text):Deadline(eta)+" · "+text;
++            if(hud.text!=null)hud.text=WithReserve(hud.text);
++            return WithReserve(action);
+         }
+     }
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -38,5 +38,5 @@
+         public float fraction;public bool friendly,spent,defending,canPilot,recovering,invalidHold;
+         public string advice="",pilotHint="",courseKey="",primaryKey="primary",readiness="";
+-        internal bool cooling;
++        internal bool cooling,leaveJob;
+         public string bearingLabel="",sightWarning="",sightMetres="";
+         public float arcStop;
+@@ -486,4 +486,10 @@
+             if(H.aboard!=0||Enemies().Any()){
+                 r.warning=H.aboard==0?"Hostile aboard":H.Outside()?"Boarding • "+Ceiling(H.tank)+" s":"Boarding • lower deck";
++                // The ship card stays home. The cabin manometer and bell follow the occupied hull.
++                if(H.aboard!=0&&H.room==Room.Cabin){
++                    var cabin=W.Find(H.aboard);
++                    if(cabin!=null&&!cabin.docked&&!cabin.Lost())
++                        r.warning+=cabin.pressure<=28?" • low pressure":cabin.air<=20?" • low reserve":"";
++                }
+                 if(H.room!=Room.Gun){
+                     bool armed=World.Armed(H,Opponent());
+@@ -513,4 +519,5 @@
+                 else {r.secondary="Crew";r.secondaryKey="tab:5";}
+             }
++            if(Triage.Low(H)&&(Terms(t)||Prize(t)))return;
+             if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+Clock((b.install-W.frame)*World.Dt)+" • hold still";}
+             else if(H.walk!=0)r.warning="Routing to breach • move to cancel";
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -78,11 +78,34 @@
+             log.Observe(W,S,H);
+             var lesson=Solo?mentor.Hint(W,S,H,r):"";
+-            if(H.exiled||S.Lost()||H.hp<=0||S.mode==Mode.Surrendered||Terms(t)||Prize(t))return;
++            if(H.exiled||S.Lost()||H.hp<=0)return;
++            bool low=Triage.Low(H);
++            if(S.mode==Mode.Surrendered||Terms(t)||Prize(t)||low&&BoardingTruce()){
++                if(low){
++                    r.advice=Triage.Refuge(W,S,H);
++                    r.leaveJob=H.job!=0||H.walk!=0;
++                }
++                return;
++            }
+             bool repair=r.leaks>0||H.job!=0||H.walk!=0||H.Outside()&&H.tank<8;
+             bool working=H.room==Room.Cabin||H.room==Room.Deck||H.room==Room.Underbelly;
+-            if(repair||working||Tab==4)r.triage=Triage.Status(W,S,H);
++            (string text,bool abort) suit=default;
++            if(repair||working||Tab==4)r.triage=Triage.Status(W,S,H,out suit);
+             if(Tab==3||H.room==Room.Gun||H.room==Room.Helm)r.solution=GunDirector.Hint(W,S,H,t,zone,kind);
+             if(Tab==1||Tab==6||H.contract>0&&t==null&&H.room==Room.Helm)r.route=PilotBook.Report(W,S,H,r.locked);
+-            if(repair&&r.triage!="")r.advice=r.triage;
++            r.leaveJob=suit.abort;
++            if(suit.abort||low&&!S.docked&&H.job==0&&H.walk==0){
++                string air=Triage.Air(H);
++                if(H.aboard!=0)r.warning="Boarding • "+air;
++                else{
++                    r.warning=(r.foe==0?"":"Hostile aboard • ")+"EVA · "+air;
++                    if(suit.abort)r.warning+=r.foe==0?" • 2 below to refill now":" • 2 refill";
++                    else if(!W.holes.Exists(b=>b.ship==S.id)){
++                        r.warning+=" • 2 to refill"+(H.tank>0&&H.tank<=3?" now":"");
++                        if(S.air<=20||S.pressure<=28)r.advice=Triage.Sealed(S,"");
++                        return;
++                    }
++                }
++            }
++            if(repair&&r.triage!="")r.advice=suit.text??r.triage;
+             else if(mentorOn&&lesson!="")r.advice=lesson;
+             else if(r.foe==0&&working&&W.holes.Exists(b=>b.ship==S.id))r.advice=r.triage;
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -81,5 +81,5 @@
+                     foreach(var b in Damage()){
+                         bool free=Unattended(b);string info;
+-                        if(b.worker!=0)info=(b.worker==H.id?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
++                        if(b.worker!=0)info=(b.worker==H.id&&!r.leaveJob?"Hold ":"Placing ")+Triage.Seconds(b.install-W.frame);
+                         else if(b.done!=0)info="Robot "+Triage.Seconds(b.done-W.frame);
+                         else if(!free)info=H.walk==b.id?"You en route":"Crew en route";

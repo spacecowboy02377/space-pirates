@@ -1,0 +1,56 @@
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -11,5 +11,5 @@
+ const axis=(a,b)=>Number(held.has(b))-Number(held.has(a));
+-let renewal,opener,trimAt=0,blurred=false,hudHidden=false;
++let renewal,joinTimer,opener,trimAt=0,blurred=false,hudHidden=false;
+ const send=(d)=>{if(ws?.readyState===1)ws.send(d instanceof Uint8Array?d:JSON.stringify(d));};
+ const sound=new Foley(send,(s)=>readout.message(s));
+ function settings(){quality=Number.isFinite(quality)?Math.max(0,Math.min(quality|0,2)):1;all('.quality').forEach(e=>e.textContent='Graphics · '+choices[quality]);all('.sound').forEach(e=>e.textContent=muted?'Sound off':'Sound on');sound.setMute(muted);localStorage.setItem('sc-quality',quality);localStorage.setItem('sc-muted',muted?'1':'0');}
+@@ -49,6 +49,6 @@
+   hand=self;ship=vessel;state=packet;
+   const lost=signalLost();
+-  if(!inGame){inGame=true;loading=false;$('menu').hidden=true;$('loading').hidden=true;$('game').hidden=false;$('sky').focus();readout.reset();recentFrame=0;frames=fps=0;
++  if(!inGame){stopJoinTimer();inGame=true;loading=false;$('menu').hidden=true;$('loading').hidden=true;$('game').hidden=false;$('sky').focus();readout.reset();recentFrame=0;frames=fps=0;
+    sound.start();scene.reset();uiRefresh=true;
+    if(foreground()&&!lost)publishMove();}
+   if(lost!==wasLost){
+@@ -100,13 +100,14 @@
+   scene??=new Ocean($('sky'),$('scope'),quality);
+   await Promise.all([musicless,scene.prepare(text=>say('progress',text))]);if(n!==run)return;
+   started=true;send(config);say('progress',mode==='join'?'Joining your captain…':'Clearing the mooring ring…');
+-  setTimeout(()=>{if(started&&n===run&&loading)report('Join timed out. Confirm the address, crew code and port.');},18000);
++  joinTimer=setTimeout(()=>{if(started&&n===run&&loading)report('Join timed out. Confirm the address, crew code and port.');},18000);
+  }catch(err){if(n===run){console.error(err);report('Launch failed: '+err.message);}}
+ }
+ function hiddenPage(){return document.hidden||document.visibilityState==='hidden';}
+ function foreground(){return !blurred&&!hiddenPage()&&document.hasFocus?.()!==false;}
+ function acceptingInput(){return inGame&&alive&&ws?.readyState===1&&foreground();}
+ function signalLost(){return ship?.mode===3||ship?.mode===4;}
++function stopJoinTimer(){if(joinTimer!=null){clearTimeout(joinTimer);joinTimer=undefined;}}
+ function stopRenewal(){if(renewal!=null){clearInterval(renewal);renewal=undefined;}}
+ function resetInput(notify=renewal!=null||held.size>0||captures.size>0){
+  stopRenewal();held.clear();trim.x=trim.y=0;sound.release();
+@@ -148,8 +149,9 @@
+  }
+ }
+ function leave(reset=true){
+- run++;resetInput(true);started=loading=inGame=pause=false;mouseTrack=hudHidden=false;opener=null;
++ run++;stopJoinTimer();resetInput(true);started=loading=inGame=pause=false;mouseTrack=hudHidden=false;opener=null;
+  send({op:'stop'});sound.end();state=ship=hand=null;
++ if(scene?.packet)scene.reset();
+  $('game').hidden=true;$('loading').hidden=true;$('menu').hidden=false;$('loss').hidden=true;
+  syncPanels();recentFrame=0;if(reset)hint();
+ }
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -74,4 +74,9 @@
+   this.grapnels?.reset();this.salvos?.reset();this.wreckage?.reset();this.slipstream?.reset();
++  if(this.packet){
++   this.home=this.s=this.hand=null;this.market.visible=this.cabin.visible=false;
++   // No next draw on the menu to release render items or the last bound attributes.
++   this.r.renderLists.dispose();this.r.resetState();
++  }
+   if(this.weather)this.weather.visible=false;
+   this.az=88;this.el=30;this.zoom=72;this.drag=false;this.post.step=0;this.lastRoom=-1;this.lastVessel=0;this.lastTrack=false;this.post.flow.reset();this.packet=null;
+   for(const c of this.fleet.values())c.dispose();this.fleet.clear();for(const c of this.people.values())c.removeFromParent();this.people.clear();clearLiveryCache();this.fx?.reset();this.system?.clear();

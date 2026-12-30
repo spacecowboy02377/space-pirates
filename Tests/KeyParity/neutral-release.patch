@@ -1,0 +1,11 @@
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -30,7 +30,7 @@
+             if(s.leader!=0&&s.order!=0&&Helm(h,s)&&(o.op=="move"||o.op=="course"||o.op=="brake"))return false;
+             if(o.op=="move"){
+                 // Board + steer may arrive before the next step. Reserve the landing before moving.
+-                if(!h.bot&&!Walking(h)&&h.footing!=Footing(h))StandClear(h,Clamp(o.x,-1,1),Clamp(o.z,-1,1));
++                if((o.x!=0||o.z!=0)&&!h.bot&&!Walking(h)&&h.footing!=Footing(h))StandClear(h,Clamp(o.x,-1,1),Clamp(o.z,-1,1));
+                 h.axes=new V(Clamp(o.x,-1,1),Clamp(o.y,-1,1),Clamp(o.z,-1,1));h.until=frame+12;
+                 if(h.axes.Length()>.01f){StopJob(h);h.walk=0;if(Helm(h,s))s.nav=0;}return true;
+             }

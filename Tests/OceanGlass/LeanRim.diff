@@ -1,0 +1,14 @@
+--- a/Playtest/src/orrery.js
++++ b/Playtest/src/orrery.js
+@@ -16,6 +16,11 @@
+  gl_FragColor=vec4(band*rim*1.72,1.);
+  #include <tonemapping_fragment>
+  #include <colorspace_fragment>
++ #ifdef TONE_MAPPING
++ // Direct canvas adds already encoded colours. Limit daylight excess only over the globe.
++ // At the Earth tangent, dot(Nhaze,V) = sqrt(1 - (965/992)^2) = .23172.
++ gl_FragColor.rgb*=1.-vec3(.49,.52,.655)*smoothstep(0.,.30,l)*smoothstep(.232,.28,d);
++ #endif
+  }`;
+  return new T.Mesh(new T.SphereGeometry(radius,144,88),new T.ShaderMaterial({vertexShader:vs,fragmentShader:fs,transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{sun:{value:light}}}));
+ }

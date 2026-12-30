@@ -1,0 +1,49 @@
+// CPU projection of the real OrbitalStage walk branch and actor placement.
+// The stand-in pivot is orthonormal like a Unity Transform, including on a foreign deck.
+using Solar;
+using Vector3=Solar.V;
+using static System.MathF;
+using static Solar.Orbit;
+
+static class WalkLens {
+    const float Deg2Rad=PI/180, Height=768, Width=1366;
+    sealed class Pivot(Ship s) {
+        public V up=s.Up(),right=s.Right(),forward=V.Cross(s.Right(),s.Up()),position=s.p;
+        public V TransformPoint(V v)=>position+right*v.x+up*v.y+forward*v.z;
+        public Pivot transform=>this;
+    }
+    /*DUEL*/
+    // Observe the actual occupied layer and hatch prompt on either side of release.
+    public static object Cabin(World w,Hand p,Ship ship){
+        if(p.room!=Room.Cabin)return null;
+        var prompt=w.Nearby(p,ship);
+        var gap=w.people.Where(q=>q!=p&&q.hp>0&&!q.exiled&&World.On(q)==World.On(p)&&World.Layer(q)==World.Layer(p))
+            .Min(q=>(float?)new V(q.x-p.x,0,q.z-p.z).Length());
+        return new {gap,touch=prompt.type.ToString(),prompt.slot};
+    }
+    public static object Measure(World w,Hand p,Readout r){
+        if(p.room is not (Room.Cabin or Room.Market or Room.Deck or Room.Boarding or Room.Underbelly))return null;
+        var s=w.Find(World.On(p));var ship=new Pivot(s);var market=ship;var cabin=ship;
+        var up=ship.up;V position,at;
+        /*WALK*/
+        V Actor(Hand p){
+            bool port=p.room==Room.Market,inside=p.room==Room.Cabin;
+            /*LOCAL*/
+            return pivot.TransformPoint(local);
+        }
+        var me=Actor(p);var other=w.Player(r.foe);
+        if(!belly&&p.room!=Room.Market&&other!=null&&World.On(other)==s.id&&World.Layer(other)==World.Layer(p)&&other.hp>0)
+            DuelFrame(ref at,ref position,up,me,Actor(other),r.tab!=0,Width/Height);
+        if(position.Length()<993)throw new Exception("Unexpected globe clamp");
+        // LookRotation(forward, upwards): +X = upwards × forward. DOM pixel y increases down.
+        var f=(at-position).Unit();var right=V.Cross(up,f).Unit();var vertical=V.Cross(f,right);
+        float focal=Height/(2*Tan(28*Deg2Rad));
+        (float x,float y) Pixel(V pos){
+            var d=pos-position;float depth=V.Dot(f,d);if(depth<=0)throw new Exception("Behind camera");
+            return (V.Dot(right,d)*focal/depth,-V.Dot(vertical,d)*focal/depth);
+        }
+        var refPoint=pivot.TransformPoint(new V(0,belly?-5:p.room is Room.Deck or Room.Boarding?2.1f:0,p.aboard==0?0:4));
+        var a=Pixel(me);var b=Pixel(refPoint);
+        return new {x=a.x-b.x,y=a.y-b.y};
+    }
+}

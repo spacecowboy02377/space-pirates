@@ -1,0 +1,5 @@
+# Flight-03 ↔ Flight-04
+
+Run `python -B Tests/CrossPlay/run.py --strict --out Evidence/VersionGate/CrossPlay` from the project root. `--strict` requires mixed-build warnings, an explicit v4 Hello, and no Flight-04 host allocation, Welcome or snapshot for a legacy guest. With no `--out`, results default to `Evidence/CrossPlay/results.json`.
+
+Offline .NET 8, cleared feeds, disposable `--saves` and `--artifacts-path`. The test loads the original managed game assembly from the checksum-pinned Flight-03 milestone, not the app entry point. Both versions use their own `Wire`, `GameSession` and client `Direct`. Only listener creation uses the Flotilla loopback fixture pattern. No gameplay packets: move stamping and a nonzero cooldown sample are checked locally. Null reservation fields mean unmeasured on Flight-03. For a v4 guest on an old host, `Seats` is sampled at the warning before the host processes the automatic disconnect. The test requires that disconnect before any explicit lobby cleanup. The old host can still leave an AI ship. The historical version-only control is superseded by the real v4 build.

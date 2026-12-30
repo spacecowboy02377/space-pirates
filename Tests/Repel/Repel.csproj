@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseAppHost>false</UseAppHost>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <NuGetAudit>false</NuGetAudit>
+    <Suite Condition="'$(Suite)'==''">Repel</Suite>
+    <Snapshot Condition="'$(Snapshot)'==''">frozen</Snapshot>
+    <Lane Condition="'$(Lane)'==''">frozen</Lane>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="obj/$(Lane)/Simulation/*.cs" />
+    <Compile Include="obj/$(Snapshot)/Session/*.cs" Condition="'$(Suite)'!='SimulationTests'" />
+    <Compile Include="*.cs" Condition="'$(Suite)'=='Repel'" />
+    <Compile Include="ConsoleOutput.cs;obj/$(Snapshot)/$(Suite)/*.cs" Condition="'$(Suite)'!='Repel'" />
+  </ItemGroup>
+</Project>

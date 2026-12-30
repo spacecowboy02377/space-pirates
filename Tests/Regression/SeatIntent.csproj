@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Races implements an optional partial method: explicitly require both files. -->
+    <Compile Include="../SeatIntent/Probe.cs;../SeatIntent/Races.cs" />
+    <Compile Include="../../Unity/Assets/Scripts/Simulation/*.cs" />
+    <Compile Include="../../Unity/Assets/Scripts/Session/*.cs" Exclude="../../Unity/Assets/Scripts/Session/Direct.cs" />
+  </ItemGroup>
+</Project>

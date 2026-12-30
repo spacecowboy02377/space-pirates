@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseAppHost>false</UseAppHost>
+    <EnableDefaultCompileItems Condition="'$(Adjacent)'=='true'">false</EnableDefaultCompileItems>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)NuGet.Config</RestoreConfigFile>
+    <Refs>../../Tests/UnityCompile/References/HDRP/bin/Release/netstandard2.1</Refs>
+    <UnityManaged Condition="'$(UnityManaged)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- No native Unity calls. The same pure Berth.Read and Gate are compiled in both modes. -->
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(UnityManaged)/UnityEngine/UnityEngine.CoreModule.dll" />
+    <Reference Include="$(Refs)/Unity.RenderPipelines.*.dll" />
+    <Compile Include="$(Work)/Client/Berth.cs;$(Work)/Rendering/Finish.cs" />
+    <Compile Include="$(Work)/checks/*.cs" Condition="'$(Adjacent)'=='true'" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Player)'!=''">
+    <Reference Include="SolarCutthroats" HintPath="$(Player)" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Player)'==''">
+    <Compile Include="$(Work)/Simulation/*.cs;$(Work)/Session/*.cs;$(Work)/Bridge.cs" />
+  </ItemGroup>
+</Project>

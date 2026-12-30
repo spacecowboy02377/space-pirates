@@ -1,0 +1,282 @@
+<!doctype html>
+<!-- Built by Tools/RescueCard from local Flight Test frames. -->
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Damage control · Solar Cutthroats</title>
+<style>
+:root {
+  color-scheme:dark;
+  --sea:#081824;--recess:#05121c;--text:#e0e9ea;--paper:#fff5e2;--muted:#b1c7d0;
+  --brass:#f5cb8e;--ice:#7aede3;--hot:#ffab90;--rule:#395663;
+  --sans:'Segoe UI',Calibri,'Helvetica Neue',Arial,sans-serif;
+  --display:Georgia,'Times New Roman',serif;--code:Consolas,'Liberation Mono',monospace;
+  --gap:clamp(16px,2.05vw,28px);--pad:clamp(18px,4vw,50px);
+}
+* {box-sizing:border-box}
+body,article,figure,p,h1,h2,h3,ol,li,header,footer {margin:0;padding:0}
+body {background:var(--recess);color:var(--text);font:clamp(17px,1.34vw,19px)/1.4 var(--sans);font-variant-numeric:tabular-nums}
+main {max-width:1240px;margin:auto;background:var(--sea)}
+article {padding:0 var(--pad) calc(var(--gap) * 1.35)}
+img {display:block;width:100%;height:auto;background:#0a1722}
+svg {width:45px;height:45px;flex:none;color:var(--brass)}
+a {color:var(--muted);display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.32em}
+a:hover,a:focus {color:var(--ice);text-decoration-color:currentColor}
+a:focus-visible {outline:2px solid var(--ice);outline-offset:3px}
+section,article {scroll-margin-top:12px}
+strong,b {font-weight:700;color:var(--paper)}
+kbd {font:700 1em/1 var(--code);color:var(--brass);white-space:nowrap}
+h1,h2,h3 {text-wrap:balance}
+h1,h2 {font:normal clamp(31px,3vw,39px)/1.05 var(--display);color:var(--paper);letter-spacing:-.025em}
+h1,.case h2 {font-size:clamp(48px,5.3vw,72px);line-height:1.03}
+h3 {font:700 1.08em/1.2 var(--sans);margin-bottom:.26em;color:var(--paper)}
+p {text-wrap:pretty}
+.mast,.identity,nav,.head,.status,.section-title,.case-foot,.reading {display:flex;align-items:center}
+.mast,.head,.section-title,.case-foot {justify-content:space-between;gap:var(--gap)}
+.mast {border-bottom:1px solid var(--rule);padding-block:14px;min-height:68px}
+.identity {gap:12px;color:var(--brass);text-transform:uppercase;font:bold .86em/1.2 var(--sans);letter-spacing:.12em}
+nav {gap:var(--gap);font-size:.92em;font-weight:600}
+.folio,.mini,.index {font:700 .82em/1.18 var(--code);text-transform:uppercase;letter-spacing:.075em;color:var(--brass)}
+.folio {display:none}
+.head {padding:clamp(22px,2.6vw,34px) 0}
+.head p {max-width:46%;color:var(--muted)}
+.head strong {color:var(--ice)}
+.atlas,.rooms,.process,.night-grid,.pair,.gauges {display:grid;gap:var(--gap)}
+.atlas {grid-template-columns:2fr 1fr;gap:14px}
+.jets {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px;align-content:start}
+.jets figcaption {grid-column:1/-1}
+.status {align-items:baseline;gap:.62em;margin:.52em 0 .22em}
+.status strong {color:var(--hot);font-weight:700}
+.status span {font:700 .9em/1.2 var(--code);color:var(--paper);white-space:nowrap}
+.scar .status strong {color:var(--brass)}
+.atlas p,.rooms p,.step p,.gauges p {color:var(--muted)}
+.section-title {margin:calc(1.15 * var(--gap)) 0 calc(.6 * var(--gap));padding-top:calc(.66 * var(--gap));border-top:1px solid var(--rule)}
+.section-title .mini {text-align:right}
+.process {grid-template-columns:1fr 1fr;margin-top:calc(.7 * var(--gap))}
+.step {display:grid;grid-template-columns:35% 1fr;gap:16px;align-items:center}
+.step:first-child h3 {color:var(--hot)}
+.step:last-child h3,.reading strong,.good {color:var(--ice)}
+.rooms {grid-template-columns:repeat(3,1fr);gap:18px}
+.rooms h3 {margin:.52em 0 .24em}
+.rooms kbd {margin-right:.25em}
+.night-grid {grid-template-columns:1.04fr 1fr;gap:calc(1.5 * var(--gap))}
+.night-grid p+p {margin-top:.55em}
+.night-grid strong {color:var(--brass)}
+.reading {gap:.8em;margin-bottom:.45em}
+.reading img {width:min(43%,236px)}
+.forecast {display:flex;align-items:center;gap:6px;margin-bottom:.45em}
+.forecast img {width:calc(50% - 3px);max-width:262px}
+.reading strong {font:700 .94em/1.2 var(--code)}
+.case {border-top:10px solid var(--recess);padding-top:12px}
+.case .head {padding-bottom:calc(.8 * var(--gap))}
+.case h2 {font-size:clamp(42px,4.45vw,60px)}
+.case .head p {max-width:41%}
+.log {list-style:none}
+.log figure {display:grid;grid-template-columns:54% 1fr;gap:var(--gap);align-items:center;padding:calc(.72 * var(--gap)) 0;border-top:1px solid var(--rule)}
+.pair {grid-template-columns:1.21fr 1fr;gap:10px;align-items:center}
+.hud {display:grid;gap:4px}
+.log h3 {font:normal clamp(25px,2.25vw,32px)/1.1 var(--display);letter-spacing:-.015em;margin-bottom:.35em}
+.index {font-size:.63em;margin-right:.6em;vertical-align:.14em;color:var(--ice)}
+.log strong {white-space:nowrap}
+.gauges {grid-template-columns:1fr 1fr;gap:calc(1.45 * var(--gap))}
+.gauges figure {display:grid;grid-template-columns:35% 1fr;gap:15px;align-items:center}
+.plates {display:flex;gap:4px}
+.plates img {width:calc(50% - 2px)}
+.gauges .example {display:block;width:min(100%,330px);margin:0 0 .65em}
+.case-foot {margin-top:var(--gap);padding-top:14px;border-top:1px solid var(--rule);color:var(--muted);font-size:.9em}
+.case-foot a {flex:none}
+@media screen and (max-width:1030px) {
+  .atlas {gap:10px}.jets {column-gap:8px}
+  .step,.gauges figure {gap:12px}.step {grid-template-columns:32% 1fr}
+  .log figure {grid-template-columns:52% 1fr}.pair {gap:6px}
+  .gauges figure {display:block}.plates {width:218px;margin-bottom:.65em}
+  .gauges .example {margin-bottom:.65em}
+}
+@media screen and (max-width:850px) {
+  .mast {gap:10px}.identity {letter-spacing:.075em;font-size:.81em;gap:8px}
+  .mast svg {width:39px;height:39px}.head {align-items:flex-start;flex-direction:column;gap:10px}
+  .head p,.case .head p {max-width:62ch}
+  .step {grid-template-columns:1fr}.step img {aspect-ratio:2.2;object-fit:cover;object-position:50% 52%}
+  .rooms,.atlas {gap:12px}.rooms h3 {font-size:1em}
+  .status {font-size:.97em;flex-wrap:wrap}.reading {align-items:flex-start;flex-direction:column;gap:8px}
+  .reading img {width:min(230px,100%)}
+  .log figure {grid-template-columns:40% 1fr;gap:20px}
+  .pair {grid-template-columns:1fr}
+  .hud {grid-template-columns:1fr;gap:3px}
+  .section-title {padding-top:15px;margin:20px 0 13px}
+}
+@media screen and (max-width:700px) {
+  .mast {align-items:flex-start;flex-direction:column;gap:0;padding:8px 0 1px}
+  nav {width:100%;justify-content:space-between;gap:10px;font-size:.9em}
+  .case .mast {flex-direction:row;align-items:center;padding:6px 0 8px}
+  .case .mast .mini {font-size:.75em;letter-spacing:.03em}
+  .case .mast .identity {max-width:174px}
+  .section-title .mini {display:none}
+  #rooms .section-title {display:block}
+  #rooms .mini {display:block;text-align:left;margin-top:8px;letter-spacing:.025em}
+  .atlas,.process,.rooms,.night-grid,.gauges,.log figure {grid-template-columns:1fr;gap:16px}
+  .atlas .scar,.rooms figure,.step {display:grid;grid-template-columns:36% 1fr;gap:13px;align-items:center}
+  .scar img,.rooms img {aspect-ratio:1.2;object-fit:cover}
+  .step img {aspect-ratio:1.12}
+  .status,.rooms h3 {margin-top:0}.jets .status {margin-top:.45em}
+  .status {font-size:1em}.status span {font-size:.85em}
+  .process {margin-top:16px}
+  .reading {flex-direction:row;align-items:center;gap:12px}.reading img {width:min(45%,202px)}
+  .log figure {padding:18px 0;gap:12px}
+  .pair {grid-template-columns:1.13fr 1fr;gap:5px}.pair>img {aspect-ratio:auto;object-fit:contain}
+  .log h3 {font-size:27px;margin-bottom:.22em}
+  .gauges figure {display:grid;grid-template-columns:35% 1fr}.plates {width:100%;margin:0}
+  .case-foot {flex-direction:column;align-items:flex-start;gap:2px}
+}
+@media screen and (max-width:480px) {
+  :root {--pad:16px}
+  .head {padding-block:19px}.head h1 {font-size:clamp(38px,11vw,48px)}
+  .case h2 {font-size:38px}.section-title h2 {font-size:29px}
+  .atlas .scar,.rooms figure,.step {grid-template-columns:33% 1fr;gap:12px}
+  .rooms figure:first-child img {object-position:41% 50%}
+  .scar img,.rooms img {aspect-ratio:.94}.rooms img {object-position:51% 50%}
+  .rooms figure:nth-child(2) img {object-position:64% 50%}
+  .jets .status {display:block}.jets .status span {display:block;margin-top:2px}
+  .status {display:block}.scar .status span {margin-left:.4em}
+  .jets {column-gap:5px}.jets img {aspect-ratio:1.67;object-fit:cover;object-position:62% 50%}
+  .step img {aspect-ratio:.9}.step h3 {font-size:1em}
+  .reading strong {font-size:.88em}
+  .gauges figure {display:block}.plates {width:190px;margin-bottom:12px}
+  .log figure {gap:10px}.log h3 {font-size:25px}
+  .case .mast .mini {text-align:right;max-width:9em}
+}
+@media screen and (max-width:370px) {
+  nav {font-size:.85em;gap:6px}.head h1 {font-size:36px}
+  .atlas .scar,.rooms figure,.step {grid-template-columns:30% 1fr;gap:10px}
+  .scar .status span {display:block;margin:2px 0 0}.log h3 {font-size:24px}
+}
+@page {size:portrait;margin:11mm}
+@media print {
+  :root {color-scheme:light;--sea:#fff;--recess:#fff;--text:#172833;--paper:#081e2a;--muted:#203643;--brass:#71400d;--ice:#005953;--hot:#902f18;--rule:#83959d;--gap:12px;--pad:0px}
+  body {font:12pt/1.24 Arial,'Helvetica Neue',sans-serif}
+  main {max-width:none}article {padding:0}nav,.case-foot a {display:none}
+  .mast {padding:0 0 5px;min-height:0}.identity,.folio,.mini,.index,.status span,.case-foot,.reading strong {font-size:12pt;letter-spacing:0}
+  .folio {display:block}.identity {gap:8px}.mast svg {width:28px;height:28px}
+  .head,.case .head {padding-block:9px 10px;gap:14px}
+  .head h1 {font-size:29pt}.head p {max-width:55%}.case .head p {max-width:49%}
+  .case h2 {font-size:24pt}
+  .section-title {padding-top:7px;margin:10px 0 7px}.section-title h2 {font-size:17pt}
+  .atlas,.jets,.rooms,.step,.pair,.gauges figure {gap:8px}.jets {row-gap:0}
+  .status,.rooms h3 {margin:5px 0 3px}.rooms h3,.step h3 {font-size:12pt}
+  .process {margin-top:7px}.step {grid-template-columns:28% 1fr}
+  .rooms img {height:76px;object-fit:cover}
+  .night-grid,.gauges {gap:18px}.night-grid p+p {margin-top:5px}
+  .forecast {margin-bottom:5px}
+  .reading {gap:8px;margin-bottom:5px}.reading img {width:45%}
+  .case {break-before:page;border:0;padding:0}.log figure,.gauges,.rooms,.step,.atlas,.night-grid {break-inside:avoid}
+  .log figure {grid-template-columns:51% 1fr;padding:9px 0}
+  .pair {grid-template-columns:1fr 1fr;gap:5px}.hud {gap:2px}
+  .log h3 {font-size:15pt;margin-bottom:4px}.log .index {vertical-align:1px;margin-right:7px}
+  .gauges figure {display:block}.plates {width:145px;margin-bottom:6px}.gauges .example {width:285px;margin-bottom:6px}
+  .case-foot {padding-top:8px;margin-top:10px}.case-foot p {width:100%}
+  p {text-wrap:wrap}h1,h2,h3 {text-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<main>
+<article id="diagnosis" aria-labelledby="title">
+  <header class="mast">
+    <div class="identity">{{symbol:mark}}Solar Cutthroats</div>
+    <nav aria-label="On this sheet"><a href="#rooms">Rooms</a><a href="#night">Night side</a><a href="#case">Worked repair</a></nav>
+    <span class="folio">A / Field signs</span>
+  </header>
+  <div class="head">
+    <h1 id="title">Damage control</h1>
+    <p>Press <kbd>H</kbd> for Repairs. Fix <strong>Air leaks</strong> before <b>Outer skin</b>. You lose the ship if reserve air or structure hits zero.</p>
+  </div>
+  <section class="atlas" aria-label="Spot the difference between a leak and a scar">
+    <figure class="jets">
+      <div>{{image:jet|A long stream of frost issues from the broken amber ring above a purple port.}}
+        <div class="status"><strong>Open breach</strong><span>99 kPa</span></div></div>
+      <div>{{image:weak|The same rupture at lower pressure: the white plume stops much closer to the hull.}}
+        <div class="status"><strong>Still open</strong><span>43 kPa</span></div></div>
+      <figcaption><p>The jet shortens as <b>pressure</b> falls. At zero kPa even an open hole goes quiet. Check <kbd>H</kbd> before moving on.</p></figcaption>
+    </figure>
+    <figure class="scar">
+      {{image:scar|Short amber stitches cross a dark split just above a purple port light.}}
+      <figcaption><div class="status"><strong>Outer skin</strong><span>Sealed</span></div><p>Amber stitches mean the leak is sealed but plating is missing.</p></figcaption>
+    </figure>
+  </section>
+  <section aria-labelledby="leave">
+    <div class="section-title"><h2 id="leave">When can I leave?</h2><span class="mini">Placement starts on arrival</span></div>
+    <p>Choose a wound in <kbd>H</kbd> or press <kbd>R</kbd> to walk to the first free job. Release movement keys. At the wound, use <kbd>E</kbd> if you see <b>Patch</b>.</p>
+    <div class="process">
+      <figure class="step">{{image:deploy|A tool clamps to the cabin wall while air and debris still rush towards it.}}
+        <figcaption><h3>Placing · 3 s</h3><p>Hold still while the tool locks on. Moving or changing rooms cancels placement.</p></figcaption>
+      </figure>
+      <figure class="step">{{image:weave|A robot welds a glowing honeycomb over the hole. Vapour is still moving.}}
+        <figcaption><h3>Filling · 15 s</h3><p>Leave on <b>Hands free</b>. A honeycomb grows as the robot welds. A leak keeps venting until it finishes.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="rooms" aria-labelledby="where">
+    <div class="section-title"><h2 id="where">Choose your side</h2><span class="mini">Choose a room, then select the wound</span></div>
+    <div class="rooms">
+      <figure>{{image:cabin|Lower-deck grating between two rows of cannons.}}
+        <figcaption><h3><kbd>2</kbd> Lower deck · cabin</h3><p>Seal leaks without using suit air. Only a crawlway lets you seal the keel here. Plating stays damaged.</p></figcaption>
+      </figure>
+      <figure>{{image:deck|Top-deck compass hatch and a robot working beside the rail.}}
+        <figcaption><h3><kbd>3</kbd> Top deck · EVA</h3><p>Patch bow, hull or stern to seal and restore plating in one job. Fix curtains and drive here too.</p></figcaption>
+      </figure>
+      <figure>{{image:keel|A suited hand at the faint centre seam on the dark underside of the ship.}}
+        <figcaption><h3><kbd>6</kbd> Keel · EVA</h3><p>Seal and plate the keel in one pass here. Even with a crawlway, keel plating needs EVA.</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="night" aria-labelledby="dark">
+    <div class="section-title"><h2 id="dark">Night-side triage</h2><span class="mini">Read the panel, not the glow</span></div>
+    <div class="night-grid">
+      <div>
+        <div class="forecast">{{image:deadline|Reserve 118s · Seal Hull −24 · cabin.}}{{image:holds|Reserve holds · Hull robot 15s · hands free.}}</div>
+        <p><strong>Can’t see the split?</strong> Use <kbd>H</kbd>. All leaks drain equally. Skip <b>Crew en route</b>, <b>Placing</b> and <b>Filling</b>. Pick a free leak you can reach in time.</p>
+        <p><strong>Reserve 118s</strong> predicts time to empty. <b>Reserve holds</b> means active robots can seal in time. Placement doesn’t count yet. <b>Too late</b>? This seal won’t beat the clock. Dock if possible.</p>
+      </div>
+      <div>
+        <div class="reading">{{image:tank|EVA tank reads 0.0 s.}}<strong>Empty suit: HP falls</strong></div>
+        <p>The basic <b>30 s</b> tank drains on the top deck, under the keel and while boarding. <b>EVA OK</b> allows for the walk, 3 s to place and 2 s to return, not the robot’s 15 s.</p>
+        <p>Press <kbd>2</kbd> to refill below before zero. A full refill takes about 3 s. Boarding? <kbd>B</kbd> brings you home. Ship air won’t protect an empty suit.</p>
+      </div>
+    </div>
+  </section>
+</article>
+<article class="case" id="case" aria-labelledby="hit">
+  <header class="mast">
+    <div class="identity">{{symbol:mark}}Solar Cutthroats</div>
+    <span class="mini">B / Worked repair</span>
+  </header>
+  <div class="head">
+    <h2 id="hit">One hit, two repairs</h2>
+    <p>Keelwing lands one cannon hit on <b>Secondhand Ghost</b>. Repair watch: <b>Standby</b>. Follow the same wound through five frames.</p>
+  </div>
+  <ol class="log" aria-label="Five frames from a single repair">
+    <li><figure>{{frame:1}}<figcaption><h3><span class="index">01</span>Find the leak</h3><p><strong>Hull −24</strong> leaves 76% structure. Air: 99%. Pressure: 97 kPa. On the lower deck press <kbd>R</kbd>, then hold still for 3 s on arrival.</p></figcaption></figure></li>
+    <li><figure>{{frame:2}}<figcaption><h3><span class="index">02</span>Leave on “Hands free”</h3><p>The captain presses <kbd>1</kbd> for the helm. Pressure falls from <strong>91 to 68 kPa</strong> as the robot works. The leak is assigned. Don’t send another hand.</p></figcaption></figure></li>
+    <li><figure>{{frame:3}}<figcaption><h3><span class="index">03</span>Spot the change</h3><p>Same <strong>Hull −24</strong>, now <b>Outer skin</b>. Pressure is rising again: <strong>69 kPa</strong>. The leak stopped but structure is still 76%.</p></figcaption></figure></li>
+    <li><figure>{{frame:4}}<figcaption><h3><span class="index">04</span>Replace the plate</h3><p>At <strong>100 kPa</strong> the hull still needs plating. Press <kbd>3</kbd> for the top deck. Select the skin in <kbd>H</kbd> and hold still for another 3 s.</p></figcaption></figure></li>
+    <li><figure>{{frame:5}}<figcaption><h3><span class="index">05</span>Check below</h3><p>On <b>Hands free</b>, press <kbd>2</kbd>. The robot finishes: <b>No damage reported</b>. Structure is <strong>100%</strong>. Air is still <strong>83%</strong>.</p></figcaption></figure></li>
+  </ol>
+  <section aria-labelledby="gauges">
+    <div class="section-title"><h2 id="gauges">Read the gauges</h2><span class="mini">What comes back?</span></div>
+    <div class="gauges">
+      <figure>
+        <div class="plates">{{image:seal|Two bright bars on the hexagonal cabin seal.}}{{image:full|All eight pressure bars lit on the same seal.}}</div>
+        <figcaption><p><strong>Cabin pressure · kPa</strong><br>Two bars lit, then eight. The cabin seal shows pressure climbing after the last leak closes. Below 20% reserve, pressure tops out below 100 kPa.</p></figcaption>
+      </figure>
+      <div><div class="example">{{image:baseline|Healthy reference from the Guide: Structure 100%; Air / pressure 100% / 100 kPa.}}</div>
+        <p><strong>Ship reserve · %</strong><br>Here the ship is full. Air % shows stored gas. Dock to replenish it. Within 99 m of Anchorage, clear of combat and boarding, the captain can dock with <kbd>O</kbd>.</p>
+      </div>
+    </div>
+  </section>
+  <footer class="case-foot"><p><b>82% or 83%?</b> Repairs rounds reserve down. The ship gauge rounds up. Both read the same tank.</p><a href="#diagnosis">Back to field signs ↑</a></footer>
+</article>
+</main>
+</body>
+</html>

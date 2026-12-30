@@ -1,0 +1,23 @@
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -26,7 +26,7 @@
+  m.customProgramCacheKey=()=> 'perforated-cloth-v3';return m;
+ }
+ class Damage {
+- constructor(root,sections){this.root=root;this.mesh=[[],[]];this.rest=[[],[]];this.holes=[[],[]];this.inverse=new T.Matrix4();this.clones=[];this.rev='';this.anchor=new Map();
++ constructor(root,sections){this.root=root;this.banks=sections.slice(5,7);this.mesh=[[],[]];this.rest=[[],[]];this.holes=[[],[]];this.inverse=new T.Matrix4();this.clones=[];this.rev='';this.anchor=new Map();
+   for(let j=0;j<2;j++){
+    let cut=this.holes[j];for(let i=0;i<8;i++)cut.push(new T.Vector4(0,0,0,0));
+    const shared=new Map();function sheet(m){if(!shared.has(m))shared.set(m,perforate(m,cut));return shared.get(m);}
+@@ -38,7 +38,10 @@
+  }
+  update(world,id){
+   if(this.clones.length===0)return;
+-  this.root.updateMatrixWorld();this.inverse.copy(this.root.matrixWorld).invert();
++  // Scars need the posed sail pivots and the vessel inverse, not a second
++  // walk of every hull mesh, crew member and repair drone before rendering.
++  for(const bank of this.banks)bank?.updateWorldMatrix(true,false);
++  this.inverse.copy(this.root.matrixWorld).invert();
+   const hits=world.holes.filter(q=>q.ship===id&&q.zone>=5);const next=hits.map(b=>b.id).join(',');if(this.rev===next)return;this.rev=next;
+   this.anchor.clear();for(const row of this.holes)for(const v of row)v.w=0;const cursor=[0,0];
+   for(const b of hits){const i=b.zone-5;if(cursor[i]>=8)continue;let p=pointOnCloth(this.rest[i],b.at);this.anchor.set(b.id,p);this.holes[i][cursor[i]++].set(p.x,p.y,p.z,.86+.044*b.loss);}

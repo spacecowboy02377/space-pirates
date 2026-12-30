@@ -1,0 +1,57 @@
+# AirWindow | 04.4 oxygen advice, private test only
+
+[Start here: first-watch screenshot sheet](../../Evidence/AirWindow/candidate/first-watch.png) · [Verified results](../../Evidence/AirWindow/verified.json) · [Unapplied patch](air.patch)
+
+**Press 2 to go below.** On a boarding party that keeps you aboard the rival. B withdraws you home and can end surrender terms if you are the last boarder. At the keel, leaving before the robot starts cancels your placement. Once it starts, go below: the robot works for 15 seconds without you.
+
+## What the player actually sees
+
+At frame 906, the stock game ordered “hold still” and “2 refill now” at once. The suit was empty, HP had dropped from 240 to 234.8 and the tool still had 1.6 s to go. H also said “Hold 2s”. The candidate gives one immediate exit in the alarm, explains the cancellation cost below it and keeps the progress meter. H describes an unsafe placement as “Placing” rather than ordering a hold. No new permanent widgets or bindings.
+
+| Situation | Unmodified 04.4 | Same state with proposed advice |
+|---|---|---|
+| Empty tank during deployment | [Hold vs refill](../../Evidence/AirWindow/candidate/800-old-dry-hurt.png) | [2 below now](../../Evidence/AirWindow/candidate/800-dry-hurt.png) · [after 2](../../Evidence/AirWindow/candidate/800-dry-return.png) |
+| H, scrolled to the current job | [Hold 2s](../../Evidence/AirWindow/candidate/800-old-dry-panel-job.png) | [Placing 2s](../../Evidence/AirWindow/candidate/800-dry-panel-job.png) · [with roster](../../Evidence/AirWindow/combined/800-dry-panel-job.png) |
+| Keel socket, 5.5 s left | [General clearance](../../Evidence/AirWindow/candidate/800-old-keel-offer.png) | [2.5 s after placement](../../Evidence/AirWindow/candidate/800-keel-offer.png) · [stable forecast while holding](../../Evidence/AirWindow/candidate/800-keel-hold.png) |
+| Robot starts | [Repeated refill and hands-free text](../../Evidence/AirWindow/candidate/800-old-keel-free.png) | [Return cue and robot clock](../../Evidence/AirWindow/candidate/800-keel-free.png) · [below](../../Evidence/AirWindow/candidate/800-keel-below.png) |
+| Boarding at zero | [Withdrawal only in advice](../../Evidence/AirWindow/candidate/1280-old-board-dry.png) | [Both exits and opponent](../../Evidence/AirWindow/candidate/1280-board-dry.png) · [2 stays aboard](../../Evidence/AirWindow/candidate/800-board-below.png) |
+| Live surrender | [No suit advice](../../Evidence/AirWindow/candidate/800-old-board-terms.png) | [Keep the decision clock and local exit](../../Evidence/AirWindow/candidate/800-board-terms.png) |
+| Rival cabin at 0 kPa, home gauges at 100 | [Unexplained critical bell](../../Evidence/AirWindow/candidate/800-old-foreign-below.png) | [Low pressure here](../../Evidence/AirWindow/candidate/800-foreign-below.png) · [reserve only](../../Evidence/AirWindow/candidate/800-foreign-gas.png) · [inverse: leak at home](../../Evidence/AirWindow/candidate/800-home-low-abroad.png) |
+
+The upper-left gauges describe **your** ship. Below deck the pressure dial, refill and bell follow the occupied hull. The rival-cabin warning names only the danger, not the opponent's gas quantity. At 0 kPa with gas remaining the suit still refills. That does not protect you from a rival in the cabin.
+
+## Rules and thresholds
+
+- `Simulation/Fleet.cs:55–56`, `Damage.cs:86–119`: Deck, Underbelly and Boarding consume one air tick per 30 Hz step. Stock capacity is 30 s, plus 5 s per kit level. The last positive tick protects the player. At tick 900 the stock suit is empty; damage starts at 901 at 26 HP/s. Below deck with reserve, each step adds 10 suit ticks up to capacity, without restoring HP. An empty stock suit takes 90 steps to refill. No change to any of these rules.
+- **Placement:** The personal projection subtracts travel and placement, never autonomous work. Before starting, show the numeric forecast only at a service point where placement can start now. E can select a breach within 1.7 m, but actual placement starts strictly inside 1.1 m. A 1.5 m test first walked two ticks. During placement subtract the actual `install - frame` from the remaining tank ticks. A 5.5 s start predicts 2.5 s on every one of the 90 placement ticks. A remote mate got 2.4 s at handoff, including the already elapsed snapshot interval. [Guest](../../Evidence/AirWindow/candidate/800-guest-hold.png) · [short walk](../../Evidence/AirWindow/candidate/800-walk-short.png).
+- **Return margin:** The existing 2 s cushion is advice, not a minimum enforced by the game. At a ready socket, [149 ticks](../../Evidence/AirWindow/candidate/800-edge-149.png) recommends refill; [150 ticks](../../Evidence/AirWindow/candidate/800-edge-150.png) clears placement with 2.0 s left. A 90-tick start can still hand off at zero HP loss if you immediately switch inside. A start with 89 ticks incurs a dry tick. The projected budget uses integer ticks, displayed down to hundredths without rounding up (151 and 152 ticks give 2.03 and 2.06 s). Forecasts appear only for a tight window, up to 4 seconds remaining at handoff. A [fresh tank](../../Evidence/AirWindow/candidate/800-high-offer.png) gets the old display. Cabin seals and an equipped crawlway need no EVA budget.
+- **Ship clock:** `Triage.ReserveTicks` accounts for already autonomous robots. Each open leak consumes 0.83 reserve points/s before the seal step. The ship must outlast approach, placement and 450 robot ticks. A [540-tick tie](../../Evidence/AirWindow/candidate/800-pressure-tie.png) lost on tick 3615; [one more tick](../../Evidence/AirWindow/candidate/800-pressure-win.png) survived. Both reserve labels read 18 s because they show whole seconds, but the decision uses ticks. A refill saves suit air, not the ship. The compressor rebuilds pressure only, limited by `min(100, 5 × reserve)`; [a sealed, depleted reserve](../../Evidence/AirWindow/candidate/800-pressure-cap.png) still needs docking. A [split hull](../../Evidence/AirWindow/candidate/800-split.png) or [air loss](../../Evidence/AirWindow/candidate/800-pressure-lost.png) takes precedence over repair and refill advice.
+- **Alarm priority:** The existing suit bar turns red below 8 s. The external bell checks personal air only: caution at ≤7 s, critical at ≤3 s. The low-time alarm floors to tenths, uses `<0.1 s` on the final two positive ticks and `0 s` only when empty. The stock gauge still rounds to nearest, so it can read 5.0 s at 149 ticks. The exact decision never uses the label. Inside, pressure ≤12 kPa **or** reserve ≤10% is critical; ≤28 kPa or ≤20% is caution; otherwise a leak is level 1. Docked, lost and zero-HP cases silence the periodic bell. These are existing levels, not new sounds. [Measured levels](../../Evidence/AirWindow/candidate/levels.json).
+- **Competing cues:** The low-air line retains [hostile-boarder context](../../Evidence/AirWindow/candidate/800-intruder.png), home leak deadline, [terms held by a mate](../../Evidence/AirWindow/candidate/800-terms-hold.png) and [defender terms](../../Evidence/AirWindow/candidate/800-defending.png). Safe active jobs keep the placement clock rather than ordering an early abort. After launch the player can leave, but the seal is not immediate. [Gun](../../Evidence/AirWindow/candidate/800-gun.png) and [watch](../../Evidence/AirWindow/candidate/800-watch.png) retain protected-station sights even with less than one second in the suit.
+
+## Integration and evidence
+
+Use **one** diff, not both. [air.patch](air.patch) targets the untouched 04.4 Session files. If the separate `Evidence/RepairRoster/roster.patch` is applied first, use [air-after-roster.patch](../../Evidence/AirWindow/combined/air-after-roster.patch) instead. Only the context around one H status predicate differs: `b.worker==H.id&&!r.leaveJob`. Roster assignment, titles, keys and timings stay intact. The flag is internal, not a packet field. All gameplay, aim, renderer, sound, save and networking code stays untouched.
+
+- [Control](../../Evidence/AirWindow/baseline/probe.log) failed 132 of 152 *new presentation assertions*, including 90 samples of one missing budget, not 132 separate defects. [Candidate](../../Evidence/AirWindow/candidate/probe.log), [working-tree copy](../../Evidence/AirWindow/working/probe.log) and [roster combination](../../Evidence/AirWindow/combined/probe.log) each passed 152/152 plus RepairRoute, Triage, Session/DeckChecks, FirstWatch, BridgeDeck and GunDirector. One raw working-tree input, `Client/OrbitalStage.cs`, differed from staging; the extracted camera code, compiled inputs, packets and managed results matched. The tested build was the frozen 04.4 input, never a rebuilt browser bundle.
+- Each candidate used 84 paired C# packets with identical worlds and all command, opponent, targeting, aim and non-oxygen fields unchanged. Only warning, advice, the inert H triage row and the single dry H verb could differ. `Probe.cs` uses real sessions, orders, hits and ticks, First Watch on, manual repairs, controlled rival placement and a separate in-memory host/guest. The fixture uses invented hands; no user session, save or player profile.
+- [Chrome report](../../Evidence/AirWindow/candidate/browser.json) · [combined](../../Evidence/AirWindow/combined/browser.json): per comparison 193 renders, 64 PNGs and 67 manifest-verified local Flight files. Both 800×500 and 1280×720 passed bounds, unclipped critical text and control hit checks. Trusted inputs covered B, 2, F, H, Shift+Tab, Enter, R, E down/release, Cabin click, gun trim, Space and Backspace. A real offline Chrome/WebGL2 page used the shipped renderer with a replay socket; transmitted input was asserted separately from C# execution. No live bridge, native player, human playtester or listening test. The shipped Flight danger function and the extracted `Soundings.Danger` agreed on 22 boundary fixtures and all 84 samples.
+- [Managed fit](../../Evidence/AirWindow/candidate/audit.json): actual `CanvasHud` and `TacticalDisplay` on NativeLayout's managed recording surface at 800×500, 1024×768, 1280×720 and 1920×1080. 336 paints, 324 cabin-button hits outside recovery, 872 label coverage checks and 13 cabin dial checks. One H label wrapped within its box; no estimated overflow. Font widths use Pillow and Windows fonts, not a claim about Unity rasterization.
+
+## Reproduce offline from the project root
+
+Use fresh names, since managed runs refuse to overwrite evidence. The two controls intentionally exit 1. Existing tools only: Python + Pillow, .NET 8 compiler/reference pack, Git Bash `patch`, Node, local Playwright Core and Chrome. No package restore, listener, Unity launch or edits to source. Temporary trees live exclusively under `Evidence/AirWindow`.
+
+```sh
+python -B Tests/AirWindow/run.py before
+python -B Tests/AirWindow/run.py after --patch
+node Tests/AirWindow/render.mjs after before
+python -B Tests/AirWindow/sheet.py after
+python -B Tests/AirWindow/run.py tree-copy --current --patch
+python -B Tests/AirWindow/run.py roster-control --roster
+python -B Tests/AirWindow/run.py roster-trial --roster --patch
+node Tests/AirWindow/render.mjs roster-trial roster-control
+python -B Tests/AirWindow/sheet.py roster-trial
+```
+
+`python -B Tests/AirWindow/verify.py` audits the **saved canonical** `baseline`, `candidate`, `working`, `roster-only` and `combined` directories, checks every packet and screenshot digest, and writes the compact comparison index `Evidence/AirWindow/verified.json`.

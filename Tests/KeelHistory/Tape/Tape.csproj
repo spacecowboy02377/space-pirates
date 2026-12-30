@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework>
+  <ImplicitUsings>enable</ImplicitUsings><UseAppHost>false</UseAppHost>
+  <RestoreSources>$(MSBuildProjectDirectory)</RestoreSources><NuGetAudit>false</NuGetAudit>
+  <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+ </PropertyGroup>
+ <ItemGroup>
+  <Compile Include="../frozen/Unity/Assets/Scripts/Simulation/*.cs" />
+  <Compile Include="../frozen/Unity/Assets/Scripts/Session/*.cs" Exclude="../frozen/Unity/Assets/Scripts/Session/Direct.cs" />
+ </ItemGroup>
+</Project>

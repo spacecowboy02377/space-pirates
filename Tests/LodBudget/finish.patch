@@ -1,0 +1,23 @@
+--- a/Playtest/src/assets.js
++++ b/Playtest/src/assets.js
+@@ -64,9 +64,18 @@
+  finish(mat,family,gltf=false){
+   const data=this.parts[family];if(!data)return;
+   const get=name=>{
+-   if(!gltf)return data[name];const key=name+'_glb';if(!data[key]){let m=data[name].clone();m.flipY=false;m.needsUpdate=true;data[key]=m;}return data[key];
++   const key=name+'_glb',t=data[name];
++   // One upload per Source: GLBs keep native V; repeat-wrapped fittings sample -V.
++   if(!data[key]){
++    t.flipY=false;data[key]=t.clone();t.repeat.y=-1;
++    for(const map of [t,data[key]]){map.updateMatrix();map.matrixAutoUpdate=false;}
++   }
++   return gltf?data[key]:t;
+   };
+-  if(!mat.map)mat.map=get('base');if(!mat.normalMap){mat.normalMap=get('normal');mat.normalScale.setScalar(family==='cloth'?.35:.62);}
++  if(!mat.map)mat.map=get('base');if(!mat.normalMap){
++   mat.normalMap=get('normal');mat.normalScale.setScalar(family==='cloth'?.35:.62);
++   if(!gltf)mat.normalScale.y*=-1; // -V also reverses the derivative bitangent on boxes/pipes.
++  }
+   if(!mat.roughnessMap){mat.roughnessMap=get('orm');mat.roughness=Math.min(1,Math.max(.4,mat.roughness*1.4));}
+   if(!mat.metalnessMap&&mat.metalness>.2){mat.metalnessMap=get('orm');}
+   if(!mat.aoMap){mat.aoMap=get('orm');mat.aoMapIntensity=.45;}

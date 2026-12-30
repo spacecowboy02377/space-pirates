@@ -1,0 +1,606 @@
+{
+  "planets": {
+    "Earth": {
+      "min_p01_p50_p99_max": [
+        0.0,
+        8.0,
+        56.0,
+        249.0,
+        255.0
+      ],
+      "mean": 75.8526,
+      "sigma": 69.57737,
+      "longitude_jump_over_interior": 0.1338
+    },
+    "Moon": {
+      "min_p01_p50_p99_max": [
+        49.0,
+        96.0,
+        170.0,
+        223.0,
+        255.0
+      ],
+      "mean": 165.80413,
+      "sigma": 28.50409,
+      "longitude_jump_over_interior": 0.3061,
+      "Crisium_and_Tycho": [
+        108.42,
+        209.74
+      ]
+    },
+    "Night": {
+      "min_p01_p50_p99_max": [
+        0.0,
+        0.0,
+        0.0,
+        66.0,
+        255.0
+      ],
+      "mean": 1.95622,
+      "sigma": 16.16561,
+      "longitude_jump_over_interior": 0.0,
+      "peak_near_city": {
+        "London": 255,
+        "Tokyo": 255,
+        "New York": 255,
+        "Sydney": 255,
+        "Cape Town": 255,
+        "Cairo": 255
+      },
+      "fraction_rgb_zero": 0.95264
+    },
+    "Clouds": {
+      "min_p01_p50_p99_max": [
+        0.0,
+        0.0,
+        37.0,
+        228.0,
+        255.0
+      ],
+      "mean": 63.58263,
+      "sigma": 69.00659,
+      "longitude_jump_over_interior": 0.4476,
+      "transparent_fraction": 0.25525,
+      "source_alignment_r": 0.993341
+    }
+  },
+  "sky": {
+    "linear_luminance": {
+      "min_p01_p50_p99_max": [
+        0.00142,
+        0.00145,
+        0.00169,
+        0.01953,
+        52858.21484
+      ],
+      "mean": 0.16892,
+      "sigma": 83.54784
+    },
+    "peak_channel": 54528.0,
+    "solar_centroid_deg_E_N": [
+      58.4952,
+      18.495
+    ],
+    "solar_solid_angle_integral_Y": 3.10314,
+    "solar_fraction_of_integrated_Y": 0.985705,
+    "solar_texels_over_400": 44,
+    "texels_above_1": 548,
+    "clipped_seam_ratio": 1.1439
+  },
+  "surfaces": {
+    "metal": {
+      "albedo": {
+        "min_p01_p50_p99_max": [
+          168.0,
+          174.0,
+          195.0,
+          212.0,
+          219.0
+        ],
+        "mean": 195.11247,
+        "sigma": 8.39636
+      },
+      "smoothness": {
+        "min_p01_p50_p99_max": [
+          106.0,
+          118.0,
+          163.0,
+          197.0,
+          209.0
+        ],
+        "mean": 161.90659,
+        "sigma": 16.66127
+      },
+      "AO": {
+        "min_p01_p50_p99_max": [
+          215.0,
+          222.0,
+          249.0,
+          251.0,
+          251.0
+        ],
+        "mean": 243.75504,
+        "sigma": 8.68474
+      },
+      "detail": {
+        "min_p01_p50_p99_max": [
+          169.0,
+          185.0,
+          225.0,
+          255.0,
+          255.0
+        ],
+        "mean": 225.33052,
+        "sigma": 18.57294
+      },
+      "metallic": 255,
+      "rms_slope_degrees": 8.4765,
+      "angle_p99": 22.844,
+      "max_unit_length_error": 0.005536,
+      "curl_sigma": 0.002305,
+      "xy_correlation_to_signed_albedo_gradient": [
+        0.94656,
+        0.98646
+      ],
+      "UV_jump_over_interior": {
+        "albedo": [
+          1.0111,
+          1.2452
+        ],
+        "normal": [
+          0.9795,
+          1.1489
+        ],
+        "mask": [
+          1.0258,
+          1.2324
+        ]
+      }
+    },
+    "gold": {
+      "albedo": {
+        "min_p01_p50_p99_max": [
+          189.0,
+          195.0,
+          212.0,
+          229.0,
+          235.0
+        ],
+        "mean": 211.97356,
+        "sigma": 7.94689
+      },
+      "smoothness": {
+        "min_p01_p50_p99_max": [
+          160.0,
+          173.0,
+          206.0,
+          235.0,
+          246.0
+        ],
+        "mean": 205.5977,
+        "sigma": 14.12682
+      },
+      "AO": {
+        "min_p01_p50_p99_max": [
+          226.0,
+          231.0,
+          249.0,
+          252.0,
+          252.0
+        ],
+        "mean": 245.62265,
+        "sigma": 6.44323
+      },
+      "detail": {
+        "min_p01_p50_p99_max": [
+          157.0,
+          174.0,
+          217.0,
+          255.0,
+          255.0
+        ],
+        "mean": 216.63903,
+        "sigma": 19.44772
+      },
+      "metallic": 255,
+      "rms_slope_degrees": 6.3934,
+      "angle_p99": 12.454,
+      "max_unit_length_error": 0.005289,
+      "curl_sigma": 0.002282,
+      "xy_correlation_to_signed_albedo_gradient": [
+        0.6588,
+        0.65939
+      ],
+      "UV_jump_over_interior": {
+        "albedo": [
+          1.0655,
+          1.031
+        ],
+        "normal": [
+          1.0805,
+          1.0283
+        ],
+        "mask": [
+          1.1256,
+          1.0084
+        ]
+      }
+    },
+    "wood": {
+      "albedo": {
+        "min_p01_p50_p99_max": [
+          137.0,
+          150.0,
+          187.0,
+          219.0,
+          229.0
+        ],
+        "mean": 186.11194,
+        "sigma": 15.47952
+      },
+      "smoothness": {
+        "min_p01_p50_p99_max": [
+          38.0,
+          54.0,
+          106.0,
+          140.0,
+          153.0
+        ],
+        "mean": 104.12282,
+        "sigma": 19.46363
+      },
+      "AO": {
+        "min_p01_p50_p99_max": [
+          187.0,
+          197.0,
+          245.0,
+          248.0,
+          248.0
+        ],
+        "mean": 236.63483,
+        "sigma": 14.56032
+      },
+      "detail": {
+        "min_p01_p50_p99_max": [
+          144.0,
+          164.0,
+          214.0,
+          255.0,
+          255.0
+        ],
+        "mean": 212.93664,
+        "sigma": 20.94626
+      },
+      "metallic": 0,
+      "rms_slope_degrees": 10.8698,
+      "angle_p99": 31.682,
+      "max_unit_length_error": 0.005907,
+      "curl_sigma": 0.002328,
+      "xy_correlation_to_signed_albedo_gradient": [
+        0.96037,
+        0.92391
+      ],
+      "UV_jump_over_interior": {
+        "albedo": [
+          1.0327,
+          1.1606
+        ],
+        "normal": [
+          0.9872,
+          1.134
+        ],
+        "mask": [
+          0.9996,
+          1.1435
+        ]
+      }
+    },
+    "cloth": {
+      "albedo": {
+        "min_p01_p50_p99_max": [
+          154.0,
+          164.0,
+          193.0,
+          222.0,
+          234.0
+        ],
+        "mean": 192.9944,
+        "sigma": 14.25928
+      },
+      "smoothness": {
+        "min_p01_p50_p99_max": [
+          11.0,
+          21.0,
+          61.0,
+          94.0,
+          107.0
+        ],
+        "mean": 59.46023,
+        "sigma": 18.15125
+      },
+      "AO": {
+        "min_p01_p50_p99_max": [
+          186.0,
+          191.0,
+          244.0,
+          247.0,
+          247.0
+        ],
+        "mean": 231.94684,
+        "sigma": 18.66579
+      },
+      "detail": {
+        "min_p01_p50_p99_max": [
+          145.0,
+          154.0,
+          211.0,
+          244.0,
+          254.0
+        ],
+        "mean": 205.85809,
+        "sigma": 24.47365
+      },
+      "metallic": 0,
+      "rms_slope_degrees": 17.4857,
+      "angle_p99": 30.815,
+      "max_unit_length_error": 0.005722,
+      "curl_sigma": 0.00244,
+      "xy_correlation_to_signed_albedo_gradient": [
+        0.91534,
+        0.91385
+      ],
+      "UV_jump_over_interior": {
+        "albedo": [
+          0.8697,
+          0.9293
+        ],
+        "normal": [
+          1.4545,
+          1.4781
+        ],
+        "mask": [
+          0.9147,
+          0.9545
+        ]
+      }
+    },
+    "glass": {
+      "albedo": {
+        "min_p01_p50_p99_max": [
+          214.0,
+          218.0,
+          224.0,
+          231.0,
+          233.0
+        ],
+        "mean": 223.97776,
+        "sigma": 3.27917
+      },
+      "smoothness": {
+        "min_p01_p50_p99_max": [
+          215.0,
+          221.0,
+          238.0,
+          250.0,
+          254.0
+        ],
+        "mean": 237.45852,
+        "sigma": 6.43774
+      },
+      "AO": {
+        "min_p01_p50_p99_max": [
+          243.0,
+          246.0,
+          253.0,
+          254.0,
+          254.0
+        ],
+        "mean": 252.00976,
+        "sigma": 2.32254
+      },
+      "detail": {
+        "min_p01_p50_p99_max": [
+          35.0,
+          45.0,
+          85.0,
+          131.0,
+          145.0
+        ],
+        "mean": 85.74513,
+        "sigma": 19.70315
+      },
+      "metallic": 0,
+      "rms_slope_degrees": 1.4429,
+      "angle_p99": 0.0,
+      "max_unit_length_error": 0.004373,
+      "curl_sigma": 0.002264,
+      "xy_correlation_to_signed_albedo_gradient": [
+        0.28049,
+        0.22499
+      ],
+      "UV_jump_over_interior": {
+        "albedo": [
+          1.0416,
+          0.9979
+        ],
+        "normal": [
+          1.0412,
+          0.9884
+        ],
+        "mask": [
+          1.1551,
+          1.1409
+        ]
+      }
+    },
+    "rock": {
+      "albedo": {
+        "min_p01_p50_p99_max": [
+          119.0,
+          133.0,
+          176.0,
+          215.0,
+          228.0
+        ],
+        "mean": 176.10552,
+        "sigma": 19.16417
+      },
+      "smoothness": {
+        "min_p01_p50_p99_max": [
+          11.0,
+          28.0,
+          77.0,
+          121.0,
+          136.0
+        ],
+        "mean": 76.27645,
+        "sigma": 21.514
+      },
+      "AO": {
+        "min_p01_p50_p99_max": [
+          151.0,
+          162.0,
+          238.0,
+          243.0,
+          243.0
+        ],
+        "mean": 224.92942,
+        "sigma": 23.59283
+      },
+      "detail": {
+        "min_p01_p50_p99_max": [
+          122.0,
+          143.0,
+          198.0,
+          242.0,
+          255.0
+        ],
+        "mean": 196.74104,
+        "sigma": 22.78741
+      },
+      "metallic": 0,
+      "rms_slope_degrees": 20.958,
+      "angle_p99": 51.426,
+      "max_unit_length_error": 0.006465,
+      "curl_sigma": 0.002559,
+      "xy_correlation_to_signed_albedo_gradient": [
+        0.88284,
+        0.88424
+      ],
+      "UV_jump_over_interior": {
+        "albedo": [
+          1.1633,
+          1.0337
+        ],
+        "normal": [
+          1.0439,
+          0.9867
+        ],
+        "mask": [
+          1.1817,
+          1.0156
+        ]
+      }
+    }
+  },
+  "files": {
+    "Earth.png": {
+      "bytes": 7906981,
+      "sha256": "88a0efed97e24733e41fe53a481866a9555886cf65d0ae83dc2bdecb6e1ae3a1"
+    },
+    "Night.png": {
+      "bytes": 1079378,
+      "sha256": "dd2f0be67e8ff5a10c4aecfbb4418f9b856cee05957fed392ef5666dcccc9b51"
+    },
+    "Clouds.png": {
+      "bytes": 9647050,
+      "sha256": "e3f7b98044f544bdf7a88fa8edba0e09e98cd960ed5dde251fb60a7823fc6c22"
+    },
+    "Moon.png": {
+      "bytes": 13914712,
+      "sha256": "73b579b9a1892104d713eb190676cfbfc23a70c6dc0df0ebcfa890ab30e9990b"
+    },
+    "metal.png": {
+      "bytes": 581068,
+      "sha256": "93c653c22b4015c60451d36b0dec8372cc91d14a7ee54bd5f3e17e3abdf82b29"
+    },
+    "metal_N.png": {
+      "bytes": 1798385,
+      "sha256": "513af699e9c2862401da014c97731a462046808481e0f4dcf70bf48adcb4463b"
+    },
+    "metal_M.png": {
+      "bytes": 1818509,
+      "sha256": "df9b9aabefd287e7a8aec7314c6f1e0363ef1d60192af5467952e6ed29527a39"
+    },
+    "gold.png": {
+      "bytes": 603055,
+      "sha256": "0bbf4025785816d32eff9ea4118add7026055234193281c3eb11bd57f7a11ec2"
+    },
+    "gold_N.png": {
+      "bytes": 1589851,
+      "sha256": "feb622eb5a77c56084fb2ad60c199c2aef78acbee1c47ebd3aa5168431f25df3"
+    },
+    "gold_M.png": {
+      "bytes": 1854327,
+      "sha256": "73b24d129e33949635a7495c162c29ad9e1c3be204e431567635e5e5f57c682b"
+    },
+    "wood.png": {
+      "bytes": 637749,
+      "sha256": "ae2bc7903522fb321f41fb9ede716a84f2b831e7c840a4126cdb610c3bbb276c"
+    },
+    "wood_N.png": {
+      "bytes": 1814716,
+      "sha256": "fae726f32c57047c328d181fcd767a675994aeed374a3380c609d25c719695d7"
+    },
+    "wood_M.png": {
+      "bytes": 1379249,
+      "sha256": "7996cd1078a98ebe97f0f67b5d106e6bc5612a1a8bc62c4e3ad8c6e68844cc5f"
+    },
+    "cloth.png": {
+      "bytes": 898421,
+      "sha256": "9ecd2bfe1c9e268e4607f6bf6df1abe5cd52a57c3ec29fca993e7f15c1e52d89"
+    },
+    "cloth_N.png": {
+      "bytes": 2090162,
+      "sha256": "830b3226b0ca19fb8b85f0f644a3c40519e0636907b17f8b427cb8cca281af55"
+    },
+    "cloth_M.png": {
+      "bytes": 2411999,
+      "sha256": "75afe7906063fc222a0cd819200e8f74ac429c4abc0b095d03fae8d112fcc8ec"
+    },
+    "glass.png": {
+      "bytes": 437110,
+      "sha256": "5de4c7d845b1fa5a429493c660601bd639110b01c8c9a04d00d5e8401d6810ce"
+    },
+    "glass_N.png": {
+      "bytes": 793901,
+      "sha256": "f10305070b84e64742c64c548129bebd61f777e7dd1837994625fbfdcd1cc031"
+    },
+    "glass_M.png": {
+      "bytes": 1421786,
+      "sha256": "2ea303794bae8e5d029d655fd16698394f8f76dfe3c17786d3902a6020870524"
+    },
+    "rock.png": {
+      "bytes": 833661,
+      "sha256": "35759552082af141112361a3a978f660553aedff6304df3e2ee3f1472aa78ff0"
+    },
+    "rock_N.png": {
+      "bytes": 2407176,
+      "sha256": "f3fa6f1bf61d9f49ed17021df5910a9f2e4d7de70f303e9ba32de5ed1bb5a35e"
+    },
+    "rock_M.png": {
+      "bytes": 2599147,
+      "sha256": "46c0ef923b4e7df285e9d0409787bc87ee6ae614196a639031a9c48d2fcdc3e7"
+    },
+    "Sky.hdr": {
+      "bytes": 13306994,
+      "sha256": "9ad33f686c1f6b8e104edf44d2e81bb966057f0f2555fb4a312cc8e30108f2bd"
+    }
+  },
+  "proof_sha256": "16e633a59da583432c863efedd6ee85502ee6ecd1b943490e8f48288abcd951b",
+  "toolchain": {
+    "python": "3.14.9",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5"
+  }
+}

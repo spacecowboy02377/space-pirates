@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <TargetFramework>net8.0</TargetFramework><LangVersion>9</LangVersion>
+  <OutputType>Exe</OutputType><StartupObject>Probe</StartupObject>
+  <GenerateAssemblyInfo>false</GenerateAssemblyInfo><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  <NuGetAudit>false</NuGetAudit><UseAppHost>false</UseAppHost><TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  <Game>.work/$(Arm)/Unity/Assets/Scripts</Game>
+  <Refs>../UnityCompile/bin/Release/netstandard2.1</Refs>
+  <Managed>C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed/UnityEngine</Managed>
+ </PropertyGroup>
+ <PropertyGroup Condition="'$(Full)'=='true'">
+  <TargetFramework>netstandard2.1</TargetFramework><DefineConstants>UNITY_2022_3;UNITY_5_3_OR_NEWER;UNITY_STANDALONE_WIN</DefineConstants>
+  <OutputType>Library</OutputType><StartupObject></StartupObject><AssemblyName>Assembly-CSharp</AssemblyName>
+ </PropertyGroup>
+ <ItemGroup>
+  <Reference Include="$(Managed)/UnityEngine.*Module.dll" />
+  <Reference Include="$(Refs)/Unity.RenderPipelines.*.dll" />
+ </ItemGroup>
+ <ItemGroup Condition="'$(Full)'=='true'">
+  <Reference Include="$(Refs)/Unity.Burst.dll;$(Refs)/Unity.Mathematics.dll;$(Refs)/Unity.VisualEffectGraph.Runtime.dll;$(Refs)/UnityEngine.UI.dll" />
+  <Compile Include="$(Game)/**/*.cs" />
+ </ItemGroup>
+ <ItemGroup Condition="'$(Full)'!='true'">
+  <Compile Include="Probe.cs;../BreachFX/Check.cs;../BreachFX/Study.cs" />
+  <Compile Include="$(Game)/Simulation/*.cs;$(Game)/Session/*.cs" Exclude="$(Game)/Session/Direct.cs" />
+  <Compile Include="$(Game)/Client/BreachFX.cs;$(Game)/Client/StageKit.cs;$(Game)/Art/Compartment.cs;$(Game)/Rendering/Finish.cs" />
+ </ItemGroup>
+</Project>

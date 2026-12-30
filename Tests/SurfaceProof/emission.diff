@@ -1,0 +1,81 @@
+--- a/Unity/Assets/Scripts/Art/FleetMesh.cs
++++ b/Unity/Assets/Scripts/Art/FleetMesh.cs
+@@ -164,13 +164,17 @@
+             return new Color(reader.ReadSingle(), reader.ReadSingle(), reader.ReadSingle(), 1f);
+         }
+ 
++        // Match exchange.linear before the glTF exporter separates HDR strength.
++        static float Radiance(float x) => (float)(x <= .04045 ? x / 12.92 : Math.Pow((x + .055) / 1.055, 2.4));
++
+         static void ReadMaterial(BinaryReader reader, string path, int slot, ref Surface surface)
+         {
+             string key = reader.ReadString();
+             Color tint = ReadColor(reader);
+             float metallic = reader.ReadSingle(), smoothness = reader.ReadSingle();
+             Color emission = ReadColor(reader);
+-            var finish = Solar.Finish.Get(key, tint, metallic, smoothness, emission);
++            var light = new Color(Radiance(emission.r), Radiance(emission.g), Radiance(emission.b));
++            var finish = Solar.Finish.GetLinear(key, tint, metallic, smoothness, light);
+             int size = reader.ReadInt32();
+             if (size == 0) { surface.Material = finish; return; }
+             if (size < 0 || size > 16777216) throw new InvalidDataException("Invalid canvas bitmap size.");
+@@ -182,6 +186,9 @@
+             map.anisoLevel = 4;
+             var painted = surface.Material = new Material(finish);
+             painted.name = map.name;
++            // SCF2 emissive canvases have white tint and reuse this exact paint in glTF.
++            if (emission.r > 0 || emission.g > 0 || emission.b > 0)
++                painted.SetFloat("_AlbedoAffectEmissive", 1f);
+             foreach (string property in Maps)
+                 if (painted.HasProperty(property)) painted.SetTexture(property, map);
+         }
+--- a/Unity/Assets/Scripts/Rendering/Finish.cs
++++ b/Unity/Assets/Scripts/Rendering/Finish.cs
+@@ -44,6 +44,10 @@
+         }
+ 
+         public static Material Get(string key, Color tint, float metallic, float smoothness, Color emission)
++            => GetLinear(key, tint, metallic, smoothness, emission.linear);
++
++        // Only the radiance is linear. The base tint remains an ordinary ShaderLab Color.
++        internal static Material GetLinear(string key, Color tint, float metallic, float smoothness, Color emission)
+         {
+             metallic = Mathf.Clamp01(metallic);
+             smoothness = Mathf.Clamp01(smoothness);
+@@ -65,7 +69,7 @@
+             // _BaseColor is a regular ShaderLab Color (Unity converts it). _EmissiveColor is [HDR]
+             // and consumes linear light directly. Keep engine lights visible at daylight exposure.
+             material.SetColor("_BaseColor", tint);
+-            HDMaterial.SetEmissiveColor(material, emission.linear);
++            HDMaterial.SetEmissiveColor(material, emission);
+             material.SetFloat("_EmissiveExposureWeight", 0f);
+             material.SetFloat("_Metallic", metallic);
+             material.SetFloat("_Smoothness", smoothness);
+--- a/Unity/Assets/Scripts/Client/StageKit.cs
++++ b/Unity/Assets/Scripts/Client/StageKit.cs
+@@ -11,8 +11,13 @@
+         public T Keep<T>(T item) where T:Obj {owned.Add(item);return item;}
+         public static Vector3 P(V v)=>new Vector3(v.x,v.y,v.z);
+         public static Color Rgb(string hex){ColorUtility.TryParseHtmlString("#"+hex,out var c);return c;}
+-        public static Material Surface(string key,string hex,float glow=0){
+-            Color c=Rgb(hex);return Finish.Get(key,c,key=="metal"?.73f:key=="gold"?.92f:.05f,key=="wood"?.34f:key=="rock"?.21f:.64f,c*glow);
++        public static Material Surface(string key,string hex,float glow=0) => MakeSurface(key,hex,glow,false);
++        // The fitting catalog specifies a multiplier on decoded color. VFX keep their authored transfer.
++        internal static Material FittingSurface(string key,string hex,float glow) => MakeSurface(key,hex,glow,true);
++        static Material MakeSurface(string key,string hex,float glow,bool fitting){
++            Color c=Rgb(hex);
++            float metal=key=="metal"?.73f:key=="gold"?.92f:.05f, smooth=key=="wood"?.34f:key=="rock"?.21f:.64f;
++            return fitting ? Finish.GetLinear(key,c,metal,smooth,c.linear*glow) : Finish.Get(key,c,metal,smooth,c*glow);
+         }
+         public GameObject Group(string name,Transform parent=null){var item=new GameObject(name);item.transform.SetParent(parent??root.transform,false);return item;}
+         public GameObject Shape(string name,Transform parent,PrimitiveType type,Material mat,Vector3 point,Vector3 size){
+@@ -28,7 +33,7 @@
+         public GameObject Fittings(bool weather=false,bool drone=false){
+             var room=Group(drone?"Applicator / Mk. III":weather?"Weather deck / rigging":"Compartment / under sail");var batches=new Dictionary<Material,List<CombineInstance>>();
+             foreach(var a in drone?Compartment.Drone():weather?Compartment.Deck():Compartment.Layout()){
+-                var mat=Surface(a.surface,a.hex,a.glow);var p=new Vector3(a.x,a.y,a.z);var scale=new Vector3(a.w,a.pipe?a.h*.5f:a.h,a.d);
++                var mat=FittingSurface(a.surface,a.hex,a.glow);var p=new Vector3(a.x,a.y,a.z);var scale=new Vector3(a.w,a.pipe?a.h*.5f:a.h,a.d);
+                 var type=a.pipe?PrimitiveType.Cylinder:PrimitiveType.Cube;
+                 if(!figures.ContainsKey(type)){var tmp=Shape("sample",room.transform,type,mat,p,scale);tmp.SetActive(false);Obj.Destroy(tmp);}
+                 if(!batches.TryGetValue(mat,out var list))batches[mat]=list=new List<CombineInstance>();
+

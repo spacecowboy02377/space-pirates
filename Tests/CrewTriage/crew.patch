@@ -1,0 +1,44 @@
+--- a/Unity/Assets/Scripts/Session/Triage.cs
++++ b/Unity/Assets/Scripts/Session/Triage.cs
+@@ -102,7 +102,9 @@
+                 return Name(b)+" robot "+Seconds(remaining)+result+(h.Outside()?" · 2 refill":"");
+             }
+             bool mine=b.worker==h.id||h.walk==b.id;
+-            int exposure=b.worker!=0?b.install-w.frame:h.walk==b.id?WalkTicks(h,b,h.room)+Place:Place;
++            // Observers need the installer's remaining approach, not the time from the socket.
++            var walker=b.worker!=0?null:h.walk==b.id?h:w.people.Find(p=>p.walk==b.id);
++            int exposure=b.worker!=0?b.install-w.frame:Place+(walker==null?0:WalkTicks(walker,b,walker.room));
+             if(h.Outside()&&!Enough(h,mine?exposure:Place))
+                 return mine?"2 refill now · cancels "+Name(b)+" job":"Suit low · 2 refill";
+             string late=b.open&&eta>=0&&eta<=exposure+Robot?" · too late":"";
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -480,6 +480,8 @@
+                 if(H.rank==2){r.tip+="   ·   O undock";r.secondary="Cast off";r.secondaryKey="dock";}
+                 else {r.secondary="Crew";r.secondaryKey="tab:5";}
+             }
++            // Keep the low-suit warning used by Advice; placement still has its own meter.
++            if(H.Outside()&&H.tank<8)return;
+             if(H.job!=0){var b=W.holes.Find(x=>x.id==H.job);if(b!=null)r.warning="Deploying · "+Clock((b.install-W.frame)*World.Dt)+" • hold still";}
+             else if(H.walk!=0)r.warning="Routing to breach • move to cancel";
+         }
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -46,10 +46,14 @@
+             }
+             if(o.op=="patch"){
+                 var b=holes.Find(t=>t.id==o.n);
+-                if(b==null||b.ship!=s.id||b.worker!=0||b.done!=0||h.job!=0)return false;
+-                // A panel route is one claim. Never vacate a post for a socket already taken.
++                if(b==null||b.ship!=s.id||b.worker!=0||b.done!=0||h.job!=0||h.walk!=0)return false;
++                // Only a real walk-up can overtake an existing route, never a bare remote order.
++                if(people.Exists(p=>p.walk==b.id)){
++                    var here=Nearby(h,s);
++                    if(o.m==1||here.type!=Touch.Patch||here.slot!=b.id)return false;
++                }
+                 if(o.m==1){
+-                    if(h.aboard!=0||h.walk!=0||people.Exists(p=>p.walk==b.id))return false;
++                    if(h.aboard!=0)return false;
+                     if(!Accessible(s,h,b)){
+                         var room=b.open&&(b.zone!=Area.Keel||s.crawl)?Room.Cabin:b.zone==Area.Keel?Room.Underbelly:Room.Deck;
+                         if(!Station(h,s,(int)room,0))return false;

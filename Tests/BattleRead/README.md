@@ -1,0 +1,7 @@
+# Boarding HUD vs the world
+
+From a Windows project tree containing the Playwright dependency and a **fresh** packaged folder or stage, run `python -B Tests/BattleRead/check.py --stage=PATH --all`. Omit `--all` for 24 and 02 only. The launch wrapper uses PortProof's owned process, clean temporary profile, save folder and exclusive loopback port 39494; never run PortProof concurrently. It will not attach to an existing server or use a played folder.
+
+The browser runs the ordinary `Playtest/qa/prize.mjs` input drill on the staged files. The observer sees only incoming local solo state and the existing scope's clear/text calls. It records each unpaused visible draw and compares the client HUD with the same draw's server snapshot. It does not insert orders, force clocks or substitute game code. All four designs must yield surrender and at least three distinct visible opponent health levels. A failed marker comparison can be a missing, stale or wrong name/HP readout. The duel-line comparison also includes range and clock. Counts overlap: do not add them. A browser draw isn't a guarantee of monitor presentation.
+
+For deterministic interleaving run `node --test Tests/PanelKeys/check.mjs` on the source tree. Two cases vary packet spacing inside one periodic HUD interval, including a key repaint before the server reply. Regenerating a mismatch screenshot is not necessary for a test failure. Check `Evidence/BattleRead/run-*/report.json`, the draw table and `shots/`.

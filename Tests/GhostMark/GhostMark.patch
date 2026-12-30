@@ -1,0 +1,154 @@
+--- a/Art/Shipyard/paint.py
++++ b/Art/Shipyard/paint.py
+@@ -5,7 +5,9 @@
+ from PIL import Image,ImageDraw,ImageFilter
+ import numpy as np
+ 
+-SKULL=(
++# Keep the supplied separation as a palette proof ONLY. Median-cutting the new
++# engraving by itself recolours even distant seams, flags of light and repairs.
++_PROOF=(
+ '       XXXXXXX       ',
+ '    XXXXXXXXXXXXX    ',
+ '   XXXXXXXXXXXXXXX   ',
+@@ -25,18 +27,125 @@
+ '     XX XX XX XX     ',
+ '     XX XX XX XX     ')
+ 
+-def skull(im,rng):
++def _proof(im,rng):
+     w,h=im.size; pw=w/46; ph=h/22.; a=Image.new('L',im.size); d=ImageDraw.Draw(a)
+-    for j,row in enumerate(SKULL):
++    for j,row in enumerate(_PROOF):
+         for i,ch in enumerate(row):
+             if ch!='X': continue
+             x=round(w*.5+pw*(i-10.5)); y=round(h*.5+ph*(j-9))
+             d.rectangle((x,y,x+round(pw)+1,y+round(ph)+1),rng.randint(242,255))
++    flecks=[]
+     for i in range(40):
+         y=rng.randrange(int(h*.17),int(h*.76)); x=w*.5+rng.choice((-1,1))*pw*rng.uniform(10,12)
+-        d.rectangle((x,y,x+pw*rng.uniform(.2,.8),y+rng.randint(2,15)),rng.randint(115,255))
++        cell=(x,y,x+pw*rng.uniform(.2,.8),y+rng.randint(2,15)),rng.randint(115,255)
++        d.rectangle(*cell); flecks.append(cell)
+     im.paste((246,170,255),(0,0,w,h),a.filter(ImageFilter.GaussianBlur(19)).point(lambda v:v*.63))
+     im.paste((255,253,241),(0,0,w,h),a)
++    return flecks
++
++def _last_fix(rng):
++    # The Last Fix. Hand-cut plate in sail texels, origin (448,72). The UVs
++    # stretch across the yard: round features need extra height on this plate.
++    a=Image.new('L',(2*896,2*960)); d=ImageDraw.Draw(a)
++    def path(value,*knots):
++        p=ImageDraw.Outline()
++        for i,k in enumerate(knots):
++            fn=p.move if not i else p.line if len(k)==2 else p.curve
++            fn(*(round(2*(n+(128 if j%2==0 else 48))) for j,n in enumerate(k)))
++        p.close(); d.shape(p,fill=value)
++    def cut(*points): path(0,*points)
++    # Dome, broken zygomas, upper jaw. Spaces open between the teeth at a distance.
++    path(255,(314,16),(471,7,580,89,626,204),(631,236),(622,249),(638,243),
++         (658,334,588,385,598,435),(612,460),(631,474,640,504,609,542),
++         (590,579,519,540,499,602),(482,644),(489,690),(477,754),(454,757),
++         (445,742),(444,673),(430,760),(424,797),(399,812),(379,799),(378,677),
++         (361,774),(355,828),(330,841),(313,829),(313,695),(299,782),(292,838),
++         (249,838),(240,828),(241,702),(227,760),(218,805),(189,805),(180,778),
++         (178,681),(162,746),(148,735),(134,684),(145,625),
++         (120,555,51,591,18,529),(10,500),(25,473),(38,431),(6,373,0,298,10,234),
++         (25,177),(50,135),(62,132),(59,121),(128,37,229,22,314,16))
++    # Paired but not mirrored. Keep an open bridge even under helm foreshortening.
++    cut((270,342),(216,309,183,283,114,295),(75,314,51,386,69,438),
++        (86,484,113,502,173,488),(222,476),(252,460,260,426,270,391),(267,372))
++    cut((355,331),(401,299,442,280,497,285),(541,295),(568,319,588,381,556,445),
++        (533,485,503,491,455,478),(413,466),(361,452,344,384,355,331))
++    cut((306,440),(332,451,321,490,353,523),(397,577,379,622,352,619),
++        (322,610),(305,572),(292,607),(251,624),(224,612,229,571,259,527),
++        (282,492,276,458,306,440))
++    # Copperplate gouges: brow, temporal seams, hollow cheeks and tooth roots.
++    for side in (-1,1):
++        def groove(*knots):
++            cut(*(tuple(313+side*x if j%2==0 else x for j,x in enumerate(k)) for k in knots))
++        groove((71,285),(132,240,218,231,246,301),(193,255,134,273,71,285))
++        groove((268,305),(283,224,231,157,193,111),(270,162,311,253,268,305))
++        groove((54,454),(122,521,212,521,258,454),(214,539,117,536,54,454))
++        groove((35,337),(53,336,59,315,78,305),(59,340,37,375,28,394))
++        groove((63,488),(93,532,117,546,180,542),(143,557,147,596,160,631),
++               (136,598),(142,633),(112,611),(116,575))
++        groove((81,640),(99,577,75,549,64,512),(98,552,115,607,81,640))
++        groove((27,635),(47,655,68,637,81,622),(71,645,46,664,27,635))
++        for j in range(9):
++            x=118+j*12; y=508+cos(j*.32)*11
++            groove((x,y),(x+8,y-3),(x-12,y+16+j))
++            x=191+j*10; y=110+j*14
++            groove((x,y),(x+14,y+29),(x+31,y+34))
++            x=122+j*12; y=251+((x-164)/9)**2
++            groove((x,y),(x-3,y+4),(x-22,y-13-j))
++    for x,y in [(207,674),(268,675),(338,674),(403,657),(464,652)]:
++        cut((x-21,y+48),(x-20,y-21,x+13,y-25,x+14,y+31),(x+7,y+5,x-8,y+3,x-21,y+48))
++    # A broken astrolabe: double limb, divided scale, split pole star and meridian.
++    for r,start,end,width in [(84,8,171,6),(84,194,348,6),(97,211,321,3),(97,24,150,3)]:
++        d.arc((882-2*r,440-2.4*r,882+2*r,440+2.4*r),start,end,0,width*2)
++    for i in range(24):
++        t=i*tau/24
++        def tip(r,b=0): return (313+r*cos(t+b),172+1.2*r*sin(t+b))
++        if i%6: cut(tip(73,-.033),tip(96 if i%3 else 110),tip(73,.033))
++    cut((313,35),(330,145),(381,170),(329,189),(314,293),(293,192),(237,172),(294,146))
++    path(255,(314,117),(325,170),(310,212),(302,172))
++    for side in (-1,1):
++        x=313+side*156
++        cut((x,90),(x+6,118),(x+23,124),(x+4,130),(x,157),(x-5,130),(x-26,125),(x-5,118))
++        for j in range(8):
++            dx=side*(170+8*j); y=72+6*j
++            cut((313+dx,y),(313+dx+10*side,y+16),(313+dx+21*side,y+21))
++    cut((93,206),(144,141,169,211,263,213),(177,228,144,154,93,206))
++    cut((389,148),(451,174,490,206,544,170),(504,212,451,187,389,148))
++    # Branched suture and shattered temple; chips follow the warp in small runs.
++    cut((132,26),(119,100),(147,124),(138,154),(179,175),(168,202),(194,233),
++        (190,263),(215,291),(180,267),(182,237),(151,203),(160,186),(106,159),
++        (123,131),(83,106),(102,49))
++    cut((144,177),(185,146),(179,126),(229,80),(189,129),(197,148))
++    cut((646,276),(571,331),(597,323),(584,351),(606,338),(593,379),(628,352))
++    cut((602,576),(549,511),(538,533),(492,498),(541,552),(554,536),(560,566))
++    cut((378,817),(388,782),(398,796),(425,764),(432,833))
++    for i in range(190):
++        x,y=rng.randrange(8,637),rng.randrange(13,815)
++        for j in range(rng.randrange(1,6)):
++            if a.getpixel((2*x+256,2*y+96)):
++                r=rng.uniform(1,4); h=r*rng.uniform(1,5)
++                cut((x-r,y),(x+r,y-3),(x+1,y+h),(x-2,y+h*.48))
++            x+=rng.randrange(-6,7); y+=rng.randrange(-6,10)
++    # The thread snags at two scales, including on the incised edges.
++    src=np.asarray(a); w,h=a.size
++    gen=np.random.default_rng(rng.getrandbits(64))
++    def snag(n):
++        grain=gen.standard_normal((h//n,w//n)).astype('f')
++        return np.asarray(Image.fromarray(grain).resize(a.size,Image.Resampling.BICUBIC))
++    y,x=np.ogrid[:h,:w]
++    a=Image.fromarray(src[(y+(3*snag(25)+snag(4)).astype('i'))%h,(x+(3*snag(24)+snag(6)).astype('i'))%w])
++    return a.resize((896,960),Image.Resampling.LANCZOS)
++
++def skull(im,rng):
++    proof=im.copy(); flecks=_proof(proof,rng)
++    palette=proof.quantize(256,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.NONE)
++    box=(320,24,1216,984); ink=_last_fix(rng); cloth=im.crop(box)
++    d=ImageDraw.Draw(ink)
++    for (x,y,u,v),tone in flecks: d.rectangle((x-320,y-24,u-320,v-24),tone)
++    cloth.paste((246,170,255),ink.filter(ImageFilter.GaussianBlur(15)).point(lambda v:v*.40))
++    cloth.paste((255,253,241),ink)
++    changed=Image.fromarray(np.any(np.asarray(cloth)!=np.asarray(proof.crop(box)),axis=2))
++    palette.paste(cloth.quantize(palette=palette,dither=Image.Dither.NONE),box,changed)
++    return palette
+ 
+ def roger(im):
+     # Incised ivory Jolly Roger on the black pilot flag.
+@@ -125,9 +234,9 @@
+                 path=[(.02+.97*t,.44+.27*t+.062*j-.24*sin(t*3.2)) for t in np.linspace(0,1,50)]
+                 line(path,(100,30,12,97),8); line(path,(255,219,123,144),3)
+     if flag and design!=10: roger(im)
+-    if design==24 and kind=='great': skull(im,rng)
+     d=ImageDraw.Draw(im,'RGBA')
+     for off,ink,stroke in [(.005,(34,12,42,178),7),(.013,(255,218,156,230),3),(.021,(255,228,181,170),1)]:
+         d.rectangle([pt(off,off),pt(1-off,1-off)],outline=ink,width=stroke)
+-    buffer=BytesIO(); im.quantize(256,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.NONE).save(buffer,format='PNG',compress_level=6)
++    out=skull(im,rng) if design==24 and kind=='great' else im.quantize(256,method=Image.Quantize.MEDIANCUT,dither=Image.Dither.NONE)
++    buffer=BytesIO(); out.save(buffer,format='PNG',compress_level=6)
+     return buffer.getvalue()

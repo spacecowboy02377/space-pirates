@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><AssemblyName>Unity.RenderPipelines.Core.Runtime</AssemblyName><DefineConstants>$(DefineConstants);</DefineConstants></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="$(BuiltIn)/com.unity.render-pipelines.core/Runtime/**/*.cs"/>
+  <ProjectReference Include="../Ugui/Ugui.csproj"/>
+ </ItemGroup>
+</Project>

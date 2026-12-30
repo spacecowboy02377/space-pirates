@@ -1,0 +1,151 @@
+--- a/Playtest/src/stage.js
++++ b/Playtest/src/stage.js
+@@ -143,6 +143,11 @@
+   const r=this.fleet.get(s.id).root;
+   if(market){this.market.position.copy(point(packet.ui.port).normalize().multiplyScalar(1390));this.market.rotation.x=-.05;}
+   const parent=inside?this.cabin:market?this.market:r;const present=new Set();
++  // A lock or warning can refer to a different deck. Match World.On / Layer / Opposed here.
++  const rival=crew=>(crew.leader||crew.id)!==(home.leader||home.id);
++  const contested=h.hp>0&&!market&&h.room!==7&&w.people.some(p=>p.hp>0&&p.ship!==h.ship&&
++   (p.aboard||p.ship)===s.id&&p.room!==5&&p.room!==7&&inside===(p.room===0||p.room===3)&&
++   w.ships.some(a=>a.id===p.ship&&rival(a)));
+   for(const p of w.people){
+    if(p.hp<=0||s.mode===3||s.mode===4)continue;
+    if(market?p.room!==5:(p.aboard||p.ship)!==s.id||p.room===5||inside!==(p.room===0||p.room===3))continue;
+@@ -152,7 +157,9 @@
+    if(!guy||guy.userData.type!==type){guy?.removeFromParent();guy=this.yard.clone(type);guy.userData.type=type;this.people.set(p.id,guy);}
+    const target=v(-p.x,inside||market?0:p.room===7?-5:2.1,p.z);
+    if(guy.parent!==parent||guy.position.distanceTo(target)>4.6){parent.add(guy);guy.position.copy(target);}
+-   fitLivery(guy,p,w.ships.find(a=>a.id===p.ship));
++   const crew=w.ships.find(a=>a.id===p.ship);
++   const hostile=contested&&crew&&p.id!==h.id?(p.ship===h.ship?p.rebel!==h.rebel:rival(crew)):null;
++   fitLivery(guy,p,crew,hostile);
+    guy.userData.goal=target;
+    guy.rotation.set(0,p.room===3?(p.slot%2?-.5:.5)*Math.PI:p.aboard?Math.PI:0,p.room===7?Math.PI:0);
+    present.add(p.id);
+--- a/Playtest/src/livery.js
++++ b/Playtest/src/livery.js
+@@ -159,7 +159,10 @@
+ 
+ // A single nearest-sampled row, not a material group per stitch. Albedo and
+ // emission use the same UV; the darker half of the silk is a real fold.
+-function palette(house, emissive) {
++function palette(key, emissive) {
++  // Only the enamel ground and folded jack take fighting colours. Keep house braids and metal.
++  const house = key % Houses.length;
++  const signal = key < Houses.length ? 0 : key < 2*Houses.length ? 0x0083F7 : 0xEB093D;
+   const bytes = new Uint8Array(32*4);
+   function paint(i, rgb, gain=1) {
+     for (let c=0;c<3;c++) bytes[4*i+c] = ((rgb >> (16-8*c)) & 255)*gain;
+@@ -167,12 +170,13 @@
+   }
+   (emissive ? Light : Metals).forEach((colour,i)=>paint(i,colour));
+   if (house>=4) paint(0,Fields[(house>>2)-1],emissive ? .65 : 1);
++  if (signal) paint(0,key < 2*Houses.length ? 0x002492 : 0x870725,emissive ? .55 : 1);
+   paint(8,Houses[house],emissive ? .82 : 1);
+   // Mutineers fly a broken red/ivory chevron, not another orange house.
+   paint(9,house===Houses.length-1 ? Metals[6] : Houses[house]);
+   for (let i=0;i<Silks.length;i++) {
+-    paint(16+i,Silks[i],emissive ? .79 : 1);
+-    paint(24+i,Silks[i],emissive ? .48 : .75);
++    paint(16+i,signal || Silks[i],emissive ? .79 : 1);
++    paint(24+i,signal || Silks[i],emissive ? .48 : .75);
+   }
+   const t = new T.DataTexture(bytes,32,1);
+   t.colorSpace = T.SRGBColorSpace; t.needsUpdate = true;
+@@ -219,14 +223,15 @@
+ const wearable = item => item.name === mount;
+ 
+ // Pass the hand's OWN ship, not the ship under their feet during boarding.
+-export function fitLivery(actor,h,ship) {
++export function fitLivery(actor,h,ship,hostile=null) {
+   if (!actor) return;
+   if (!Number.isInteger(h?.rank) || h.rank<0 || h.rank>=braid.length) { removeLivery(actor); return; }
+   const id = h.id & 63, cut = (id+(id>>3)) & 3;
+   const side = (id^(id>>1)^(id>>3)^(id>>5)) & 1 ? -1 : 1;
+   const faction = (ship && ship.id===h.ship && ship.leader) || h.ship || 1;
+   const house = h.rebel ? Houses.length-1 : Math.abs(faction-1)%(Houses.length-1);
+-  const geometry = forge(h.rank,cut,id&7), material = enamel(house);
++  const key = house + (hostile===null ? 0 : hostile ? 2 : 1)*Houses.length;
++  const geometry = forge(h.rank,cut,id&7), material = enamel(key);
+   let badge = actor.children.find(wearable);
+   if (!badge) {
+     badge = new T.Mesh(geometry,material); badge.name = mount;
+--- a/Unity/Assets/Scripts/Client/OrbitalStage.cs
++++ b/Unity/Assets/Scripts/Client/OrbitalStage.cs
+@@ -141,6 +141,7 @@
+             }Cleanup(deposits);
+         }
+         void Characters(World w,Hand h,Ship s,bool inside,bool port,bool defending,float dt){
++            bool contested=Livery.Contested(w,h);
+             foreach(var p in w.people){
+                 if(p.hp<=0||s.Lost()||!port&&(p.room==Room.Underbelly)!=(h.room==Room.Underbelly))continue;
+                 if(port?p.room!=Room.Market:World.On(p)!=s.id||p.room==Room.Market||inside!=(p.room==Room.Cabin||p.room==Room.Gun))continue;
+@@ -153,7 +154,8 @@
+                 var local=new Vector3(p.x,inside||port?0:p.room==Room.Underbelly?-5:2.1f,p.z);
+                 var actor=item.transform;bool changed=actor.parent!=parent;
+                 if(changed)actor.SetParent(parent,false);
+-                Livery.Fit(item,p,w.Find(p.ship));
++                var crew=w.Find(p.ship);
++                Livery.Fit(item,p,crew,contested&&crew!=null&&p.id!=h.id?w.Opposed(h,p):(bool?)null);
+                 // Keep footsteps and weapon sockets in deck space, not in the orbiting world.
+                 actor.localPosition=changed||(actor.localPosition-local).sqrMagnitude>25?local:Vector3.Lerp(actor.localPosition,local,1-Exp(-dt*25));
+                 actor.localRotation=Quaternion.Euler(0,p.room==Room.Gun?(p.slot%2==0?-90:90):p.aboard!=0?180:0,p.room==Room.Underbelly?180:0);
+--- a/Unity/Assets/Scripts/Art/Livery.cs
++++ b/Unity/Assets/Scripts/Art/Livery.cs
+@@ -10,16 +10,25 @@
+     public static class Livery {
+         const string Mount = "Livery";
+         static readonly Mesh[] Meshes = new Mesh[96];
+-        static readonly Enamel[] Materials = new Enamel[13];
++        static readonly Enamel[] Materials = new Enamel[13*3];
++
++        internal static bool Contested(World w,Hand viewer) {
++            int deck=World.On(viewer), layer=World.Layer(viewer);
++            if (viewer.hp<=0 || layer>1) return false;
++            foreach (var p in w.people)
++                if (p.hp>0 && p.ship!=viewer.ship && World.On(p)==deck && World.Layer(p)==layer && w.Opposed(viewer,p)) return true;
++            return false;
++        }
+ 
+         /// <summary>Call on the main thread with the hand's own ship, not the deck being boarded.</summary>
+-        public static void Fit(GameObject actor, Hand h, Ship ship) {
++        public static void Fit(GameObject actor, Hand h, Ship ship, bool? hostile=null) {
+             if (!actor) return;
+             if (h == null || (uint)h.rank > 2) { Remove(actor); return; }
+             var style = Select(h,ship);
+             var mesh = Meshes[style.mesh];
+             if (!mesh) Meshes[style.mesh] = mesh = Cut(style).Upload();
+-            var material = Materials[style.house].Get(style.house);
++            int key = style.house + (hostile==null ? 0 : hostile.Value ? 2 : 1)*Houses.Length;
++            var material = Materials[key].Get(key);
+             var child = actor.transform.Find(Mount);
+             if (child) {
+                 var filter = child.GetComponent<MeshFilter>();
+@@ -65,19 +74,23 @@
+         }
+ 
+         // Point samples in one row. Albedo and self-light share UVs and stay in one opaque submesh.
+-        internal static Color32[] Palette(int house, bool glow) {
++        internal static Color32[] Palette(int key, bool glow) {
++            // Only the enamel ground and folded jack take fighting colours. Keep house braids and metal.
++            int house = key % Houses.Length;
++            int signal = key < Houses.Length ? 0 : key < 2*Houses.Length ? 0x0083F7 : 0xEB093D;
+             var pixels = new Color32[32];
+             void Paint(int i,int rgb,double gain=1) {
+                 pixels[i] = new Color32((byte)((rgb>>16)*gain),(byte)(((rgb>>8)&255)*gain),(byte)((rgb&255)*gain),255);
+             }
+             for (int i=0;i<Metals.Length;i++) Paint(i,glow ? Light[i] : Metals[i]);
+             if (house>=4) Paint(0,Fields[(house>>2)-1],glow ? .65 : 1);
++            if (signal!=0) Paint(0,key < 2*Houses.Length ? 0x002492 : 0x870725,glow ? .55 : 1);
+             Paint(8,Houses[house],glow ? .82 : 1);
+             // Mutineers fly a broken red/ivory chevron, not another orange house.
+             Paint(9,house==Houses.Length-1 ? Metals[6] : Houses[house]);
+             for (int i=0;i<Silks.Length;i++) {
+-                Paint(16+i,Silks[i],glow ? .79 : 1);
+-                Paint(24+i,Silks[i],glow ? .48 : .75);
++                Paint(16+i,signal!=0 ? signal : Silks[i],glow ? .79 : 1);
++                Paint(24+i,signal!=0 ? signal : Silks[i],glow ? .48 : .75);
+             }
+             return pixels;
+         }

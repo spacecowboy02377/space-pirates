@@ -1,0 +1,77 @@
+--- a/Tests/Parallax/NativeHud.cs
++++ b/Tests/Parallax/NativeHud.cs
+@@ -33,10 +33,15 @@
+     Vector2 Trim=>default;
+     float fieldOfView=>52;
+     V Tracked(Readout u,bool precision)=>precision?u.aimPoint:u.point;
+-    V WorldToViewportPoint(V aim){
++    float nearClipPlane=>.1f;
++    float farClipPlane=>12000;
++    V InverseTransformPoint(V aim){
+         var s=Session.Vessel;
+         var d=aim-position;
+-        float x=-V.Dot(d,s.Right()),y=V.Dot(d,s.Up()),z=-V.Dot(d,s.f);
++        return new V(-V.Dot(d,s.Right()),V.Dot(d,s.Up()),-V.Dot(d,s.f));
++    }
++    V WorldToViewportPoint(V aim){
++        var local=InverseTransformPoint(aim);float x=local.x,y=local.y,z=local.z;
+         float dy=2*z*Tan(fieldOfView*Deg2Rad*.5f);
+         return new V(.5f+x*h/(dy*w),.5f+y/dy,z);
+     }
+@@ -48,7 +53,7 @@
+             pins.Add(new {x=x+width/2-117,y=y+height/2-(h-316),width,color=col.ToString()});
+     }
+     void Text(string t,float x,float y,float width,float height,int size,Color col,int font,TextAnchor anchor){
+-        if(t=="◇") marker=new {x=x+width/2,y=y+height/2};
++        if(t=="◇"||t=="◀"||t=="▶"||t=="▲"||t=="▼") marker=new {x=x+width/2,y=y+height/2};
+         if(t.Contains("TACTICAL")||t.Contains("PILOT")) caption=t;
+     }
+     public static object Render(GameSession game,Readout ui){
+--- a/Tests/NativeLayout/Lens.cs
++++ b/Tests/NativeLayout/Lens.cs
+@@ -69,6 +69,10 @@
+         public Vector3 up=>rotation.up;public Vector3 right=>rotation.right;public Vector3 forward=>rotation.front;
+         public Vector3 TransformDirection(Vector3 v)=>right*v.x+up*v.y+forward*v.z;
+         public Vector3 TransformPoint(Vector3 v)=>position+TransformDirection(v);
++        public Vector3 InverseTransformPoint(Vector3 p){
++            var d=p-position;
++            return new Vector3(Vector3.Dot(d,right),Vector3.Dot(d,up),Vector3.Dot(d,forward));
++        }
+         public void SetPositionAndRotation(Vector3 p,Quaternion q){position=p;rotation=q;}
+         public Transform gameObject=>this;
+         public void SetActive(bool value){activeInHierarchy=value;}
+@@ -83,6 +87,8 @@
+     }
+     public sealed class Camera {
+         public Transform transform=new();public float fieldOfView;
++        public float nearClipPlane=>.1f;
++        public float farClipPlane=>12000;
+         public float aspect=>Screen.width/(float)Screen.height;
+         public Vector3 WorldToViewportPoint(Vector3 pos){
+             var d=pos-transform.position;float z=Vector3.Dot(d,transform.forward);
+--- a/Tests/NativeLayout/Audit.cs
++++ b/Tests/NativeLayout/Audit.cs
+@@ -81,7 +81,22 @@
+         if(u.tab!=0)Test(!pins.Any(),"world-marker-through-tray");
+         if(u.defending&&u.tab==0)Test(!pins.Any(o=>o.Owner=="Tag"),"defence-hull-tag");
+         if(!u.defending&&u.tab==0&&!f.Session.Vessel.Lost()&&f.Session.Self.hp>0&&f.Session.Self.room is Room.Helm or Room.Gun or Room.Lookout)
+-            Test(pins.Any(o=>o.Owner=="Tag"&&o.Text==(u.sightNote==""?"◇":u.sightNote)),"missing-sight");
++        {
++            string expected=u.sightNote;
++            if(expected==""){
++                var aim=f.Stage.Tracked(u,f.Session.Self.room is Room.Gun or Room.Lookout);
++                var p=f.Lens.WorldToViewportPoint(aim);
++                float w=Screen.width/GUI.Scale,h=Screen.height/GUI.Scale;
++                float x=p.x*w,y=(1-p.y)*h;
++                expected="◇";
++                if(p.z<=f.Lens.nearClipPlane||p.z>=f.Lens.farClipPlane||x<=56||x>=w-56||y<=185||y>=h-235){
++                    var d=f.Lens.transform.InverseTransformPoint(aim);
++                    expected=d.x*d.x+d.y*d.y<.0001f?"▶":Math.Abs(d.x)>=Math.Abs(d.y)?(d.x<0?"◀":"▶"):(d.y>0?"▲":"▼");
++                    Test(sights.Length==0,"reticle-without-lock");
++                }
++            }
++            Test(pins.Count(o=>o.Owner=="Tag"&&o.Text==expected)==1,"missing-sight",detail:expected);
++        }
+     }
+     static void Probe(Flight f,CanvasHud hud,HashSet<int> visited){
+         var u=f.Info;var choices=u.items.Where(c=>!string.IsNullOrEmpty(c.key)).ToArray();

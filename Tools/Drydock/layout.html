@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; connect-src blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Drydock · Solar Cutthroats</title>
+<link rel="icon" href="data:,">
+<style>%%STYLE%%</style>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 20 20"><path d="M10 2v11m-4-4 4 4 4-4M3 12v5h14v-5"/></symbol>
+  <symbol id="compare" viewBox="0 0 20 20"><path d="M2 3h16v14H2ZM10 3v14M3 14l4-4 3 3"/><circle cx="6" cy="7" r=".7"/></symbol>
+  <symbol id="orbit" viewBox="0 0 20 20"><path d="M4 7C-1 9 1 15 10 15c6 0 9-2 9-5 0-2-1-3-4-4M5 12l-2 2 2 3"/><path d="M7 5h6v6H7z"/></symbol>
+  <symbol id="fitIcon" viewBox="0 0 20 20"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/><circle cx="10" cy="10" r="2"/></symbol>
+  <symbol id="expand" viewBox="0 0 20 20"><path d="M12 3h5v5M8 17H3v-5m0 5L17 3"/></symbol>
+</svg>
+<header>
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="1.3"><circle cx="20" cy="20" r="15"/><path d="M20 0v36M1 20h5m28 0h5M8 26q12 8 24 0M10 29q10 10 20 0M20 6 8 24l12-3m3-9 8 12-8-2z"/></g><path fill="currentColor" d="m18 13-6 9 6-2z"/></svg><div><span>Solar Cutthroats</span><b>Drydock</b></div></div>
+  <nav aria-label="Ship selection" id="ships"></nav>
+  <button id="sources" class="framed"><svg><use href="#download"/></svg>Sources</button>
+</header>
+<main>
+  <section id="work" aria-label="Ship preview">
+    <div class="mast">
+      <div><span class="label brass" id="role"></span><h1 id="name"></h1></div>
+      <button class="framed" id="compareArt" aria-pressed="false" title="Toggle the matching locked study (C)"><svg><use href="#compare"/></svg>Compare art</button>
+    </div>
+    <div id="display">
+      <div id="stage">
+        <canvas tabindex="0" aria-label="3D ship. Drag to orbit, scroll to zoom, right-drag to pan. Double-click a part to isolate it."></canvas>
+        <div id="loading" role="status">Opening local model…</div>
+        <div role="alert" hidden></div>
+        <div class="reticle" aria-hidden="true"></div>
+        <div class="readout"><span id="angles"></span><span class="scale" id="scale"></span></div>
+        <button title="Fit selected geometry (F)" aria-label="Fit view" class="square" id="fit"><svg><use href="#fitIcon"/></svg></button>
+      </div>
+      <figure id="reference" hidden>
+        <button id="magnify" title="Enlarge reference"><img id="study" alt=""><svg><use href="#expand"/></svg></button>
+        <figcaption><span id="studyView"></span><span id="lock"></span></figcaption>
+      </figure>
+    </div>
+    <div class="camera">
+      <div class="seg" id="views" role="group" aria-label="Camera presets"></div>
+      <button id="spin" class="framed" aria-pressed="false" title="Start or pause turntable (T)"><svg><use href="#orbit"/></svg><span>Turntable</span></button>
+    </div>
+  </section>
+  <aside aria-label="Model inspector">
+    <div class="geometry">
+      <h2>Mesh detail</h2>
+      <div class="seg" id="tiers" role="group" aria-label="Geometry level of detail">
+        <button data-tier="near" title="Full Shipyard mesh (L)">Near</button><button data-tier="far" title="Simplified ShipLOD mesh (L)">Far</button>
+      </div>
+      <button id="wire" class="toggle" aria-pressed="false" title="Show triangle edges (W)">Wireframe<i aria-hidden="true"></i></button>
+    </div>
+    <div id="isolation">
+      <div class="rootHeader"><h2>Damage roots</h2><span>Triangles</span></div>
+      <div id="zones" role="group" aria-label="Isolate a damage root"></div>
+    </div>
+    <div id="exports"><button id="saveGLB" class="framed"><svg><use href="#download"/></svg><span>Download GLB</span></button></div>
+  </aside>
+</main>
+<footer><p>Drag to orbit <em>·</em> Wheel to zoom <em>·</em> Right-drag to pan <em>·</em> Double-click to isolate</p><div><button id="help">Shortcuts</button><button id="credits">Credits</button></div></footer>
+<dialog id="info" aria-labelledby="modalName">
+  <div class="dialogHead"><h2 id="modalName"></h2><button aria-label="Close" class="close">×</button></div>
+  <section id="sourcePane" hidden>
+    <div class="filelist">
+      <button id="sourceModel"></button><button id="sourceBlend"></button><button id="sourceArt"></button>
+      <button id="sourcePNG" disabled>Save current view · PNG<span></span></button>
+    </div>
+    <p>Downloads keep the original files intact. Hiding parts or showing wireframe never alters the source.</p>
+    <button id="zip" class="framed"><svg><use href="#download"/></svg><span></span></button>
+    <p>All four ships, both detail levels, editable Blender scenes, the displayed studies, and the inspector’s source and offline rebuild tools.</p>
+  </section>
+  <section id="keyPane" hidden>
+    <dl>
+      <dt>1 – 4</dt><dd>Switch ship</dd><dt>C</dt><dd>Compare with locked art</dd>
+      <dt>← → ↑ ↓</dt><dd>Orbit in steps</dd><dt>+ / −</dt><dd>Zoom in / out</dd>
+      <dt>F</dt><dd>Fit current selection</dd><dt>R</dt><dd>Reset to full quarter view</dd>
+      <dt>T</dt><dd>Run / pause turntable</dd><dt>L</dt><dd>Switch near / far geometry</dd>
+      <dt>W</dt><dd>Toggle wireframe</dd><dt>Esc</dt><dd>Close overlay or show whole ship</dd><dt>?</dt><dd>Show shortcuts</dd>
+    </dl>
+    <p>Choose a view to pair its study with the live model. Orbit freely without moving the study. Double-click a part to isolate its root, or empty space to restore the ship.</p>
+  </section>
+  <section id="creditPane" hidden>
+    <p>Solar Cutthroats · Original ship geometry, paint and editable scenes from Shipyard. Far meshes from ShipLOD. Locked studies: Broadside-v2 for 02, 05 and 10; Ghost-v3 for 24.</p>
+    <p>Live WebGL 2 inspection with Three.js, OrbitControls, GLTFLoader and RoomEnvironment. Bundled locally by esbuild. Studio lighting only; no game simulation.</p>
+    <details><summary>Third-party licences</summary><pre>%%CREDITS%%</pre></details>
+  </section>
+</dialog>
+<dialog id="lightbox" aria-label="Enlarged reference"><button aria-label="Close enlarged reference" class="close">×</button><img alt=""></dialog>
+<noscript>Enable JavaScript in a WebGL 2 browser to inspect the ships. No connection is required.</noscript>
+<script type="application/json" id="manifest">%%MANIFEST%%</script>
+<script type="application/octet-stream" id="archive">%%ARCHIVE%%</script>
+<script>%%LIBRARY%%</script>
+<script>%%INSPECTOR%%</script>
+</body>
+</html>

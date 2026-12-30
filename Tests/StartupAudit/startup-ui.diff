@@ -1,0 +1,26 @@
+--- a/Playtest/src/flight.js
++++ b/Playtest/src/flight.js
+@@ -103,3 +103,13 @@
+   setTimeout(()=>{if(started&&n===run&&loading)report('Join timed out. Confirm the address, crew code and port.');},18000);
+- }catch(err){if(n===run){console.error(err);report('Launch failed: '+err.message);}}
++ }catch(err){if(n===run){
++  console.error(err);
++  const message=String(err?.message||'');
++  const path=err?.response?.url||err?.target?.src||'';
++  const file=path.match(/\/([\w.-]+\.(?:glb|hdr|png|json))$/i)?.[1];
++  let hint='Launch failed. Reload (F5) or re-extract the full game.';
++  if(/WebGL/i.test(message))hint='WebGL 2 failed. Enable graphics acceleration or try another browser.';
++  else if(/audio|Foley/i.test(message))hint='Audio failed. Restore the game files, then reload (F5).';
++  else if(file)hint=`Could not load ${file}. Restore the files and retry.`;
++  report(hint);
++ }}
+ }
+--- a/Playtest/src/index.html
++++ b/Playtest/src/index.html
+@@ -15,4 +15,4 @@
+       <div class="split noclient" id="waters"><button type="button" class="chosen" data-raid="1"><b>Raid</b> Rival captains</button><button type="button" data-raid="0"><b>Free sail</b> No raiders</button></div>
+-      <button type="submit" id="launch" class="gold"><span id="action">Set sail</span><span class="emboss">❖</span><span>⟶</span></button>
+-      <small id="note" role="status">Preparing navigation…</small>
++      <button type="submit" id="launch" class="gold" disabled><span id="action">Set sail</span><span class="emboss">❖</span><span>⟶</span></button>
++      <small id="note" role="status">Starting… If stuck, reload or re-extract the full game.</small>
+     </div>

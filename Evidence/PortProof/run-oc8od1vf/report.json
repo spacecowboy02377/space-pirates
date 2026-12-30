@@ -1,0 +1,62 @@
+{
+  "stage": "Evidence\\Release045\\Staging\\Flight",
+  "url": "http://127.0.0.1:39513",
+  "ok": true,
+  "phase": "complete",
+  "hosts": [
+    {
+      "args": [
+        "--site",
+        "D:\\space pirates\\Evidence\\PortProof\\run-oc8od1vf\\work\\player\\Flight",
+        "--no-browser",
+        "--port",
+        "39513",
+        "--saves",
+        "D:\\space pirates\\Evidence\\PortProof\\run-oc8od1vf\\work\\saves"
+      ],
+      "pid": 65048,
+      "output": "SOLAR CUTTHROATS   /   http://127.0.0.1:39513\r\n",
+      "ready": 1084,
+      "stopped": 22378,
+      "code": null,
+      "signal": "SIGKILL",
+      "exit": 22396
+    },
+    {
+      "args": [
+        "--site",
+        "D:\\space pirates\\Evidence\\PortProof\\run-oc8od1vf\\work\\player\\Flight",
+        "--no-browser",
+        "--port",
+        "39513",
+        "--saves",
+        "D:\\space pirates\\Evidence\\PortProof\\run-oc8od1vf\\work\\saves"
+      ],
+      "pid": 41900,
+      "output": "SOLAR CUTTHROATS   /   http://127.0.0.1:39513\r\n",
+      "ready": 23707,
+      "stopped": 47857,
+      "code": null,
+      "signal": "SIGKILL",
+      "exit": 47873
+    }
+  ],
+  "exeSha256": "c4fe14c2a12529b62fcdb7d4a071b75f4d1bbffb11ca91df8b0566d50c48ff26",
+  "early": {
+    "error": "net::ERR_CONNECTION_REFUSED",
+    "navigation": false,
+    "note": "Not running here. Start PLAY.cmd and use its new window."
+  },
+  "card": {
+    "note": "Local flight deck disconnected.",
+    "info": "Choose hull 02 after reloading. The last successful port save, if any, keeps credits, equipment and any accepted contract, not cargo, contract progress or position.",
+    "focus": "note"
+  },
+  "served": [
+    "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+    "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271"
+  ],
+  "port": 39513,
+  "cleaned": true,
+  "seconds": 48.55
+}

@@ -1,0 +1,23 @@
+# 98 · BERTH correction — private review harness
+
+[Proposed unified diff](../../Evidence/BerthRepair/BerthRepair.patch) · [Finding](../../Evidence/BerthChoice/Report.md) · [Results](../../Evidence/BerthRepair/Report.md). Use `--integrated` on current sources. Only use `--baseline` and the private patch workflow in a pristine historical checkout. From `D:/space pirates` in Git Bash, run **serially**:
+
+```sh
+python -B Tests/BerthRepair/run.py --integrated          # current clients, separate evidence, expected 0
+node Tests/BerthChoice/check.mjs run-2RdyMN --expect-open  # archive verification only, 0
+python -B Tests/BerthRepair/run.py --baseline            # original sources, expected 2
+python -B Tests/BerthRepair/run.py                       # private patched copy, expected 0
+python -B Tests/BerthRepair/run.py --verify              # offline fingerprints and results, 0
+```
+
+`2` means a completed run with failed acceptance checks, not a crash or a count of distinct bugs. Other nonzero outcomes require investigation. The two full runs replace only their own `baseline*` / `candidate*` evidence. `--quick --managed` is a short no-browser, no-socket probe, not a replacement for the full run. `--verify` makes no network calls and intentionally fails on drift of any recorded source, test, patch, transcript or image. It does not retest gameplay.
+
+**Requirements already present on the tested machine:** Python, GNU patch, .NET 8 SDK and ASP.NET reference assemblies, read-only Unity 2022.3.57f1 and local HDRP managed references, Node, existing Playtest esbuild/playwright-core modules and installed Chrome. No package restore. `run.py` copies source under a disposable `Evidence/BerthRepair/isolated-*` directory. GNU patch `-p1 --binary --batch --fuzz=0` must apply, reverse byte-for-byte and reapply; the regenerated unified diff must exactly match. Both full runs compile the complete managed Unity assembly as C# 9 and the Bridge with and without DIRECT, warnings as errors. No Unity launch, game executable, shipped bundle or original test edits.
+
+**Boundaries.** `Probe.cs` exercises the real `Flight`, `CanvasHud`, `GameSession`, `Bridge`, `Direct`, command presenter and simulation. It adapts private copies of RadioWatch and NativeLayout test surfaces to record IMGUI controls and substitute hardware, rendering and `Wire`. This is not a Unity player, font rasterization, authentication, voice or real match TCP test. `browser.mjs` drives one fresh muted Chrome context at 1366×768 using local source and assets. Its only server is its own `127.0.0.1:39493`; no fallback or attachment. Real HTTP and WebSocket reach the Bridge. Match peers communicate in memory. Test input `lab-only` is inert, not an account credential. The controlled host advances simulation ticks on request while the guest is away. Cleanup requires blank disposable saves and successful port rebind. Browser transcripts retain ship/hand observations, not tickets or form secrets.
+
+**Cases.** Verify field limits including pasted overflow, hidden controls, selection and retry on refusal, explicit rival launch, acceptance on a fresh berth, confirmed conflicting reservation on HUD/options/wreck, same-number reconnect, changed ship on relaunch, rejected address, valid aliases, repeated or concurrent requests, recovery and both sides of the inclusive 2,700-tick boundary. Existing Session, PrizeAudit, PayAudit (`--strict resume-before resume-after`), PopulationFix and PopulationFinal (`rules`) run against the same isolated sources.
+
+**Preserving a hand.** In the prize case, damage and proximity are fixtures. Normal board, yield and accept orders leave #38 as #1’s eligible unassigned prize. The guest rejoins; self-appointment fails. The captain’s actual Crew rows supply all selection and confirmation keys: `J → Flag: #38 Ghost → P5 Drift → Promote P5 Drift / Give prize`. Confirm the same hand, new captaincy, 79 credits, kit, blade, contract and progress; no extra claim or cargo. This is not permission to join another crew or displace a captain.
+
+Return tickets stay local to the running tab/Unity client and endpoint. Callsigns are not identity. No cross-tab recovery, host-restart guarantee or deliberate new-hand override. The host rejects a live key and an immediate repeat of the last consumed key while the corresponding seat is live or held; this is not an account system. New identity after expiration is ordinary fresh enlistment, subject to availability. A successful reclaim followed by another departure starts another hold.

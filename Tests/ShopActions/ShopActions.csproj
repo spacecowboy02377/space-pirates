@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)NuGet.Config</RestoreConfigFile>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+    <Scripts Condition="'$(Before)' == 'true'">../../Evidence/ShopActions/before</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Simulation/*.cs" />
+    <Compile Include="$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs;$(Scripts)/Session/SoloSlot.cs;$(Scripts)/Session/VoyageFile.cs" />
+  </ItemGroup>
+</Project>

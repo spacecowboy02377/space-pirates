@@ -1,0 +1,241 @@
+--- a/Simulation/Exchange.cs
++++ b/Simulation/Exchange.cs
+@@ -36,7 +36,13 @@
+             var n=nodes.Find(x=>x.id==id&&x.cool<=0);if(n==null)return;
+             point=n.p;stop=MiningStop(s,n);valid=true;
+         }
+-        public static int Vendor(Hand p)=>p.room!=Room.Market||p.z<2?-1:Abs(p.x+7)<=2.8?0:Abs(p.x)<=2.8?1:Abs(p.x-7)<=2.8?2:-1;
++        public static int Vendor(Hand p){
++            if(p.room!=Room.Market||p.z<2)return -1;
++            // Compare the authored world-space edges directly: subtracting 7 from 9.8f
++            // or 4.2f produces a magnitude slightly greater than 2.8.
++            float x=Abs(p.x);
++            return x<=2.8f?1:x>=4.2f&&x<=9.8f?(p.x<0?0:2):-1;
++        }
+         public static int Level(Hand p,Ship s,int i)=>i==0?(s.crawl?1:0):i==1?s.plates:i==2?s.rig:i==3?s.level:i==4?p.kit:i==5?p.blade:p.gun;
+         static bool StockHull(Ship s)=>!s.crawl&&s.plates==0&&s.rig==0&&s.level==0;
+         // Funding only: the stall, rank and level checks belong to PurchaseBlock.
+@@ -102,25 +108,54 @@
+                 h.credits-=Prices[item];Say(s,"buy",Goods[item]+" fitted",h.id);accepted=true;
+             }
+         }
++        public string DockBlock(Hand h,Ship s){
++            if(h.rank!=2)return s.docked?"Only the captain can cast off":"Only the captain can dock";
++            if(h.aboard!=0)return "Return from boarding first";
++            if(people.Exists(p=>p.aboard==s.id))return "Repel the boarders before docking";
++            if(people.Exists(p=>p.ship==s.id&&p.aboard!=0))return "Recall your away team before docking";
++            if(s.mode!=Mode.Sailing)return "Restore engines and structure first";
++            if(s.combat>0)return "Combat lock • "+Ceiling(s.combat)+" s";
++            if(!s.docked&&h.room!=Room.Helm)return "Take the helm to dock";
++            return V.Distance(s.p,Port())>99?"Outside 99 m • close on Anchorage":"";
++        }
++        // Validate the entire split, including contracts, before posting any credit.
++        // A bad hold cannot strand a crew without air or erase its unsettled cargo.
++        public bool SettlementReady(Ship s,out int share,out int remainder){
++            share=remainder=0;
++            if(s.gold<0||s.cargo<0||(long)s.gold+s.cargo>int.MaxValue)return false;
++            int recipients=0;
++            foreach(var p in people)if(p.ship==s.id&&!p.bot&&!p.exiled)recipients++;
++            int money=s.gold+s.cargo;
++            share=money/Math.Max(1,recipients);remainder=money-share*recipients;
++            int i=0;
++            foreach(var p in people){
++                if(p.ship!=s.id||p.bot||p.exiled)continue;
++                long credit=(long)p.credits+share+(i++<remainder?1:0);
++                if(p.contract!=0&&p.progress>0)credit+=175;
++                if(credit>int.MaxValue)return false;
++            }
++            return true;
++        }
+         public bool Dock(Hand h,Ship s){
+-            if(h.rank!=2||h.aboard!=0||s.mode!=Mode.Sailing||s.combat>0||V.Distance(s.p,Port())>99||people.Exists(p=>p.aboard==s.id||p.ship==s.id&&p.aboard!=0))return false;
++            if(DockBlock(h,s)!="")return false;
+             if(s.docked){
+                 s.docked=false;s.protection=6;
+                 foreach(var p in people)if(p.ship==s.id&&p.room==Room.Market)Station(p,s,0,0);
+                 Station(h,s,1,0);Say(s,"dock","Clear of Anchorage");return true;
+             }
+-            if(h.room!=Room.Helm)return false;
++            if(s.leader!=0&&s.order==-1)s.order=0; // A manual berth fulfils the home order too.
+             s.docked=true;s.nav=0;s.focus=s.lastHit=0;s.v=default;s.throttle=s.pitch=0;s.hull=s.air=s.pressure=100;s.ammo=70;s.flares=6;
+-            int money=s.gold+s.cargo;int recipients=people.Count(x=>x.ship==s.id&&!x.bot&&!x.exiled);
+-            int share=money/Math.Max(1,recipients),remainder=money-share*recipients;
++            bool settle=SettlementReady(s,out int share,out int remainder);
+             foreach(var p in people){
+                 if(p.ship!=s.id||p.exiled)continue;
+                 StopJob(p);p.tank=p.TankSize();p.hp=p.MaxHealth();p.respawn=0;
+-                if(p.bot)continue;
++                if(p.bot||!settle)continue;
+                 p.credits+=share+(remainder>0?1:0);if(remainder>0)remainder--;
+                 if(p.contract!=0&&p.progress>0){p.credits+=175;p.contract=p.progress=0;Say(s,"buy","Contract paid • 175 cr",p.id);}
+             }
+-            s.gold=s.cargo=0;holes.RemoveAll(b=>b.ship==s.id);Say(s,"dock","Anchorage • repairs and supplies • +"+share+" cr");return true;
++            holes.RemoveAll(b=>b.ship==s.id);
++            if(!settle){Say(s,"dock","Anchorage • invalid hold • service only");return true;}
++            s.gold=s.cargo=0;Say(s,"dock","Anchorage • repairs and supplies • +"+share+" cr");return true;
+         }
+         void Extract(){
+             foreach(var n in nodes){
+--- a/Session/Instruments.cs
++++ b/Session/Instruments.cs
+@@ -11,6 +11,7 @@
+         internal bool cooling;
+         internal string solution="",triage="",route="";
+         public string activity="",duel="",useLabel="",sightNote="";
++        public bool invalidHold;
+         public float speed,distance,altitude,sail,hpMax,tankMax,windX,windZ,bearing,height;
+         public V point,aimPoint,moon,port,wind,mount,watchAxis;
+         public string label,target,details,primary,secondary,secondaryKey,tip,warning,rankName,roomName,heading,zoneName,kindName;
+@@ -213,13 +214,22 @@
+             if(H.room==Room.Gun)r.roomName=(H.slot%2==0?"Port ":"Starboard ")+(1+H.slot/2);
+             if(H.room==Room.Lookout)r.roomName=Posts[H.slot]+" watch";
+             r.details=t!=null?Modes[(int)t.mode]+" · "+Ceiling(t.hull)+"% hull":node!=null?(node.cool>0?Ceiling(node.cool)+" s recharge":node.ClaimedByOther(S)?"Claimed · other crew":node.owner==S.id?"Our crew cutting":node.duration+" s · "+node.worth+" cr"):S.combat>0?"Lockout · "+Ceiling(S.combat)+" s":"Neutral port";
++            if(locked==-1&&S.combat<=0&&r.distance>99&&r.distance<99.5f)r.details="Outside 99 m";
++            r.invalidHold=!W.SettlementReady(S,out _,out _);
+             r.spent=node!=null&&node.cool>0;
+             r.canPilot=PilotFree()&&!r.spent&&(S.nav==locked||W.Destination(S,locked,out _,out _));
+             if(!r.canPilot)r.pilotHint=r.spent?"Recharging":S.docked?"Docked":S.mode!=Mode.Sailing?"Unavailable":
+                 !World.Helm(H,S)?"Helm only":S.order!=0&&S.leader!=0?"Flagship orders":"No route";
+             Context(r,t,node);
+             if(r.recovering){log.Observe(W,S,H);return r;}
+-            Telemetry(r,t);r.readiness=Readiness(r);Advice(r,t);Fill(r,t);return r;
++            Telemetry(r,t);r.readiness=Readiness(r);Advice(r,t);
++            if(H.room==Room.Market&&r.useLabel!="")r.tip+="   ·   G entrance";
++            if(!S.docked&&H.rank==2&&(locked==-1||Tab==6&&V.Distance(S.p,Orbit.Port())<=99)){
++                string block=W.DockBlock(H,S);
++                if(block!=""&&r.primary=="Dock")r.primary="Dock info";
++                if(r.warning==""&&block!=""&&(S.combat>0||V.Distance(S.p,Orbit.Port())<=99))r.warning=block;
++            }
++            Fill(r,t);return r;
+         }
+         string Deadline(Ship ship)=>Ceiling(Max(0,ship.termsUntil-W.frame)/30f)+" s";
+         void Context(Readout r,Ship t,Deposit n){
+@@ -283,7 +293,7 @@
+                     "Too few berths  ·  Space to review  ·  B to withdraw":"Space to review   ·   Accept the crew or claim the bounty";
+             }
+             if(S.docked){
+-                r.warning="Anchorage • serviced";r.primary=H.room==Room.Market?"Trade":"Market";
++                r.warning=r.invalidHold?"Anchorage • invalid hold • service only":"Anchorage • serviced";r.primary=H.room==Room.Market?"Trade":"Market";
+                 r.tip=H.room==Room.Market?"WASD walk to a merchant":"G enter market";
+                 if(H.rank==2){r.tip+="   ·   O undock";r.secondary="Cast off";r.secondaryKey="dock";}
+                 else {r.secondary="Crew";r.secondaryKey="tab:5";}
+--- a/Session/Panels.cs
++++ b/Session/Panels.cs
+@@ -137,9 +137,13 @@
+             r.Row("pick:"+p.id,Callsigns.Pirate(p,where.Length==0?18:where.Length<=6?12:9)+(where.Length==0?"":" • "+where),Ranks[p.rank]+"  "+Ceiling(p.hp),p.id==pick?1:foe?2:0);
+         }
+         void Trade(Readout r){
+-            r.Row("",H.credits+" CR   /   "+(S.cargo+S.gold)+" IN HOLD");
++            r.Row("",H.credits+" CR   /   "+(r.invalidHold?"INVALID HOLD":(S.cargo+S.gold)+" IN HOLD"));
+             r.Row("",Contracts[H.contract]+(H.contract==0?"":H.progress>0?" • dock to collect":" • pending"));
+-            if(H.rank==2)r.Row("dock",S.docked?"Cast off":"Dock at Anchorage","O",1);
++            if(H.rank==2){
++                string reason=W.DockBlock(H,S);
++                if(reason=="")r.Row("dock",S.docked?"Cast off":"Dock at Anchorage","O",1);
++                else r.Row("",reason);
++            }
+             if(!S.docked){
+                 if(r.route!="")r.Row("",r.route);
+                 r.Row("ore","Nearest deposit","N");
+@@ -155,7 +159,8 @@
+             }
+             if(H.room!=Room.Market){r.Row("market","Enter market","G",1);return;}
+             int booth=World.Vendor(H);
+-            r.Row("","WALK FORWARD TO A STALL • A / D TO CROSS");
++            r.Row("",H.z<2?"WALK FORWARD TO A STALL • A / D TO CROSS":
++                booth<0?"A / D TO REACH A STALL":r.useLabel+" • A / D TO CROSS");
+             r.Row("","LEFT  /  SHIPWRIGHT     •     CENTRE  /  ARMOURER     •     RIGHT  /  FACTOR");
+             if(booth<0)return;
+             if(booth<2){
+--- a/Session/Explain.cs
++++ b/Session/Explain.cs
+@@ -16,11 +16,7 @@
+             switch(o.op){
+                 case "use":return "Station occupied or no longer in reach";
+                 case "room":return h.aboard!=0?"Return to your ship first":o.n==1?"Only the captain steers":o.n==5?"Dock before entering the market":"Station occupied or inaccessible";
+-                case "dock":
+-                    if(h.rank!=2)return s.docked?"Only the captain can cast off":"Only the captain can dock";
+-                    if(state.people.Exists(p=>p.aboard==s.id))return "Repel the boarders before docking";
+-                    if(state.people.Exists(p=>p.ship==s.id&&p.aboard!=0))return "Recall your away team before docking";
+-                    return s.combat>0?"Port closed until combat ends":s.mode!=Mode.Sailing?"Restore engines and structure first":"Captain at helm • within 99 m of Anchorage";
++                case "dock":return state.DockBlock(h,s);
+                 case "course":
+                     // The deposit may empty between a pilot's last snapshot and this order.
+                     if(state.nodes.Exists(n=>n.id==o.n&&n.cool>0))return Recharging;
+@@ -37,6 +33,8 @@
+                 case "flare":return h.room!=Room.Lookout?NeedLookout:s.flares<=0?FieldDry:FieldBusy;
+                 case "buy":
+                     string block=World.PurchaseBlock(state,h,s,o.n);
++                    if(block=="Shipwright")return "Visit the shipwright • left stall";
++                    if(block=="Armourer")return "Visit the armourer • centre stall";
+                     return block=="Earn at sea"?"Sign-on pay reserved for gear • earn credits at sea":block==""?"Fitting unavailable":block;
+                 case "quest":
+                     if(!s.docked||World.Vendor(h)!=2)return "Visit the factor • right stall";
+--- a/hud.mjs
++++ b/hud.mjs
+@@ -39,13 +39,13 @@
+   if(data.signal!==this.signal){this.signal=data.signal;if(data.notice)this.message(data.notice);else this.now=0;}
+   if(this.now<performance.now())say('toast','');
+   say('ownCode',`Hull ${String(ship.design).padStart(2,'0')}  /  #${ship.id}`);
+-  say('wallet',`${hand.credits} cr  ·  ${ship.gold+ship.cargo} hold`);
++  say('wallet',`${hand.credits} cr  ·  ${u.invalidHold?'invalid':ship.gold+ship.cargo} hold`);
+   say('ownName',ship.name);say('berth',`${u.rankName}   /   ${u.roomName}`);
+   $('gauges').replaceChildren(bar('Structure',ship.hull,100,Math.ceil(ship.hull)+'%',ship.hull<40?'var(--warning)':'var(--cream)'),bar('Air / pressure',ship.air,100,Math.ceil(ship.air)+'% / '+Math.ceil(ship.pressure)+' kPa',u.leaks?'var(--warning)':'var(--cyan)'),bar('Curtains',u.sail,1,Math.round(u.sail*100)+'%','var(--gold)'));
+   $('suit').replaceChildren(bar('EVA tank',hand.tank,u.tankMax,hand.tank.toFixed(1)+' s',hand.tank<8?'var(--warning)':'var(--cyan)'));
+   $('health').replaceChildren(bar(callsign(hand,13),hand.hp,u.hpMax,Math.ceil(hand.hp)+' HP','var(--cream)'));
+   $('radio').textContent=(data.online?`V  ${radio}`:'SOLO')+(fps>0?'  ·  '+Math.round(fps)+' FPS':'')+(data.online&&data.host?`  ·  ${data.channels} LINK`:'');
+-  say('bearing',(u.bearing<0?'Port':'Starboard')+'  '+Math.round(Math.abs(u.bearing))+'°');say('dist',Math.round(u.distance)+' m');
++  say('bearing',(u.bearing<0?'Port':'Starboard')+'  '+Math.round(Math.abs(u.bearing))+'°');say('dist',u.locked===-1&&u.distance>99&&u.distance<99.5?'>99 m':Math.round(u.distance)+' m');
+   say('target',u.target);say('detail',u.details+(Math.abs(u.height)>4?'  /  '+(u.height<0?'−':'+')+Math.round(Math.abs(u.height))+' m':''));
+   $('pilot').disabled=!u.canPilot;
+   say('pilot',!u.canPilot?u.pilotHint:ship.nav===u.locked?'Cancel ↵':'Set course ↵');$('pilot').classList.toggle('on',ship.nav===u.locked);
+@@ -55,7 +55,8 @@
+   say('advice',u.advice||'');
+   say('guide',u.tip.replace('Click gun bracket to fire','Arrows trim · Space fires'));
+   const clock=u.readiness||'Ready',aim=trim.x||trim.y?`  /  AIM ${Math.round(trim.x*100)}, ${Math.round(trim.y*100)}`:'';
+-  say('readiness',(hand.room===5?'Walk to a stall • click the trade menu':`${clock}   /   ${ship.ammo} rounds   /   ${ship.flares} flare${ship.flares===1?'':'s'}   /   ${Math.round(ship.throttle*100)}% sail${aim}`));
++  const trade=u.useLabel?u.useLabel+(u.tab===6?' • choose in Trade':' • E for Trade'):hand.z<2?'W • approach a stall':'A / D • move across to a stall';
++  say('readiness',(hand.room===5?trade:`${clock}   /   ${ship.ammo} rounds   /   ${ship.flares} flare${ship.flares===1?'':'s'}   /   ${Math.round(ship.throttle*100)}% sail${aim}`));
+   label($('primary'),'Space',u.primary);label($('secondary'),'F',u.secondary);$('secondary').classList.toggle('on',!!ship.focus&&ship.focus===u.locked&&u.secondaryKey==='volley');label($('sector'),'Z',u.zoneName);
+   if(u.recovering)say('readiness','');
+   else if(u.duel)say('readiness',`${u.duel}   ·   ${clock}`);
+--- a/Session/GameSession.cs
++++ b/Session/GameSession.cs
+@@ -15,6 +15,7 @@
+         public string Notice {get;private set;}="";
+         public int NoticeId {get;private set;}
+         bool actionDenied;
++        int refusedApproach;
+         // The guest must not promise an available mount before a host snapshot arrives.
+         public bool WeaponPending {get;private set;}
+         public string Resume {get;private set;}="";
+@@ -55,12 +56,15 @@
+         public void Tick(){
+             if(!Hosting)return;
+             State.Step();ExpireReload();
++            // Only a local approach refusal expires when the same hull gains clearance.
++            if(refusedApproach!=0&&Vessel is Ship ship&&ship.id==refusedApproach&&!ship.docked&&
++               Self.hp>0&&!Self.exiled&&State.DockBlock(Self,ship)=="")Warn("");
+             if(State.frame%90==0&&vacancies.Count>0)foreach(var key in vacancies.Where(k=>k.Value.until<State.frame).Select(k=>k.Key).ToArray())vacancies.Remove(key);
+             if(State.frame%3!=0||seats.Count==0)return;
+             var snapshot=Snapshot(State);
+             foreach(int k in seats.Keys){Send(k,snapshot);BytesSent+=snapshot.Length;}
+         }
+-        public void Warn(string message){Notice=message;NoticeId++;actionDenied=false;}
++        public void Warn(string message){Notice=message;NoticeId++;actionDenied=false;refusedApproach=0;}
+         void Refused(string reason){Warn(reason);actionDenied=true;}
+         void ExpireReload(){
+             if(!actionDenied||WeaponPending||!(Self is Hand h)||!(Vessel is Ship s))return;
+@@ -90,7 +94,11 @@
+                 if(actionDenied&&(o.op=="dock"||o.op=="flare"&&Explain.FieldRefusal(Notice)))Warn("");
+                 return true;
+             }
+-            if(o.op!="move")Refused(Explain.Denied(State,Self,o));return false;
++            if(o.op!="move"){
++                Refused(Explain.Denied(State,Self,o));
++                if(o.op=="dock"&&h.rank==2&&Vessel is Ship ship&&!ship.docked)refusedApproach=ship.id;
++            }
++            return false;
+         }
+         void Reject(int peer,string text){
+             var bytes=Encoding.UTF8.GetBytes("!"+text);bytes[0]=Denied;Send?.Invoke(peer,bytes);

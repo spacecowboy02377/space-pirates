@@ -1,0 +1,365 @@
+[
+  {
+    "design": 2,
+    "name": "Keelwing",
+    "role": "ROLL-FIGHTING FRIGATE",
+    "resource": "Fleet/02",
+    "web": "Web/02.glb",
+    "drawBatches": 46,
+    "curtains": [
+      "Curtain_Moonwake",
+      "Curtain_Topsail",
+      "Curtain_Royals",
+      "Curtain_Forescythe",
+      "Curtain_WingForePort",
+      "Curtain_WingAftPort",
+      "Curtain_WingForeStarboard",
+      "Curtain_WingAftStarboard"
+    ],
+    "vertices": 116636,
+    "triangles": 145854,
+    "unityBounds": [
+      [
+        -10.9926,
+        -6.4228,
+        -21.922
+      ],
+      [
+        11.0011,
+        27.6985,
+        27.4798
+      ]
+    ],
+    "glbBytes": 7881064,
+    "resourceBytes": 7833497,
+    "groups": {
+      "Bow": [
+        "Bow_iron",
+        "Bow_shell",
+        "Bow_brass",
+        "Bow_inset",
+        "Bow_deck",
+        "Bow_lamp",
+        "Bow_ion",
+        "Bow_flux"
+      ],
+      "Hull": [
+        "Hull_iron",
+        "Hull_shell",
+        "Hull_brass",
+        "Hull_inset",
+        "Hull_deck",
+        "Hull_lamp"
+      ],
+      "Stern": [
+        "Stern_iron",
+        "Stern_shell",
+        "Stern_brass",
+        "Stern_inset",
+        "Stern_deck",
+        "Stern_lamp",
+        "Stern_ion",
+        "Stern_flux",
+        "Stern_window"
+      ],
+      "Keel": [
+        "Keel_iron",
+        "Keel_brass",
+        "Keel_inset"
+      ],
+      "Drive": [
+        "Drive_iron",
+        "Drive_brass",
+        "Drive_inset",
+        "Drive_ion",
+        "Drive_flux"
+      ],
+      "ForeSail": [
+        "ForeSail_iron",
+        "ForeSail_brass",
+        "ForeSail_inset",
+        "Curtain_Forescythe",
+        "Curtain_WingForePort",
+        "Curtain_WingForeStarboard"
+      ],
+      "AftSail": [
+        "AftSail_iron",
+        "AftSail_brass",
+        "AftSail_inset",
+        "Colours_AftSail_-12",
+        "Curtain_Moonwake",
+        "Curtain_Topsail",
+        "Curtain_Royals",
+        "Curtain_WingAftPort",
+        "Curtain_WingAftStarboard"
+      ]
+    }
+  },
+  {
+    "design": 5,
+    "name": "Silk Knife",
+    "role": "PURSUIT XEBEC",
+    "resource": "Fleet/05",
+    "web": "Web/05.glb",
+    "drawBatches": 43,
+    "curtains": [
+      "Curtain_Jib",
+      "Curtain_Razor",
+      "Curtain_Scimitar",
+      "Curtain_Stiletto"
+    ],
+    "vertices": 115145,
+    "triangles": 130980,
+    "unityBounds": [
+      [
+        -6.1751,
+        -4.7364,
+        -23.8387
+      ],
+      [
+        6.3566,
+        27.1408,
+        24.6451
+      ]
+    ],
+    "glbBytes": 7095304,
+    "resourceBytes": 7051036,
+    "groups": {
+      "Bow": [
+        "Bow_iron",
+        "Bow_shell",
+        "Bow_brass",
+        "Bow_inset",
+        "Bow_deck",
+        "Bow_lamp",
+        "Bow_ion",
+        "Bow_flux"
+      ],
+      "Hull": [
+        "Hull_iron",
+        "Hull_shell",
+        "Hull_brass",
+        "Hull_inset",
+        "Hull_deck",
+        "Hull_lamp"
+      ],
+      "Stern": [
+        "Stern_iron",
+        "Stern_shell",
+        "Stern_brass",
+        "Stern_inset",
+        "Stern_deck",
+        "Stern_lamp",
+        "Stern_ion",
+        "Stern_flux",
+        "Stern_window"
+      ],
+      "Keel": [
+        "Keel_iron",
+        "Keel_brass",
+        "Keel_inset",
+        "Keel_lamp"
+      ],
+      "Drive": [
+        "Drive_iron",
+        "Drive_brass",
+        "Drive_inset",
+        "Drive_ion",
+        "Drive_flux"
+      ],
+      "ForeSail": [
+        "ForeSail_iron",
+        "ForeSail_brass",
+        "ForeSail_inset",
+        "Curtain_Jib",
+        "Curtain_Razor"
+      ],
+      "AftSail": [
+        "AftSail_iron",
+        "AftSail_brass",
+        "AftSail_inset",
+        "Colours_AftSail_-11",
+        "Curtain_Scimitar",
+        "Curtain_Stiletto"
+      ]
+    }
+  },
+  {
+    "design": 10,
+    "name": "Shearwater",
+    "role": "RIGGING CUTTER",
+    "resource": "Fleet/10",
+    "web": "Web/10.glb",
+    "drawBatches": 41,
+    "curtains": [
+      "Curtain_AmberKnife",
+      "Curtain_SunShred"
+    ],
+    "vertices": 125471,
+    "triangles": 157740,
+    "unityBounds": [
+      [
+        -7.4187,
+        -4.7565,
+        -21.882
+      ],
+      [
+        7.3186,
+        24.9681,
+        37.4116
+      ]
+    ],
+    "glbBytes": 7828492,
+    "resourceBytes": 7786162,
+    "groups": {
+      "Bow": [
+        "Bow_iron",
+        "Bow_shell",
+        "Bow_brass",
+        "Bow_inset",
+        "Bow_deck",
+        "Bow_ion",
+        "Bow_flux",
+        "Bow_blade",
+        "Bow_lamp"
+      ],
+      "Hull": [
+        "Hull_iron",
+        "Hull_shell",
+        "Hull_brass",
+        "Hull_inset",
+        "Hull_deck"
+      ],
+      "Stern": [
+        "Stern_iron",
+        "Stern_shell",
+        "Stern_brass",
+        "Stern_inset",
+        "Stern_deck",
+        "Stern_ion",
+        "Stern_flux",
+        "Stern_window",
+        "Stern_lamp"
+      ],
+      "Keel": [
+        "Keel_iron",
+        "Keel_brass",
+        "Keel_inset"
+      ],
+      "Drive": [
+        "Drive_iron",
+        "Drive_brass",
+        "Drive_inset",
+        "Drive_ion",
+        "Drive_flux"
+      ],
+      "ForeSail": [
+        "ForeSail_iron",
+        "ForeSail_brass",
+        "ForeSail_inset",
+        "Colours_ForeSail_8",
+        "Curtain_AmberKnife"
+      ],
+      "AftSail": [
+        "AftSail_iron",
+        "AftSail_brass",
+        "AftSail_inset",
+        "Colours_AftSail_-3",
+        "Curtain_SunShred"
+      ]
+    }
+  },
+  {
+    "design": 24,
+    "name": "Secondhand Ghost",
+    "role": "DECOY GALLEON",
+    "resource": "Fleet/24",
+    "web": "Web/24.glb",
+    "drawBatches": 45,
+    "curtains": [
+      "Curtain_PixelSkull",
+      "Curtain_StaticCrown",
+      "Curtain_Violet",
+      "Curtain_Flash",
+      "Curtain_Afterimage",
+      "Curtain_Cache"
+    ],
+    "vertices": 137921,
+    "triangles": 167202,
+    "unityBounds": [
+      [
+        -8.5796,
+        -4.7065,
+        -21.477
+      ],
+      [
+        7.2973,
+        29.0683,
+        23.6681
+      ]
+    ],
+    "glbBytes": 8581980,
+    "resourceBytes": 8535724,
+    "groups": {
+      "Bow": [
+        "Bow_iron",
+        "Bow_shell",
+        "Bow_brass",
+        "Bow_inset",
+        "Bow_deck",
+        "Bow_lamp",
+        "Bow_window",
+        "Bow_ion"
+      ],
+      "Hull": [
+        "Hull_iron",
+        "Hull_shell",
+        "Hull_brass",
+        "Hull_inset",
+        "Hull_deck",
+        "Hull_lamp",
+        "Hull_window"
+      ],
+      "Stern": [
+        "Stern_iron",
+        "Stern_shell",
+        "Stern_brass",
+        "Stern_inset",
+        "Stern_deck",
+        "Stern_lamp",
+        "Stern_window",
+        "Stern_ion"
+      ],
+      "Keel": [
+        "Keel_iron",
+        "Keel_brass",
+        "Keel_inset"
+      ],
+      "Drive": [
+        "Drive_iron",
+        "Drive_brass",
+        "Drive_inset",
+        "Drive_ion",
+        "Drive_flux"
+      ],
+      "ForeSail": [
+        "ForeSail_iron",
+        "ForeSail_brass",
+        "ForeSail_inset",
+        "Curtain_Violet",
+        "ForeSail_lamp",
+        "Curtain_Flash",
+        "Curtain_Cache"
+      ],
+      "AftSail": [
+        "AftSail_iron",
+        "AftSail_brass",
+        "AftSail_inset",
+        "Curtain_PixelSkull",
+        "AftSail_lamp",
+        "Curtain_StaticCrown",
+        "Curtain_Afterimage"
+      ]
+    }
+  }
+]

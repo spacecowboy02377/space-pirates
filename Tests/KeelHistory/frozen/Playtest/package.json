@@ -1,0 +1,16 @@
+{
+  "name": "solar-cutthroats-flight-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "6.0.1",
+    "@fontsource/cinzel": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "playwright-core": "1.55.0"
+  }
+}

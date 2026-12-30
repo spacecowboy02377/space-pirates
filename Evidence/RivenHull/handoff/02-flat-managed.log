@@ -1,0 +1,7 @@
+PASS offline API compile C# 9 -warnaserror+ 64 files
+Current C# orders match four Fairlead hits; exposed ends: [(2, [0.001999855, 0.001999855, 0.001999855, 0.001999855]), (5, [0.001999855, 0.001999855, 0.001999855, 0.001999855]), (10, [0.001999855, 0.001999855, 0.001999855, 0.001999855]), (24, [0.001999855, 0.001999855, 0.001999855, 0.001999855])]
+Traceback (most recent call last):
+  File "D:\space pirates\Tests\RivenHull\managed.py", line 47, in <module>
+    assert len(data['rows'])==4 and all(len(r['depths'])==4 and min(r['depths'])>.85 for r in data['rows']), 'Craft.Draw: the four exposed ends of each wreck still have flush iron lids'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Craft.Draw: the four exposed ends of each wreck still have flush iron lids

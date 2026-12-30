@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;netstandard2.1</TargetFrameworks>
+    <OutputType Condition="'$(TargetFramework)'=='net8.0'">Exe</OutputType>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+    <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Simulation/*.cs"/>
+    <Compile Include="$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs" Condition="'$(TargetFramework)'=='net8.0'"/>
+    <Compile Include="$(Scripts)/Art/Compartment.cs;$(Scripts)/Client/Stations.cs"/>
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)'=='netstandard2.1'">
+    <Compile Remove="Recording.cs;Check.cs"/>
+    <Compile Include="$(Scripts)/Rendering/Finish.cs;$(Scripts)/Client/StageKit.cs"/>
+    <Reference Include="$(Managed)/UnityEngine/UnityEngine.CoreModule.dll" Private="false"/>
+    <Reference Include="../UnityCompile/bin/Release/netstandard2.1/Unity.RenderPipelines.*.dll" Private="false"/>
+  </ItemGroup>
+</Project>

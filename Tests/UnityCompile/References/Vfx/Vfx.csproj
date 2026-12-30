@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><AssemblyName>Unity.VisualEffectGraph.Runtime</AssemblyName><DefineConstants>$(DefineConstants);VFX_HAS_UI;VFX_HAS_PHYSICS;VFX_HAS_AUDIO;VFX_HAS_TERRAINMODULE</DefineConstants></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="$(BuiltIn)/com.unity.visualeffectgraph/Runtime/**/*.cs"/>
+  <ProjectReference Include="../Ugui/Ugui.csproj"/>
+ </ItemGroup>
+</Project>

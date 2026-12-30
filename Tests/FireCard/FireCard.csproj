@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <StartupObject>FireCard</StartupObject>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <UseSharedCompilation>false</UseSharedCompilation>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Unity/Assets/Scripts/Simulation/*.cs" />
+    <Compile Include="../../Unity/Assets/Scripts/Session/GunDirector*.cs" />
+    <!-- Reuse the original controlled courses and pairs, never their export path. -->
+    <Compile Include="../RigTrial/*.cs" />
+  </ItemGroup>
+</Project>

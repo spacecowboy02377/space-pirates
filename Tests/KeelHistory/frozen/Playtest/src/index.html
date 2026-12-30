@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Solar Cutthroats · Earth Orbit</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="menu">
+  <img id="portrait" src="cards/02.jpg" alt="Keelwing above Earth"><div id="shade"></div><canvas id="stars"></canvas>
+  <header><div class="seal"><img src="mark.svg" alt=""><div><strong>ORBITAL PRIVATEERS</strong><small>EARTH &nbsp; / &nbsp; 3000 AD</small></div></div><div class="tools"><button data-ui="sound" class="sound">Sound on</button><button data-ui="quality" class="quality">High</button><button data-ui="screen" aria-label="Full screen">⛶</button></div></header>
+  <form id="commission" autocomplete="off">
+    <div class="wordmark"><h1>Solar<br><span>Cutthroats</span></h1><div class="decree"><i></i> The age of solar sail <i></i></div></div>
+    <div class="manifest">
+      <div id="modes" role="group" aria-label="Voyage"><button type="button" data-mode="solo" class="chosen">Solo</button><button type="button" data-mode="host">Host match</button><button type="button" data-mode="join">Join crew</button></div>
+      <div class="split">
+        <label>Callsign<input id="callsign" required value="Rook" maxlength="18" spellcheck="false"></label>
+        <div class="noclient" id="crewHome">
+          <div class="crewField" role="group" aria-labelledby="crewLabel">
+            <span id="crewLabel">Crew · <span class="client">3–12 including you · </span>4+ advised</span>
+            <span id="stepper"><button type="button" data-count="-1" aria-label="Remove hand" aria-describedby="count">−</button><output id="count" aria-label="Crew size">4 / 12</output><button type="button" data-count="1" aria-label="Add hand" aria-describedby="count">+</button></span>
+          </div>
+        </div>
+        <label class="client">Host address<input id="address" value="127.0.0.1" maxlength="140" spellcheck="false"></label>
+      </div>
+      <div class="split network"><label>Private code<input id="code" placeholder="8+ characters" minlength="8" type="password" maxlength="48" autocomplete="new-password"></label><label>TCP port<input id="port" value="28777" type="number" min="1024" max="65535"></label></div>
+      <label class="client">Berth<select id="join"><option value="-1">Join the host's crew</option><option value="0">Captain a rival ship</option><option value="1">Join by ship number</option></select></label>
+      <div id="rivalCrew" hidden></div>
+      <label id="numberLabel" hidden>Ship number · captain’s HUD #, not the card<input id="joinId" type="number" inputmode="numeric" min="1" max="2147483647" step="1" disabled></label>
+      <div class="split noclient" id="waters"><button type="button" class="chosen" data-raid="1"><b>Raid</b> Rival captains</button><button type="button" data-raid="0"><b>Free sail</b> No raiders</button></div>
+      <button type="submit" id="launch" class="gold" disabled><span id="action">Set sail</span><span class="emboss">❖</span><span>⟶</span></button>
+      <small id="note" role="status">Starting… If stuck, reload or re-extract the full game.</small>
+    </div>
+  </form>
+  <div id="registry"><div id="class"></div><h2 id="vesselName">Keelwing</h2><span id="registryData"></span></div>
+  <div id="selection"><div class="rule"><i></i> <span>Choose your vessel</span> <i></i></div><div id="ships"></div></div>
+</main>
+<div id="game" hidden>
+  <canvas id="sky" tabindex="0" aria-label="3D orbit and decks" aria-description="Tab opens Chart. Shift+Tab enters open panel rows. Left arrow returns to flight."></canvas><canvas id="scope"></canvas>
+  <div id="hud">
+    <div id="vessel" class="slab"><div class="cap"><span id="ownCode"></span><span id="wallet"></span></div><h2 id="ownName"></h2><div id="berth"></div><div id="gauges"></div></div>
+    <div id="compass"><div id="speeds"></div><div id="alarm"></div><div id="advice"></div><div id="toast" role="status"></div></div>
+    <div id="lock" class="slab"><div class="cap"><span id="bearing"></span><span id="dist"></span></div><h2 id="target"></h2><div id="detail"></div><div class="split"><button data-key="next" aria-label="Cycle targets (T)"><kbd>T</kbd>Cycle</button><button data-key="course" id="pilot">Set course ↵</button></div></div>
+    <div id="log"></div><div id="radarwrap"><canvas width="370" height="370" id="radar"></canvas><small id="radarcap"></small></div>
+    <div id="vitals" class="slab"><div id="suit"></div><div id="health"></div><small id="radio"></small></div>
+    <div id="activity"><div id="meterText"></div><div id="meter"><i></i></div></div>
+    <div id="dockbar"><div id="guide"></div><div class="cluster"><div id="readiness"></div><div id="trigger"><button data-key="primary" class="gold" id="primary"></button><button data-key="secondary" id="secondary"></button><button data-key="sector" id="sector"></button></div><div id="stations"></div></div></div>
+    <div id="navigation" role="group" aria-label="Ship panels"></div><div class="slab" id="tray" role="region" aria-labelledby="sheet" aria-describedby="panelKeys" tabindex="-1" hidden><div class="cap"><h2 id="sheet"></h2><button data-key="tab:0" aria-label="Close panel" title="Close panel">✕</button></div><div id="choices"></div><div id="panelKeys">Shift+Tab: rows · PgUp/PgDn: read<br>↑↓ / Tab: move · Enter / Space: use · ←: helm</div></div>
+    <button id="pauseToggle" data-ui="pause"><kbd>Esc</kbd>Options</button>
+    <div id="loss" class="slab" role="dialog" aria-modal="true" aria-label="Signal lost" hidden><div class="cap">Signal lost</div><h2></h2><p><span id="lossEntry"></span>Your crew and equipment will return together.</p><button data-key="relaunch" class="gold">Relaunch</button></div>
+  </div>
+  <div id="pause" class="veil" role="dialog" aria-modal="true" aria-labelledby="pauseTitle" aria-describedby="pauseTip" hidden><div class="slab"><img src="mark.svg" alt=""><h2 id="pauseTitle">Drifting</h2><p id="pauseTip"></p><button data-ui="pause" class="gold">Resume</button><button data-ui="quality" class="quality"></button><button data-ui="sound" class="sound"></button><button data-ui="screen">Toggle full screen</button><button data-ui="leave" id="leave">Leave voyage</button></div></div>
+</div>
+<div id="loading" class="veil" role="dialog" aria-modal="true" aria-labelledby="loadTitle" aria-describedby="progress" hidden><div><img src="mark.svg" alt=""><h2 id="loadTitle">Raising solar curtains</h2><p id="progress" role="status"></p>
+  <p class="launch-keys">At the helm: <kbd>W/S</kbd> throttle · <kbd>A/D</kbd> steer · <kbd>C</kbd> brake<br><kbd>F1</kbd> field guide · <kbd>Esc</kbd> options</p>
+  <button data-ui="leave" class="small">Cancel</button></div></div>
+<noscript>JavaScript and WebGL 2 are required to play.</noscript>
+<script src="flight.js" type="module"></script>
+</body></html>

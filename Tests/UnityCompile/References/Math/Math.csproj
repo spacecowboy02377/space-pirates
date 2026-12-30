@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><AssemblyName>Unity.Mathematics</AssemblyName><DefineConstants>$(DefineConstants);</DefineConstants></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="$(Upm)/com.unity.mathematics@1.2.6/Unity.Mathematics/**/*.cs"/>
+
+ </ItemGroup>
+</Project>

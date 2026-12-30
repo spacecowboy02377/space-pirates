@@ -1,0 +1,99 @@
+--- a/Unity/Assets/Scripts/Simulation/Guns.cs
++++ b/Unity/Assets/Scripts/Simulation/Guns.cs
+@@ -5,6 +5,7 @@
+ namespace Solar {
+     [Serializable] public sealed class Bolt {
+         public int id,owner,target,kind,area;
++        [NonSerialized] internal int gunner; // Host attribution; no new wire fields.
+         public V p,v;public float life,damage;
+     }
+     public sealed partial class World {
+@@ -26,6 +27,7 @@
+         static readonly float[] Reload={3.6f,6.8f,1.1f,3.1f,18};
+         static readonly float[] Bend={13,10,25,48,9};
+         static readonly string[] Sound={"cannon","missile","bullet","laser","laser"};
++        static readonly string[] RoundLabel={"Cannon","Missile","Repeater","Solar laser","Storm lance"};
+         public static bool Sight(V a,V b){var d=b-a;float mix=Clamp(-V.Dot(a,d)/Max(.001f,V.Dot(d,d)),0,1);return (a+d*mix).Length()>Earth+2;}
+         public static bool Enemy(Ship a,Ship b)=>b!=null&&a.Faction()!=b.Faction()&&!b.docked&&!b.Lost()&&b.protection<=0;
+         const float ArcLimit=.12f;
+@@ -80,7 +82,7 @@
+             // A valid lock does not guarantee the assisted, trimmed bore still bears.
+             if(h.room==Room.Gun&&!InBatteryArc(s,mount,velocity))return false;
+             var b=new Bolt{id=++serial,owner=s.id,target=t.id,kind=kind,area=area,p=from,v=velocity,life=550/Speed[kind],damage=Damage[kind]*s.Power()*(1+s.level*.08f)*(s.ai?.64f:1)};
+-            shots.Add(b);CommitToCombat(s);t.combat=32;
++            b.gunner=h.id;shots.Add(b);CommitToCombat(s);t.combat=32;
+             // Only a bot skipper inherits fleet focus. Human captains and manual
+             // gunners can independently choose the same target as the flagship.
+             if(s.leader!=0&&h.bot&&h.room==Room.Gun&&s.focus==t.id&&Captain(s.id)?.bot==true){
+@@ -88,7 +90,8 @@
+                 if(flagship?.focus==t.id)CommitToCombat(flagship);
+             }
+             if(kind==4)s.special=Reload[kind];else{s.ammo--;h.delay=Reload[kind];}
+-            Say(s,Sound[kind],kind==4?"Storm lance":"Battery "+(h.slot+1),h.id,from);return true;
++            string post=h.room==Room.Lookout?"Watch ":"Battery ";
++            Say(s,Sound[kind],kind==4?"Storm lance":post+(h.slot+1)+" • "+RoundLabel[kind],h.id,from);return true;
+         }
+         // Slab intersection across the whole tick: fast beam packets must not tunnel through the hull.
+         static bool Axis(float a,float d,float size,ref float near,ref float far){
+@@ -215,9 +218,12 @@
+                 b.p+=step*f;b.life-=Dt;
+                 if(hit!=null){
+                     if(!shield)Hit(hit,zone,b.damage,b.owner,local);
+-                    Say(owner,shield?"flare":"impact",shield?"Shot deflected":hit.name+" • "+zone+" hit",0,b.p);
+-                }
+-                if(hit!=null||b.life<=0||b.p.Length()<Earth)shots.RemoveAt(i);
++                    // World.Hit records the wound. This separate gunner receipt owns the physical burst.
++                    Say(owner,shield?"flare":"impact",shield?"Shot deflected":RoundLabel[b.kind]+" · "+hit.name+" • "+zone+" hit",b.gunner,b.p);
++                }else if(b.life>0&&b.p.Length()>=Earth)continue;
++                else if(b.gunner>0&&owner!=null&&!owner.Lost()&&Player(b.gunner)?.ship==owner.id)
++                    Say(owner,"miss",RoundLabel[b.kind]+" missed",b.gunner,b.p);
++                shots.RemoveAt(i);
+             }
+         }
+     }
+--- a/Unity/Assets/Scripts/Client/CombatArt.cs
++++ b/Unity/Assets/Scripts/Client/CombatArt.cs
+@@ -99,10 +99,19 @@
+         readonly List<Spark> sparks=new List<Spark>();
+         int lastEvent,cursor;
+         void Effects(World w,Ship s,float dt){
+-            foreach(var e in w.events){
++            for(int j=0;j<w.events.Count;j++){
++                var e=w.events[j];
+                 if(e.id<=lastEvent)continue;lastEvent=e.id;if(w.frame-e.frame>12||V.Distance(e.at,s.p)>550)continue;
+                 bool blast=e.kind=="explosion",cool=e.kind=="seal";
+-                if(!blast&&!cool&&e.kind!="cannon"&&e.kind!="impact"&&e.kind!="tear"&&e.kind!="breach")continue;
++                // Salvos owns launches. A paired wound precedes its gunner receipt;
++                // keep the newer world-space contact even at the rolling log boundary.
++                if(!blast&&!cool){
++                    if(e.kind!="impact"&&e.kind!="tear"&&e.kind!="breach")continue;
++                    if(e.who==0&&j+1<w.events.Count){
++                        var next=w.events[j+1];
++                        if(next.kind=="impact"&&next.who!=0&&next.frame==e.frame&&next.ship!=e.ship)continue;
++                    }
++                }
+                 int count=blast?50:cool?14:9;
+                 for(int k=0;k<count;k++){
+                     Spark a;var mat=Surface("glass",cool?"63FEED":k%3==0?"FFF8C3":"FF7528",4.6f);
+--- a/Playtest/src/ships.js
++++ b/Playtest/src/ships.js
+@@ -129,11 +129,17 @@
+    scan.position.y=.84*Math.sin(w.frame*.21);beacon.visible=atDeck&&sail;
+   }
+   for(const [id,obj] of this.scars)if(!access.has(id)){obj.removeFromParent();this.scars.delete(id);}
+-  for(const e of w.events){
++  for(let j=0;j<w.events.length;j++){
++   const e=w.events[j];
+    if(e.id<=this.last)continue;this.last=e.id;if(w.frame-e.frame>14||point(e.at).distanceTo(point(s.p))>550)continue;
+    if(e.victim&&(e.kind==='cutlass'||e.kind==='bullet'))continue;
+    const blast=e.kind==='explosion',cool=e.kind==='seal';
+-   if(!blast&&!cool&&!['breach','impact','cannon','tear','cutlass','laser','bullet'].includes(e.kind))continue;
++   // Salvos owns launches. Pair only the wound immediately before its gunner receipt.
++   if(!blast&&!cool&&e.kind!=='cutlass'){
++    if(e.kind!=='breach'&&e.kind!=='impact'&&e.kind!=='tear')continue;
++    const next=w.events[j+1];
++    if(!e.who&&next?.kind==='impact'&&next.who&&next.frame===e.frame&&next.ship!==e.ship)continue;
++   }
+    const count=blast?98:cool?36:18;
+    for(let i=0;i<count;i++){
+     const speed=v(Math.sin(i*3.3),Math.cos(i*2.2),Math.sin(i*.7)).multiplyScalar((blast?26:10)*(.35+Math.random()));

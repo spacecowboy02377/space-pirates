@@ -1,0 +1,251 @@
+--- a/Unity/Assets/Scripts/Session/Codec.cs
++++ b/Unity/Assets/Scripts/Session/Codec.cs
+@@ -28,5 +28,5 @@
+     public static class Codec {
+         public const byte Hello=1,Run=2,Accepted=3,Denied=4,Frame=5,Voice=250,Heard=7;
+-        public const int Protocol=3;
++        public const int Protocol=4; // Older hosts ignore station preconditions.
+ #if UNITY_5_3_OR_NEWER
+         public static string Print<T>(T obj)=>UnityEngine.JsonUtility.ToJson(obj);
+--- a/Unity/Assets/Scripts/Simulation/Fleet.cs
++++ b/Unity/Assets/Scripts/Simulation/Fleet.cs
+@@ -34,4 +34,5 @@
+     [Serializable] public sealed class Hand {
+         public int id,ship,rank,slot,aboard,credits=250,kit,blade,gun,contract,progress,kills;
++        public int stationRevision;
+         public string name;
+         public Room room;
+--- a/Unity/Assets/Scripts/Simulation/Navigation.cs
++++ b/Unity/Assets/Scripts/Simulation/Navigation.cs
+@@ -3,6 +3,17 @@
+ using static System.MathF;
+ namespace Solar {
++    // An input precondition, never authority to enter a room. A new claim, even for
++    // the same post, invalidates packets from the previous occupancy.
++    [Serializable] public sealed class StationCheck {
++        public int ship,aboard,slot,revision,frame;
++        public Room room;
++        public bool docked;
++        internal const int SnapshotTicks=3,MaxAge=3*SnapshotTicks;
++        internal bool Matches(Hand h,Ship s,int now,int limit=MaxAge)=>ship==h.ship&&aboard==h.aboard&&room==h.room&&slot==h.slot&&
++            docked==s.docked&&revision==h.stationRevision&&frame>=0&&now>=frame&&now-frame<=limit;
++    }
+     [Serializable] public sealed class Order {
+         public string op;
++        public StationCheck at;
+         public int n,m,k;
+         public float x,y,z;
+@@ -12,4 +23,5 @@
+             var h=Player(id); if(h==null||o==null||string.IsNullOrEmpty(o.op)||o.op.Length>20||!new V(o.x,o.y,o.z).Finite())return false;
+             var s=Find(h.ship);if(s==null)return false;
++            if(o.at!=null&&o.at.ship!=0&&!o.at.Matches(h,s,frame))return false;
+             if(h.exiled)return false;
+             if(s.Lost())return o.op=="relaunch"&&Relaunch(h,s);
+@@ -64,5 +76,5 @@
+                 var layer=room==Room.Deck?Room.Boarding:Room.Cabin;
+                 if(h.room==layer)return false;
+-                StopJob(h);h.axes=default;h.walk=0;h.room=layer;h.slot=0;h.x=0;h.z=4;
++                h.stationRevision++;StopJob(h);h.axes=default;h.walk=0;h.room=layer;h.slot=0;h.x=0;h.z=4;
+                 return true;
+             }
+@@ -73,5 +85,5 @@
+                 if(occupant!=null){if(!occupant.bot||h.bot)return false;occupant.room=Room.Cabin;occupant.slot=0;occupant.x=0;}
+             }
+-            StopJob(h);h.axes=default;h.walk=0;h.room=room;h.slot=k;var loc=Seat(room,k);h.x=loc.x;h.z=loc.z;
++            h.stationRevision++;StopJob(h);h.axes=default;h.walk=0;h.room=room;h.slot=k;var loc=Seat(room,k);h.x=loc.x;h.z=loc.z;
+             return true;
+         }
+--- a/Unity/Assets/Scripts/Simulation/Prize.cs
++++ b/Unity/Assets/Scripts/Simulation/Prize.cs
+@@ -66,5 +66,5 @@
+             }
+         }
+-        void Return(Hand h){h.aboard=0;h.walk=0;h.room=h.rank==2?Room.Helm:Room.Cabin;h.x=0;h.z=h.rank==2?-10:0;h.axes=default;h.until=h.decision=0;}
++        void Return(Hand h){h.stationRevision++;h.aboard=0;h.walk=0;h.room=h.rank==2?Room.Helm:Room.Cabin;h.x=0;h.z=h.rank==2?-10:0;h.axes=default;h.until=h.decision=0;}
+         void Refill(Ship s){
+             while(Count(s.id)<3){int id=--bots;int rank=people.Count(p=>p.ship==s.id&&p.rank==1)<2?1:0;Add(s,id,"Salvager "+(-id),rank,Room.Cabin);}
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -39,5 +39,67 @@
+         readonly FirstWatch mentor=new FirstWatch();
+         readonly ShipLog log=new ShipLog();
+-        bool Do(string op,int n=0,int m=0,int k=0,float x=0,float y=0)=>game.Input(new Order{op=op,n=n,m=m,k=k,x=x,y=y});
++        // One conditional destination, never a queue of keys. Keep the actual hand,
++        // camera and economy on the snapshot until the host confirms the revision.
++        StationCheck pending;
++        int requestedTarget,requestNotice,previousKind=-1,previousTab,blockedFrame=-1,lastShip,requestId;
++        bool dockRequest,wasDocked,wasAshore;
++        string passage,pendingKey="postF:0";
++        bool Pending=>pending!=null||blockedFrame==W.frame;
++        public bool HelmInput=>H?.room==Room.Helm&&!Pending;
++        void ObserveStation(){
++            bool changed=passage!=game.Resume||lastShip!=S.id;
++            if(changed){blockedFrame=-1;if(lastShip!=0)Tab=0;}
++            else if(S.docked&&(!wasDocked&&H.rank==2||!wasAshore&&H.room==Room.Market))Tab=6;
++            else if(Tab==6&&(wasDocked&&!S.docked||wasAshore&&H.room!=Room.Market))Tab=0;
++            passage=game.Resume;lastShip=S.id;wasDocked=S.docked;wasAshore=H.room==Room.Market;
++            if(pending==null)return;
++            // A claim accepted just after the final legal tick's broadcast first appears one broadcast later.
++            bool confirmed=!changed&&pending.Matches(H,S,W.frame,StationCheck.MaxAge+StationCheck.SnapshotTicks);
++            if(!changed&&pending.aboard==H.aboard&&pending.docked==S.docked&&H.stationRevision<pending.revision&&
++                requestNotice==game.NoticeId&&W.frame-pending.frame<=StationCheck.MaxAge)return;
++            // A refusal can arrive behind an old snapshot. Do not reinterpret a key on that frame.
++            if(!changed&&!confirmed&&(!dockRequest||pending.docked==S.docked))blockedFrame=W.frame;
++            if(!confirmed&&previousKind>=0)kind=previousKind;
++            if(!confirmed&&pending.room==Room.Market&&S.docked&&Tab==6)Tab=previousTab;
++            previousKind=-1;pending=null;
++        }
++        bool Do(string op,int n=0,int m=0,int k=0,float x=0,float y=0){
++            var o=new Order{op=op,n=n,m=m,k=k,x=x,y=y};
++            if(!game.Hosting&&(op=="room"||op=="dock"||op=="use"||op=="fire"||op=="spot"||op=="special"||
++                op=="focus"||op=="strike"||op=="patch"||op=="mine")){
++                o.at=pending!=null&&!dockRequest?pending:new StationCheck{ship=H.ship,aboard=H.aboard,room=H.room,slot=H.slot,
++                    revision=H.stationRevision,docked=S.docked,frame=W.frame};
++                bool hatch=op=="use"&&(n==(int)Touch.Up||n==(int)Touch.Down);
++                if(op=="room"||op=="dock"||hatch){
++                    blockedFrame=-1;dockRequest=op=="dock";
++                    Room next=hatch?(n==(int)Touch.Up?Room.Deck:Room.Cabin):(Room)n;
++                    if(H.aboard!=0&&next==Room.Deck)next=Room.Boarding;
++                    if(next==Room.Market)previousTab=Tab;
++                    pending=new StationCheck{ship=H.ship,aboard=H.aboard,room=next,slot=m,
++                        revision=o.at.revision+1,docked=S.docked,frame=o.at.frame};
++                    requestedTarget=locked;requestNotice=game.NoticeId;pendingKey="postF:"+(++requestId);
++                }
++            }
++            return game.Input(o);
++        }
++        bool CanFollow(Ship t)=>pending!=null&&!dockRequest&&blockedFrame!=W.frame&&locked==requestedTarget&&
++            !S.docked&&H.aboard==0&&!H.exiled&&H.hp>0&&!S.Lost()&&S.mode!=Mode.Surrendered&&!Terms(t)&&!Prize(t);
++        bool CanMark(Ship t)=>World.Enemy(S,t)&&Dist(t.p)<750&&World.Sight(S.p,t.p);
++        bool Follow(string key,Ship target,bool common,float x,float y){
++            if(!Pending)return false;
++            if(key=="volley"||key=="spot"||key=="sidearm")return true;
++            if(key!=pendingKey&&key!="primary"&&key!="use")return false;
++            if(!CanFollow(target))return true;
++            var room=pending.room;
++            if(key=="use"){
++                // Request this hatch only. Operate still checks the real touch and distance.
++                if(room==Room.Cabin||room==Room.Deck)Do("use",(int)(room==Room.Cabin?Touch.Up:Touch.Down));
++            }else if(room==Room.Gun||room==Room.Lookout&&!common){
++                if(key=="primary")Do("fire",locked,zone,kind,x,y);
++                else if(room==Room.Gun){if(previousKind<0)previousKind=kind;kind=(kind+1)%4;}
++                else if(CanMark(target))Do("spot",locked);
++            }
++            return true;
++        }
+         float Dist(V point)=>V.Distance(S.p,point);
+         string Range(V p)=>Dist(p).ToString("0")+" m";
+@@ -64,10 +126,13 @@
+         void NextPost(Room post,int start){
+             int step=post==Room.Gun?2:1;
++            int current=(pending?.room??H.room)==post?(pending?.slot??H.slot):-1;
++            if(current>=0)start=current+step;
+             for(int i=0;i<4;i++){
+                 int slot=(start+i*step)%(4*step);
+-                if(H.room==post&&H.slot==slot)continue;
++                if(slot==current)continue;
+                 if(W.people.Exists(p=>p!=H&&p.ship==S.id&&p.room==post&&p.slot==slot&&p.hp>0&&!p.bot))continue;
+                 Do("room",(int)post,slot);return;
+             }
++            if(!game.Hosting)blockedFrame=W.frame;
+             game.Warn(post==Room.Gun?"Broadside occupied • I to choose another gun":"All other lookouts occupied");
+         }
+@@ -76,4 +141,6 @@
+         bool Select(){
+             if(H==null||S==null)return false;
++            int previous=locked;bool awaiting=pending!=null;
++            if(!game.Hosting)ObserveStation();
+             if(H.aboard!=0&&H.aboard!=priorBoard){
+                 locked=H.aboard;pick=W.Captain(locked)?.id??0;Tab=0;
+@@ -82,4 +149,5 @@
+             if(locked==0||locked==S.id||locked!=-1&&W.Find(locked)==null&&!W.nodes.Exists(n=>n.id==locked))locked=Nearest();
+             var t=W.Find(locked);if(t!=null&&(t.Lost()||t.docked))locked=Nearest();
++            if(awaiting&&previous!=locked)blockedFrame=W.frame;
+             if(H.exiled||H.hp<=0||S.Lost()){Tab=0;return true;}
+             if(Prize(t)){
+@@ -96,4 +164,5 @@
+         }
+         public void Press(string key,float x=0,float y=0){
++            int before=locked;
+             if(string.IsNullOrEmpty(key)||!Select()||H.exiled)return;
+             if(S.Lost()){
+@@ -102,6 +171,9 @@
+             }
+             if(H.hp<=0)return;
++            if(!game.Hosting&&before!=0&&before!=locked&&(key=="primary"||key=="secondary"||key=="spot"||key=="volley"))return;
++            if(key=="secondary")key=View().secondaryKey;
+             var parts=key.Split(':');int n=0;if(parts.Length>1&&!int.TryParse(parts[1],out n))return;
+             var t=W.Find(locked);bool common=H.room==Room.Boarding||Enemies().Any();
++            if(Follow(key,t,common,x,y))return;
+             switch(parts[0]){
+                 case "tab":if(n>=0&&n<Tabs.Length)Tab=Tab==n?0:n;break;
+@@ -149,8 +221,8 @@
+                     int side=t!=null&&V.Dot(t.p-S.p,S.Right())>0?1:0;
+                     if(parts.Length>1)Do("room",3,n);
+-                    else NextPost(Room.Gun,H.room==Room.Gun?H.slot+2:side);break;}
++                    else NextPost(Room.Gun,side);break;}
+                 case "look":
+                     if(parts.Length>1)Do("room",4,n);
+-                    else NextPost(Room.Lookout,H.room==Room.Lookout?H.slot+1:0);break;
++                    else NextPost(Room.Lookout,0);break;
+                 case "repair":Repair(n);break;
+                 case "spot":case "mine":case "accept":case "execute":Do(key,locked);break;
+@@ -164,5 +236,5 @@
+                 case "release":Do("command",n,0);break;
+                 case "buy":case "quest":Do(parts[0],n);break;
+-                case "dock":if(Do("dock"))Tab=S.docked?6:0;break;
++                case "dock":if(Do("dock")&&game.Hosting)Tab=S.docked?6:0;break;
+                 case "brake":case "assist":case "mutiny":case "yield":case "break":case "flare":Do(key);break;
+             }
+@@ -206,5 +278,14 @@
+             Context(r,t,node);
+             if(r.recovering){log.Observe(W,S,H);return r;}
+-            Telemetry(r,t);Advice(r,t);Fill(r,t);return r;
++            Telemetry(r,t);Advice(r,t);
++            if(Pending){
++                r.secondaryKey=pendingKey;r.primary=r.secondary="Await station";r.useLabel="";r.tip="Awaiting station confirmation";
++                if(CanFollow(t)){
++                    if(pending.room==Room.Cabin||pending.room==Room.Deck)r.useLabel=pending.room==Room.Cabin?"Climb to deck":"Go below";
++                    if(pending.room==Room.Gun){r.primary=Weapons[kind];r.secondary="Next round";}
++                    if(pending.room==Room.Lookout&&!Enemies().Any()){r.primary="Point defence";if(CanMark(t))r.secondary="Mark target";}
++                }
++            }
++            Fill(r,t);return r;
+         }
+         string Deadline(Ship ship)=>Ceiling(Max(0,ship.termsUntil-W.frame)/30f)+" s";
+@@ -226,5 +307,5 @@
+             if(H.room==Room.Gun){r.primary=Weapons[kind];r.secondary="Next round";r.secondaryKey="round";r.tip="X ammunition   ·   Z aim zone   ·   Click gun bracket to fire";}
+             else if(H.room==Room.Lookout){
+-                bool mark=World.Enemy(S,t)&&r.distance<750&&World.Sight(S.p,t.p);
++                bool mark=CanMark(t);
+                 r.primary="Point defence";r.secondary=mark?"Mark target":"Chart";r.secondaryKey=mark?"spot":"tab:1";
+                 r.tip=(mark?"F mark":"F chart")+"   ·   L intercept   ·   Space fire within 110 m";
+--- a/Unity/Assets/Scripts/Client/Flight.cs
++++ b/Unity/Assets/Scripts/Client/Flight.cs
+@@ -12,5 +12,11 @@
+         public GameSession Session {get;private set;}
+         public Instruments Panel {get;private set;}
+-        public Readout Info {get;private set;}
++        Readout info;World shown;
++        public Readout Info {
++            // The guest receives a replacement world at 10 Hz. Never resolve a key
++            // or draw Trade against a readout from the preceding snapshot.
++            get{if(info!=null&&Session?.Hosting==false&&shown!=Session.State)Info=Panel.View();return info;}
++            private set{info=value;shown=Session?.State;}
++        }
+         public bool Playing=>Session?.Vessel!=null;
+         public bool Online=>link!=null;
+@@ -204,5 +210,5 @@
+             if(!Paused){
+                 if(Session.Hosting)AdvanceClock();
+-                if(stamp!=Session.State.frame&&nextUI<=Time.unscaledTime){Info=Panel.View();nextUI=Time.unscaledTime+.065f;stamp=Session.State.frame;}
++                if(Session.Hosting&&stamp!=Session.State.frame&&nextUI<=Time.unscaledTime){Info=Panel.View();nextUI=Time.unscaledTime+.065f;stamp=Session.State.frame;}
+                 stage.Draw(Session.State,Session.Self,Info,dt,controls&&!entering,InFocus,Quality);
+                 audioBus.Draw(Session.State,Session.Self);Save();
+@@ -239,5 +245,5 @@
+             if(Down(KeyCode.F2))Hidden=!Hidden;
+             if(Down(KeyCode.Y))InFocus=!InFocus;
+-            bool helm=Session.Self.room==Room.Helm;
++            bool helm=Panel.HelmInput;
+             if(!helm){
+                 if(Down(KeyCode.E))Press("use");

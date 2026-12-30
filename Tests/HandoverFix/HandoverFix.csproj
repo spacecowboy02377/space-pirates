@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <UseAppHost>false</UseAppHost>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)../Flotilla/NuGet.Config</RestoreConfigFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Unity/Assets/Scripts/Simulation/*.cs;../../Unity/Assets/Scripts/Session/*.cs" />
+    <Compile Include="../../Unity/Assets/Scripts/Network/*.cs" Exclude="../../Unity/Assets/Scripts/Network/ProximityVoice.cs" />
+    <Compile Include="../Flotilla/Loopback.cs;../Flotilla/Traffic.cs;../Flotilla/Sailing.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,69 @@
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -65,9 +65,14 @@
+   say('pilot',!u.canPilot?u.pilotHint:ship.nav===u.locked?'Cancel ↵':'Set course ↵');$('pilot').classList.toggle('on',ship.nav===u.locked);
+   const sol=Math.round(Math.abs(u.windZ)*100);
+-  say('speeds',`SOL ${sol?(u.windZ<0?'-':'+'):''}${sol}   /   ALT ${Math.round(u.altitude)} m   /   ${u.speed.toFixed(1)} m/s`);
++  const flow=hand.room===1&&!ship.docked&&ship.mode===0&&Math.abs(u.windX)>.25?` · WIND TO ${u.windX<0?'PORT':'STARBOARD'}`:'';
++  say('speeds',`SOL ${sol?(u.windZ<0?'-':'+'):''}${sol}${flow}   /   ALT ${Math.round(u.altitude)} m   /   ${u.speed.toFixed(1)} m/s`);
+   say('alarm',u.warning);$('alarm').style.color=ship.docked?'var(--cyan)':'';
+   say('advice',u.advice||'');
+   say('guide',u.tip.replace('Click gun bracket to fire','Arrows trim · Space fires'));
+-  const clock=u.readiness||'Ready',aim=trim.x||trim.y?`  /  AIM ${Math.round(trim.x*100)}, ${Math.round(trim.y*100)}`:'';
++  const clock=u.readiness||'Ready';
++  const offset=(v,negative,positive)=>v?(v<0?negative:positive)+(Math.round(Math.abs(v)*u.trimMetres)||'<1')+'m':'';
++  const aim=!(trim.x||trim.y)?'':u.trimMetres&&!u.verticalSight?
++   `  /  AIM ${offset(trim.x,'L','R')} ${offset(trim.y,'D','U')}`:
++   `  /  AIM ${Math.round(trim.x*100)}%, ${Math.round(trim.y*100)}%`;
+   const trade=u.useLabel?u.useLabel+(u.tab===6?' • Shift+Tab for rows':' • E for Trade'):hand.z<2?'W • approach a stall':'A / D • move across to a stall';
+   say('readiness',(hand.room===5?trade:`${clock}   /   ${ship.ammo} rounds   /   ${ship.flares} flare${ship.flares===1?'':'s'}   /   ${Math.round(ship.throttle*100)}% sail${aim}`));
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -40,5 +40,5 @@
+         internal bool cooling;
+         public string bearingLabel="",sightWarning="",sightMetres="";
+-        public float arcStop;
++        public float arcStop,trimMetres;
+         public bool verticalSight,rollReady;
+         public V aimLocal,bore,trimRight,rollRight;
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -40,5 +40,8 @@
+                     ?(other.x>0?"Starboard":"Port")+" bears  /  I to switch guns"
+                     :"Out of arc  /  Turn broadside";
+-            }else return;
++            }else{
++                // Full arrow input at the selected section, not the centre-to-centre lock range.
++                r.trimMetres=V.Distance(origin,r.aimPoint)*World.TrimScale;return;
++            }
+             if(helm)return;
+             r.watchAxis=gun?new V(Math.Sign(r.mount.x),-.08f,0):H.slot==2?new V(1,-.08f,0):new V(0,-.08f,H.slot==1?-1:1);
+@@ -113,4 +116,5 @@
+             if(r.useLabel!=""&&S.mode!=Mode.Surrendered&&!Terms(t)&&!Prize(t)&&!BoardingTruce()){
+                 string keys=H.room==Room.Gun?"X round   ·   Arrows trim":H.room==Room.Lookout?"L intercept   ·   F "+(r.secondaryKey=="spot"?"mark":r.secondaryKey=="tab:1"?"chart":r.secondary.ToLowerInvariant()):H.room==Room.Market?"A / D to cross   ·   G entrance":H.aboard!=0?"B return   ·   J target":ReadyToPatch()?"WASD move   ·   R patch":"WASD move   ·   H repairs";
++                if(H.room==Room.Gun&&r.arcStop>0)keys=kind==1?"X round · K sight · Guided: long shots can turn back":"X round · K sight · Arrows: Lead minus Wind";
+                 r.tip="E  "+r.useLabel+"     /     "+keys;
+             }
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -101,7 +101,9 @@
+                     if(Solo)r.Row("mentor","First Watch",mentorOn?"On":"Off",mentorOn?1:0);
+                     r.Row("","PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.");
++                    r.Row("","SOL • + helps forward sail, - hinders it. Radar is bow up. Turn toward the mint wind line: A to port, D to starboard.");
+                     r.Row("","FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.");
+                     r.Row("","VOLLEY • Hired gunners fire when able. At a gun or lookout, open K and choose Match to copy the target and section. Close K, then fire with Space.");
+                     r.Row("","BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.");
++                    r.Row("","TRIM • Read K from the sight, not the radar. Metres from zero trim: follow Lead, aim against Wind. L/R left/right, U/D up/down. Backspace centres.");
+                     r.Row("","SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.");
+                     r.Row("","BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.");
+--- a/Docs/Field-guide.md
++++ b/Docs/Field-guide.md
+@@ -35,4 +35,8 @@
+ | F1 · F2 · Esc | Field guide, hide HUD, options. Only solo voyages pause. Closing the host ends its match. |
+ 
++**Sailing with the wind.** SOL measures wind along your bow, not speed. Positive helps forward sail; negative hinders it. The radar is bow-up. Its mint line points where the wind flows. To catch it, turn toward the line (**A** to port, **D** to starboard) and watch SOL rise. Steering cancels the pilot. The chart rates a route, not your current heading.
++
++**Reading a shot.** At a gun, **K** shows the estimated drift of the round (Wind) and how much target motion the gun hasn’t covered (Lead). Read them from the sight, not the radar. Close K and try **Lead minus Wind** from centre on each axis. For `Wind L19m D5m · Lead R15m`, nudge **→** to 34 m right and **↑** to 5 m up. In Flight, AIM shows your trim at the current range, not where the shot will land. **Backspace** centres it. Recheck after a mark or turn. At long range, missiles can turn back or run out of time; try a closer shot. [Practise with Wind & shot](Fire-control.html).
++
+ **Keyboard in Flight Test:** Open a panel, then press **Shift+Tab** to focus its first available row. Move with **↑/↓** or **Tab / Shift+Tab**, then activate with **Enter** or **Space**. Those keys won't also fire your weapon. **←** returns control to the game without closing the panel. **Page Up / Page Down** scroll; **Home / End** jump to the top or bottom.
+ 

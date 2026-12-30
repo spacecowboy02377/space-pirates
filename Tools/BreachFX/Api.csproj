@@ -1,0 +1,20 @@
+<!-- Compile the actual runtime tree offline, reusing the existing HDRP references.
+     Keep every output private to this folder. No editor or package installs. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>UNITY_2022_3;UNITY_5_3_OR_NEWER;UNITY_STANDALONE_WIN</DefineConstants>
+    <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+    <Existing>../../Tests/UnityCompile/bin/Release/netstandard2.1</Existing>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Unity/Assets/Scripts/Simulation/*.cs;../../Unity/Assets/Scripts/Session/*.cs;../../Unity/Assets/Scripts/Network/*.cs;../../Unity/Assets/Scripts/Client/*.cs;../../Unity/Assets/Scripts/Art/*.cs;../../Unity/Assets/Scripts/Rendering/*.cs" />
+    <Reference Include="$(Managed)/UnityEngine/UnityEngine.*Module.dll;$(Existing)/Unity.*.dll;$(Existing)/UnityEngine.UI.dll" Private="false" />
+  </ItemGroup>
+</Project>

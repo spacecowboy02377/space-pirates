@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <StartupObject>Playback</StartupObject>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreSources>$(MSBuildThisFileDirectory)</RestoreSources>
+    <Managed Condition="'$(Managed)'==''">C:/Program Files/Unity 2022.3.57f1/Editor/Data/Managed</Managed>
+    <Scripts>../../../Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Check.cs;../Survey.cs;$(Scripts)/Simulation/*.cs;$(Scripts)/Client/CanvasWind.cs;$(Scripts)/Client/SailDamage.cs" />
+    <Reference Include="$(Managed)/UnityEngine/UnityEngine.CoreModule.dll" Aliases="core" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,145 @@
+--- a/Unity/Assets/Scripts/Simulation/Prize.cs
++++ b/Unity/Assets/Scripts/Simulation/Prize.cs
+@@ -34,5 +34,6 @@
+                 StopJob(h);h.axes=default;h.walk=0;h.aboard=t.id;h.room=Room.Boarding;h.x=0;h.z=4;
+                 if(h.rank==2){s.throttle=0;s.nav=0;}
+-                s.protection=0;s.combat=t.combat=32;Say(t,"alarm",h.name+" boarded "+t.name);accepted=true;
++                // Alarm only: who is the originating hull for a crossing; zero for other warnings.
++                s.protection=0;s.combat=t.combat=32;Say(t,"alarm",h.name+" boarded "+t.name,who:s.id);accepted=true;
+             }
+             if(o.op=="return"&&h.aboard!=0){Return(h);accepted=true;}
+--- a/Unity/Assets/Scripts/Session/Callsigns.cs
++++ b/Unity/Assets/Scripts/Session/Callsigns.cs
+@@ -23,4 +23,25 @@
+                 return "Base "+e.text.Substring(Service.Length)+" · see Voyage log";
+             return e.text;
++        }
++        // Only the confirmed crossing stamps a source hull on an alarm. Keep the
++        // two immutable hull IDs, not today's crew, names or allegiance.
++        public static bool Crossing(Signal e)=>e.kind=="alarm"&&e.who>0&&e.ship>0&&e.who!=e.ship&&e.victim==0;
++        public static string Notice(Signal e,int count)=>count==1?SignalText(e):$"{count} boarded #{e.ship} from #{e.who}";
++        public static int Recent(World w,Hand h,int maxAge,Signal[] rows,int[] counts){
++            int used=0;
++            // Newest occurrence sets order. Finish counting even after the fourth
++            // slot: other warnings can be interleaved with the same tick's orders.
++            for(int i=w.events.Count-1;i>=0;i--){
++                var e=w.events[i];
++                if(e.ship!=h.ship&&(h.aboard==0||e.ship!=h.aboard)||(uint)(w.frame-e.frame)>maxAge)continue;
++                int slot=used;
++                if(Crossing(e))for(int j=0;j<used;j++){
++                    var a=rows[j];
++                    if(a.frame==e.frame&&a.ship==e.ship&&a.who==e.who&&Crossing(a)){slot=j;break;}
++                }
++                if(slot<used){counts[slot]++;continue;}
++                if(used<4){rows[used]=e;counts[used++]=1;}
++            }
++            return used;
+         }
+         public static string Vessel(Ship ship,int cells=20){
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -34,4 +34,6 @@
+     [Serializable] public sealed class Readout {
+         public CabinLamp[] lamps;
++        [Serializable] public struct Notice {public int id;public string kind,text;}
++        public Notice[] boarding; // Local HUD only. Never replace the world's sound, hit or log signals.
+         public int locked,zone,kind,tab,leaks,rank,ship,room,pick,foe;
+         public int targetChoice; // Explicit lock, including same-ID T/chart; zero for an automatic fallback.
+@@ -371,4 +373,27 @@
+             return "On foot";
+         }
++        readonly Signal[] rail=new Signal[4];
++        readonly int[] counts=new int[4];
++        // Capture raw warnings and names before folding. A crew can board after
++        // the breach or withdraw before opening the log. Keep values, not a World.
++        readonly List<(int id,string text)> alerts=new List<(int,string)>(32);
++        void Boardings(Readout r){
++            var w=W;var h=H;
++            foreach(var e in w.events){
++                if((e.kind!="alarm"&&e.kind!="breach")||e.frame>w.frame||
++                    (e.ship!=h.ship&&(h.aboard==0||e.ship!=h.aboard)))continue;
++                int i=0;
++                while(i<alerts.Count&&alerts[i].id>e.id)i++;
++                if(i==32||i<alerts.Count&&alerts[i].id==e.id)continue;
++                if(alerts.Count==32)alerts.RemoveAt(31);
++                alerts.Insert(i,(e.id,Callsigns.Crossing(e)?$"#{e.who} → #{e.ship} · {e.text}":e.text));
++            }
++            int n=Callsigns.Recent(w,h,169,rail,counts);
++            for(int i=0;i<n;i++)if(counts[i]>1){
++                r.boarding=new Readout.Notice[n];
++                for(int j=0;j<n;j++)r.boarding[j]=new Readout.Notice{id=rail[j].id,kind=rail[j].kind,text=Callsigns.Notice(rail[j],counts[j])};
++                return;
++            }
++        }
+         public Readout View(){
+             if(!Select())return null;
+@@ -383,4 +408,5 @@
+                 primary="Storm lance",secondary="Order volley",secondaryKey="volley",warning="",tip="W / S throttle   ·   A / D steer   ·   Q / E descend / climb"};
+             if(H.room==Room.Cabin)r.lamps=CabinLamp.Bank(W,W.Find(World.On(H))??S);
++            Boardings(r);
+             r.targetChoice=targetChoice;
+             if(t!=null)r.aimLocal=World.Local(t,r.aimPoint-loc);
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -8,4 +8,7 @@
+         readonly Signal[] lastSignals=new Signal[4];
+         readonly string[] lastLines=new string[4];
++        readonly Signal[] recent=new Signal[4];
++        readonly int[] sizes=new int[4],lastSizes=new int[4];
++        int lines;
+         readonly Texture2D[] cards=new Texture2D[4],miniatures=new Texture2D[4];
+         readonly Font head,face,mono;
+@@ -147,10 +150,15 @@
+             }
+             if(f.Toast!="")Text(f.Toast,cx-267,guideY,534,35,16,gold,0,TextAnchor.MiddleCenter);
+-            int count=0;for(int j=world.events.Count-1;j>=0&&count<4;j--){var e=world.events[j];if(e.ship!=s.id&&e.ship!=p.aboard||world.frame-e.frame>200)continue;
+-                if(lastSignals[count]!=e){lastSignals[count]=e;lastLines[count]=Callsigns.SignalText(e);}
+-                Box(22,240+count*29,303,28,shade);Text(lastLines[count],32,240+count*29,293,28,14,e.kind=="breach"?danger:white);count++;}
++            lines=Callsigns.Recent(world,p,200,recent,sizes);
++            for(int i=0;i<lines;i++){
++                var e=recent[i];
++                if(lastSignals[i]!=e||lastSizes[i]!=sizes[i]){
++                    lastSignals[i]=e;lastSizes[i]=sizes[i];lastLines[i]=Callsigns.Notice(e,sizes[i]);
++                }
++                Box(22,240+i*29,303,28,shade);Text(lastLines[i],32,240+i*29,293,28,14,e.kind=="breach"?danger:white);
++            }
+             if(Event.current.type==EventType.Repaint){
+                 if(!u.recovering&&(u.tab==0||u.defending||p.room==Room.Cabin||p.room==Room.Deck||p.room==Room.Boarding||p.room==Room.Underbelly))
+-                    DeckMarkers(world,p,s,u,count,guideY+(f.Toast!=""?35:0));
++                    DeckMarkers(world,p,s,u,lines,guideY+(f.Toast!=""?35:0));
+                 if(p.room!=Room.Market&&!s.Lost())Radar(world,s,u);
+                 Activity(u);
+@@ -195,9 +203,4 @@
+             var accent=u.friendly?aqua:ship?danger:gold;
+             // Match the occupied event rail, radar, seven tabs and transient guide.
+-            int lines=0;var state=f.Session.State;var hand=f.Session.Self;
+-            for(int i=state.events.Count-1;i>=0&&lines<4;i--){
+-                var e=state.events[i];
+-                if((e.ship==hand.ship||e.ship==hand.aboard)&&state.frame-e.frame<=200)lines++;
+-            }
+             float guide=(string.IsNullOrEmpty(u.warning)?74:120)+(string.IsNullOrEmpty(u.advice)?0:41)+39;
+             void Clear(ref float x,ref float y,float half,float above,float below){
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -81,6 +81,10 @@
+   panels.forEach((v,i)=>$('navigation').children[i].classList.toggle('on',i+1===u.tab));
+   this.showPanel(u);
+-  const entries=w.events.filter(e=>(e.ship===ship.id||hand.aboard&&e.ship===hand.aboard)&&w.frame-e.frame<170).slice(-4).reverse();
+-  const ev=entries.map(e=>e.id).join('-');if(ev!==this.log){this.log=ev;$('log').replaceChildren(...entries.map(e=>$el('div',e.kind==='breach'||e.kind==='alarm'?'red':'',signalText(e))));}
++  const entries=u.boarding??w.events.filter(e=>(e.ship===ship.id||hand.aboard&&e.ship===hand.aboard)&&w.frame-e.frame<170).slice(-4).reverse();
++  const ev=u.boarding?JSON.stringify(entries):entries.map(e=>e.id).join('-');
++  if(ev!==this.log){
++   this.log=ev;
++   $('log').replaceChildren(...entries.map(e=>$el('div',e.kind==='breach'||e.kind==='alarm'?'red':'',u.boarding?e.text:signalText(e))));
++  }
+   $('activity').hidden=!u.activity;
+   if(u.activity){$('meter').firstElementChild.style.width=(u.fraction*100)+'%';say('meterText',u.activity+'   /   '+Math.floor(u.fraction*100)+'%');}
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -96,4 +96,6 @@
+                 case 8:
+                     foreach(var line in log.Summary())r.Row("",line);
++                    if(alerts.Count>0)r.Row("","RECENT ALERTS");
++                    foreach(var alert in alerts)r.Row("",alert.text);
+                     r.Row("tab:7","Field guide","F1");break;
+                 case 7:

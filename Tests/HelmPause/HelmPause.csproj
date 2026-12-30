@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DefineConstants>$(DefineConstants);ENABLE_LEGACY_INPUT_MANAGER;DIRECT</DefineConstants>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseAppHost>false</UseAppHost>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <RestoreSources>$(MSBuildProjectDirectory)</RestoreSources>
+    <NuGetAudit>false</NuGetAudit>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Scripts)/Simulation/*.cs;$(Scripts)/Session/*.cs" />
+    <Compile Include="$(Scripts)/Client/Flight.cs;$(Scripts)/Network/Voice*.cs;$(Scripts)/Network/ProximityVoice.cs" />
+    <Compile Include="../RadioWatch/Lab.cs" Link="Lab.cs" />
+  </ItemGroup>
+</Project>

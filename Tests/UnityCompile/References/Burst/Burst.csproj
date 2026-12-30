@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><AssemblyName>Unity.Burst</AssemblyName><DefineConstants>$(DefineConstants);</DefineConstants></PropertyGroup>
+ <ItemGroup>
+  <Compile Include="$(Upm)/com.unity.burst@1.8.19/Runtime/**/*.cs"/>
+  <Reference Include="$(Upm)/com.unity.burst@1.8.19/Unity.Burst.Unsafe.dll" Private="false"/>
+ </ItemGroup>
+</Project>

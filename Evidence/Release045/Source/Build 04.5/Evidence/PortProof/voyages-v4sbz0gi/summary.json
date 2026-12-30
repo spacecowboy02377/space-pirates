@@ -1,0 +1,242 @@
+{
+  "stage": "Builds\\Playtest",
+  "url": "http://127.0.0.1:39494",
+  "hosts": [
+    {
+      "phase": "server-menu",
+      "pid": 51188,
+      "saves": "saves-menu",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "server-voyage",
+      "pid": 24072,
+      "saves": "saves-voyage",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "server-prize",
+      "pid": 19840,
+      "saves": "saves-prize",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    },
+    {
+      "phase": "server-private",
+      "pid": 58996,
+      "saves": "saves-private",
+      "servedSha256": {
+        "/": "5a3c1bcc0636a9e69fd8b695e35dd8357bfc8cac7f502d2d927cbc5985a616e5",
+        "/flight.js": "ab5369da5826cf4c51c9c21be9916837a6dc193cad8dac5ae08a3df46cc45271",
+        "/style.css": "148f3c140abf5e3e8e1e7b9ba7124863d4bb3760f76103417ae8e2c6e178848d"
+      },
+      "stoppedByHarness": true,
+      "exit": 1,
+      "portReleased": true
+    }
+  ],
+  "phase": "complete",
+  "ok": true,
+  "exeSha256": "c4fe14c2a12529b62fcdb7d4a071b75f4d1bbffb11ca91df8b0566d50c48ff26",
+  "browser": "chrome.exe",
+  "stats": [
+    {
+      "type": "Raid 2",
+      "fps": 120.1,
+      "p50": 8.3,
+      "p95": 8.4,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "draws": 254,
+      "triangles": 857502,
+      "vessels": 2,
+      "room": "Captain   /   Helm"
+    },
+    {
+      "type": "Raid 5",
+      "fps": 120.2,
+      "p50": 8.3,
+      "p95": 8.4,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "draws": 207,
+      "triangles": 717830,
+      "vessels": 2,
+      "room": "Captain   /   Helm"
+    },
+    {
+      "type": "Raid 10",
+      "fps": 120,
+      "p50": 8.3,
+      "p95": 8.4,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "draws": 212,
+      "triangles": 780344,
+      "vessels": 2,
+      "room": "Captain   /   Helm"
+    },
+    {
+      "type": "Raid 24",
+      "fps": 120.3,
+      "p50": 8.3,
+      "p95": 8.4,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3080 (0x00002216) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "draws": 211,
+      "triangles": 777686,
+      "vessels": 2,
+      "room": "Captain   /   Helm"
+    }
+  ],
+  "warnings": [],
+  "prizes": [
+    {
+      "design": 2,
+      "initial": "#34 Silk Knife",
+      "metres": "60 m",
+      "choice": "execute",
+      "shots": [
+        660,
+        1425,
+        2179,
+        2936
+      ],
+      "nominee": "Promote B1 Vale\nGIVE PRIZE",
+      "hold": "250 cr  \u00b7  205 hold",
+      "patrol": "Order #34 Silk Kni\u2026Iron \u00b7 2",
+      "command": "Recall #34 Silk Kni\u2026To flagship"
+    },
+    {
+      "design": 5,
+      "initial": "#34 Shearwater",
+      "metres": "60 m",
+      "choice": "accept",
+      "shots": [
+        427,
+        1183,
+        1940,
+        2691,
+        3443
+      ],
+      "nominee": "Promote B1 Vale\nGIVE PRIZE",
+      "hold": "250 cr  \u00b7  160 hold",
+      "patrol": "Order #34 Shearwa\u2026Iron \u00b7 2",
+      "command": "Recall #34 Shearwa\u2026To flagship"
+    },
+    {
+      "design": 10,
+      "initial": "#34 Secondhand Ghost",
+      "metres": "60 m",
+      "choice": "execute",
+      "shots": [
+        429,
+        1185,
+        1935,
+        2685
+      ],
+      "nominee": "Promote B1 Vale\nGIVE PRIZE",
+      "hold": "250 cr  \u00b7  205 hold",
+      "patrol": "Order #34 GhostIron \u00b7 2",
+      "command": "Recall #34 GhostTo flagship"
+    },
+    {
+      "design": 24,
+      "initial": "#34 Keelwing",
+      "metres": "59 m",
+      "choice": "accept",
+      "shots": [
+        425,
+        1175,
+        1926,
+        2675,
+        3425
+      ],
+      "nominee": "Promote B1 Vale\nGIVE PRIZE",
+      "hold": "250 cr  \u00b7  160 hold",
+      "patrol": "Order #34 KeelwingIron \u00b7 2",
+      "command": "Recall #34 KeelwingTo flagship"
+    }
+  ],
+  "private": [
+    "Host, officer and rival see the correct hulls, ranks and connection count",
+    "Remote officer cannot take the helm",
+    "Generated audio: 38 frames overheard at berth. From bow: 71 sent, 71 nearby, 0 outside the radius; key-up ends capture",
+    "Player-operated port battery tears a rival curtain; both crews see the impact",
+    "Combat denies docking; 3-second placement, return below deck and autonomous 15-second sail fix",
+    "Reconnect restores the returning crew member",
+    "Ending the host sends both peers back to the menu instead of freezing input"
+  ],
+  "files": {
+    "Battery.png": "0a482c8d71c5a1f7d9d8491d007e6c58fd36782006b9e426901a50f72b97c3d7",
+    "Below.png": "0567ce9f59b29f491e65edb521b8638f7b31fb683669d975ce6aa5a56091aa20",
+    "Broadside.png": "ab379d1651e28e1ddd963c9d8387e657cecf29c347ba12263319d159cf7205a2",
+    "Chart.png": "2934ca13413d1591026c1b56ed3f5b317fb8b9d3980502454037c9bf7fc61291",
+    "Crew-Deploy.png": "02d86d8380cd0e8f6fbedb6e617935d40f863b8f4761443aae16d8528d585f5f",
+    "Crew-Gunner.png": "592281fa3fab7494fa422d3b23a5710e53b60bd4ecfb35891cdc5721c25ca1b8",
+    "Crew-Manifest.png": "929772dc9ae5865a4c27afc59f179fa7e3bc180526030f2ce642aadedfab16cf",
+    "Crew-Nanites.png": "217a4bfa1f2609c1ec0b253b029c62590236cfe3700bfe25275fa1e9a8cfead8",
+    "Crew-Tear.png": "731a7601dd06c22df9d6e4a7d649dca6984953d1b9133a3ee308eb2e2674d0c6",
+    "DamageControl.png": "0e43a1c10512a993eeaaa893788062f4b30a2246a2c2e906e1b50de0fe15ff7a",
+    "Deck.png": "81513c4a95ef1fea10431438c7015c8a60471c967e9acdd736d033db64f32c82",
+    "Delivered.png": "f2c9b76a7bb58cf68e2ed185234c7ecf647ca9da0eece4f7d14ff8528a68ed0f",
+    "Flight-High.json": "ef5fe54803a8721f2537427965b801d2a84e15e5474479eb099b18aee36691c3",
+    "Hull-10.png": "8d04f1a69daf07707225ea54215df140437724965a131993bfa29a8d843c67bc",
+    "Hull-2.png": "e1b25e205f219b9a08f4e1f7bf0984a887b2090a2f8fb6bc656a25fd702ce372",
+    "Hull-24.png": "5a591e1de5f611fe5257703dd8fd08086117a8d87ff67147b214bcbb624ed0b2",
+    "Hull-5.png": "679e1d894388da2e5a491b1d115c11455ab85846bfd182418d87f05f28ec4ac3",
+    "Launch-10-1280.png": "acc2aa301fd5c2c97fa7846adc21d03ff07979da441f1fd1df3432d5e8ea0ea0",
+    "Launch-10-810.png": "9baee193c57864a32407b2916639c7510dd478e1ea7b180b898cae44503f4208",
+    "Launch-2-1600.png": "1856d30753ba8ac53476ff1e2679fb5db09eb50898a1a06b726901bf582a8213",
+    "Launch-2-960.png": "097129a497d551ce4955376f873908e2ca94ba063fb4ba6a2eb4ef782a3e55e2",
+    "Launch-24-1920.png": "b1e17f4b4d20976669bfd6281956fd8463780a0fe10c31025d13e7ccece79f74",
+    "Launch-5-1366.png": "d4eb74bf99554eb977e6afb8477018e516be5402ff4770509d223484343c3d9b",
+    "Market.png": "91060df22ccd10c08ddd4b3feca4baa8edc8c2f7448d6cace434e9e319290896",
+    "Mine.png": "194f1c39e545e140f003c7352a088df9599c75c7392ee3a9a98a5cde86d8dfc2",
+    "Orbit-10.png": "e89a003c4358d7aa3c0baac7552890e2f6b6804be877fcd92d069a403c909b53",
+    "Orbit-2.png": "1fdd144fe24153707bad2c232a9c935639c5fc08b41fba3065076a3e4533de02",
+    "Orbit-24.png": "378756a1c12f9cd2ca5a8930129df0f21c17e2c9fbc7fcc4686a126b923d345b",
+    "Orbit-5.png": "ad37c647dd12fdb8cecb73ecd7b66dddf41796470219ffd87c328d1fe56f3776",
+    "Private.json": "9b95b20807b970af3005119511a9c97854b6d5c30627ca5560274e24c07c9662",
+    "Prize-Boarding.png": "08ddcdd9791946e2ee0424fc5f305748d24131565569ae17058f1f8afbc20979",
+    "Prize-Fleet.png": "463d411a351e0a1720fba42ed6ecffd7ef090feb0c54b31cb1cc1f1e8c0eead9",
+    "Prize-Prize.png": "24e84479aa165c8b0159da2b22cc7fea353f38530aec4d9f21e70397e8e06fa6",
+    "Prize-Terms.png": "a6739821a785ad68ae2f777d06ce8f61286e5c49b40493c1efe1b33763e88f47",
+    "Prize.json": "93cb96da15d92336f07a4d8875beff77dde255e7bb99ba0f061044940f03ca25",
+    "Suit.png": "61aeee16b727abacf777c769f1fed3fad45c079683aa8af2dce81287bf601c62"
+  },
+  "cleaned": true,
+  "seconds": 143.13
+}

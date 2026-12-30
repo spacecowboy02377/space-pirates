@@ -1,0 +1,46 @@
+--- a/Unity/Assets/Scripts/Client/TacticalDisplay.cs
++++ b/Unity/Assets/Scripts/Client/TacticalDisplay.cs
+@@ -44,5 +44,10 @@
+             foreach(var other in world.ships)if(other!=ship&&!other.docked&&!other.Lost())
+                 Pin(other.id,other.p,other.Faction()==ship.Faction()?aqua:danger,3.2f);
+-            for(int i=1;i<=6;i++)Box(cx+u.windX*5*i,cy-u.windZ*5*i,2,2,aqua);
++            // Flow-to, bow up. Centre the dots and clear the helm glyph even in steep wind.
++            float flow=Sqrt(u.windX*u.windX+u.windZ*u.windZ);
++            if(flow>=.005f){
++                float step=Max(30f,10f/flow)/6f;
++                for(int i=1;i<=6;i++)Box(cx+u.windX*step*i-1,cy-u.windZ*step*i-1,2,2,aqua);
++            }
+             Box(cx-1,cy-5,3,9,white);Box(cx-3,cy,7,3,white);
+             Text(ship.nav!=0?"PILOT ENGAGED":"TACTICAL   /   600 M",x+4,y+164,183,25,12,aqua,2,TextAnchor.MiddleCenter);
+--- a/Unity/Assets/Scripts/Client/CanvasHud.cs
++++ b/Unity/Assets/Scripts/Client/CanvasHud.cs
+@@ -111,5 +111,5 @@
+             else if(Button(s.nav==u.locked?"Enter   Cancel":"Enter   Course",w-175,y+101,138,31,s.nav==u.locked))f.Press("course");
+             float cx=w*.5f;
+-            Box(cx-219,22,438,43,ink);Text("SOL WIND   "+(u.windZ>=0?"+":"")+(u.windZ*100).ToString("0")+"    /    ALT "+u.altitude.ToString("0")+" m    /    "+u.speed.ToString("0.0")+" m/s",cx-214,22,428,43,15,aqua,2,TextAnchor.MiddleCenter);
++            Box(cx-219,22,438,43,ink);Text("SOL WIND   "+(u.windZ*100).ToString("+0;-0;0",System.Globalization.CultureInfo.InvariantCulture)+"    /    ALT "+u.altitude.ToString("0")+" m    /    "+u.speed.ToString("0.0")+" m/s",cx-214,22,428,43,15,aqua,2,TextAnchor.MiddleCenter);
+             if(!string.IsNullOrEmpty(u.warning)){Box(cx-226,78,452,37,ink);Text(u.warning,cx-220,78,440,37,18,s.docked?aqua:danger,0,TextAnchor.MiddleCenter);}
+             float guideY=string.IsNullOrEmpty(u.warning)?74:120;
+--- a/Playtest/src/hud.js
++++ b/Playtest/src/hud.js
+@@ -38,5 +38,6 @@
+   $('pilot').disabled=!!u.spent;
+   say('pilot',u.spent?'Recharging':ship.nav===u.locked?'Cancel ↵':'Set course ↵');$('pilot').classList.toggle('on',ship.nav===u.locked);
+-  say('speeds',`SOL ${u.windZ>=0?'+':''}${Math.round(u.windZ*100)}   /   ALT ${Math.round(u.altitude)} m   /   ${u.speed.toFixed(1)} m/s`);
++  const sol=Math.round(Math.abs(u.windZ)*100);
++  say('speeds',`SOL ${sol?(u.windZ<0?'-':'+'):''}${sol}   /   ALT ${Math.round(u.altitude)} m   /   ${u.speed.toFixed(1)} m/s`);
+   say('alarm',u.warning);$('alarm').style.color=ship.docked?'var(--cyan)':'';
+   say('advice',u.advice||'');
+@@ -86,5 +87,11 @@
+   w.nodes.filter(n=>n.cool===0).forEach(n=>pin(n.id,n.p,n.gold?'#f5bd5c':'#9fbcca',2));pin(-1,u.port,'#72deb9',4);
+   w.ships.filter(n=>n.id!==s.id&&!n.docked&&n.mode!==3&&n.mode!==4).forEach(t=>pin(t.id,t.p,(t.leader||t.id)===(s.leader||s.id)?'#68fcda':'#ff836c',4));
+-  ctx.strokeStyle='#7bffe8';ctx.lineWidth=2;line(0,0,u.windX*33,-u.windZ*33,'#7bffe8');line(0,-6,-4,5,'#ffffff');line(0,-6,4,5,'#ffffff');
++  ctx.lineWidth=2;
++  const flow=Math.hypot(u.windX,u.windZ);
++  if(flow>=.005){
++   const scale=Math.max(33,10/flow);
++   line(0,0,u.windX*scale,-u.windZ*scale,'#7bffe8');
++  }
++  line(0,-6,-4,5,'#ffffff');line(0,-6,4,5,'#ffffff');
+   say('radarcap',s.nav?'Pilot engaged':'Tactical  /  600 m');
+  }

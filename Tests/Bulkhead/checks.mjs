@@ -1,0 +1,10 @@
+import {build} from '../../Playtest/node_modules/esbuild/lib/main.js';
+import {readFileSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+const here=fileURLToPath(new URL('.',import.meta.url)),work=join(here,'.work'),arm=process.argv[2];
+const file=arm?join(work,arm,'legacy.mjs'):join(here,'unit.js');
+const out=await build({entryPoints:[file],absWorkingDir:here,write:false,platform:'node',format:'esm',target:'node20',nodePaths:[join(here,'../../Playtest/node_modules')],bundle:true});
+const url=join(work,'test.mjs');writeFileSync(url,out.outputFiles[0].contents);
+if(!arm)globalThis.rows=Object.fromEntries(['stock','trial'].map(n=>[n,readFileSync(join(work,n,'tape.jsonl'),'utf8').trim().split(/\r?\n/).map(x=>JSON.parse(x))]));
+await import(pathToFileURL(url).href);

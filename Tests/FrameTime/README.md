@@ -1,0 +1,17 @@
+# FrameTime — offline clock and input regressions
+
+From `D:/space pirates` run:
+
+```text
+python -B Tests/FrameTime/run.py --quick
+python -B Tests/FrameTime/run.py
+python -B Tests/FrameTime/run.py --proposal
+```
+
+Requires the installed .NET 8 SDK/runtime and Node. `--quick` exercises the fixed-tick simulation, reconnect boundaries and Flight JS events without waiting for wall time. The full run adds four concurrent 34.8 s bridge sessions. Exit 1 means a failed contract; see `Evidence/FrameTime/{quick-failures,failures}.json`. Exit 0 means all selected contracts passed. Run baseline and proposal separately. `--proposal` stages the exact suggested substitutions in a **temporary** evidence subdirectory and exports `Evidence/FrameTime/proposal/proposed.diff` plus separate results. It never writes to shared source. Substitutions fail closed on ambiguous or missing anchors. Reports are replaced on rerun; the observations in `Evidence/FrameTime/report.md` describe the recorded run.
+
+- `run.py` invokes local Roslyn without package restore or building any shared project. It compiles the existing simulation and session sources (except `Direct.cs`), plus `Playtest/Host/Bridge.cs` and its codec dependency for the full run. Output, temp files and `--saves` are disposable and isolated. No listeners or connections, browser profile, user saves, live audio, microphone or Unity process.
+- `input.mjs` executes `Playtest/src/flight.js` in Node's VM. The scheduler supplies timestamps, keys, visibility/blur events, RAF and independent interval callbacks. Rendering, storage and sound are inert. No real monitor refresh or OS alt-tab is implied. `Checks.cs` replays captured movement packets at the next 30 Hz tick boundary after reaching full throttle, integrating the change in bow direction in the preceding local tangent basis. A slow **render** cadence with a responsive event loop differs from a completely blocked JS thread. In the latter case the short server-side input lease is an intentional safety stop.
+- `Checks.cs` also measures actual watch deployment from worker assignment (not the approach), automatic seal, EVA HP and tank boundaries, 10 Hz decoded snapshots and disconnect/rejoin with the same session ticket. It tests the 90 s inclusive cutoff without writing tickets to disk.
+- `Wall.cs` runs the production `Bridge.Serve` timer against an in-memory WebSocket. A test-only `Direct` forwards real serialized `GameSession` packets to a second session. It is **not** TCP: poll starvation is measured; a real timeout is not asserted. `host` deliberately submits pause even though Flight suppresses it online. `solo` releases pause on the first heartbeat after 3.9 s. `hitches` delays the host pump 120 ms and 1150 ms; `backpressure` keeps one send task pending for 13250 ms while input stays open. These are separate from low render FPS.
+- `wall.json` records *first observed* transitions. `peerStarted/peerWorking/peerSealed` come from the independent peer rather than the stalled UI. `peak.steps` is a difference between delivered snapshots, not necessarily the number of ticks in one pump. `lostSeconds` compares elapsed first-to-last UI sample, less observed pause, with tick progress. Small negative values reflect sampling phase. The contract tolerates 160 ms accumulated error and 200 ms at sampled deadlines, not multi-second loss. `controls.json` and `simulation.json` contain exact tick measurements.

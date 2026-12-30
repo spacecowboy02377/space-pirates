@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <UseAppHost>false</UseAppHost>
+    <UseSharedCompilation>false</UseSharedCompilation>
+    <NuGetAudit>false</NuGetAudit>
+    <RestoreConfigFile>$(MSBuildThisFileDirectory)NuGet.Config</RestoreConfigFile>
+    <Scripts>../../Unity/Assets/Scripts</Scripts>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(StageO)'!='true'">
+    <Compile Include="$(Scripts)/Simulation/*.cs" />
+    <Compile Include="$(Scripts)/Session/*.cs" Exclude="$(Scripts)/Session/Direct.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(StageO)'=='true'">
+    <Reference Include="SolarCutthroats" HintPath="../../Evidence/Builds/Stage-O/SolarCutthroats.dll" />
+  </ItemGroup>
+</Project>

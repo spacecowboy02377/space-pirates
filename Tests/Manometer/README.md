@@ -1,0 +1,18 @@
+# Fore lock / cabin manometer
+
+From `D:/space pirates`: `python -B Tests/Manometer/check.py --render` (omit `--render` for CPU + API only). Uses installed .NET 8 Roslyn, Unity 2022.3.57f1 modules, the existing `Tests/UnityCompile` HDRP references, Node and local Playtest dependencies. Rendering also uses installed Chrome, SwiftShader and Python/Pillow. No restore, build tree, Unity launch, server, network, save slot or persistent browser profile. Temporary outputs are scoped to `Evidence/Manometer/probe-*`.
+
+**Walk view:** enter Cabin (2); walk forward towards the wheel at the fore pressure door. The studded instrument is bolted to the lintel, tipped towards the standard camera. No new light, overlay, label or interaction. The occupied vessel's `pressure` moves the brass hand immediately through 250° clockwise: lower left 0 kPa, straight up 50, lower right 100. Four broken shoes mark the low sector; the continuous arc marks normal. Two downward chevrons appear at or below 28 kPa, matching the pressure alarm, and stay after patching until pressure rises above 28. Reserve `air` is not a substitute.
+
+## Shared stage hooks (parent)
+
+- `Unity/Assets/Scripts/Client/OrbitalStage.cs`: field `readonly Manometer manometer;`. After `cabin=kit.Fittings();` add `manometer=new Manometer(kit,cabin);`. After `cabin.SetActive(indoors);` add `manometer.Draw(s,self);` on **all** draws, with the existing `s=w.Find(World.On(self))??home`. Call `manometer.Dispose();` before `kit.Dispose();`. The kit owns the meshes/material/palette/subtree. `manometer.Reset();` is available for stage reuse.
+- `Playtest/src/stage.js`: `import {Manometer} from './manometer.js';`. In `prepare`, after `this.cabin=this.yard.interior();` add `this.manometer=new Manometer(this.cabin);`. In `snapshot`, after `const s=this.s=w.ships.find(x=>x.id===h.aboard)||home;` add `this.manometer.draw(s,h);`. In `reset` call `this.manometer?.reset();`. Only on permanent Ocean teardown call `this.manometer?.dispose();`. No per-frame hook.
+
+If hooks are absent, the checks use a private OrbitalStage source copy and an in-memory esbuild adapter. Once installed, the same rerun exercises the shared hooks directly. Neither stage file is written by the tests.
+
+## Evidence and limits
+
+- [`Proof.png`](../../Evidence/Manometer/Proof.png): Flight in context, then 2× camera crops. [`Sweep.gif`](../../Evidence/Manometer/Sweep.gif): accelerated Flight walk-camera crops from actual one-second GameSession samples, plus the endpoints. No gauge overlay, estimated readings or inserted movement.
+- `*-Flight.png` are raw game WebGL frames; `*-HUD.png` include existing controls. `*-UnityData.png` replay the actual C# mesh, palette, poses and OrbitalStage camera in that same WebGL scene. **Not Unity player/HDRP screenshots.** `views.json` records the camera projections, releases and pressure series; `readability.json` counts visible hand/arc pixels and checks the luminance gap between the two warning strokes. The HUD bounds and scope alpha are checked against the projected dial.
+- `cpu.json`: mesh/UV/index and alarm/angle parity, real hull leak → robot seal → recovery on 02/05/10/24 and a rival-ship boarding check, plus comparisons against `Compartment.Layout()`, `Art/Fitout/cabin.json` and actual station geometry. The API pass compiles against installed Unity and cached HDRP references. Runtime checks use the project's `NativeLifetime` CPU boundary with palette capture and lazy diagnostic strings, not native graphics timings. Includes reset, repeated/root-first disposal, 10,000-update allocation/mesh checks and approved art hashes.

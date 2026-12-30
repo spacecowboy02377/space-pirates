@@ -1,0 +1,119 @@
+--- a/Unity/Assets/Scripts/Session/ShipLog.cs
++++ b/Unity/Assets/Scripts/Session/ShipLog.cs
+@@ -132,5 +132,5 @@
+                 }
+                 if(e.kind=="cutlass"&&e.who==0&&e.text.StartsWith("Bounty claimed",StringComparison.Ordinal))batch.bounties++;
+-                if(e.kind=="dock"&&e.text.StartsWith(DockReceipt,StringComparison.Ordinal)){
++                if(e.kind=="dock"&&(e.text==World.ServiceOnly||e.text.StartsWith(DockReceipt,StringComparison.Ordinal))){
+                     batch.services++;batch.rate=Amount(e.text,DockReceipt);
+                     if(batch.rate>0)batch.sales++;
+--- a/Unity/Assets/Scripts/Session/Explain.cs
++++ b/Unity/Assets/Scripts/Session/Explain.cs
+@@ -18,8 +18,6 @@
+                 case "room":return h.aboard!=0?"Return to your ship first":o.n==1?"Only the captain steers":o.n==5?"Dock before entering the market":"Station occupied or inaccessible";
+                 case "dock":
+-                    if(h.rank!=2)return s.docked?"Only the captain can cast off":"Only the captain can dock";
+-                    if(state.people.Exists(p=>p.aboard==s.id))return "Repel the boarders before docking";
+-                    if(state.people.Exists(p=>p.ship==s.id&&p.aboard!=0))return "Recall your away team before docking";
+-                    return s.combat>0?"Port closed until combat ends":s.mode!=Mode.Sailing?"Restore engines and structure first":"Captain at helm • within 99 m of Anchorage";
++                    string gate=state.DockBlock(h,s);
++                    return gate==""?"Dock state changed • try again":gate;
+                 case "course":
+                     // The deposit may empty between a pilot's last snapshot and this order.
+@@ -44,4 +42,5 @@
+                 case "quest":
+                     if(!s.docked||World.Vendor(h)!=2)return "Visit the factor • right stall";
++                    if(h.progress>0&&!state.SettlementReady(s,out _,out _))return World.ServiceOnly;
+                     if(h.progress>0)return "Dock to collect the signed contract";
+                     if(h.contract==3&&state.HasPrizeOpponent(s))return "An eligible prize is still at sea";
+--- a/Unity/Assets/Scripts/Session/Instruments.cs
++++ b/Unity/Assets/Scripts/Session/Instruments.cs
+@@ -7,5 +7,5 @@
+     [Serializable] public sealed class Readout {
+         public int locked,zone,kind,tab,leaks,rank,ship,room,pick,foe;
+-        public float fraction;public bool friendly,spent,defending,canPilot,recovering;
++        public float fraction;public bool friendly,spent,defending,canPilot,recovering,invalidHold;
+         public string advice="",pilotHint="",readiness="";
+         internal bool cooling;
+@@ -306,7 +306,15 @@
+             if(!r.canPilot)r.pilotHint=r.spent?"Recharging":S.docked?"Docked":S.mode!=Mode.Sailing?"Unavailable":
+                 !World.Helm(H,S)?"Helm only":S.order!=0&&S.leader!=0?"Flagship orders":"No route";
++            if(locked==-1&&S.combat<=0&&r.distance>99&&r.distance<99.5f)r.details="Outside 99 m";
++            r.invalidHold=!W.SettlementReady(S,out _,out _);
+             Context(r,t,node);
+             if(r.recovering){log.Observe(W,S,H);return r;}
+             Telemetry(r,t);r.readiness=Readiness(r);Advice(r,t);
++            if(!S.docked&&H.rank==2&&(locked==-1||Tab==6&&V.Distance(S.p,Orbit.Port())<=99)){
++                string gate=W.DockBlock(H,S);
++                if(gate!=""&&r.primary=="Dock")r.primary="Dock info";
++                if(r.warning==""&&gate!=""&&(S.combat>0||V.Distance(S.p,Orbit.Port())<=99))r.warning=gate;
++            }
++            if(r.invalidHold&&(S.docked||r.primary=="Dock"))r.advice="Payout deferred • cargo and contracts kept";
+             if(Pending&&!S.docked&&S.mode!=Mode.Surrendered){
+                 r.readiness="Pending";
+@@ -383,5 +391,7 @@
+             }
+             if(S.docked){
+-                r.warning="Anchorage • serviced";r.primary=H.room==Room.Market?"Trade":"Market";
++                bool awaiting=S.cargo!=0||S.gold!=0||H.contract!=0&&H.progress>0;
++                r.warning=r.invalidHold?World.ServiceOnly:awaiting?"Anchorage • redock to collect":"Anchorage • serviced";
++                r.primary=H.room==Room.Market?"Trade":"Market";
+                 r.tip=H.room==Room.Market?"WASD walk to a merchant":"G enter market";
+                 if(H.rank==2){r.tip+="   ·   O undock";r.secondary="Cast off";r.secondaryKey="dock";}
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -140,7 +140,12 @@
+         }
+         void Trade(Readout r){
+-            r.Row("",H.credits+" CR   /   "+(S.cargo+S.gold)+" IN HOLD");
+-            r.Row("",Contracts[H.contract]+(H.contract==0?"":H.progress>0?" • dock to collect":" • pending"));
+-            if(H.rank==2)r.Row("dock",S.docked?"Cast off":"Dock at Anchorage","O",1);
++            string contract=H.contract>=0&&H.contract<Contracts.Length?Contracts[H.contract]:"Invalid contract";
++            r.Row("",H.credits+" CR   /   "+(r.invalidHold?"CHECK HOLD & PAY":(S.cargo+S.gold)+" IN HOLD"));
++            r.Row("",contract+(H.contract==0?"":r.invalidHold?" • pay on hold":H.progress>0?" • dock to collect":" • pending"));
++            if(H.rank==2){
++                string gate=W.DockBlock(H,S);
++                if(gate=="")r.Row("dock",S.docked?"Cast off":"Dock at Anchorage","O",1);
++                else r.Row("",gate);
++            }
+             if(!S.docked){
+                 if(r.route!="")r.Row("",r.route);
+@@ -168,5 +173,5 @@
+             }else{
+                 bool swap=H.contract==3&&W.CanSignContract(H,S,1);
+-                if(H.contract!=0)r.Row("","Signed • "+Contracts[H.contract],swap?"":"+175 cr");
++                if(H.contract!=0)r.Row("","Signed • "+contract,swap||r.invalidHold?"":"+175 cr");
+                 if(swap)r.Row("","No fresh rival • no pay on swap");
+                 for(int i=1;i<=3;i++)if(W.CanSignContract(H,S,i))
+--- a/Unity/Assets/Scripts/Session/GameSession.cs
++++ b/Unity/Assets/Scripts/Session/GameSession.cs
+@@ -16,4 +16,5 @@
+         public int NoticeId {get;private set;}
+         bool actionDenied;
++        int refusedApproach;
+         internal int RefusalFrame {get;private set;}=-1;
+         // The guest must not promise an available mount before a host snapshot arrives.
+@@ -57,4 +58,5 @@
+             if(!Hosting)return;
+             State.Step();ExpireReload();
++            if(refusedApproach!=0&&Vessel is Ship ship&&ship.id==refusedApproach&&!ship.docked&&State.DockBlock(Self,ship)=="")Warn("");
+             if(State.frame%90==0&&vacancies.Count>0)foreach(var key in vacancies.Where(k=>k.Value.until<State.frame).Select(k=>k.Key).ToArray())vacancies.Remove(key);
+             if(State.frame%3!=0||seats.Count==0)return;
+@@ -62,5 +64,5 @@
+             foreach(int k in seats.Keys){Send(k,snapshot);BytesSent+=snapshot.Length;}
+         }
+-        public void Warn(string message){Notice=message;NoticeId++;actionDenied=false;}
++        public void Warn(string message){Notice=message;NoticeId++;actionDenied=false;refusedApproach=0;}
+         void Refused(string reason){Warn(reason);actionDenied=true;RefusalFrame=State?.frame??-1;}
+         void ExpireReload(){
+@@ -92,5 +94,9 @@
+                 return true;
+             }
+-            if(o.op!="move")Refused(Explain.Denied(State,Self,o));return false;
++            if(o.op!="move"){
++                Refused(Explain.Denied(State,Self,o));
++                if(o.op=="dock"&&h.rank==2&&Vessel is Ship ship&&!ship.docked)refusedApproach=ship.id;
++            }
++            return false;
+         }
+         void Reject(int peer,string text){

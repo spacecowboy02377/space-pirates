@@ -1,0 +1,121 @@
+--- a/Unity/Assets/Scripts/Session/Telemetry.cs
++++ b/Unity/Assets/Scripts/Session/Telemetry.cs
+@@ -87,6 +87,53 @@
+             else if(mentorOn&&lesson!="")r.advice=lesson;
+             else if(r.foe==0&&working&&W.holes.Exists(b=>b.ship==S.id))r.advice=r.triage;
+             else if(r.foe==0&&(H.room==Room.Helm||r.sightNote==""))r.advice=r.solution!=""?r.solution:r.route;
++            CrewWatch(r);
++        }
++        bool Supporting=>!Solo&&H.rank!=2&&!H.rebel&&!H.exiled;
++        static string CrewSeam(Deposit n)=>(n.gold?"Gold #":"Iron #")+n.id;
++        int Cutters(int seam){
++            int count=0;
++            foreach(var hand in W.people)
++                if(hand.ship==S.id&&hand.mine==seam&&hand.hp>0&&!hand.exiled&&hand.aboard==0)count++;
++            return count;
++        }
++        // Keep the gunner's lock. A shared meter never replaces a personal cut or repair.
++        void CrewWatch(Readout r){
++            if(!Supporting||H.aboard!=0||S.mode!=Mode.Sailing||r.foe!=0)return;
++            if(S.docked){
++                if(H.room!=Room.Market)r.tip="G enter market · J crew > Voyage log";
++                return;
++            }
++            Deposit cut=null;
++            foreach(var n in W.nodes){
++                if(n.owner!=S.id||!PilotBook.Cutting(W,S,n))continue;
++                cut=n;break;
++            }
++            if(cut!=null&&r.activity==""){
++                r.activity=(cut.gold?"Crew gold #":"Crew iron #")+cut.id;
++                r.fraction=Orbit.Clamp(cut.progress/Math.Max(1,cut.duration),0,1);
++            }
++            if(Pending||r.advice!=""||r.invalidHold||H.Outside()||H.walk!=0||H.job!=0||r.leaks!=0||S.focus!=0)return;
++            if(H.mine!=0){
++                r.advice=Cutters(H.mine)>1?"Shared cut · M stops your cutter only · same speed":
++                    "Only cutter · moving or changing post resets the cut";
++                return;
++            }
++            if(r.warning!=""||S.combat>0)return;
++            bool cabin=H.room==Room.Cabin;
++            if(cut!=null){
++                if((!cabin&&W.Find(locked)!=null)||!PilotBook.SafeCut(W,S,cut.duration-cut.progress))return;
++                if(locked!=cut.id)r.advice="Tab: select "+CrewSeam(cut)+" to back up the cutter";
++                else if(World.MiningBlock(H,S,cut)==""&&PilotBook.Holding(W,S,cut))
++                    r.advice="M back up the cutter · same speed · stay at your post";
++                return;
++            }
++            var leg=W.nodes.Find(n=>n.id==(S.nav==0?locked:S.nav));
++            if(S.nav>0&&leg!=null)r.advice="Helm to "+CrewSeam(leg)+(cabin?" · I stations: 4 gun / 5 lookout":" · Tab for chart");
++            else if(leg!=null&&S.order==0&&World.MiningBlock(H,S,leg)==""&&PilotBook.Holding(W,S,leg)&&PilotBook.SafeCut(W,S,leg.duration))
++                r.advice="M mine "+CrewSeam(leg)+" · stay at your post";
++            else if(S.cargo>0||S.gold>0)r.advice="Captain docks to pay shares · J crew > Voyage log";
++            else if(cabin&&S.nav==0)r.advice="Captain steers · I stations: 4 gun / 5 lookout · U trade";
+         }
+         static string LayerHint(Hand h,Hand target,Readout r){
+             if(World.Layer(target)!=World.Layer(h))return "Target on another deck   ·   2 below   ·   3 above   ·   J targets";
+--- a/Unity/Assets/Scripts/Session/Panels.cs
++++ b/Unity/Assets/Scripts/Session/Panels.cs
+@@ -99,13 +99,17 @@
+                 case 7:
+                     r.Row("tab:8","Voyage log","This voyage");
+                     if(Solo)r.Row("mentor","First Watch",mentorOn?"On":"Off",mentorOn?1:0);
+-                    r.Row("","PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.");
+-                    r.Row("","FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.");
++                    if(Supporting)r.Row("","CREW • Captain steers. I lists posts and owners. 4 takes a gun, 5 a lookout. M can back up a cutter from either post.");
++                    else r.Row("","PILOT • W/S throttle, A/D yaw, Q/E down/up. C brakes. Right drag, scroll to zoom; Y tracks the target.");
++                    if(Supporting)r.Row("","FIGHT • T selects a rival. Z picks a section. The captain calls the volley. At a gun, fire with Space. On lookout, F marks and L intercepts.");
++                    else r.Row("","FIGHT • T selects a rival. Z chooses a section. Space fires the lance. Turn side-on. F orders a volley; repeat to hold. Confirm an automatic target change first.");
+                     r.Row("","VOLLEY • Hired gunners fire when able. At a gun or lookout, open K and choose Match to copy the target and section. Close K, then fire with Space.");
+                     r.Row("","BATTERY • 4 takes a gun, X changes round. Adjust lead with arrow keys. Space fires. 5 takes a lookout. F spots, L counters fire.");
+                     r.Row("","SURVIVE • R walks to a breach. Stay still for 3s, then leave the robot for 15s. Cabin seals leaks; repair skin outside. 2 refills air.");
+-                    r.Row("","BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.");
+-                    r.Row("","TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls.");
++                    if(Supporting)r.Row("","BOARD • B boards a disabled rival within 64 m. Captain decides terms. J shows a locked escort's order. No flagship share on an escort.");
++                    else r.Row("","BOARD • Take out drives, approach within 64 m, press B. Select a rival in Crew, fight or take surrender. Promote a crew member to command the prize.");
++                    if(Supporting)r.Row("","TRADE • Captain docks to pay shares. Tab picks ore. M joins or leaves a cut. A second cutter keeps it going at the same speed.");
++                    else r.Row("","TRADE • N selects ore, Enter sets course. M mines once stopped. P sails home. O docks out of combat. G enters the market; walk forward to the stalls.");
+                     r.Row("","VOICE • Hold V to talk to nearby pirates in a networked voyage. Do not share crew codes publicly.");break;
+             }
+         }
+@@ -134,6 +138,16 @@
+                 if(Enemies().Any()){r.Row("sword","Arc cutlass","4.8 m");if(World.Armed(H,Opponent()))r.Row("sidearm","Sidearm","35 m");}
+             }
+             r.Row("tab:8","Voyage log","This voyage");
++            if(Supporting&&H.aboard==0){
++                if(W.ships.Exists(a=>a.mode==Mode.Prize&&a.grantor==S.id&&!a.rescueHull))
++                    r.Row("","Escort helm: no flagship share");
++                if(t!=null&&t.leader==S.id&&t.mode==Mode.Sailing){
++                    var seam=W.nodes.Find(n=>n.id==t.order);
++                    string order=t.order==0?"No order":t.order==S.id?"Follow us":t.order==-1?"Anchorage":
++                        seam!=null?CrewSeam(seam):"Hull #"+t.order;
++                    r.Row("","Escort #"+t.id+" · "+order);
++                }
++            }
+             if(H.rank==2){
+                 if(S.mode==Mode.Drifting)r.Row("yield","Surrender","To boarders",2);
+                 if(Prize(t)){
+@@ -181,11 +195,20 @@
+                 r.Row("ore","Nearest deposit","N");
+                 if(r.canPilot)r.Row(r.courseKey,S.nav==locked?"Stop course":"Chart course","Enter");
+                 var seam=W.nodes.Find(n=>n.id==locked);
+-                if(H.mine!=0)r.Row("mine","Stop mining","M");
++                if(H.mine!=0){
++                    int hands=Supporting?Cutters(H.mine):1;
++                    r.Row("mine",hands>1?"Leave cut":"Stop mining","M");
++                    if(hands>1)r.Row("",hands+" cutters · same speed");
++                }
+                 else if(seam!=null&&!r.spent){
+                     string block=World.MiningBlock(H,S,seam);
+-                    if(block=="")r.Row("mine","Mine deposit","M");else r.Row("",block);
+-                }
++                    if(block!="")r.Row("",block);
++                    else if(Supporting&&PilotBook.Cutting(W,S,seam)){
++                        r.Row("mine","Back up cutter","M");
++                        r.Row("","Keeps progress · same speed");
++                    }else r.Row("mine","Mine deposit","M");
++                }
++                if(Supporting&&!r.invalidHold&&(S.cargo>0||S.gold>0))r.Row("","Captain docks · this crew shares");
+                 if(PilotFree())r.Row("home","Sail to Anchorage","P");
+                 return;
+             }

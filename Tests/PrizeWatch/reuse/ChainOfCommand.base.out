@@ -1,0 +1,37 @@
+-- journey
+FAIL journey: frame 57: forced return left an absent, walking or steering customer
+-- officer-cut
+FAIL officer-cut: frame 57: forced return left an absent, walking or steering customer
+-- withdraw
+  t=   592: terms cleared +61t; captain restored +330t; repaired, steered and braked; unexplained wait after medbay=0t (0.00s)
+PASS withdraw
+-- held-colours
+  t=  1049: terms cleared +900t; captain restored +901t; repaired, steered and braked; unexplained wait after medbay=0t (0.00s)
+PASS held-colours
+-- wounded-watch
+  t=    36: signed into injured berths: officer=110.4/160, hand=70.4/120, remaining medbay=0.00s
+  t=  1127: officer repaired, hand marked rival, dock restored wounds to 160/120 HP
+PASS wounded-watch
+-- fallen-watch
+  t=   120: signed into injured berths: officer=110.4/160, hand=0.0/120, remaining medbay=9.80s
+  t=  1375: officer repaired, hand marked rival, dock restored wounds to 160/120 HP
+PASS fallen-watch
+-- ambushes
+  Solo startHP=240.0 react=12t cadence=24t end=84t (2.80s) held originalHP=112.0 | 0:R1 6:1>0=208.0 12:0>1=110.4 30:1>0=176.0 36:0>1=60.8 54:1>0=144.0 60:0>1=11.2 78:1>0=112.0 84:0>1=0.0
+  Pair startHP=240.0 react=12t cadence=24t end=81t (2.70s) fell originalHP=0.0 | 0:R1 3:R2 6:1>0=208.0 9:2>0=176.0 12:0>1=110.4 30:1>0=144.0 33:2>0=112.0 36:0>1=60.8 54:1>0=80.0 57:2>0=48.0 60:0>1=11.2 78:1>0=16.0 81:2>0=0.0
+  Solo startHP=240.0 react=24t cadence=24t end=96t (3.20s) held originalHP=112.0 | 0:R1 6:1>0=208.0 24:0>1=110.4 30:1>0=176.0 48:0>1=60.8 54:1>0=144.0 72:0>1=11.2 78:1>0=112.0 96:0>1=0.0
+  Pair startHP=240.0 react=24t cadence=24t end=81t (2.70s) fell originalHP=0.0 | 0:R1 3:R2 6:1>0=208.0 9:2>0=176.0 24:0>1=110.4 30:1>0=144.0 33:2>0=112.0 48:0>1=60.8 54:1>0=80.0 57:2>0=48.0 72:0>1=11.2 78:1>0=16.0 81:2>0=0.0
+  Solo startHP=240.0 react=12t cadence=30t end=102t (3.40s) held originalHP=112.0 | 0:R1 6:1>0=208.0 12:0>1=110.4 36:1>0=176.0 42:0>1=60.8 66:1>0=144.0 72:0>1=11.2 96:1>0=112.0 102:0>1=0.0
+  Pair startHP=240.0 react=12t cadence=30t end=99t (3.30s) fell originalHP=0.0 | 0:R1 3:R2 6:1>0=208.0 9:2>0=176.0 12:0>1=110.4 36:1>0=144.0 39:2>0=112.0 42:0>1=60.8 66:1>0=80.0 69:2>0=48.0 72:0>1=11.2 96:1>0=16.0 99:2>0=0.0
+  Solo startHP=240.0 react=24t cadence=30t end=114t (3.80s) held originalHP=112.0 | 0:R1 6:1>0=208.0 24:0>1=110.4 36:1>0=176.0 54:0>1=60.8 66:1>0=144.0 84:0>1=11.2 96:1>0=112.0 114:0>1=0.0
+  Pair startHP=240.0 react=24t cadence=30t end=99t (3.30s) fell originalHP=0.0 | 0:R1 3:R2 6:1>0=208.0 9:2>0=176.0 24:0>1=110.4 36:1>0=144.0 39:2>0=112.0 54:0>1=60.8 66:1>0=80.0 69:2>0=48.0 84:0>1=11.2 96:1>0=16.0 99:2>0=0.0
+  Guard startHP=240.0 react=12t cadence=24t end=108t (3.60s) held originalHP=16.0 | 0:R1 3:R2 6:1>0=208.0 9:2>0=176.0 12:0>1=110.4 21:3>1=67.4 30:1>0=144.0 33:2>0=112.0 36:0>1=17.8 51:3>1=0.0 57:2>0=80.0 60:0>2=110.4 81:2>0=48.0 81:3>2=67.4 84:0>2=17.8 105:2>0=16.0 108:0>2=0.0
+  Blade startHP=240.0 react=12t cadence=24t end=60t (2.00s) held originalHP=154.0 | 0:R3 12:0>3=70.4 27:3>0=197.0 36:0>3=20.8 57:3>0=154.0 60:0>3=0.0
+PASS ambushes
+-- rematch
+  Solo startHP=240.0 react=12t cadence=24t end=84t (2.80s) held originalHP=112.0 | 0:R1 6:1>0=208.0 12:0>1=110.4 30:1>0=176.0 36:0>1=60.8 54:1>0=144.0 60:0>1=11.2 78:1>0=112.0 84:0>1=0.0
+  same officer recovered +330t; last captain wound retained, no port service
+  Solo startHP=112.0 react=12t cadence=24t end=78t (2.60s) fell originalHP=0.0 | 0:R1 6:1>0=80.0 12:0>1=110.4 30:1>0=48.0 36:0>1=60.8 54:1>0=16.0 60:0>1=11.2 78:1>0=0.0
+  Solo startHP=240.0 react=114t cadence=24t end=174t (5.80s) fell originalHP=0.0 | 0:R1 6:1>0=208.0 30:1>0=176.0 54:1>0=144.0 78:1>0=112.0 102:1>0=80.0 114:0>1=110.4 126:1>0=48.0 138:0>1=60.8 150:1>0=16.0 162:0>1=11.2 174:1>0=0.0
+PASS rematch
+8 scenarios | 6 passed | 2 failed | 0 errors

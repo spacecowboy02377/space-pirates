@@ -1,0 +1,286 @@
+diff --git a/Unity/Assets/Scripts/Network/Wire.cs b/Unity/Assets/Scripts/Network/Wire.cs
+--- a/Unity/Assets/Scripts/Network/Wire.cs
++++ b/Unity/Assets/Scripts/Network/Wire.cs
+@@ -3,15 +3,20 @@
+ using System.Collections.Generic;
+ using System.Diagnostics;
+ using System.Net;
++using System.Net.Security;
+ using System.Net.Sockets;
++using System.Security.Authentication;
+ using System.Security.Cryptography;
++using System.Security.Cryptography.X509Certificates;
+ using System.Text;
++using System.Threading;
++using System.Threading.Tasks;
+ 
+ namespace Solar
+ {
+     /// <summary>
+-    /// Single-owner, nonblocking TCP transport. Poll drives all I/O and events. The join
+-    /// code gates admission, not confidentiality; use a trusted network or private VPN.
++    /// Single-owner TCP transport. Only Poll dispatches events. The default remains
++    /// private TCP; opt-in TLS must finish before any game framing is exchanged.
+     /// </summary>
+     public sealed class Wire : IDisposable
+     {
+@@ -96,6 +101,7 @@
+         private sealed class Link
+         {
+             internal readonly Socket Socket;
++            internal TlsPipe Secure;
+             internal readonly Outbox Output = new Outbox();
+             internal readonly FrameReader Input = new FrameReader();
+             internal byte[] ExpectedProof;
+@@ -116,9 +122,15 @@
+                 if (State == Phase.Closed) return;
+                 State = Phase.Closed;
+                 Socket.Dispose();
++                Secure?.Dispose();
+                 ExpectedProof = null;
+             }
+         }
++
++        private readonly WireTls tls;
++        private bool RequiresTls => tls != null;
++        public Wire() { }
++        public Wire(WireTls tls) => this.tls = tls ?? throw new ArgumentNullException(nameof(tls));
+ 
+         private List<Link> links = new List<Link>();
+         private Socket listener;
+@@ -138,6 +150,11 @@
+         internal void Listen(int port, string code, IPAddress address)
+         {
+             if (!Begin(port, code)) return;
++            if (RequiresTls && (!tls.IsServer || !IPAddress.IsLoopback(address)))
++            {
++                Reset("TLS prototype needs a server certificate and explicit loopback bind.");
++                return;
++            }
+             try
+             {
+                 listener = new Socket(address.AddressFamily, SocketType.Stream, ProtocolType.Tcp);
+@@ -156,6 +173,11 @@
+             if (!IPAddress.TryParse(address, out var ip))
+             {
+                 Reset("Enter a numeric IP address or localhost.");
++                return;
++            }
++            if (RequiresTls && (tls.IsServer || !IPAddress.IsLoopback(ip)))
++            {
++                Reset("TLS prototype needs a client identity target and loopback address.");
+                 return;
+             }
+             try
+@@ -210,12 +232,7 @@
+                     socket = listener.Accept();
+                     if (links.Count >= MaxLinks) { socket.Dispose(); continue; }
+                     Configure(socket);
+-                    var link = new Link(socket, Phase.AwaitProof);
+-                    var challenge = new byte[32];
+-                    RandomNumberGenerator.Fill(challenge);
+-                    link.ExpectedProof = Proof(challenge);
+-                    Queue(link, Kind.Challenge, challenge);
+-                    links.Add(link);
++                    links.Add(new Link(socket, Phase.AwaitProof));
+                 }
+                 catch (SocketException e)
+                 {
+@@ -260,6 +277,22 @@
+                 return;
+             }
+             if (link.State == Phase.Connecting && !FinishConnect(link)) return;
++            if (RequiresTls)
++            {
++                link.Secure ??= new TlsPipe(link.Socket, tls, JoinTimeout - (now - link.LastRead));
++                if (!link.Secure.Ready)
++                {
++                    if (link.Secure.Failed) Close(link, "TLS authentication failed.");
++                    return;
++                }
++            }
++            if (link.State == Phase.AwaitProof && link.ExpectedProof == null)
++            {
++                var challenge = new byte[32];
++                RandomNumberGenerator.Fill(challenge);
++                link.ExpectedProof = Proof(challenge);
++                Queue(link, Kind.Challenge, challenge);
++            }
+             Read(link);
+             if (link.State == Phase.Closed) return;
+             if (link.Joined && link.Output.Count == 0 && now - link.LastWrite >= Heartbeat)
+@@ -290,7 +323,8 @@
+             {
+                 var input = link.Input.Pending;
+                 int count = Math.Min(budget, input.Count);
+-                int n = link.Socket.Receive(input.Array, input.Offset, count, SocketFlags.None, out SocketError error);
++                int n = RequiresTls ? link.Secure.Read(input, count, out SocketError error) :
++                    link.Socket.Receive(input.Array, input.Offset, count, SocketFlags.None, out error);
+                 if (Pending(error)) return;
+                 if (error != SocketError.Success || n == 0)
+                 {
+@@ -385,7 +419,8 @@
+             {
+                 var output = link.Output.Pending;
+                 int count = Math.Min(budget, output.Count);
+-                int n = link.Socket.Send(output.Array, output.Offset, count, SocketFlags.None, out SocketError error);
++                int n = RequiresTls ? link.Secure.Write(output, count, out SocketError error) :
++                    link.Socket.Send(output.Array, output.Offset, count, SocketFlags.None, out error);
+                 if (Pending(error)) return;
+                 if (error != SocketError.Success || n == 0) { Close(link, "Send failed: " + error); return; }
+                 link.LastWrite = Now;
+@@ -430,4 +465,127 @@
+             Message = null;
+         }
+     }
++
++    /// <summary>Borrow the host certificate for the whole match. Never use the route as an implicit TLS identity.</summary>
++    public sealed class WireTls
++    {
++        private readonly X509Certificate2 certificate;
++        private readonly string target;
++        internal bool IsServer => certificate != null;
++#if NET8_0_OR_GREATER
++        private const SslProtocols Versions = SslProtocols.Tls12 | SslProtocols.Tls13;
++#else
++        private const SslProtocols Versions = SslProtocols.Tls12;
++#endif
++        private WireTls(X509Certificate2 certificate, string target)
++        {
++            this.certificate = certificate;
++            this.target = target;
++        }
++
++        public static WireTls Server(X509Certificate2 certificate)
++        {
++            if (certificate == null || !certificate.HasPrivateKey)
++                throw new ArgumentException("TLS hosting requires a certificate with its private key.");
++            return new WireTls(certificate, null);
++        }
++
++        public static WireTls Client(string expectedHost)
++        {
++            if (string.IsNullOrWhiteSpace(expectedHost) || expectedHost.Length > 253 ||
++                expectedHost.IndexOf('\0') >= 0 || Uri.CheckHostName(expectedHost) == UriHostNameType.Unknown)
++                throw new ArgumentException("Supply the expected TLS certificate name or IP.");
++            return new WireTls(null, expectedHost);
++        }
++
++        internal Task Authenticate(SslStream stream, CancellationToken stop)
++        {
++            if (IsServer)
++                return stream.AuthenticateAsServerAsync(new SslServerAuthenticationOptions
++                {
++                    ServerCertificate = certificate, EnabledSslProtocols = Versions,
++                    AllowRenegotiation = false, ClientCertificateRequired = false,
++#if NET8_0_OR_GREATER
++                    AllowTlsResume = false,
++#endif
++                }, stop);
++            return stream.AuthenticateAsClientAsync(new SslClientAuthenticationOptions
++            {
++                TargetHost = target, EnabledSslProtocols = Versions, AllowRenegotiation = false,
++                CertificateRevocationCheckMode = X509RevocationMode.Online,
++#if NET8_0_OR_GREATER
++                AllowTlsResume = false,
++#endif
++            }, stop);
++        }
++    }
++
++    // No game state, callbacks, queue or second reader/writer on the worker side.
++    // FrameReader and Outbox retain ownership of a pending slice until Poll commits it.
++    internal sealed class TlsPipe : IDisposable
++    {
++        private readonly CancellationTokenSource stop = new CancellationTokenSource();
++        private readonly Task handshake;
++        private SslStream stream;
++        private Task<int> read, write;
++        internal bool Ready => handshake.Status == TaskStatus.RanToCompletion;
++        internal bool Failed => handshake.IsFaulted || handshake.IsCanceled;
++
++        internal TlsPipe(Socket socket, WireTls settings, double seconds)
++        {
++            // Certificate processing can run synchronously even on async entry points.
++            handshake = Task.Run(async () =>
++            {
++                using var deadline = CancellationTokenSource.CreateLinkedTokenSource(stop.Token);
++                deadline.CancelAfter(TimeSpan.FromSeconds(seconds));
++                socket.Blocking = true; // NetworkStream requirement; only async I/O after this.
++                stream = new SslStream(new NetworkStream(socket, ownsSocket: false));
++                await settings.Authenticate(stream, deadline.Token).ConfigureAwait(false);
++                deadline.Token.ThrowIfCancellationRequested();
++                if (!stream.IsAuthenticated || !stream.IsEncrypted || !stream.IsSigned)
++                    throw new AuthenticationException("Required TLS protections unavailable.");
++            }, stop.Token);
++        }
++
++        internal int Read(ArraySegment<byte> data, int count, out SocketError error)
++        {
++            read ??= Transfer(data, count, false);
++            return Consume(ref read, out error);
++        }
++
++        internal int Write(ArraySegment<byte> data, int count, out SocketError error)
++        {
++            write ??= Transfer(data, count, true);
++            return Consume(ref write, out error);
++        }
++
++        private async Task<int> Transfer(ArraySegment<byte> data, int count, bool sending)
++        {
++            if (!sending) return await stream.ReadAsync(data.Array, data.Offset, count, stop.Token).ConfigureAwait(false);
++            await stream.WriteAsync(data.Array, data.Offset, count, stop.Token).ConfigureAwait(false);
++            return count;
++        }
++
++        private static int Consume(ref Task<int> op, out SocketError error)
++        {
++            if (!op.IsCompleted) { error = SocketError.WouldBlock; return 0; }
++            if (op.Status != TaskStatus.RanToCompletion) { error = SocketError.ConnectionAborted; return 0; }
++            int n = op.Result; // Already complete. On failure Dispose observes the fault instead.
++            op = null;
++            error = SocketError.Success;
++            return n;
++        }
++
++        public void Dispose()
++        {
++            // Link has closed the socket. Retire detached work without waiting on the Poll thread.
++            stop.Cancel();
++            Task.WhenAll(handshake, read ?? Task.CompletedTask, write ?? Task.CompletedTask).ContinueWith(done =>
++            {
++                _ = done.Exception;
++                stream?.Dispose();
++                stop.Dispose();
++            }, CancellationToken.None, TaskContinuationOptions.None, TaskScheduler.Default);
++        }
++    }
+ }
+diff --git a/Unity/Assets/Scripts/Session/Direct.cs b/Unity/Assets/Scripts/Session/Direct.cs
+--- a/Unity/Assets/Scripts/Session/Direct.cs
++++ b/Unity/Assets/Scripts/Session/Direct.cs
+@@ -18,14 +18,20 @@
+             return b.Length==4&&(IPAddress.IsLoopback(ip)||b[0]==10||b[0]==192&&b[1]==168||
+                 b[0]==172&&b[1]>=16&&b[1]<=31||b[0]==100&&b[1]>=64&&b[1]<=127);
+         }
+-        public Direct(GameSession session,Passage start,string address,int port,string code){
++        public Direct(GameSession session,Passage start,string address,int port,string code)
++            :this(session,start,address,port,code,new Wire(),false){}
++#if SOLAR_SECURE_SAIL
++        public Direct(GameSession session,Passage start,string address,int port,string code,WireTls tls)
++            :this(session,start,address,port,code,new Wire(tls),true){}
++#endif
++        private Direct(GameSession session,Passage start,string address,int port,string code,Wire transport,bool secure){
+             if(port<1024||port>65535)throw new ArgumentException("Use a port from 1024 to 65535");
+             if(string.IsNullOrWhiteSpace(code)||code.Length<8||code.Length>48)throw new ArgumentException("Use a private 8–48 character crew code");
+-            socket=new Wire();game=session;server=session.Hosting;hello=start;
++            socket=transport;game=session;server=session.Hosting;hello=start;
+             game.ValidVoice=VoicePacket.Valid;game.Send=socket.Send;
+             socket.Joined+=Connected;socket.Message+=Receive;socket.Left+=session.Disconnect;
+             try{
+-                if(session.Uncrewed){
++                if(session.Uncrewed||server&&secure){
+                     if(!PrivateBind(address,out var bind))throw new ArgumentException("Use loopback or a private LAN/VPN IPv4 address");
+                     socket.Listen(port,code,bind);
+                 }else if(server)socket.Listen(port,code);
